@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#E6E8ED" stroke-opacity=".045"/>
+    </pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1B1E26"/>
+      <stop offset="1" stop-color="#14161B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect width="1280" height="640" fill="url(#grid)"/>
+
+  <!-- Header -->
+  <g font-family="Arial, Helvetica, sans-serif" fill="#E6E8ED">
+    <text x="76" y="75" font-size="17" font-weight="700" letter-spacing="3">PLORAS</text>
+    <text x="1204" y="75" text-anchor="end" font-size="12" letter-spacing="2" fill="#7D8492">HIEUDOANM.GITHUB.IO</text>
+  </g>
+  <path d="M76 100H1204" stroke="#E6E8ED" stroke-opacity=".18"/>
+
+  <!-- Logo -->
+  <g transform="translate(75 105) scale(0.95)">
+    <rect width="420" height="420" fill="#8B5CF6" rx="72"/>
+    <g transform="translate(30 60) scale(0.857)" fill="none" stroke="#181A20" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M40 300 H120 L145 235 L168 345 L190 250 L212 300 H380"/>
+    </g>
+  </g>
+
+  <!-- Main -->
+  <g font-family="Arial, Helvetica, sans-serif" fill="#E6E8ED">
+    <text x="490" y="190" font-size="16" letter-spacing="3" fill="#7D8492">RECOVERY PROGNOSIS</text>
+    <text x="484" y="280" font-size="76" font-weight="700" letter-spacing="-4">ploras</text>
+    <text x="490" y="350" font-size="23" fill="#B0B5C0">Individualised recovery prediction,</text>
+    <text x="490" y="386" font-size="23" fill="#B0B5C0">inspired by UCL PLORAS.</text>
+  </g>
+
+  <!-- Footer -->
+  <path d="M76 570H1204" stroke="#E6E8ED" stroke-opacity=".18"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#7D8492" letter-spacing="1.5">
+    <text x="76" y="598">RESEARCH · NEUROSCIENCE · MIT</text>
+    <text x="1204" y="598" text-anchor="end">HIEUDOANM.GITHUB.IO/PLORAS/</text>
+  </g>
+</svg>

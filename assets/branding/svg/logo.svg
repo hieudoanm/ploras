@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" width="420" height="420">
+  <rect width="420" height="420" fill="#8B5CF6" rx="72"/>
+  <!-- recovery trace: flat baseline, rising step, ECG spike -->
+  <g transform="translate(30 60) scale(0.857)" fill="none" stroke="#181A20" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 300 H120 L145 235 L168 345 L190 250 L212 300 H380"/>
+  </g>
+</svg>
