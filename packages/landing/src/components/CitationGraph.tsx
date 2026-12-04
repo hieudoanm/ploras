@@ -1,3 +1,5 @@
+/* eslint-disable react-hooks/immutability -- imperative canvas force-sim:
+   simState is mutated every animation frame by design */
 'use client';
 
 import { useCallback, useEffect, useState } from 'react';
