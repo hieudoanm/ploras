@@ -17,6 +17,7 @@
   },
   "dependencies": {
     "@tailwindcss/typography": "0.5.20",
+    "d3": "7.9.0",
     "daisyui": "5.8.3",
     "next": "16.5.0",
     "react": "19.3.1",
@@ -25,6 +26,7 @@
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.5",
+    "@types/d3": "7.4.3",
     "@types/node": "26.6.11",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",

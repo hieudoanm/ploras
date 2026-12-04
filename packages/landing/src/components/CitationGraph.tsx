@@ -1,9 +1,8 @@
-/* eslint-disable react-hooks/immutability -- imperative canvas force-sim:
-   simState is mutated every animation frame by design */
 'use client';
 
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { FC } from 'react';
+import * as d3 from 'd3';
 
 type NodeRow = [string, string, boolean, number, string];
 interface GraphData {
@@ -11,448 +10,367 @@ interface GraphData {
   edges: [number, number][];
 }
 
-interface SimNode {
-  x: number;
-  y: number;
-  vx: number;
-  vy: number;
-  r: number;
+interface SimNode extends d3.SimulationNodeDatum {
+  idx: number;
+  row: NodeRow;
   seed: boolean;
   cited: number;
+  r: number;
 }
 
-interface SimState {
-  nodes: SimNode[];
-  rows: NodeRow[];
-  edges: [number, number][];
-  adj: number[][];
-  scale: number;
-  tx: number;
-  ty: number;
-  hoverIdx: number;
-  focusIdx: number;
-  itersDone: number;
-  colors: {
-    seed: string;
-    ref: string;
-    edge: string;
-    edgeHot: string;
-  } | null;
+interface SimLink extends d3.SimulationLinkDatum<SimNode> {
+  source: SimNode;
+  target: SimNode;
 }
 
-// Module-level mutable sim state — the canvas loop mutates it every frame,
-// so it must not live in React state or refs.
-let simState: SimState | null = null;
-
-const ITERATIONS = 140;
-const REPULSE = 14000;
-const SPRING_K = 0.015;
-const REST = 110;
-const GRAVITY = 0.015;
-const COOLING = 0.99;
+// Level 0: PLORAS publications + citation edges among them.
+// Level 1: the full seed + direct-reference graph.
+const buildView = (
+  data: GraphData,
+  level: 0 | 1,
+): { nodes: NodeRow[]; edges: [number, number][] } => {
+  if (level === 1) return { nodes: data.nodes, edges: data.edges };
+  const remap = new Map<number, number>();
+  const nodes: NodeRow[] = [];
+  data.nodes.forEach((row, i) => {
+    if (row[2]) {
+      remap.set(i, nodes.length);
+      nodes.push(row);
+    }
+  });
+  const edges: [number, number][] = [];
+  for (const [a, b] of data.edges) {
+    const na = remap.get(a);
+    const nb = remap.get(b);
+    if (na !== undefined && nb !== undefined) edges.push([na, nb]);
+  }
+  return { nodes, edges };
+};
 
 const BASE = process.env.NODE_ENV === 'production' ? '/ploras' : '';
 const DATA_URL = `${BASE}/data/graph.json`;
 
-const cssVar = (name: string, fallback: string) =>
-  getComputedStyle(document.documentElement)
-    .getPropertyValue(name)
-    .trim() || fallback;
-
-const readColors = () => ({
-  seed: cssVar('--color-primary', '#8B5CF6'),
-  ref: cssVar('--color-info', '#6FA8F5'),
-  edge: 'rgba(127,127,127,0.10)',
-  edgeHot: cssVar('--color-primary', '#8B5CF6'),
-});
-
 const CitationGraph: FC = () => {
-  const canvasRef = useCallback((el: HTMLCanvasElement | null) => {
-    canvasRefCb(el);
-  }, []);
-  const wrapRef = useCallback((el: HTMLDivElement | null) => {
-    wrapRefCb(el);
-  }, []);
+  const wrapRef = useRef<HTMLDivElement>(null);
+  const svgRef = useRef<SVGSVGElement>(null);
+  const gRef = useRef<SVGGElement>(null);
+  const nodesRef = useRef<SimNode[]>([]);
+  const zoomRef = useRef<d3.ZoomBehavior<SVGSVGElement, unknown> | null>(null);
+
   const [status, setStatus] = useState('Loading citation graph…');
-  const [stats, setStats] = useState({ nodes: 0, edges: 0, seeds: 0 });
-  const [rows, setRows] = useState<NodeRow[]>([]);
+  const [level, setLevel] = useState<0 | 1>(0);
+  const [data, setData] = useState<GraphData | null>(null);
   const [hover, setHover] = useState<{
     x: number;
     y: number;
-    node: NodeRow;
+    row: NodeRow;
+    seed: boolean;
   } | null>(null);
   const [query, setQuery] = useState('');
-  const [matches, setMatches] = useState<number[]>([]);
+  const [matches, setMatches] = useState<SimNode[]>([]);
 
-  const toScreen = useCallback((wx: number, wy: number): [number, number] => {
-    const s = simState;
-    if (!s) return [0, 0];
-    return [wx * s.scale + s.tx, wy * s.scale + s.ty];
-  }, []);
+  const stats = useMemo(() => {
+    if (!data) return { nodes: 0, edges: 0, seeds: 0 };
+    const view = buildView(data, level);
+    return {
+      nodes: view.nodes.length,
+      edges: view.edges.length,
+      seeds: view.nodes.filter((r) => r[2]).length,
+    };
+  }, [data, level]);
 
-  const draw = useCallback(() => {
-    const canvas = canvasEl;
-    const s = simState;
-    if (!canvas || !s?.colors) return;
-    const ctx = canvas.getContext('2d');
-    if (!ctx) return;
-    const dpr = window.devicePixelRatio || 1;
-    const w = canvas.clientWidth;
-    const h = canvas.clientHeight;
-    if (canvas.width !== w * dpr || canvas.height !== h * dpr) {
-      canvas.width = w * dpr;
-      canvas.height = h * dpr;
-    }
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    ctx.clearRect(0, 0, w, h);
-
-    const { scale, tx, ty } = s;
-    const hi = s.hoverIdx;
-    const fi = s.focusIdx;
-    const hot = new Set<number>();
-    if (hi >= 0) {
-      hot.add(hi);
-      for (const j of s.adj[hi]) hot.add(j);
-    }
-    if (fi >= 0) {
-      hot.add(fi);
-      for (const j of s.adj[fi]) hot.add(j);
-    }
-    const anyHot = hi >= 0 || fi >= 0;
-
-    ctx.lineWidth = 0.6;
-    for (const [a, b] of s.edges) {
-      const na = s.nodes[a];
-      const nb = s.nodes[b];
-      const dim = anyHot && !hot.has(a) && !hot.has(b);
-      ctx.strokeStyle = dim ? s.colors.edge : s.colors.edgeHot;
-      ctx.globalAlpha = dim ? 0.3 : 0.55;
-      ctx.beginPath();
-      ctx.moveTo(na.x * scale + tx, na.y * scale + ty);
-      ctx.lineTo(nb.x * scale + tx, nb.y * scale + ty);
-      ctx.stroke();
-    }
-    ctx.globalAlpha = 1;
-
-    for (let i = 0; i < s.nodes.length; i++) {
-      const n = s.nodes[i];
-      const [sx, sy] = toScreen(n.x, n.y);
-      if (sx < -20 || sy < -20 || sx > w + 20 || sy > h + 20) continue;
-      const isHot = hot.has(i);
-      const dimmed = anyHot && !isHot;
-      ctx.globalAlpha = dimmed ? 0.2 : 1;
-      ctx.fillStyle = n.seed ? s.colors.seed : s.colors.ref;
-      ctx.beginPath();
-      ctx.arc(sx, sy, Math.max(1.6, n.r * Math.sqrt(scale)), 0, Math.PI * 2);
-      ctx.fill();
-      if (n.seed || isHot) {
-        ctx.strokeStyle = s.colors.seed;
-        ctx.lineWidth = n.seed ? 1 : 1.6;
-        ctx.stroke();
-      }
-    }
-    ctx.globalAlpha = 1;
-  }, [toScreen]);
-
-  const step = useCallback(() => {
-    const s = simState;
-    if (!s) return;
-    const n = s.nodes.length;
-    const alpha = Math.pow(COOLING, s.itersDone);
-
-    for (let i = 0; i < n; i++) {
-      const a = s.nodes[i];
-      for (let j = i + 1; j < n; j++) {
-        const b = s.nodes[j];
-        let dx = a.x - b.x;
-        let dy = a.y - b.y;
-        let d2 = dx * dx + dy * dy;
-        if (d2 < 1) {
-          dx = Math.random() - 0.5;
-          dy = Math.random() - 0.5;
-          d2 = 1;
-        }
-        const f = (REPULSE * alpha) / d2;
-        const d = Math.sqrt(d2);
-        const fx = (dx / d) * f;
-        const fy = (dy / d) * f;
-        a.vx += fx;
-        a.vy += fy;
-        b.vx -= fx;
-        b.vy -= fy;
-      }
-    }
-    for (const [a, b] of s.edges) {
-      const na = s.nodes[a];
-      const nb = s.nodes[b];
-      const dx = nb.x - na.x;
-      const dy = nb.y - na.y;
-      const d = Math.max(Math.sqrt(dx * dx + dy * dy), 0.01);
-      const f = ((d - REST) / d) * SPRING_K * alpha;
-      na.vx += dx * f;
-      na.vy += dy * f;
-      nb.vx -= dx * f;
-      nb.vy -= dy * f;
-    }
-    for (const nd of s.nodes) {
-      nd.vx -= nd.x * GRAVITY * alpha;
-      nd.vy -= nd.y * GRAVITY * alpha;
-      nd.vx *= 0.82;
-      nd.vy *= 0.82;
-      nd.x += nd.vx;
-      nd.y += nd.vy;
-    }
-    s.itersDone++;
-  }, []);
-
-  const fitView = useCallback(() => {
-    const s = simState;
-    if (!s || !canvasEl) return;
-    let minX = Infinity,
-      minY = Infinity,
-      maxX = -Infinity,
-      maxY = -Infinity;
-    for (const nd of s.nodes) {
-      minX = Math.min(minX, nd.x);
-      minY = Math.min(minY, nd.y);
-      maxX = Math.max(maxX, nd.x);
-      maxY = Math.max(maxY, nd.y);
-    }
-    const pad = 60;
-    const w = canvasEl.clientWidth - pad * 2;
-    const h = canvasEl.clientHeight - pad * 2;
-    s.scale = Math.min(w / (maxX - minX || 1), h / (maxY - minY || 1));
-    s.tx = canvasEl.clientWidth / 2 - ((minX + maxX) / 2) * s.scale;
-    s.ty = canvasEl.clientHeight / 2 - ((minY + maxY) / 2) * s.scale;
-  }, []);
-
+  // Fetch once.
   useEffect(() => {
     let cancelled = false;
     (async () => {
       const res = await fetch(DATA_URL);
       if (!res.ok) throw new Error(`graph.json: HTTP ${res.status}`);
-      const data: GraphData = await res.json();
-      if (cancelled) return;
-
-      const sims: SimNode[] = data.nodes.map((r) => {
-        const seed = r[2];
-        const cited = r[3];
-        const ang = Math.random() * Math.PI * 2;
-        const rad = seed ? Math.random() * 60 : 100 + Math.random() * 700;
-        return {
-          x: Math.cos(ang) * rad,
-          y: Math.sin(ang) * rad,
-          vx: 0,
-          vy: 0,
-          r: seed ? 4.5 : 1.8 + Math.min(5.5, Math.log10(cited + 1) * 1.6),
-          seed,
-          cited,
-        };
-      });
-      const adj: number[][] = data.nodes.map(() => []);
-      for (const [a, b] of data.edges) {
-        adj[a].push(b);
-        adj[b].push(a);
-      }
-      simState = {
-        nodes: sims,
-        rows: data.nodes,
-        edges: data.edges,
-        adj,
-        scale: 1,
-        tx: 0,
-        ty: 0,
-        hoverIdx: -1,
-        focusIdx: -1,
-        itersDone: 0,
-        colors: readColors(),
-      };
-      setRows(data.nodes);
-      setStats({
-        nodes: data.nodes.length,
-        edges: data.edges.length,
-        seeds: data.nodes.filter((r) => r[2]).length,
-      });
-
-      const CHUNK = 4;
-      const loop = () => {
-        const s = simState;
-        if (!s || cancelled) return;
-        for (let i = 0; i < CHUNK && s.itersDone < ITERATIONS; i++) step();
-        draw();
-        if (s.itersDone < ITERATIONS) {
-          requestAnimationFrame(loop);
-        } else {
-          fitView();
-          draw();
-          setStatus('');
-        }
-      };
-      requestAnimationFrame(loop);
+      const json: GraphData = await res.json();
+      if (!cancelled) setData(json);
     })().catch((e) => {
       if (!cancelled) setStatus(`Failed to load graph: ${e}`);
     });
     return () => {
       cancelled = true;
     };
-  }, [draw, step, fitView]);
+  }, []);
 
-  // interactions — attached once, read simState lazily
+  const fitViewToNodes = useCallback((nodes: SimNode[]) => {
+    const svgEl = svgRef.current;
+    const zb = zoomRef.current;
+    if (!svgEl || !zb || nodes.length === 0) return;
+    let minX = Infinity,
+      minY = Infinity,
+      maxX = -Infinity,
+      maxY = -Infinity;
+    for (const n of nodes) {
+      const x = n.x ?? 0;
+      const y = n.y ?? 0;
+      minX = Math.min(minX, x);
+      minY = Math.min(minY, y);
+      maxX = Math.max(maxX, x);
+      maxY = Math.max(maxY, y);
+    }
+    const w = svgEl.clientWidth;
+    const h = svgEl.clientHeight;
+    const pad = 80;
+    const k = Math.min(
+      (w - pad * 2) / (maxX - minX || 1),
+      (h - pad * 2) / (maxY - minY || 1),
+      3,
+    );
+    const t = d3.zoomIdentity
+      .translate(w / 2 - ((minX + maxX) / 2) * k, h / 2 - ((minY + maxY) / 2) * k)
+      .scale(k);
+    d3.select(svgEl).transition().duration(600).call(zb.transform, t);
+  }, []);
+
+  // (Re)build simulation + SVG elements when data or level changes.
   useEffect(() => {
-    const canvas = canvasEl;
-    const wrap = wrapEl;
-    if (!canvas || !wrap) return;
+    const svgEl = svgRef.current;
+    const gEl = gRef.current;
+    if (!data || !svgEl || !gEl) return;
 
-    let dragging = false;
-    let lastX = 0;
-    let lastY = 0;
+    const view = buildView(data, level);
+    const nodes: SimNode[] = view.nodes.map((row, i) => {
+      const seed = row[2];
+      const cited = row[3];
+      const ang = Math.random() * Math.PI * 2;
+      const rad = seed ? Math.random() * 60 : 100 + Math.random() * 700;
+      return {
+        idx: i,
+        row,
+        seed,
+        cited,
+        r: seed ? 5 : 2 + Math.min(5, Math.log10(cited + 1) * 1.5),
+        x: Math.cos(ang) * rad,
+        y: Math.sin(ang) * rad,
+      };
+    });
+    nodesRef.current = nodes;
 
-    const pick = (mx: number, my: number): number => {
-      const s = simState;
-      if (!s) return -1;
-      const rect = canvas.getBoundingClientRect();
-      const px = mx - rect.left;
-      const py = my - rect.top;
-      let best = -1;
-      let bestD = 14;
-      for (let i = 0; i < s.nodes.length; i++) {
-        const n = s.nodes[i];
-        const [sx, sy] = toScreen(n.x, n.y);
-        const d = Math.hypot(sx - px, sy - py) - n.r;
-        if (d < bestD) {
-          bestD = d;
-          best = i;
-        }
-      }
-      return best;
-    };
+    const links: SimLink[] = view.edges.map(([a, b]) => ({
+      source: nodes[a],
+      target: nodes[b],
+    }));
 
-    const onMove = (e: MouseEvent) => {
-      const s = simState;
-      if (!s) return;
-      if (dragging) {
-        s.tx += e.clientX - lastX;
-        s.ty += e.clientY - lastY;
-        lastX = e.clientX;
-        lastY = e.clientY;
-        draw();
+    const adj: number[][] = nodes.map(() => []);
+    for (const l of links) {
+      adj[l.source.idx].push(l.target.idx);
+      adj[l.target.idx].push(l.source.idx);
+    }
+
+    const g = d3.select(gEl);
+    g.selectAll('*').remove();
+
+    const linkSel = g
+      .append('g')
+      .attr('class', 'links')
+      .selectAll<SVGLineElement, SimLink>('line')
+      .data(links)
+      .join('line')
+      .attr('stroke', 'rgba(127,127,127,0.12)')
+      .attr('stroke-width', 0.6)
+      .style('pointer-events', 'none');
+
+    const nodeSel = g
+      .append('g')
+      .attr('class', 'nodes')
+      .selectAll<SVGCircleElement, SimNode>('circle')
+      .data(nodes)
+      .join('circle')
+      .attr('class', 'sim-node')
+      .attr('r', (d) => d.r)
+      .attr(
+        'fill',
+        (d) =>
+          `var(${d.seed ? '--color-primary' : '--color-info'}, ${
+            d.seed ? '#8B5CF6' : '#6FA8F5'
+          })`,
+      )
+      .attr('stroke', (d) => (d.seed ? 'var(--color-primary, #8B5CF6)' : 'none'))
+      .attr('stroke-width', (d) => (d.seed ? 1.2 : 0))
+      .attr('opacity', 0.9)
+      .style('cursor', 'pointer');
+
+    let hot: Set<number> | null = null;
+    const applyHot = () => {
+      if (!hot) {
+        linkSel.attr('stroke', 'rgba(127,127,127,0.12)').attr('opacity', 1);
+        nodeSel.attr('opacity', 0.9);
         return;
       }
-      const idx = pick(e.clientX, e.clientY);
-      s.hoverIdx = idx;
-      if (idx >= 0) {
-        setHover({
-          x: e.clientX - wrap.getBoundingClientRect().left,
-          y: e.clientY - wrap.getBoundingClientRect().top,
-          node: s.rows[idx],
-        });
-      } else {
+      linkSel
+        .attr('stroke', (d) =>
+          hot!.has(d.source.idx) && hot!.has(d.target.idx)
+            ? 'var(--color-primary, #8B5CF6)'
+            : 'rgba(127,127,127,0.12)',
+        )
+        .attr('opacity', (d) =>
+          hot!.has(d.source.idx) || hot!.has(d.target.idx) ? 1 : 0.15,
+        );
+      nodeSel.attr('opacity', (d) => (hot!.has(d.idx) ? 1 : 0.2));
+    };
+
+    nodeSel
+      .on('mouseover', (event, d) => {
+        hot = new Set([d.idx, ...adj[d.idx]]);
+        applyHot();
+        const wrap = wrapRef.current;
+        if (wrap) {
+          const rect = wrap.getBoundingClientRect();
+          setHover({
+            x: event.clientX - rect.left,
+            y: event.clientY - rect.top,
+            row: d.row,
+            seed: d.seed,
+          });
+        }
+      })
+      .on('mousemove', (event) => {
+        const wrap = wrapRef.current;
+        if (wrap) {
+          const rect = wrap.getBoundingClientRect();
+          setHover((h) =>
+            h
+              ? { ...h, x: event.clientX - rect.left, y: event.clientY - rect.top }
+              : h,
+          );
+        }
+      })
+      .on('mouseout', () => {
+        hot = null;
+        applyHot();
         setHover(null);
-      }
-      draw();
-    };
-    const onDown = (e: MouseEvent) => {
-      dragging = true;
-      lastX = e.clientX;
-      lastY = e.clientY;
-    };
-    const onUp = () => {
-      dragging = false;
-    };
-    const onWheel = (e: WheelEvent) => {
-      const s = simState;
-      if (!s) return;
-      e.preventDefault();
-      const rect = canvas.getBoundingClientRect();
-      const px = e.clientX - rect.left;
-      const py = e.clientY - rect.top;
-      const factor = e.deltaY < 0 ? 1.12 : 1 / 1.12;
-      const ns = Math.min(Math.max(s.scale * factor, 0.05), 12);
-      const k = ns / s.scale;
-      s.tx = px - (px - s.tx) * k;
-      s.ty = py - (py - s.ty) * k;
-      s.scale = ns;
-      draw();
-    };
-    const onLeave = () => {
-      const s = simState;
-      if (s) s.hoverIdx = -1;
-      setHover(null);
-      draw();
-    };
+      });
 
-    canvas.addEventListener('mousemove', onMove);
-    canvas.addEventListener('mousedown', onDown);
-    window.addEventListener('mouseup', onUp);
-    canvas.addEventListener('wheel', onWheel, { passive: false });
-    canvas.addEventListener('mouseleave', onLeave);
+    const sim = d3
+      .forceSimulation<SimNode>(nodes)
+      .force(
+        'link',
+        d3
+          .forceLink<SimNode, SimLink>(links)
+          .id((d) => d.idx)
+          .distance((d) => (d.source.seed || d.target.seed ? 70 : 110))
+          .strength(0.5),
+      )
+      .force('charge', d3.forceManyBody<SimNode>().strength(-120).distanceMax(500))
+      .force('collide', d3.forceCollide<SimNode>().radius((d) => d.r + 2))
+      .force('center', d3.forceCenter(0, 0).strength(0.04))
+      .alphaDecay(0.025)
+      .on('tick', () => {
+        linkSel
+          .attr('x1', (d) => d.source.x ?? 0)
+          .attr('y1', (d) => d.source.y ?? 0)
+          .attr('x2', (d) => d.target.x ?? 0)
+          .attr('y2', (d) => d.target.y ?? 0);
+        nodeSel.attr('cx', (d) => d.x ?? 0).attr('cy', (d) => d.y ?? 0);
+      })
+      .on('end', () => setStatus(''));
+
+    // Drag nodes (event.x/y are already in sim coordinates — d3.pointer
+    // inverts the ancestor zoom transform).
+    nodeSel.call(
+      d3
+        .drag<SVGCircleElement, SimNode>()
+        .on('start', (event) => {
+          if (!event.active) sim.alphaTarget(0.3).restart();
+          event.subject.fx = event.subject.x ?? 0;
+          event.subject.fy = event.subject.y ?? 0;
+        })
+        .on('drag', (event) => {
+          event.subject.fx = event.x;
+          event.subject.fy = event.y;
+        })
+        .on('end', (event) => {
+          if (!event.active) sim.alphaTarget(0);
+          event.subject.fx = null;
+          event.subject.fy = null;
+        }),
+    );
+
+    const raf = requestAnimationFrame(() => setStatus('Laying out…'));
+    const fitTimer = window.setTimeout(() => {
+      fitViewToNodes(nodes);
+    }, 1500);
+
     return () => {
-      canvas.removeEventListener('mousemove', onMove);
-      canvas.removeEventListener('mousedown', onDown);
-      window.removeEventListener('mouseup', onUp);
-      canvas.removeEventListener('wheel', onWheel);
-      canvas.removeEventListener('mouseleave', onLeave);
+      cancelAnimationFrame(raf);
+      window.clearTimeout(fitTimer);
+      sim.stop();
+      g.selectAll('*').remove();
     };
-  }, [draw, toScreen]);
+  }, [data, level, fitViewToNodes]);
 
-  // re-resolve colors when theme changes
+  // Zoom behavior — attached once.
   useEffect(() => {
-    const obs = new MutationObserver(() => {
-      if (simState) {
-        simState.colors = readColors();
-        draw();
-      }
-    });
-    obs.observe(document.documentElement, {
-      attributes: true,
-      attributeFilter: ['data-theme'],
-    });
-    return () => obs.disconnect();
-  }, [draw]);
+    const svgEl = svgRef.current;
+    const gEl = gRef.current;
+    if (!svgEl || !gEl) return;
+    const zb = d3
+      .zoom<SVGSVGElement, unknown>()
+      .scaleExtent([0.05, 12])
+      .filter((event) => {
+        const t = event.target as Element;
+        return !event.ctrlKey && event.button === 0 && t.tagName !== 'circle';
+      })
+      .on('zoom', (event) => {
+        d3.select(gEl).attr('transform', event.transform.toString());
+      });
+    zoomRef.current = zb;
+    d3.select(svgEl).call(zb);
+    return () => {
+      d3.select(svgEl).on('.zoom', null);
+      zoomRef.current = null;
+    };
+  }, []);
 
   const onSearch = (q: string) => {
     setQuery(q);
-    if (!q.trim() || !simState) {
+    if (!q.trim()) {
       setMatches([]);
       return;
     }
     const needle = q.toLowerCase();
-    const found: number[] = [];
-    simState.rows.forEach((r, i) => {
-      if (found.length < 8 && r[1].toLowerCase().includes(needle)) found.push(i);
-    });
-    setMatches(found);
+    setMatches(
+      nodesRef.current
+        .filter((n) => n.row[1].toLowerCase().includes(needle))
+        .slice(0, 8),
+    );
   };
 
-  const focusNode = (idx: number) => {
-    const s = simState;
-    if (!s || !canvasEl) return;
-    s.focusIdx = idx;
-    const n = s.nodes[idx];
-    const [sx, sy] = toScreen(n.x, n.y);
-    s.tx = canvasEl.clientWidth / 2 - sx * s.scale;
-    s.ty = canvasEl.clientHeight / 2 - sy * s.scale;
+  const focusNode = (node: SimNode) => {
+    const svgEl = svgRef.current;
+    const zb = zoomRef.current;
+    if (!svgEl || !zb || node.x == null || node.y == null) return;
+    const w = svgEl.clientWidth;
+    const h = svgEl.clientHeight;
+    const k = Math.max(1.5, d3.zoomTransform(svgEl).k);
+    const t = d3.zoomIdentity
+      .translate(w / 2 - node.x * k, h / 2 - node.y * k)
+      .scale(k);
+    d3.select(svgEl).transition().duration(500).call(zb.transform, t);
     setQuery('');
     setMatches([]);
-    draw();
   };
 
   const resetView = () => {
-    const s = simState;
-    if (!s) return;
-    s.focusIdx = -1;
-    s.hoverIdx = -1;
     setHover(null);
-    fitView();
-    draw();
+    if (nodesRef.current.length) fitViewToNodes(nodesRef.current);
+  };
+
+  const onLevelChange = (checked: boolean) => {
+    setLevel(checked ? 1 : 0);
+    setQuery('');
+    setMatches([]);
+    setHover(null);
   };
 
   return (
     <div ref={wrapRef} className="relative h-[75vh] w-full overflow-hidden">
-      <canvas
-        ref={canvasRef}
-        className="absolute inset-0 h-full w-full cursor-grab active:cursor-grabbing"
-      />
+      <svg ref={svgRef} className="h-full w-full">
+        <g ref={gRef} />
+      </svg>
 
       <div className="border-base-300 bg-base-100/85 absolute top-4 left-4 flex flex-col gap-2 rounded-xl border p-3 text-xs backdrop-blur">
         <div className="text-base-content font-semibold">
@@ -471,7 +389,18 @@ const CitationGraph: FC = () => {
             Cited references — size = citation count
           </span>
         </div>
-        <div className="flex gap-2 pt-1">
+        <label className="flex cursor-pointer items-center gap-2 pt-1">
+          <input
+            type="checkbox"
+            className="toggle toggle-primary toggle-xs"
+            checked={level === 1}
+            onChange={(e) => onLevelChange(e.target.checked)}
+          />
+          <span className="text-base-content/70">
+            Show cited references ({(data?.nodes.length ?? 0).toLocaleString()})
+          </span>
+        </label>
+        <div className="flex gap-2">
           <input
             type="search"
             value={query}
@@ -485,26 +414,22 @@ const CitationGraph: FC = () => {
         </div>
         {matches.length > 0 && (
           <ul className="max-h-40 w-64 overflow-auto">
-            {matches.map((i) => {
-              const row = rows[i];
-              if (!row) return null;
-              return (
-                <li key={row[0]}>
-                  <button
-                    type="button"
-                    onClick={() => focusNode(i)}
-                    className="text-primary hover:bg-base-200 block w-full truncate rounded px-1.5 py-1 text-left text-[11px]">
-                    {row[1] || row[0]}
-                  </button>
-                </li>
-              );
-            })}
+            {matches.map((n) => (
+              <li key={n.row[0]}>
+                <button
+                  type="button"
+                  onClick={() => focusNode(n)}
+                  className="text-primary hover:bg-base-200 block w-full truncate rounded px-1.5 py-1 text-left text-[11px]">
+                  {n.row[1] || n.row[0]}
+                </button>
+              </li>
+            ))}
           </ul>
         )}
       </div>
 
       {status && (
-        <div className="text-base-content/60 absolute inset-0 flex items-center justify-center text-sm">
+        <div className="text-base-content/60 pointer-events-none absolute inset-0 flex items-center justify-center text-sm">
           {status}
         </div>
       )}
@@ -514,38 +439,28 @@ const CitationGraph: FC = () => {
           className="border-base-300 bg-base-100 pointer-events-none absolute z-10 max-w-xs rounded-xl border p-3 text-xs shadow-lg"
           style={{ left: hover.x + 14, top: hover.y + 14 }}>
           <div className="text-base-content font-semibold leading-snug">
-            {hover.node[1] || hover.node[0]}
+            {hover.row[1] || hover.row[0]}
           </div>
-          {hover.node[4] && (
+          {hover.row[4] && (
             <div className="text-base-content/60 mt-0.5 truncate">
-              {hover.node[4]}
+              {hover.row[4]}
             </div>
           )}
           <div className="text-base-content/50 mt-1 flex items-center gap-2">
-            {hover.node[2] && (
+            {hover.seed && (
               <span className="bg-primary/15 text-primary rounded px-1.5 py-0.5 text-[10px] font-bold">
                 PLORAS
               </span>
             )}
-            <span>{hover.node[3].toLocaleString()} citations</span>
+            <span>{hover.row[3].toLocaleString()} citations</span>
           </div>
           <div className="text-base-content/40 mt-1 truncate font-mono text-[10px]">
-            {hover.node[0]}
+            {hover.row[0]}
           </div>
         </div>
       )}
     </div>
   );
-};
-
-// DOM element handles — assigned by callback refs, read lazily by the sim.
-let canvasEl: HTMLCanvasElement | null = null;
-let wrapEl: HTMLDivElement | null = null;
-const canvasRefCb = (el: HTMLCanvasElement | null) => {
-  canvasEl = el;
-};
-const wrapRefCb = (el: HTMLDivElement | null) => {
-  wrapEl = el;
 };
 
 export default CitationGraph;
