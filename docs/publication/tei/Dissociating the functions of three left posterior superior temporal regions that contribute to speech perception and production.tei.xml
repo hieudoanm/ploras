@@ -1,0 +1,1686 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Dissociating the functions of three left posterior superior temporal regions that contribute to speech perception and production</title>
+				<funder ref="#_FDANQUg #_3z8su7M">
+					<orgName type="full">Wellcome</orgName>
+				</funder>
+				<funder ref="#_FMTej2q">
+					<orgName type="full">unknown</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Middlesex Hospital Medical School General Charitable Trust. For the purpose of Open Access</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Elsevier BV</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2021-11-27">27 November 2021</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="consolidated" source="crossref">
+					<analytic>
+						<author role="corresp">
+							<persName><forename type="first">Justyna</forename><forename type="middle">O</forename><surname>Ekert</surname></persName>
+							<email>justyna.ekert.14@ucl.ac.uk</email>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">UCL Queen Square Institute of Neurology</orgName>
+								<address>
+									<addrLine>12 Queen Square</addrLine>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Andrea</forename><surname>Gajardo-Vidal</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">UCL Queen Square Institute of Neurology</orgName>
+								<address>
+									<addrLine>12 Queen Square</addrLine>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Faculty of Health Sciences</orgName>
+								<orgName type="institution">Universidad del Desarrollo</orgName>
+								<address>
+									<settlement>Concepcion</settlement>
+									<country key="CL">Chile</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Diego</forename><forename type="middle">L</forename><surname>Lorca-Puls</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">UCL Queen Square Institute of Neurology</orgName>
+								<address>
+									<addrLine>12 Queen Square</addrLine>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Thomas</forename><forename type="middle">M H</forename><surname>Hope</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">UCL Queen Square Institute of Neurology</orgName>
+								<address>
+									<addrLine>12 Queen Square</addrLine>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Fred</forename><surname>Dick</surname></persName>
+							<affiliation key="aff3">
+								<orgName type="department">Department of Experimental Psychology</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff4">
+								<orgName type="department">Department of Psychological Sciences</orgName>
+								<orgName type="institution">Birkbeck University of London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Jennifer</forename><forename type="middle">T</forename><surname>Crinion</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="department">Institute of Cognitive Neuroscience</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">David</forename><forename type="middle">W</forename><surname>Green</surname></persName>
+							<affiliation key="aff3">
+								<orgName type="department">Department of Experimental Psychology</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Cathy</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">UCL Queen Square Institute of Neurology</orgName>
+								<address>
+									<addrLine>12 Queen Square</addrLine>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Dissociating the functions of three left posterior superior temporal regions that contribute to speech perception and production</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">NeuroImage</title>
+						<title level="j" type="abbrev">NeuroImage</title>
+						<idno type="ISSN">1053-8119</idno>
+						<imprint>
+							<publisher>Elsevier BV</publisher>
+							<biblScope unit="volume">245</biblScope>
+							<biblScope unit="page">118764</biblScope>
+							<date type="published" when="2021-11-27">27 November 2021</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">BC8D106421530807C53A9C42CC9C041C</idno>
+					<idno type="DOI">10.1016/j.neuroimage.2021.118764</idno>
+					<note type="submission">Received 15 April 2021; Received in revised form 15 November 2021; Accepted 24 November 2021</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-10-16T14:49+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>fMRI Left posterior superior temporal sulcus Reading Naming Repetition</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Prior studies have shown that the left posterior superior temporal sulcus (pSTS) and left temporo-parietal junction (TPJ) both contribute to phonological short-term memory, speech perception and speech production. Here, by conducting a within-subjects multi-factorial fMRI study, we dissociate the response profiles of these regions and a third region -the anterior ascending terminal branch of the left superior temporal sulcus (atSTS), which lies dorsal to pSTS and ventral to TPJ. First, we show that each region was more activated by (i) 1-back matching on visually presented verbal stimuli (words or pseudowords) compared to 1-back matching on visually presented non-verbal stimuli (pictures of objects or non-objects), and (ii) overt speech production than 1-back matching, across 8 types of stimuli (visually presented words, pseudowords, objects and non-objects and aurally presented words, pseudowords, object sounds and meaningless hums). The response properties of the three regions dissociated within the auditory modality. In left TPJ, activation was higher for auditory stimuli that were non-verbal (sounds of objects or meaningless hums) compared to verbal (words and pseudowords), irrespective of task (speech production or 1-back matching). In left pSTS, activation was higher for non-semantic stimuli (pseudowords and hums) than semantic stimuli (words and object sounds) on the dorsal pSTS surface (dpSTS), irrespective of task. In left atSTS, activation was not sensitive to either semantic or verbal content. The contrasting response properties of left TPJ, dpSTS and atSTS was cross-validated in an independent sample of 59 participants, using region-by-condition interactions. We also show that each region participates in non-overlapping networks of frontal, parietal and cerebellar regions. Our results challenge previous claims about functional specialisation in the left posterior superior temporal lobe and motivate future studies to determine the timing and directionality of information flow in the brain networks involved in speech perception and production.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.">Introduction</head><p>The goal of this study is to investigate functional subdivisions for speech processing within the left posterior superior temporal lobe. Many prior studies have already identified a range of functions that activate this part of the brain. However, integrating the results from a large number of independent neuroimaging studies is challenging. This is particularly true when (i) brain regions are labelled in different ways; (ii) the same anatomical labels and peak activation coordinates are associated with different functions; and (iii) when the same function is associated with different brain regions. The current fMRI study addresses these problems by using (i) anatomical regions of interest and (ii) a withinsubjects, multi-factorial design to functionally segregate the response profiles in different left superior temporal lobe regions during auditory speech processing, short-term memory and speech production.</p><p>After considering several independent atlases, the most fine grained subdivision of the left posterior superior temporal lobe was provided by the Human Connectome Project multi-modal parcellation (HCP-MMP1.0; <ref type="bibr" target="#b13">Glasser et al., 2016 )</ref>. The HCP atlas distinguishes four anatomical components of interest (illustrated in Fig. <ref type="figure" target="#fig_0">1</ref> ) described as (i) the dorsal surface of the horizontal stem of pSTS (dpSTS), (ii) the ventral surface of the horizontal stem of pSTS (vpSTS); (iii) the ascending terminal branch of the superior temporal sulcus (atSTS) that is referred to as the temporal-parietal-occipital junction (TPOJ1) in the HCP atlas; and (iv) a region on the temporo-parietal junction (TPJ), at the boundary of the posterior superior temporal lobe with the supramarginal gyrus, Regions of interest (ROIs) from the HCP-MMP1.0 atlas <ref type="bibr" target="#b13">( Glasser et al., 2016 ;</ref><ref type="bibr" target="#b19">Horn, 2016 )</ref>. Top row: the ROIs are overlaid on two left hemisphere cortical surface reconstructions using csurf <ref type="bibr" target="#b6">( Dale and Sereno, 1993 )</ref>. Bottom row: the ROIs are overlaid on the mean structural scans of the participants in the current study. Sample 1 (S1, left) includes 24 healthy participants. Sample 2 (S2, right) includes 59 healthy participants. As can be seen, the four regions of interest align well with the sulcal morphometry of both our samples. Green = the temporo-parietal junction (TPJ). Red = the dorsal surface of the horizontal section of pSTS (dpSTS). Blue = the ventral surface of the horizontal section of pSTS <ref type="bibr">(vpSTS)</ref>. Yellow = the anterior ascending terminal branch of the superior temporal sulcus (atSTS). SMG = supramarginal gyrus, STG = superior temporal gyrus, MTG = middle temporal gyrus. (For interpretation of the references to color in this figure legend, the reader is referred to the web version of this article).</p><p>that is referred to as the perisylvian language area in the HCP atlas. This is because it aligns with the functionally defined Sylvian parietal temporal region (Spt) that has been reported to respond to both speech perception and speech production in previous studies <ref type="bibr" target="#b4">( Buchsbaum et al., 2001 ;</ref><ref type="bibr" target="#b15">Hickok et al., 2003 ;</ref><ref type="bibr" target="#b16">Hickok and Poeppel, 2004 )</ref>. In brief, we refer to these regions by the anatomical descriptions: dpSTS, vpSTS, atSTS and TPJ.</p><p>Almost all prior studies of the functional anatomy of speech and language processing did not make a distinction between the different parts of the left posterior superior temporal sulcus because these subdivisions started to emerge more recently with the advent of modern brain parcellation approaches such as that exemplified by the HCP-MMP1.0 atlas. Therefore, when highlighting the prior inconsistencies in structurefunction relationships within the left posterior superior temporal lobe, we refer to the three different STS subdivisions collectively as the pSTS; and compare the conclusions drawn about left pSTS to those drawn about left TPJ before introducing how we attempted to reconcile prior inconsistencies.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.1.">The contribution of left pSTS to speech processing</head><p>Early functional imaging studies demonstrated that left pSTS activation is almost invariably observed during speech perception, even when acoustic processing is controlled by comparing speech to complex unintelligible sound stimuli, and irrespective of whether the speech is intelligible or not <ref type="bibr" target="#b1">( Benson et al., 2006 ;</ref><ref type="bibr" target="#b12">Giraud et al., 2004 ;</ref><ref type="bibr" target="#b20">Hugdahl et al., 2003 ;</ref><ref type="bibr" target="#b31">Narain et al., 2003 ;</ref><ref type="bibr" target="#b40">Rimol et al., 2006 ;</ref><ref type="bibr" target="#b41">Scott et al., 2000 )</ref>. As part of left pSTS was also shown to be activated during verbal fluency (word generation without stimuli), <ref type="bibr" target="#b48">Wise et al. (2001)</ref> proposed that the left pSTS is involved in transiently representing the temporally ordered sound structure of phonetic sequences (phonological short-term memory), whether heard or internally generated. The authors also highlighted the importance of phonological short-term memory for guiding speech production, and implicated left pSTS in both mimicry and language acquisition.</p><p>A role in phonological short-term memory does not, however, mean that the underlying function is specific to speech. Indeed, left pSTS activation increases with familiarity to non-verbal sounds (lacking any phonological content) even when auditory input is controlled <ref type="bibr" target="#b7">( Dehaene-Lambertz et al., 2005 ;</ref><ref type="bibr" target="#b8">Dick et al., 2011 ;</ref><ref type="bibr" target="#b24">Leech et al., 2009 ;</ref><ref type="bibr" target="#b25">Liebenthal et al., 2003</ref><ref type="bibr" target="#b26">Liebenthal et al., , 2010 ; ;</ref><ref type="bibr" target="#b28">Margulis et al., 2009 ;</ref><ref type="bibr" target="#b30">Meyer et al., 2005 )</ref>. A parsimonious explanation, that would explain the response to both verbal and non-verbal stimuli, is that left pSTS contributes to the shortterm retention of auditory representations that underpins speech perception, speech production and other non-linguistic auditory tasks. Another possibility is that left pSTS might be a heterogeneous region with multiple functional subdivisions that have been conflated in prior studies. For example, <ref type="bibr" target="#b27">Liebenthal et al. (2014)</ref> distinguished the posterior portion of the stem of STS (including dpSTS and vpSTS in Fig. <ref type="figure" target="#fig_0">1</ref> ), from the anterior terminal ascending branch of the STS (atSTS) which lies dorsal to pSTS and ventral to TPJ ( Fig. <ref type="figure" target="#fig_0">1</ref> ). Specifically, in a large-scale meta-analysis of 253 studies, <ref type="bibr" target="#b27">Liebenthal et al. (2014)</ref> found that pSTS activation was more frequently associated with non-linguistic than linguistic stimuli, whereas atSTS was most sensitive to linguistic material (although also activated by a range of executive and motor planning tasks).</p><p>The current within-subjects study tests whether different parts of left pSTS respond to the demands on: (1) auditory short-term memory (that is not specific to speech sounds); (2) phonological short-term memory (greater for speech than non-speech) and/or (3) retrieval of phonological representations that can be integrated with the articulatory system.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.2.">The contribution of left TPJ to speech processing</head><p>As reported for pSTS, part of left TPJ is independently activated by speech perception and production and during auditory-motor tasks on non-verbal sounds <ref type="bibr" target="#b15">( Hickok et al., 2003</ref><ref type="bibr" target="#b16">( Hickok et al., , 2004;;</ref><ref type="bibr" target="#b4">Buchsbaum et al., 2001 )</ref>. <ref type="bibr" target="#b15">Hickok et al. (2003)</ref> therefore proposed that this region plays a role in auditory-motor integration. The same part of left TPJ has also been associated with short-term memory of verbal <ref type="bibr">( Buchsbaum and</ref><ref type="bibr">D'Esposito, 2019 , 2009 ;</ref><ref type="bibr" target="#b22">Koelsch et al., 2009 ;</ref><ref type="bibr" target="#b23">Kraemer et al., 2005 ;</ref><ref type="bibr" target="#b29">McGettigan et al., 2011 )</ref> and non-verbal sounds <ref type="bibr" target="#b22">( Koelsch et al., 2009 ;</ref><ref type="bibr" target="#b23">Kraemer et al., 2005 )</ref>. Drawing this work together, <ref type="bibr" target="#b2">Buchsbaum and D'Esposito (2019)</ref> have described how this left TPJ region could support the temporary maintenance of auditory speech representations via feedforward and feedback pathways that connect the auditory-and motorspeech systems.</p><p>On the other hand, activation in the same part of left TPJ has also been observed in the absence of auditory stimuli, speech production or a motor task. For example, left TPJ activation has been reported for imagining music, tones or environmental sounds <ref type="bibr" target="#b0">( Aleman, 2004 ;</ref><ref type="bibr" target="#b5">Bunzeck et al., 2005 ;</ref><ref type="bibr" target="#b50">Zatorre and Halpern, 2005 ;</ref><ref type="bibr">Xu et al., 2006)</ref> or viewing visual stimuli that had previously been paired with sounds, music or rhythms <ref type="bibr" target="#b21">( Jäncke and Shah, 2004 ;</ref><ref type="bibr" target="#b37">Pekkola et al., 2006 ;</ref><ref type="bibr" target="#b47">Wheeler et al., 2000 ;</ref><ref type="bibr" target="#b14">Hasegawa et al., 2004 )</ref>.</p><p>As with pSTS, we tested whether TPJ was sensitive to the demands on: (1) auditory short-term memory (that is not specific to speech sounds); (2) phonological short-term memory (greater for speech than non-speech) and/or (3) retrieval of phonological representations that can be integrated with the articulatory system.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.3.">Experimental rationale</head><p>Using a multi-factorial within-subjects design, we aimed to dissociate different parts of the left posterior superior temporal lobe on the basis of their response profiles. Our choice of conditions is founded on the type of processing that we expect to be engaged by the regions, stimuli and tasks. Once different response profiles are segregated, we and others can generate and test hypotheses about the function of each region for a given task, in the acknowledgement that the function of a region may  For each of the 16 different conditions (16 columns), A = the types of processing (rows) that are expected to be engaged. i = not required but may occur implicitly; W = words; P = pseudowords; O = objects; H = humming; C = coloured non-objects.</p><p>vary depending on the network of regions it contributes to during any given task <ref type="bibr" target="#b38">( Price and Friston, 2005 )</ref>.</p><p>To dissociate the response profile of different regions, our experimental design presented 8 different stimulus types with two different tasks: overt speech production (e.g. repeating aloud, reading aloud, naming aloud) or silent 1-back matching, with a finger press response. Half the stimuli were verbal and half the stimuli were non-verbal. The auditory verbal stimuli were (1) spoken words or (2) spoken pseudowords. The visual verbal stimuli were (3) written words or (4) written pseudowords. We describe these stimuli as verbal rather than phonological because (i) phonological processing will be activated by non-verbal stimuli during speech production tasks (e.g., picture naming) and (ii) the term "verbal " is broader than phonological, incorporating the specific experiences we have with speech sounds and written material compared to other types of stimuli.</p><p>The auditory non-verbal stimuli were (5) sounds of animals and objects or (6) meaningless vocal humming sounds. The visual non-verbal stimuli were (7) pictures of animals and objects or (8) meaningless coloured non-objects (see Fig. <ref type="figure" target="#fig_1">2</ref> ). A task analysis of the types of processing we hypothesise to be tapped by each of the 16 conditions is provided in Table <ref type="table" target="#tab_0">1</ref> and detailed below.</p><p>In all the auditory conditions, we expected that (i) auditory shortterm memory would be required until a speech production or 1-back matching response had been made, (ii) the demands on auditory shortterm memory would be greater when auditory stimuli lacked semantic content (pseudowords and humming) compared to stimuli that have rich semantic content (words and object sounds) that can be used to support task performance, (iii) speech processing would be engaged by verbal more than non-verbal stimuli in the auditory modality, and (iv) the demands on phonological retrieval would be greater for non-verbal than verbal stimuli because heard speech is available to guide the production of speech from verbal but not non-verbal stimuli.</p><p>The visual 1-back matching conditions were used to limit the auditory effects described above to higher order processing areas that are not specific to the auditory modality because they are also activated during phonological processing of visual stimuli. We expected that 1-back matching of visual words and pseudowords would involve phonological processing (encoding and short-term memory) because (1) even when the task does not require speech production, skilled readers are highly trained to rapidly link phonologically legal written text (words or pseudowords) to higher level representations of speech sounds (phonological encoding/retrieval) and articulation (articulatory recoding), and (2) these phonological representations can be held in short-term memory to support 1-back matching. We also expected that the demands on phonological retrieval would be higher for visual words and pseudowords than auditory words and pseudowords (because speech sounds are provided by auditory verbal stimuli but need to be retrieved from visual stimuli).</p><p>To examine whether the left posterior superior temporal lobe regions of interest differed in the task-relevant functional networks in which they participate, we used a covariance analysis <ref type="bibr" target="#b42">( Seghier and Price, 2009 )</ref>. Finally, to confirm that condition-dependent responses were significantly different in functionally distinct regions, we report region-by-condition interactions. This necessitates data from a second sample of participants (Sample 2) that is completely independent of the sample of participants used to define the functionally distinct regions (Sample 1). Significant region-by-condition interactions in Sample 2 also serve to cross validate the findings of Sample 1.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.">Methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.">Participants</head><p>There were two independent samples of participants ( n = 24 and n = 59) with no overlap (total n = 83). All participants were healthy, </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.">Paradigm for sample 1</head><p>Sample 1 were scanned during 16 different conditions with 8 types of stimuli, in a 2 × 2 × 2 × 2 factorial design (see Tables <ref type="table" target="#tab_0">1</ref> and <ref type="table" target="#tab_1">2</ref> ). Factor 1 was stimulus modality (auditory versus visual). Factor 2 was verbal (words or pseudowords) versus non-verbal stimuli (pictures and sounds). Factor 3 was semantic (words and objects) versus non-semantic stimuli (pseudowords and meaningless baselines). Factor 4 was response modality with two tasks: overtly producing speech (i.e. speech production, SP), or 1-back matching with a finger press response.</p><p>For the speech production tasks, participants produced a single overt spoken response. In the visual modality, they: (1) named objects or animals in pictures; (2) read written object names; (3) read pseudowords; and (4) named the colour of meaningless non-objects (see Fig. <ref type="figure" target="#fig_1">2</ref> ). In the auditory modality, participants (1) named objects/animals after hearing environmental sounds associated with those objects; (2) repeated heard object names; (3) repeated pseudowords; and (4) named the gender of the voice ('male' or 'female') after hearing male or female humming sounds.</p><p>For the 1-back matching task, participants placed two fingers of the same hand over an fMRI compatible button box to indicate whether or not the stimulus was the same as the one preceding it (left button for 'same', right button for 'different'). Hand was counterbalanced evenly across participants. There was no overt speech production involved in any 1-back matching condition.</p><p>Data from Sample 1 have previously been reported in: <ref type="bibr" target="#b34">Oberhuber et al. (2013)</ref> to demonstrate a functional posterior-anterior subdivision in the putamen; <ref type="bibr" target="#b18">Hope et al. (2014)</ref> to dissect the functional anatomy of auditory word repetition; <ref type="bibr" target="#b33">Oberhuber et al. (2016)</ref> to investigate functional subdivisions within the supramarginal gyrus; and <ref type="formula">Yamamoto et al. (2019)</ref>to highlight a special role for the right posterior superior temporal sulcus during speech production. The current focus on auditory short-term memory in the left posterior superior temporal lobe yields novel findings that were outside the scope of all previous analyses of the same dataset.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3.">Stimulus presentation</head><p>The same set of 96 objects were presented as pictures, written words and heard words, with items rotated, across participants such that all 96 objects were presented in each of these three conditions across all participants (each participant experienced 32 items per condition). This ensured that the speech production responses (i.e. object names) were identical for reading, repetition and object naming when averaging across participants. A different set of 32 objects were presented in the object sound conditions because only a limited number of objects are recognisable from their sounds (e.g. motorbike and telephone but not suitcase or banana). All participants were therefore presented with the same set of 32 object sounds. Stimulus characteristics for each condition are provided in Table <ref type="table" target="#tab_2">3</ref> .</p><p>Condition order was fully counterbalanced across participants. Half the participants performed the 8 speech production tasks first, followed by the 1-back matching tasks. The others performed the 1-back matching tasks first, followed by the speech production tasks. Within task, we counterbalanced the order of other variables (stimulus modality, semantics and phonology). Stimuli for the speech production conditions were identical to those for the 1-back matching conditions.</p><p>The auditory words and pseudowords were recordings of a male, native, English speaker (with a Southern British accent approximating Received Pronunciation) reading aloud the written versions of the same stimuli. The auditory semantic non-verbal stimuli (sounds of animals and objects) were taken from the NESSTI sound library <ref type="bibr" target="#b17">( Hocking et al., 2013 )</ref>. The auditory non-semantic, non-verbal stimuli were created by male and female voices humming with no phonological or semantic content. Critically, stimulus duration was longer for non-verbal sounds (objects and humming) than verbal sounds (words and pseudowords) because when the stimulus duration was shortened, participants were unable to name the source of animal and object sounds. On average, the non-verbal hums were shorter than the object sounds and longer than the words and pseudowords (see Table <ref type="table" target="#tab_2">3</ref> ). We expected that as stimulus duration increased, so would the demands on acoustic processing, auditory attention and auditory short-term memory.</p><p>Written pseudowords were created using a non-word generator <ref type="bibr" target="#b9">( Duyck et al., 2004 )</ref>. To ensure that the pseudoword stimuli were balanced with the word stimuli, we generated 128 written pseudowords The average number of syllables and letters (standard deviation in brackets) for each word, pseudoword, object name, colour name or gender name. The average duration of these stimuli is in seconds. Average log word frequency is from SUBTLEX-UK <ref type="bibr" target="#b45">( van Heuven et al., 2014 )</ref> with standard deviation, minimum and maximum in brackets. A Zipf value of 1 corresponds to very-lowfrequency words (1 per 100 million words) and a value of 6 to very-high-frequency content words (10,000 per million words).</p><p>that were matched to the 128 objects names for bigram frequency, number of orthographic neighbours and word length. The visual nonsemantic, non-verbal stimuli were coloured non-objects. They were created from the object pictures by scrambling the global and local features to render them unrecognisable and then manually editing the images to accentuate one of eight colours (brown, blue, orange, red, yellow, pink, purple and green). Illustrations of the visual stimuli are presented in Fig. <ref type="figure" target="#fig_1">2</ref> . Details of the stimulus properties (average number of syllables, average number of letters, average stimulus duration and word frequency) can be found in Table <ref type="table" target="#tab_2">3</ref> . There were separate runs for each of the 16 conditions. Within each 3.2 min run, there were 4 blocks of stimuli, alternating with rest. Each block presented 9 stimuli including 1 repeat, with an inter-stimulus interval of 2.52 s. The repeat was present for speech production and 1-back matching conditions and was only used to assess accuracy in the 1-back matching condition. All conditions were fully counterbalanced across participants.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.4.">Procedure</head><p>Prior to scanning, each participant was trained on all tasks using a separate set of stimuli, except for animal and object sounds which remained the same. During both visual and auditory conditions, participants were instructed to respond as fast as possible, keeping their body and head as still as possible, and their eyes open and fixated on a cross in the middle of the display screen.</p><p>Scanning started with the instructions 'Get Ready' written on the in-scanner screen while five dummy scans were acquired (15.4 s in total). This was followed by a written instruction (e.g. 'Repeat'), lasting 3.08s, which indicated the forthcoming start of a new block and reminded participants of the task that needed to be performed. Auditory stimuli were presented via MRI-compatible headphones (MR Confon, Magdeburg, Germany), which also attenuated the noise of the magnetic gradients and the helium pump via active gradient noise suppression. The initial headphone volume level was set to 89dB and adjusted for each participant before scanning. Spoken responses were recorded via a noise-cancelling MRI microphone (FOMRI IIITM Optoacoustics, Or-Yehuda, Israel) at a sampling rate of 44,100 Hz, for off-line analysis. The pictures subtended an angle of 7.4 ° (10 cm on screen, 78 cm viewing distance) with a pixel size of 350 × 350, and a screen resolution of 1024 × 768. The visual angle for the written words ranged from 1.47 to 4.41 °, with the majority of words (with five letters) extending 1.84-2.2 °. Visual verbal stimuli (words and pseudowords) were presented in lower case Helvetica.</p><p>In-scanner behaviour was measured for each of the 16 conditions. Correct responses were those that matched the target without delay or self-correction. All other responses were categorised as incorrect. For 1-back matching, accuracy and response times (from stimulus onset to button press) were computed automatically, according to the button pressed in response to each trial. For speech production, spoken responses were recorded via a microphone and monitored by the experimenter who either (i) ticked a check list to confirm that the expected response had been made or (ii) recorded an alternative (or null) response. For some stimuli, more than one response was considered correct. For example, a picture of a mug could be named "cup " or "mug ". The same criteria were used for all participants.</p><p>Due to technical failure, response times were only available in the 1-back matching task. We conducted a repeated measures 2 × 2 × 2 ANOVA in SPSS (IBM SPSS 22, NY, USA) to test for main effects and interactions. Factor 1 was stimulus modality (visual vs. auditory), factor 2 was semantic versus non-semantic stimuli (words and objects versus pseudowords and baseline) and factor 3 was verbal versus non-verbal stimuli (words and pseudowords versus objects and baseline).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.5.">Data acquisition</head><p>Functional and anatomical data were collected on a 3T scanner (Trio, Siemens, Erlangen, Germany) using a 12-channel head coil. To minimise movement during acquisition, a careful head fixation procedure was used when positioning each participant's head. This ensured that none of the speech sessions were excluded after checking the realignment parameters. Functional images consisted of a gradient-echo planar imaging (EPI) sequence and 3 × 3 mm 2 in-plane resolution (TR/TE/flip angle = 3080 ms/30 ms/90 °), field of view (FOV) = 192 mm, matrix size = 64 × 64, 44 slices, slice thickness = 2 mm, interslice gap = 1 mm, 62 image volumes per time series, including five "dummies " to allow for magnetisation to reach equilibrium. The TR was chosen to maximize whole brain coverage (44 slices) and to ensure that slice acquisition onset was offset-asynchronised with stimulus onset, which allowed for distributed sampling of slice acquisition across the study <ref type="bibr" target="#b46">( Veltman et al., 2002 )</ref>. For anatomical reference, a high-resolution T1 weighted (w) structural image was acquired after completing the tasks using a threedimensional Modified Driven Equilibrium Fourier transform (MDEFT) sequence (TR/TE/TI = 7.92 ms/2.48 ms/910 ms), flip angle = 16 °, 176 slices, voxel size = 1 × 1 × 1 mm). The total scanning time was approximately 1 h and 20 min per participant, including set-up and the acquisition of the anatomical scan.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.6.">fMRI data preprocessing</head><p>Data preprocessing and statistical analysis were performed in SPM12 (Wellcome Centre for Human Neuroimaging, London, UK), running on MATLAB 2012a. Functional volumes were spatially realigned to the first EPI volume and unwarped to compensate for non-linear distortions caused by head movement or magnetic field inhomogeneity. The unwarping procedure was used in preference to including the realignment parameters as linear regressors in the first-level analysis because unwarping accounts for non-linear movement effects by modelling the interaction between movement and any inhomogeneity in the T2 * signal. After realignment and unwarping, the realignment parameters were checked to ensure that participants moved less than one voxel (3 mm 3 ) within each scanning run. The anatomical T1w image was co-registered to the mean EPI image generated during the realignment step and then spatially normalised to the MNI space using the unified normalisationsegmentation routine of SPM12. To spatially normalise all EPI scans to MNI space, the deformation field parameters that were obtained during the normalisation of the anatomical T1w image were applied to the functional volumes. The original resolution of the different images was maintained during normalisation (voxel size 1 × 1 × 1 mm for structural T1w and 3 × 3 × 3 mm for EPI images). After normalisation, functional images were spatially smoothed with a 6 mm full-width-half-maximum isotropic Gaussian kernel to compensate for residual anatomical variability and to permit application of Gaussian random-field theory for statistical inference <ref type="bibr" target="#b11">( Friston et al., 1995 )</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.7.">First level statistical analyses of fMRI data</head><p>Each pre-processed functional volume was entered into a subjectspecific fixed effect analysis using the general linear model. Stimulus onset times were modelled as single events with two regressors per run, one modelling the instructions and one modelling all stimuli of interest. Stimulus functions were convolved with the SPM canonical haemodynamic response function and high pass filtered with a cut-off period of 128 s.</p><p>For each scanning session/run (that alternated one condition of interest with fixation), we generated a single contrast that compared activation in response to the stimuli and task of interest to resting with fixation. This resulted in 16 different contrasts (one per condition) for each participant. Each contrast for each individual was inspected to ensure that there were no visible artefacts (e.g. edge effects, activation in ventricles) that might have been caused by within-scan head movements.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.8.">Second level statistical analyses of fMRI data</head><p>At the second level, the 16 contrasts for each participant were entered into a within-subjects one-way ANOVA in SPM12, with factorial analysis conducted at the contrast level.</p><p>Within the 8 auditory conditions, our statistical contrasts reflected the conventional analysis of a factorial design -main effect of (1) verbal versus non-verbal stimuli; (2) semantic versus non-semantic stimuli and (3) speech production versus 1-back matching (see Table <ref type="table" target="#tab_1">2</ref> ). Each effect was tested in both directions (i.e. verbal &gt; non-verbal; non-verbal &gt; verbal; semantic &gt; non-semantic; non-semantic &gt; semantic; speech production &gt; 1-back matching; and 1-back matching &gt; speech production).</p><p>Activation for each auditory effect of interest is reported where there was also greater activation during 1-back matching in the visual modality for verbal than non-verbal stimuli (words and pseudowords &gt; objects and coloured patterns). This ensured that the auditory effects we report are in higher level amodal areas, rather than areas that are specific to auditory processing. We did not include the visual speech production conditions in the conjunction because they involve auditory processing of the spoken response which is avoided in silent 1-back matching. The visual speech production conditions were however, used to test the main effects of task (speech production more than 1-back matching) and stimulus modality (visual versus auditory).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.9.">Statistical contrasts</head><p>Our rationale for the statistical contrasts is based on our task analysis (see Introduction and <ref type="table" target="#tab_0">Table 1</ref> ). In the visual modality, we compared 1back matching on verbal stimuli to rest and non-verbal stimuli. In the auditory modality, we compared (1) verbal to non-verbal stimuli, and vice versa, (2) semantic to non-semantic stimuli and vice versa, and (3) speech production to 1-back matching and vice versa.</p><p>By reporting activation that was common for (1) visual 1-back matching on verbal compared to non-verbal stimuli and (2) each of the auditory contrasts (see above), we identified responses that were not specific to the auditory modality (i.e. involved in higher level processing).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.10.">Statistical thresholds</head><p>Voxel-wise correction for multiple comparisons was either (i) across the whole brain or (ii) within a single anatomical region (the four ROIs illustrated in Fig. <ref type="figure" target="#fig_0">1</ref> combined into a single binary mask). This is more conservative than individually correcting for multiple comparisons within each ROI for each statistical contrast. The individual ROIs were then used to anatomically determine which ROI were involved in each effect of interest. The whole brain analysis allowed us to identify other areas, outside our regions of interest, that co-activated with each ROI.</p><p>For the conjunctions of visual and auditory contrasts, we used the global conjunction in SPM with a statistical threshold of p &lt; 0.05 after family-wise error correction for multiple comparisons across the whole brain (in height). The auditory contrast that entered the conjunction was computed across tasks and for each task separately.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.11.">Dissociating the whole brain neural systems associated with different left posterior superior temporal lobe regions</head><p>We dissociated the brain networks associated with different ROIs by using a second level covariance analysis. This is purely based on variance between subjects (not within subjects). The rationale is that brain regions that are part of the same functional network will show similar increases and decreases in activation across conditions; and these changes in activation will co-vary across subjects engaging these networks. In contrast, when regions are part of different functional networks, covariance will be out of sync across conditions and across subjects.</p><p>The advantage of this analysis is that it does not assume any a priori knowledge of the functional processing involved in each condition. This avoids the pitfalls associated with cognitive subtractions. It can also detect areas where the significance of the effect is low in the cognitive subtraction approach because of high within-or between-subject variance (see <ref type="bibr" target="#b42">Seghier and Price, 2009 )</ref>.</p><p>Procedurally, we repeated our whole-brain second level analysis (with 16 different conditions). This time, the parameter estimates (activation compared to rest for each subject in each condition) at the coordinates for the peak voxels were entered into the analysis as separate covariates. The number of regressors was equal to the number of left posterior superior temporal lobe regions of interest. Variance associated with each regressor is therefore a combination of condition effects and inter-subject variability effects. By comparing each regressor to all others, within the same analysis, we identified the sets of distributed regions (across the whole brain) that covaried with one region of interest more than the others. We report these effects, after family-wise error correction for multiple comparisons across the whole brain, in height.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.12.">Region by condition interactions in sample 2</head><p>The 59 participants in Sample 2 performed the 8 speech production conditions used with Sample 1, but did not perform any of the 1-back matching tasks. Experimental details can be found in <ref type="bibr" target="#b33">Oberhuber et al. (2016)</ref> . After running the same pre-processing and first The response time (RT), in seconds, from stimulus onset to finger press response during the 1-back matching task. Response times were not available for the speech production conditions.</p><p>level analysis steps as used for Sample 1, the second level analysis for Sample 2 included 8 (speech production) conditions. Using the F-map only (unbiased by condition), we extracted the subject specific data for all conditions from the voxel closest to each of the coordinates identified in Sample 1. We then conducted region by condition interactions (in IBM SPSS Statistics, version 25.0, using 1-tailed p values) to (i) confirm that the regions dissociated in Sample 1 showed the same response profiles in Sample 2; and (ii) demonstrate that the response profile differed significantly between regions. The condition specific effects of interest were subsequently investigated in SPM to illustrate their extent.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.">Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.1.">In-scanner behavioural data</head><p>As reported in detail for the same dataset in <ref type="bibr" target="#b49">Yamamoto et al. (2019)</ref> , in-scanner accuracy was above 90% for each of the 16 conditions, except for 1-back matching on auditory humming (89%), repeating heard pseudowords (88%) and reading written pseudowords (86%). Reaction times during 1-back matching were slower for: (i) auditory &gt; visual stimuli, because auditory features were delivered sequentially whereas visual features were delivered simultaneously; (ii) non-verbal &gt; verbal auditory stimuli, because non-verbal stimuli had longer delivery duration than auditory speech stimuli; and (iii) non-semantic &gt; semantic visual stimuli (written pseudowords &gt; words, and colour &gt; object stimuli) plausibly because on-line retention of non-semantic stimuli, until the matching decision, is not facilitated by semantic memory. The mean response times for each 1-back matching condition can be found in Table <ref type="table" target="#tab_3">4</ref> .</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2.">fMRI data 3.2.1. Visual 1-back matching on words and pseudowords (W&amp;P)</head><p>When correcting for multiple comparisons within the binary mask (composed of the four anatomical ROIs), there were three spatially distinct activation peaks for 1-back matching on verbal stimuli more than rest. These were located in left pSTS (dorsal surface), left atSTS and left TPJ (see Fig. <ref type="figure" target="#fig_2">3</ref> and <ref type="figure">Table 5 A</ref>). All three regions were also activated by (i) visual 1-back matching on words and pseudowords more than objects and coloured non-objects ( p &lt; 0.001 uncorrected) and (ii) speech production on all visual stimuli more than 1-back matching on all visual stimuli ( p &lt; 0.05 after correction for multiple comparisons within the binary mask comprising the four regions of interest), see plots in Fig. <ref type="figure" target="#fig_2">3</ref> .</p><p>Across the whole brain, the only other areas to show higher activation for visual 1-back matching on words and pseudowords compared to objects and coloured non-objects were the left frontal operculum and left pars opercularis ( Table <ref type="table" target="#tab_4">5</ref> A). This was significant after correction for multiple comparisons across the whole brain in extent, when the heightlevel statistical threshold was set at p &lt; 0.001 uncorrected.</p><p>According to our task analysis ( Table <ref type="table" target="#tab_0">1</ref> ), the processing associated with visual 1-back matching of verbal (words and pseudowords) &gt; nonverbal (objects and coloured non-objects) stimuli could reflect phonological processing (encoding/retrieval and/or short-term memory) or orthographic processing. To determine which parts are associated with phonological processing, we consider the results of the auditory contrasts.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2.2.">Verbal (words and pseudowords) versus non-verbal (object and humming) auditory conditions</head><p>The only temporal lobe region to show more activation for verbal than non-verbal auditory conditions was located in the middle part of the STS [peak at -57, -18, -6] consistent with previous studies of acoustic speech processing <ref type="bibr" target="#b8">( Dick et al., 2011 ;</ref><ref type="bibr" target="#b32">Norman-Haignere et al., 2015 ;</ref><ref type="bibr" target="#b43">Specht et al., 2009 ;</ref><ref type="bibr" target="#b27">Liebenthal et al., 2014 )</ref>. Within our left posterior superior temporal regions of interest, left TPJ activation was higher for non-verbal than verbal auditory conditions (see Fig. <ref type="figure" target="#fig_2">3</ref> ). As the same left TPJ was also more activated by visual 1-back matching on verbal more than non-verbal stimuli (see Table <ref type="table" target="#tab_4">5 B</ref>), there was a highly significant interaction between <ref type="bibr">[verbal versus non-verbal] and [visual versus auditory]</ref>; p &lt; 0.05 corrected in height for multiple comparisons across the whole brain (peak coordinates for the interaction at: -57, -36, + 21, Z score = 5.1 and -54, -42, + 18, Z score = 5.0).</p><p>To summarise, contrary to expectation, we did not find any left posterior superior temporal lobe region that could be associated with modality-independent phonological short-term memory. Instead, we discovered that the part of left TPJ that corresponds to the putative Perisylvian Language area (PSL) (see above) is more strongly activated by non-verbal than verbal auditory conditions. This cannot be explained in terms of the demands on phonological retrieval because activation was higher for auditory verbal stimuli than visual verbal stimuli (see Fig. <ref type="figure" target="#fig_2">3</ref> ).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2.3.">Non-semantic (pseudowords and humming) versus semantic (words and objects) auditory conditions</head><p>Within our anatomical regions of interest, activation was higher for non-semantic than semantic auditory conditions in left dpSTS, with a corresponding effect in right dpSTS (RdpSTS). There were no effects of non-semantic &gt; semantic (or semantic &gt; non-semantic) in either left TPJ or left atSTS ( p &gt; 0.05 uncorrected). A conjunction analysis confirmed that 142 voxels within left dpSTS and 271 voxels within right dpSTS were activated by (i) non-semantic &gt; semantic auditory conditions and (ii) verbal more than non-verbal visual 1-back matching (see Table <ref type="table" target="#tab_4">5 B)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2.4.">The effects of speech production and stimulus modality in the areas co-activated by visual and auditory contrasts</head><p>The conjunction of auditory and visual contrasts (i.e. the effects reported in Table <ref type="figure">5 B</ref>) ensures that the activation we report is in amodal areas that are activated by both visual and auditory stimuli, during 1-back matching and speech production. Nevertheless, we also note, for completeness, that all the regions activated in the conjunction were more activated during (A) speech production than 1-back matching conditions in both the visual and auditory modalities and (B) auditory conditions more than visual conditions, in both the speech production and 1-back matching conditions.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2.5.">Dissociating the whole brain neural systems associated with dpSTS, TPJ and atSTS</head><p>To dissociate the networks of regions associated with TPJ, dpSTS and atSTS, we (i) extracted the parameter estimates (activation for each condition compared to rest for each subject) averaging over voxels within 3 mm of the peak coordinates for the conjunction of auditory and visual contrasts (see Table <ref type="table" target="#tab_4">5 B</ref>). We then searched for brain regions where activation, across conditions, co-varied with one of the regions of interest more than the other two. The upper section shows the results from Sample 1. The lower section shows the results from Sample 2. For each sample, activation within the anatomical regions of interest ( Fig. <ref type="figure" target="#fig_0">1</ref> ) are shown on the mean structural image for that sample. The three plots for each sample show the mean relative activation per condition (16 for Samples 1, 8 for Sample 2), with standard error bars. The coloured bars show conditions of interest (weighted + 1 in the statistical contrast), the grey bars show the corresponding baseline conditions (weighted -1 in the statistical contrast) and the hashed bars show conditions that were not included in the statistical contrasts. Different colours (in both the plots and the brain image) distinguish different statistical contrasts in the auditory modality: green activation is higher for non-verbal than verbal auditory stimuli; red activation is higher for non-semantic than semantic auditory stimuli and yellow activation was not significantly different for verbal, non-verbal, semantic or non-semantic auditory stimuli. For Sample 1, each statistical contrast in the auditory modality was in conjunction with the effect of verbal more than non-verbal stimuli during visual 1-back matching. The verbal stimuli are words (W) and pseudowords (P). The non-verbal stimuli are objects (O), coloured patterns (C) and humming (H). The semantic stimuli are W &amp; O. The non-semantic stimuli are P, C and H. SP = speech production tasks; 1-back = 1-back matching tasks. For Sample 1, peak effects were all significant at p &lt; 0.05 FWE-corrected for multiple comparisons within the anatomical regions of interest (see Table <ref type="table" target="#tab_4">5</ref> A), and the extent of the effect is illustrated at a height-level threshold of p &lt; 0.001 uncorrected. For Sample 2, the significance threshold was set at p &lt; 0.05 uncorrected ( Table <ref type="table" target="#tab_4">5</ref> C) but the effects were all significant with small volume correction at the peak co-ordinate for Sample 1 (see text). (For interpretation of the references to color in this figure legend, the reader is referred to the web version of this article.)</p><p>The results dissociated three different networks (see Fig. <ref type="figure" target="#fig_3">4</ref> ). The network associated with left TPJ primarily included bilateral postcentral gyri, SMA and bilateral superior cerebellum, with a smaller area in the left ventral premotor cortex <ref type="bibr">[-57, 9, 6]</ref>. The network associated with left dpSTS primarily included the left anterior superior temporal cortex, the pre-SMA and two small regions in the dorsal and ventral premotor cortex <ref type="bibr">([-42, 3, 54]</ref> and <ref type="bibr">[-54, 0, 12]</ref>). The network of regions associated with left atSTS primarily involved bilateral inferior frontal gyri and sulci (left hemisphere peak at <ref type="bibr">[-54, 27, 18]</ref>) and bilateral anterior insulae/frontal opercula (left hemisphere peak at [-30, 24, 9] / [-42, 27, 3]). These results focus on how the covariance pattern of one ROI differs from that of the other ROIs. Common covariance across all three ROIs was, ex-pectedly, extensive (e.g. bilateral striatum, thalami, cingulate, motor cortex, frontal opercula, cerebellum, and right temporal and parietal regions), arguably, because activation in each of these regions contributes to generic speech production and domain general attentional processes.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2.6.">Region by condition interactions in sample 2</head><p>We extracted the subject specific parameter estimates from the voxel, in the F-map for Sample 2, that was nearest to the coordinates identified for the conjunction of auditory and visual contrasts in Sample 1 (see Table <ref type="table" target="#tab_4">5 B</ref>). The proximity of coordinates for Samples 1 and 2 (no more than 1mm on each axis) is shown in Table <ref type="table" target="#tab_4">5</ref> C. The data from the four auditory conditions were entered into SPSS which confirmed the In Part A, Z scores that reached significance at p &lt; 0.05 corrected for multiple comparisons within the anatomical region of interest (see Fig. <ref type="figure" target="#fig_0">1</ref> ) are masked with an asterisk ( * ). In part B, Con. = Z scores for conjunction of the auditory contrast (Aud) listed in column 1, and the visual contrast (Vis) which was always visual 1-back matching on words and pseudowords &gt; objects and coloured non-objects (Vis). The Z -scores for the conjunctions were all significant at p &lt; 0.05 FWE-corrected for multiple comparisons across the whole brain. k = number of voxels at p &lt; 0.001 uncorrected.</p><p>In part C, Z scores for Sample 2 are reported for the three different effects within 1 mm of the peak coordinates from the conjunction shown in Table <ref type="table" target="#tab_4">5</ref> B. The highest Z scores for each of the three effects is in bold. SP = speech production.</p><p>expected region by condition interactions: The effect of non-verbal &gt; verbal auditory conditions (across tasks) was significantly higher in left TPJ than either left dpSTS (F (1,58) = 19.248; p &lt; 0.001) or left at-STS (F (1,58) = 11.533; p &lt; 0.001), and the effect of non-semantic &gt; semantic auditory conditions (across tasks) was significantly higher in left dpSTS than either left atSTS (F (1,58) = 4.710; p = 0.017) or left TPJ (F (1,58) = 16.907; p &lt; 0.001). The results of the SPM statistical comparisons between conditions are provided in Table <ref type="table" target="#tab_4">5</ref> C, and the extent of the effects within the anatomical regions of interest is illustrated in the lower section of Fig. <ref type="figure" target="#fig_2">3</ref> .</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2.7.">The effect of stimulus duration in left TPJ in sample 2</head><p>Higher left TPJ activation for non-verbal than verbal auditory stimuli, in both Sample 1 and 2, might reflect longer stimulus duration for non-verbal than verbal stimuli. The non-verbal object/animal sounds were the longest (1.47 s) because our pilot study indicated that shorter sounds were not as well recognised, and word durations were shortest (0.64 s). The durations of half the humming sounds were matched to the object/animal sounds, the other half were matched to the word durations; with a mean duration of 1.04 s for the humming sounds. If left TPJ activation was sensitive to the duration of the auditory stimuli, then it should be higher for (A) object/animal sounds than humming; and (B) long humming sounds than short humming sounds. We did not find any evidence for either A in Sample 1 (see top right Fig. <ref type="figure" target="#fig_2">3</ref> ) or B in Sample 2 in a new analysis that modelled long and short humming sounds separately and found no significant difference ( Z score = 0.97; p = 0.165 uncorrected) in left TPJ activation for longer (parameter estimate = 3.7) compared to shorter sounds (parameter estimate = 3.2).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.">Discussion</head><p>The main contribution of our study is to dissociate the response profiles of three different left posterior superior temporal lobe regions (dp-STS, TPJ and atSTS) when participants are engaged in speech production and 1-back matching tasks on different types of auditory stimuli. Critically, none of the three regions responds specifically to (a) auditory stimuli because they were all more activated during silent 1-back matching on visual words and pseudowords than the same task on objects and coloured non-objects or (b) speech and language processing because activation does not increase with semantic or phonological content in the auditory domain. To the contrary, left TPJ shows higher responses to non-phonological than phonological auditory stimuli and left dpSTS shows higher responses to non-semantic than semantic auditory stimuli.</p><p>The functional dissociation of dpSTS, TPJ and atSTS is demonstrated in two independent samples of participants. We also show that the three regions co-activate with different neural systems that include different frontal, parietal and cerebellar regions. Below, we consider the response profile of each region in detail and discuss how their functional role might be described and investigated further in future studies.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.1.">Left dpSTS</head><p>Here we distinguish left dpSTS from the adjacent anterior terminal ascending branch of the superior temporal sulcus (i.e. left atSTS). We found that the response in left dpSTS was higher, when the auditory stimuli were non-semantic compared to semantic, irrespective Regions where activation co-varied with each of our three regions of interest illustrated in Fig. <ref type="figure" target="#fig_2">3</ref> . Green = network associated with left TPJ, red = network associated with left dpSTS and yellow = network associated with left atSTS. Top row: x = -/ + 56; second row x = -/ + 48; bottom row x = -/ + 6. All coloured voxels (a) covaried positively and significantly with the corresponding region, (b) covaried significantly more with the corresponding region compared to the others and (c) were activated across all tasks compared to rest, with the threshold for both (a), (b) and (c) set at p &lt; 0.05 corrected for multiple comparisons across the whole brain. The threshold for the extent of the cluster was set to &gt; 20 voxels. (For interpretation of the references to color in this figure legend, the reader is referred to the web version of this article.) of task. According to our task analysis ( Table <ref type="table" target="#tab_0">1</ref> ), the enhanced activation could be a consequence of an increased reliance on auditory short-term memory when facilitation from semantic processing is not available. Indeed, the peak coordinates of this effect [-57, -30, -3/-54, -30, 0] are in close proximity to the brain region <ref type="bibr">[-56, -30, 1]</ref> where <ref type="bibr" target="#b39">Richardson et al. (2011)</ref> showed, in neurotypical individuals, that higher digit span (a classic measure of verbal short-term memory) correlated with higher grey matter density.</p><p>Our results elucidate the functional contribution of left dpSTS in two ways. First, we show that left dpSTS activation is not sensitive to the phonological content of stimuli because activation was not higher for verbal compared to non-verbal auditory stimuli, or vice versa. Second, we show that, left dpSTS activation is not specific to auditory input because activation was also observed for silent 1-back matching on visual stimuli with verbal content (i.e. words and pseudowords). A parsimonious explanation is that left dpSTS may support the short-term retention of auditory representations that can be derived from either auditory or visual inputs.</p><p>If our design had not included the auditory non-verbal conditions, higher activation for verbal than non-verbal stimuli in the visual modality might have been interpreted as reflecting the demands on phonological processing. By showing that dpSTS activation is higher for nonsemantic, non-verbal humming than spoken word processing, our findings are more consistent with a role for left dpSTS in short-term representation of sound features relevant to the task <ref type="bibr" target="#b26">( Liebenthal et al., 2010 )</ref>, with demands on these short-term auditory representations increasing when the retention of auditory stimuli cannot rely on semantic memory. This explanation can help interpret a range of prior findings. For example, reliance on auditory short-term memory may increase during audio-visual integration <ref type="bibr" target="#b10">( Erickson et al., 2014 ;</ref><ref type="bibr" target="#b44">Szycik et al., 2012 )</ref> and the attention, memory and executive tasks included in the metaanalysis conducted by <ref type="bibr" target="#b27">Liebenthal et al. (2014)</ref> who reported greater left dpSTS activation for non-linguistic than linguistic stimuli. It is also possible that, in the absence of a behavioural task, the reliance on short-term representation of relevant sound features increases when passively listening to (1) non-verbal sounds as they become familiar <ref type="bibr" target="#b7">( Dehaene-Lambertz et al., 2005 ;</ref><ref type="bibr" target="#b8">Dick et al., 2011 ;</ref><ref type="bibr" target="#b24">Leech et al., 2009 ;</ref><ref type="bibr" target="#b26">Liebenthal et al., 2010 )</ref> and (2) non-semantic speech sounds compared to complex unintelligible sounds <ref type="bibr" target="#b1">( Benson et al., 2006 ;</ref><ref type="bibr" target="#b12">Giraud et al., 2004 ;</ref><ref type="bibr" target="#b31">Narain et al., 2003 ;</ref><ref type="bibr" target="#b40">Rimol et al., 2006 ;</ref><ref type="bibr" target="#b41">Scott et al., 2000 )</ref>.</p><p>The contributions of our study are as follows. First, we found that left TPJ activation was observed for silent 1-back matching on visual words and pseudowords. Its response is therefore not specific to auditory inputs or attention. Second, we found that activation was higher for non-verbal than verbal auditory stimuli. This is difficult to explain in terms of the demands on auditory-motor integration or stimulus duration (see Section 7 of the fMRI results). Third, we found that left TPJ was more activated by auditory repetition than reading of stimuli that were matched across conditions (i.e. the same phonology and semantics). This cannot be explained by the demands on phonological retrieval which are less for repetition than reading because the phonological representations are primed by the auditory stimulus. The role that left TPJ plays in auditory short-term memory, is therefore not specific to speech perception or speech production, as shown in prior studies <ref type="bibr" target="#b22">( Koelsch et al., 2009 ;</ref><ref type="bibr" target="#b23">Kraemer et al., 2005 )</ref>. We are also cautious about defining the response in left TPJ as an auditory-motor integration area. Instead, like many other areas, it may contribute to auditory-motor integration, indirectly.</p><p>If left TPJ plays a role in auditory short-term memory, how does this differ from that in left dpSTS? Our study provides three distinguishing pieces of evidence. In TPJ, activation is higher for non-verbal than verbal auditory stimuli but did not significantly differ for non-semantic compared to semantic auditory stimuli. As non-verbal auditory stimuli had longer durations and took longer to process than verbal stimuli (see Table <ref type="table" target="#tab_3">4</ref> ), enhanced left TPJ activation for non-verbal compared to verbal auditory stimuli may reflect either the load on memory encoding or the prolonged maintenance of information in auditory short-term memory until the task is completed. In contrast, left dpSTS activation was higher for non-semantic than semantic auditory stimuli but did not significantly differ for non-verbal compared to verbal auditory stimuli. This may reflect demands on auditory short-term memory when there is no support from semantic memory.</p><p>The whole brain activations associated with left TPJ and left dpSTS also suggest that these regions participate in partially non-overlapping neural systems ( Fig. <ref type="figure" target="#fig_2">3</ref> ). Left dpSTS co-activated with extensive parts of the superior temporal gyrus (consistent with attention to auditory input), whereas left TPJ co-activated with extensive parts of the postcentral gyri that are associated with the sensory consequences of motor actions rather than motor planning. Although further studies are required to understand how these neural systems function, co-activation in left TPJ and the postcentral gyri raises an interesting hypothesis. Rather than driving motor responses (as implied from the auditory-motor integration hypothesis), left TPJ may contribute to speech production, at a post-articulatory stage, by holding auditory representations of expected speech on-line until the spoken output is matched to the intended speech. This hypothesis could be tested in future, using directional connectivity studies to determine whether left TPJ drives articulatory planning or is involved in sustaining auditory representations for post-articulatory processing.</p><p>In summary, the response we observe in left TPJ is most consistent with encoding and sustaining auditory representations on-line. This is required for both speech perception and speech production but is not limited to language tasks. Future studies are required to test whether left TPJ contributes: (i) directly to motor planning (e.g. driving premotor/motor regions), (ii) indirectly to motor planning (e.g. by sustaining activity in other regions that drive the motor response) and/or (iii) to post-articulatory processing of the spoken response.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.3.">Left atSTS</head><p>A distinction between the function of left atSTS and left dpSTS was previously reported in a large-scale meta-analysis of 253 studies by <ref type="bibr" target="#b27">Liebenthal et al. (2014)</ref> who found that left dpSTS activation was more frequently associated with non-linguistic stimuli than linguistic stimuli whereas left atSTS was most sensitive to linguistic material (although also activated by a range of executive and motor planning tasks).</p><p>Our within-subjects study indicates that activation in left atSTS increased for (i) verbal more than non-verbal visual stimuli, (ii) speech production more than 1-back matching and (iii) auditory more than visual stimuli. In these ways, the response in atSTS was similar to those in dpSTS and TPJ. However, unlike left dpSTS, left atSTS did not respond differentially to semantic versus non-semantic auditory stimuli; and, unlike TPJ, atSTS did not respond differentially to verbal versus non-verbal auditory stimuli. We therefore found no evidence to suggest that left atSTS was sensitive to the demands on auditory or phonological short-term memory.</p><p>Based on connectivity patterns, <ref type="bibr" target="#b13">Glasser et al. (2016)</ref> report that at-STS (corresponding to area TPOJ1 in HCP-MMP1.0) is one of three temporo-parieto-occipital regions that link higher auditory and higher visual areas. In addition, the same authors report that, relative to the dorsal surface of left dpSTS, left atSTS is more activated by motor tasks involving tongue movements, finger tapping and toe squeezing; and less activated for listening to stories compared to answering arithmetic questions ( "LANGUAGE STORY-MATH " contrast).</p><p>In our covariance analysis, we found that activation in the left frontal operculum and left middle frontal gyrus/inferior frontal sulcus covaried more strongly with left atSTS than either left dpSTS or left TPJ. This provides regions of interest for future connectivity analyses to investigate whether left atSTS is driven bottom-up from the auditory cortex and/or top-down from left frontal regions. It will also be of interest to understand the direction of information flow between atSTS, dpSTS and TPJ.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.">Conclusions</head><p>The novel contribution of our study is the demonstration that dp-STS, atSTS and TPJ each have distinct response properties, with left TPJ responding to non-verbal more than verbal auditory stimuli and left dpSTS responding to non-semantic more than semantic stimuli; and left atSTS being significantly less sensitive, than TPJ and dpSTS, to the verbal and semantic content of the stimuli. Although none of these regions are specific to speech and language processing (as discussed in the Introduction), they each contribute to speech and language processing in different ways.</p><p>We have already provided some speculative hypotheses about how each region might contribute to language processing, but most importantly, our findings strongly motivate and guide future studies to probe the function of each region further and to use effective connectivity analyses (e.g. as in Parker <ref type="bibr" target="#b36">Jones et al., 2013 )</ref> to improve our understanding of how different parts of the speech and language network interact with one another to support speech comprehension and drive speech production. For example, how do our left posterior superior temporal lobe regions interact with each other and the rest of the brain during sensory, motor and higher-level cognitive/language processing? More specifically, is left temporo-parietal activation driven bottom-up from auditory inputs in the auditory cortex or top-down from the left posterior inferior frontal cortex; and how does this depend on stimulus modality, stimulus content and task? In addition, a greater understanding of inter-subject variability in the response of each region will also be essential for building maps of the functional anatomy of language that can be used to predict the behavioural consequences of brain damage or neurosurgery. </p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Fig. 1 .</head><label>1</label><figDesc>Fig. 1. Anatomical regions of interest from the Human Connectome Project.Regions of interest (ROIs) from the HCP-MMP1.0 atlas<ref type="bibr" target="#b13">( Glasser et al., 2016 ;</ref><ref type="bibr" target="#b19">Horn, 2016 )</ref>. Top row: the ROIs are overlaid on two left hemisphere cortical surface reconstructions using csurf<ref type="bibr" target="#b6">( Dale and Sereno, 1993 )</ref>. Bottom row: the ROIs are overlaid on the mean structural scans of the participants in the current study. Sample 1 (S1, left) includes 24 healthy participants. Sample 2 (S2, right) includes 59 healthy participants. As can be seen, the four regions of interest align well with the sulcal morphometry of both our samples. Green = the temporo-parietal junction (TPJ). Red = the dorsal surface of the horizontal section of pSTS (dpSTS). Blue = the ventral surface of the horizontal section of pSTS (vpSTS). Yellow = the anterior ascending terminal branch of the superior temporal sulcus (atSTS). SMG = supramarginal gyrus, STG = superior temporal gyrus, MTG = middle temporal gyrus. (For interpretation of the references to color in this figure legend, the reader is referred to the web version of this article).</figDesc><graphic coords="2,40.44,56.97,246.24,174.24" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Fig. 2 .</head><label>2</label><figDesc>Fig. 2. Examples of visual stimuli. Verbal (words/pseudowords) and non-verbal (pictures of objects and non-objects) visual stimuli.</figDesc><graphic coords="3,105.93,57.70,384.24,126.51" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Fig. 3 .</head><label>3</label><figDesc>Fig.3. Condition-specific responses in three left posterior superior temporal regions. The upper section shows the results from Sample 1. The lower section shows the results from Sample 2. For each sample, activation within the anatomical regions of interest ( Fig.1) are shown on the mean structural image for that sample. The three plots for each sample show the mean relative activation per condition (16 for Samples 1, 8 for Sample 2), with standard error bars. The coloured bars show conditions of interest (weighted + 1 in the statistical contrast), the grey bars show the corresponding baseline conditions (weighted -1 in the statistical contrast) and the hashed bars show conditions that were not included in the statistical contrasts. Different colours (in both the plots and the brain image) distinguish different statistical contrasts in the auditory modality: green activation is higher for non-verbal than verbal auditory stimuli; red activation is higher for non-semantic than semantic auditory stimuli and yellow activation was not significantly different for verbal, non-verbal, semantic or non-semantic auditory stimuli. For Sample 1, each statistical contrast in the auditory modality was in conjunction with the effect of verbal more than non-verbal stimuli during visual 1-back matching. The verbal stimuli are words (W) and pseudowords (P). The non-verbal stimuli are objects (O), coloured patterns (C) and humming (H). The semantic stimuli are W &amp; O. The non-semantic stimuli are P, C and H. SP = speech production tasks; 1-back = 1-back matching tasks. For Sample 1, peak effects were all significant at p &lt; 0.05 FWE-corrected for multiple comparisons within the anatomical regions of interest (see Table5A), and the extent of the effect is illustrated at a height-level threshold of p &lt; 0.001 uncorrected. For Sample 2, the significance threshold was set at p &lt; 0.05 uncorrected ( Table5C) but the effects were all significant with small volume correction at the peak co-ordinate for Sample 1 (see text). (For interpretation of the references to color in this figure legend, the reader is referred to the web version of this article.)</figDesc><graphic coords="8,37.91,57.27,360.00,544.94" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Fig. 4 .</head><label>4</label><figDesc>Fig. 4. Brain regions that covary with left dpSTS (red), left TPJ (green) or left atSTS (yellow)Regions where activation co-varied with each of our three regions of interest illustrated in Fig.3. Green = network associated with left TPJ, red = network associated with left dpSTS and yellow = network associated with left atSTS. Top row: x = -/ + 56; second row x = -/ + 48; bottom row x = -/ + 6. All coloured voxels (a) covaried positively and significantly with the corresponding region, (b) covaried significantly more with the corresponding region compared to the others and (c) were activated across all tasks compared to rest, with the threshold for both (a), (b) and (c) set at p &lt; 0.05 corrected for multiple comparisons across the whole brain. The threshold for the extent of the cluster was set to &gt; 20 voxels. (For interpretation of the references to color in this figure legend, the reader is referred to the web version of this article.)</figDesc><graphic coords="10,37.91,57.01,288.00,360.21" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><figDesc>Investigation, Writing -review &amp; editing. Thomas M.H. Hope: Methodology, Software, Writing -review &amp; editing. Fred Dick: Visualization, Writing -review &amp; editing. Jennifer T. Crinion: Writing -review &amp; editing. David W. Green: Conceptualization, Writing -review &amp; editing. Cathy J. Price: Conceptualization, Methodology, Visualization, Formal analysis, Writing -original draft, Writing -review &amp; editing, Supervision, Funding acquisition.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1</head><label>1</label><figDesc>Task analysis.</figDesc><table><row><cell>Sensory / perceptual processing</cell><cell cols="3">Visual Conditions</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell cols="4">Auditory Conditions</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Task set</cell><cell cols="4">Speech production</cell><cell cols="3">1-back matching</cell><cell></cell><cell cols="4">Speech production</cell><cell cols="3">1-back matching</cell><cell></cell></row><row><cell>Type of stimulus</cell><cell>W</cell><cell>P</cell><cell>O</cell><cell>C</cell><cell>W</cell><cell>P</cell><cell>O</cell><cell>C</cell><cell>W</cell><cell>P</cell><cell>O</cell><cell>H</cell><cell>W</cell><cell>P</cell><cell>O</cell><cell>H</cell></row><row><cell>Speech acoustics from stimulus</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>A</cell><cell>A</cell><cell></cell><cell></cell><cell>A</cell><cell>A</cell><cell></cell><cell></cell></row><row><cell>Hearing own speech</cell><cell>A</cell><cell>A</cell><cell>A</cell><cell>A</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>A</cell><cell>A</cell><cell>A</cell><cell>A</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Visual short-term memory</cell><cell>A</cell><cell>A</cell><cell>A</cell><cell>A</cell><cell>A</cell><cell>A</cell><cell>A</cell><cell>A</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Auditory short-term memory</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>A</cell><cell>A</cell><cell>A</cell><cell>A</cell><cell>A</cell><cell>A</cell><cell>A</cell><cell>A</cell></row><row><cell>Semantic retrieval/memory</cell><cell>A</cell><cell></cell><cell>A</cell><cell></cell><cell>A</cell><cell></cell><cell>A</cell><cell></cell><cell>A</cell><cell></cell><cell>A</cell><cell></cell><cell>A</cell><cell></cell><cell>A</cell><cell></cell></row><row><cell>Phonological retrieval</cell><cell>A</cell><cell>A</cell><cell>A</cell><cell>A</cell><cell>A</cell><cell>A</cell><cell>i</cell><cell>i</cell><cell></cell><cell></cell><cell>A</cell><cell>A</cell><cell></cell><cell></cell><cell>i</cell><cell>i</cell></row><row><cell>Phonological short-term memory</cell><cell>A</cell><cell>A</cell><cell>A</cell><cell>A</cell><cell>A</cell><cell>A</cell><cell>i</cell><cell>i</cell><cell>A</cell><cell>A</cell><cell>A</cell><cell>A</cell><cell>A</cell><cell>A</cell><cell>i</cell><cell>i</cell></row><row><cell>Articulatory recoding</cell><cell>A</cell><cell>A</cell><cell>A</cell><cell>A</cell><cell>A</cell><cell>A</cell><cell>i</cell><cell>i</cell><cell>A</cell><cell>A</cell><cell>A</cell><cell>A</cell><cell>i</cell><cell>i</cell><cell>i</cell><cell>i</cell></row><row><cell>Motor control of speech</cell><cell>A</cell><cell>A</cell><cell>A</cell><cell>A</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>A</cell><cell>A</cell><cell>A</cell><cell>A</cell><cell></cell><cell></cell><cell></cell><cell></cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_1"><head>Table 2</head><label>2</label><figDesc>Experimental design (Sample 1).</figDesc><table><row><cell></cell><cell></cell><cell>Stimulus</cell><cell>Abb</cell><cell>Verbal</cell><cell>Semantic</cell><cell>Production</cell></row><row><cell>Visual modality</cell><cell>Speech production</cell><cell>Words</cell><cell>W</cell><cell>+</cell><cell>+</cell><cell>+</cell></row><row><cell></cell><cell></cell><cell>Pseudowords</cell><cell>P</cell><cell>+</cell><cell>-</cell><cell>+</cell></row><row><cell></cell><cell></cell><cell>Objects</cell><cell>O</cell><cell>-</cell><cell>+</cell><cell>+</cell></row><row><cell></cell><cell></cell><cell>Colours</cell><cell>C</cell><cell>-</cell><cell>-</cell><cell>+</cell></row><row><cell></cell><cell>1-back matching</cell><cell>Words</cell><cell>W</cell><cell>+</cell><cell>+</cell><cell>-</cell></row><row><cell></cell><cell></cell><cell>Pseudowords</cell><cell>P</cell><cell>+</cell><cell>-</cell><cell>-</cell></row><row><cell></cell><cell></cell><cell>Objects</cell><cell>O</cell><cell>-</cell><cell>+</cell><cell>-</cell></row><row><cell></cell><cell></cell><cell>Colours</cell><cell>C</cell><cell>-</cell><cell>-</cell><cell>-</cell></row><row><cell>Auditory</cell><cell>Speech production</cell><cell>Words</cell><cell>W</cell><cell>+</cell><cell>+</cell><cell>+</cell></row><row><cell>modality</cell><cell></cell><cell>Pseudowords</cell><cell>P</cell><cell>+</cell><cell>-</cell><cell>+</cell></row><row><cell></cell><cell></cell><cell>Objects</cell><cell>O</cell><cell>-</cell><cell>+</cell><cell>+</cell></row><row><cell></cell><cell></cell><cell>Hums</cell><cell>H</cell><cell>-</cell><cell>-</cell><cell>+</cell></row><row><cell></cell><cell>1-back matching</cell><cell>Words</cell><cell>W</cell><cell>+</cell><cell>+</cell><cell>-</cell></row><row><cell></cell><cell></cell><cell>Pseudowords</cell><cell>P</cell><cell>+</cell><cell>-</cell><cell>-</cell></row><row><cell></cell><cell></cell><cell>Objects</cell><cell>O</cell><cell>-</cell><cell>+</cell><cell>-</cell></row><row><cell></cell><cell></cell><cell>Hums</cell><cell>H</cell><cell>-</cell><cell>-</cell><cell>-</cell></row><row><cell cols="7">Abb = abbreviations used in all Tables and Figures: W = words; P = pseudowords; O = objects; C = coloured non-objects,</cell></row><row><cell cols="7">H = humming sounds. The plus signs were the activation conditions (weighted + 1 in the statistical contrast) and the negative</cell></row><row><cell cols="3">signs were the baseline (weighted -1 in the statistical contrast).</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell cols="3">right handed (assessed with the Edinburgh Handedness Inventory;</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell cols="3">Oldfield, 1971 ) native English speakers, with normal or corrected-to-</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell cols="3">normal vision and hearing. Sample 1 included 12 females and 12 males</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell cols="3">(mean age = 31.4 years, standard deviation (SD) = 5.9 years). Sample</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell cols="3">2 included 34 females and 25 males (mean age = 44.5 years, SD = 17.7</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell cols="3">years). It was not necessary to match the samples for age because we</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell cols="3">were testing for consistency across samples, rather than searching for</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell cols="3">group differences. Written informed consent was obtained from each</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell cols="3">participant prior to scanning with ethical approval from the London</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell cols="2">Queen Square Research Ethics Committee.</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_2"><head>Table 3</head><label>3</label><figDesc>Stimulus characteristics for each condition.</figDesc><table><row><cell>Stimulus</cell><cell>Syllables (SD)</cell><cell>Letters</cell><cell>Duration (seconds)</cell><cell>log10 word</cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell>frequency (Zipf value)</cell></row><row><cell>Visual words</cell><cell>1.53 (0.68)</cell><cell>5.24 (1.68)</cell><cell>1.5</cell><cell>4.3 (0.6; 1.6-5.9)</cell></row><row><cell>Visual pseudowords</cell><cell>1.94 (0.92)</cell><cell>5.28 (1.94)</cell><cell>1.5</cell><cell>0</cell></row><row><cell>Visual objects</cell><cell>1.55 (0.69)</cell><cell>5.30 (1.75)</cell><cell>1.5</cell><cell>4.3 (0.6; 1.6-5.9)</cell></row><row><cell>Visual colours</cell><cell>1.36 (0.49)</cell><cell>4.89 (1.04)</cell><cell>1.5</cell><cell>4.8 (0.4; 4.3-5.4)</cell></row><row><cell>Auditory words</cell><cell>1.53 (0.68)</cell><cell>5.24 (1.68)</cell><cell>0.64 (0.10)</cell><cell>4.3 (0.6; 1.6-5.9)</cell></row><row><cell>Auditory pseudowords</cell><cell>1.90 (0.84)</cell><cell>5.35 (1.72)</cell><cell>0.68 (0.12)</cell><cell>0</cell></row><row><cell>Auditory objects</cell><cell>1.81 (0.92)</cell><cell>5.64 (2.21)</cell><cell>1.47 (0.12)</cell><cell>4.4 (0.7; 1.7-5.4)</cell></row><row><cell>Auditory humming</cell><cell>1.50 (0.51)</cell><cell>5.00 (1.01)</cell><cell>1.04 (0.43)</cell><cell>4.7 (0.01; 4.66-4.67)</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_3"><head>Table 4</head><label>4</label><figDesc>Response times for 1-back matching in seconds (standard deviation).</figDesc><table><row><cell></cell><cell>RT</cell></row><row><cell>Stimulus</cell><cell>1-back</cell></row><row><cell>Visual words</cell><cell>0.655 (0.11)</cell></row><row><cell>Visual pseudowords</cell><cell>0.648 (0.09)</cell></row><row><cell>Visual objects</cell><cell>0.683 (0.12)</cell></row><row><cell>Visual colours</cell><cell>0.762 (0.11)</cell></row><row><cell>Auditory words</cell><cell>0.880 (0.11)</cell></row><row><cell>Auditory pseudowords</cell><cell>0.959 (0.14)</cell></row><row><cell>Auditory objects</cell><cell>1.111 (0.33)</cell></row><row><cell>Auditory humming</cell><cell>1.125 (0.23)</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_4"><head>Table 5</head><label>5</label><figDesc>Statistical details for effects of interest.(A) Visual 1-back matching on words (W) and pseudowords (P) compared to (i) rest and (ii) visual 1-back matching on objects (O) and coloured non-objects (C).</figDesc><table><row><cell>Anatomical Region (abbreviation)</cell><cell></cell><cell></cell><cell cols="3">MNI coordinates</cell><cell>Z scores</cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>W&amp;P &gt; rest</cell><cell>W&amp;P &gt; O&amp;C</cell></row><row><cell>Left temporo-parietal junction</cell><cell cols="2">(L TPJ)</cell><cell cols="2">-54, -42, + 21</cell><cell></cell><cell>5.2  *</cell><cell>3.1</cell></row><row><cell>Left anterior ascending terminal branch of the STS</cell><cell cols="2">(L atSTS)</cell><cell cols="2">-51, -45, + 9</cell><cell></cell><cell>4.2  *</cell><cell>3.2</cell></row><row><cell></cell><cell></cell><cell></cell><cell cols="2">-51, -45, + 6</cell><cell></cell><cell>3.9</cell><cell>3.7</cell></row><row><cell>Left dorsal surface of the horizontal stem of posterior STS</cell><cell cols="2">(L dpSTS)</cell><cell cols="2">-54, -30, + 0</cell><cell></cell><cell>3.5  *</cell><cell>4.0</cell></row><row><cell></cell><cell></cell><cell></cell><cell cols="2">-57, -30, -3</cell><cell></cell><cell>3.1</cell><cell>4.3</cell></row><row><cell>Right posterior STS</cell><cell cols="2">(R dpSTS)</cell><cell cols="2">+ 57, -30, 0</cell><cell></cell><cell>3.3</cell><cell>3.2</cell></row><row><cell>Left frontal operculum</cell><cell>(L FO)</cell><cell></cell><cell cols="2">-42, + 30, -3</cell><cell></cell><cell>3.8</cell><cell>4.3</cell></row><row><cell>Left pars opercularis</cell><cell cols="2">(L pOp)</cell><cell cols="2">-48, + 15, + 12</cell><cell></cell><cell>4.4</cell><cell>3.7</cell></row><row><cell cols="8">(B) Conjunctions of auditory effects and visual 1-back matching on verbal &gt; non-verbal stimuli (W&amp;P &gt; O&amp;C)</cell></row><row><cell>Auditory contrast</cell><cell></cell><cell>Region</cell><cell></cell><cell>k</cell><cell cols="2">MNI</cell><cell>Z scores</cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell>Voxels</cell><cell cols="2">coordinates</cell><cell>Con.</cell><cell>Aud.</cell><cell>Vis.</cell></row><row><cell>Non-verbal &gt; Verbal</cell><cell></cell><cell>L TPJ</cell><cell></cell><cell>182</cell><cell cols="2">-54, -42, + 21</cell><cell>4.8</cell><cell>4.7</cell><cell>3.1</cell></row><row><cell>Non-semantic &gt; Semantic</cell><cell></cell><cell cols="2">L dpSTS</cell><cell>142</cell><cell cols="2">-57, -27, 0</cell><cell>5.9</cell><cell>4.0</cell><cell>4.3</cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell cols="2">-54, -42, + 3</cell><cell>5.3</cell><cell>3.2</cell><cell>3.9</cell></row><row><cell></cell><cell></cell><cell cols="2">R dpSTS</cell><cell>271</cell><cell cols="2">+ 57, -24, -3</cell><cell>5.3</cell><cell>6.2</cell><cell>3.5</cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell cols="2">+ 54, -36, -3</cell><cell>4.8</cell><cell>5.1</cell><cell>3.2</cell></row><row><cell cols="2">Speech production &gt; 1-back matching</cell><cell cols="2">L dpSTS</cell><cell>231</cell><cell cols="2">-60, -30, 0</cell><cell>6.0</cell><cell>3.9</cell><cell>4.2</cell></row><row><cell></cell><cell></cell><cell>L atSTS</cell><cell></cell><cell></cell><cell cols="2">-57, -42, + 9</cell><cell>4.9</cell><cell>3.4</cell><cell>3.4</cell></row><row><cell></cell><cell></cell><cell>L TPJ</cell><cell></cell><cell></cell><cell cols="2">-54, -42, + 21</cell><cell>4.8</cell><cell>3.3</cell><cell>3.1</cell></row><row><cell></cell><cell></cell><cell cols="2">R dpSTS</cell><cell>40</cell><cell cols="2">+ 57, -30, 0</cell><cell>4.8</cell><cell>3.3</cell><cell>3.1</cell></row><row><cell cols="3">(C) Validating effects in Sample 2</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Region</cell><cell></cell><cell></cell><cell></cell><cell>L atSTS</cell><cell></cell><cell>L TPJ</cell><cell>L dpSTS</cell></row><row><cell>Sample 1 conjunction</cell><cell></cell><cell></cell><cell></cell><cell cols="2">-57, -42, + 9</cell><cell cols="2">-54, -42, + 21</cell><cell>-57, -27, 0</cell></row><row><cell>Sample 2 F map</cell><cell></cell><cell></cell><cell></cell><cell cols="2">-57, -43, + 8</cell><cell cols="2">-54, -43, + 20</cell><cell>-57, -28, -1</cell></row><row><cell cols="2">Visual verbal &gt; non-verbal (SP)</cell><cell></cell><cell></cell><cell>4.96</cell><cell></cell><cell>3.26</cell><cell>2.56</cell></row><row><cell cols="3">Auditory non-verbal &gt; verbal (SP)</cell><cell></cell><cell>NS</cell><cell></cell><cell>3.98</cell><cell>NS</cell></row><row><cell cols="3">Auditory non-semantic &gt; semantic (SP)</cell><cell></cell><cell>NS</cell><cell></cell><cell>NS</cell><cell>3.03</cell></row></table></figure>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head n="4.2.">Left TPJ</head><p>; and/or (B) it plays a role in short-term memory of auditory representations ( Buchsbaum and D'Esposito, 2019 , 2009 ;We consider how the response we observed in left TPJ fits with two non-mutually exclusive perspectives reported in the prior literature: (A) this region plays a role in auditory-motor integration <ref type="bibr" target="#b15">( Hickok et al., 2003</ref><ref type="bibr" target="#b16">( Hickok et al., , 2004;;</ref><ref type="bibr" target="#b4">Buchsbaum et al., 2001 ;</ref><ref type="bibr" target="#b2">Buchsbaum and D'Esposito 2019 )</ref>; and/or (B) it plays a role in short-term memory of auditory representations ( Buchsbaum and <rs type="person">D'Esposito</rs>, 2019 , 2009 ;<ref type="bibr" target="#b22">Koelsch et al., 2009 ;</ref><ref type="bibr" target="#b23">Kraemer et al., 2005 ;</ref><ref type="bibr" target="#b29">McGettigan et al., 2011 )</ref> that are not necessarily linked to phonology or auditory-motor integration <ref type="bibr" target="#b0">( Aleman, 2004 ;</ref><ref type="bibr" target="#b5">Bunzeck et al., 2005 ;</ref><ref type="bibr" target="#b50">Zatorre and Halpern, 2005 ;</ref> Xu et al., 2006;<ref type="bibr" target="#b21">Jäncke and Shah, 2004 ;</ref><ref type="bibr" target="#b37">Pekkola et al., 2006 ;</ref><ref type="bibr" target="#b47">Wheeler et al., 2000 ;</ref><ref type="bibr" target="#b14">Hasegawa et al., 2004 )</ref>.</p></div>
+<div><head>Acknowledgments</head><p>This work was funded by <rs type="funder">Wellcome</rs> (<rs type="grantNumber">203147/Z/16/Z</rs> and <rs type="grantNumber">205103/Z/16/Z</rs>, C.J.P.) and the <rs type="funder">Middlesex Hospital Medical School General Charitable Trust. For the purpose of Open Access</rs>, the author has applied a CC BY public copyright licence to any Author Accepted Manuscript version arising from this submission. We thank <rs type="person">Eldad Druks</rs> for creating the picture stimuli.</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_FMTej2q">
+					<orgName type="program" subtype="full">Buchsbaum and D&apos;Esposito 2019</orgName>
+				</org>
+				<org type="funding" xml:id="_FDANQUg">
+					<idno type="grant-number">203147/Z/16/Z</idno>
+				</org>
+				<org type="funding" xml:id="_3z8su7M">
+					<idno type="grant-number">205103/Z/16/Z</idno>
+				</org>
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data availability</head><p>The data that support the findings of this study are available upon request from the senior author [C.J.P.].</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Credit authorship contribution statement Justyna O. Ekert: Conceptualization, Writing -original draft, Writing -review &amp; editing, Formal analysis, Visualization. Andrea Gajardo-Vidal: Investigation, Writing -review &amp; editing. Diego L. Lorca-Puls:</p></div>
+			</div>
+
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">The functional neuroanatomy of metrical stress evaluation of perceived and imagined spoken words</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Aleman</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/cercor/bhh124</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cereb. Cortex</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="221" to="228" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Phonetic processing areas revealed by sinewave speech and acoustically similar non-speech</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">R</forename><surname>Benson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Richardson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">H</forename><surname>Whalen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Lai</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="342" to="353" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">A sensorimotor view of verbal working memory</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">R</forename><surname>Buchsbaum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>D'esposito</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cortex</title>
+		<imprint>
+			<biblScope unit="volume">112</biblScope>
+			<biblScope unit="page" from="134" to="148" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Repetition suppression and reactivation in auditory-verbal short-term recognition memory</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">R</forename><surname>Buchsbaum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>D'esposito</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cereb. Cortex</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="1474" to="1485" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Role of left posterior superior temporal gyrus in phonological processing for speech perception and production</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">R</forename><surname>Buchsbaum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Hickok</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Humphries</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cogn. Sci</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="page" from="663" to="678" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Scanning silence: mental imagery of complex sounds</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Bunzeck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Wuestenberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Lutz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H.-J</forename><surname>Heinze</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Jancke</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="1119" to="1127" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Improved localizadon of cortical activity by combining EEG and MEG with MRI cortical surface reconstruction: a linear approach</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Dale</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">I</forename><surname>Sereno</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Cogn. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page" from="162" to="176" />
+			<date type="published" when="1993">1993</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Neural correlates of switching from auditory to speech perception</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Dehaene-Lambertz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Pallier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Serniclaes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Sprenger-Charolles</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Jobert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Dehaene</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="21" to="33" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Auditory-motor expertise alters &quot;speech selectivity &quot; in professional musicians and actors</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Dick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">L</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Nusbaum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cereb. Cortex</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page" from="938" to="948" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">WordGen: a tool for word selection and nonword generation in Dutch</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Duyck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Desmet</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">P C</forename><surname>Verbeke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Brysbaert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">German</forename><surname>English</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">French</forename></persName>
+		</author>
+		<idno type="DOI">10.3758/BF03195595</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Res. Methods Instrum. Comput</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page" from="488" to="499" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Distinct cortical locations for integration of audiovisual speech and the McGurk effect</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">C</forename><surname>Erickson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">A</forename><surname>Zielinski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Zielinski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">E</forename><surname>Turkeltaub</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Leaver</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Rauschecker</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/fpsyg.2014.00534</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Psychol</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page">534</biblScope>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Characterizing evoked hemodynamics with fMRI</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">D</forename><surname>Frith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Turner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">S J</forename><surname>Frackowiak</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page" from="157" to="165" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Contributions of sensory input, auditory search and verbal comprehension to cortical activity during speech processing</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">L</forename><surname>Giraud</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Kell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Thierfelder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Sterzer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">O</forename><surname>Russ</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Preibisch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kleinschmidt</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cereb. Cortex</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="247" to="255" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">A multi-modal parcellation of human cerebral cortex</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">F</forename><surname>Glasser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">S</forename><surname>Coalson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">C</forename><surname>Robinson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">D</forename><surname>Hacker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Harwell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Yacoub</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Ugurbil</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Andersson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">F</forename><surname>Beckmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Jenkinson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Smith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">C</forename><surname>Van Essen</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nature18933</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">536</biblScope>
+			<biblScope unit="page" from="171" to="178" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Learned audio-visual cross-modal associations in observed piano playing activate the left planum temporale. An fMRI study</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Hasegawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">I</forename><surname>Matsuki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Ueno</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Maeda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Matsue</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Konishi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Sadato</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cogn. Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="510" to="518" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Auditory-motor interaction revealed by fMRI: speech, music, and working memory in area Spt</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Hickok</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Buchsbaum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Humphries</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Muftuler</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Cogn. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="673" to="682" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Dorsal and ventral streams: a framework for understanding aspects of the functional anatomy of language</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Hickok</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Poeppel</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.cognition.2003.10.011</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cognition</title>
+		<imprint>
+			<biblScope unit="volume">92</biblScope>
+			<biblScope unit="page" from="67" to="99" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">NESSTI: norms for environmental sound stimuli</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Hocking</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Dzafic</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kazovsky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Copland</surname></persName>
+		</author>
+		<idno type="DOI">10.1371/journal.pone.0073382</idno>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS ONE</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Dissecting the functional anatomy of auditory word repetition</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M H</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Prejawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Parker Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Oberhuber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Green</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/fnhum.2014.00246</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Hum. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page" from="1" to="17" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<monogr>
+		<title level="m" type="main">HCP-MMP1. 0 projected on MNI2009a GM (volumetric) in NIfTI format [WWW Document</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Horn</surname></persName>
+		</author>
+		<idno type="DOI">10.6084/m9.figshare.3501911.v5</idno>
+		<imprint>
+			<date type="published" when="2016">2016</date>
+			<biblScope unit="volume">21</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">The effects of attention on speech perception: an fMRI study</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Hugdahl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Thomsen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Ersland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Rimol</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Niemi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Lang</title>
+		<imprint>
+			<biblScope unit="volume">85</biblScope>
+			<biblScope unit="page" from="37" to="48" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Hearing&apos;syllables by &apos;seeing&apos;visual stimuli</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Jäncke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">J</forename><surname>Shah</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Eur. J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="2603" to="2608" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Functional architecture of verbal and tonal working memory: an FMRI study</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Koelsch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Schulze</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Sammler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Fritz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Müller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Gruber</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hum. Brain Mapp</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="859" to="873" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Musical imagery: sound of silence activates auditory cortex</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J M</forename><surname>Kraemer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">N</forename><surname>Macrae</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">E</forename><surname>Green</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">M</forename><surname>Kelley</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">434</biblScope>
+			<biblScope unit="page">158</biblScope>
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Expertise with artificial nonspeech sounds recruits speech-sensitive cortical regions</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Leech</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">L</forename><surname>Holt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">T</forename><surname>Devlin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Dick</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page" from="5234" to="5239" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Short-term reorganization of auditory analysis induced by phonetic experience</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Liebenthal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Binder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Piorkowski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Remez</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Cogn. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="549" to="558" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Specialization along the left superior temporal sulcus for auditory categorization</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Liebenthal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Desai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Ellingson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Ramachandran</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Desai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Binder</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cereb. Cortex</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="2958" to="2970" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">The functional organization of the left STS: a large scale meta-analysis of PET and fMRI studies of healthy adults</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Liebenthal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">H</forename><surname>Desai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Humphries</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Sabri</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Desai</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page">289</biblScope>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Selective neurophysiologic responses to music in instrumentalists with different listening biographies. Hum</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">H</forename><surname>Margulis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Mlsna</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">K</forename><surname>Uppunda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">B</forename><surname>Parrish</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">C M</forename><surname>Wong</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Mapp</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="267" to="275" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Neural correlates of sublexical processing in phonological working memory</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Mcgettigan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Warren</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Eisner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">R</forename><surname>Marshall</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Shanmugalingam</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">K</forename><surname>Scott</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Cogn. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="961" to="977" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Distinct fMRI responses to laughter, speech, and sounds along the human peri-sylvian cortex</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Meyer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Zysset</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">Y</forename><surname>Von Cramon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Alter</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cogn. Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="291" to="306" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Defining a left-lateralized response specific to intelligible speech using fMRI</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Narain</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">K</forename><surname>Scott</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J S</forename><surname>Wise</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Rosen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">D</forename><surname>Iversen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">M</forename><surname>Matthews</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cereb. Cortex</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page" from="1362" to="1368" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Distinct cortical pathways for music and speech revealed by hypothesis-free voxel decomposition</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Norman-Haignere</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">G</forename><surname>Kanwisher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Mcdermott</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">88</biblScope>
+			<biblScope unit="page" from="1281" to="1296" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Four functionally distinct regions in the left supramarginal gyrus support word processing</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Oberhuber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M H</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Parker Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Prejawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Green</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/cercor/bhw251</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cereb. Cortex</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="4212" to="4226" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Functionally distinct contributions of the anterior and posterior putamen during sublexical and lexical reading</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Oberhuber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><forename type="middle">P</forename><surname>Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M H</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Prejawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Green</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/fnhum.2013.00787</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Hum. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="1" to="10" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">The assessment and analysis of handedness: the Edinburgh inventory</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename><surname>Oldfield</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/0028-3932(71)90067-4</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychologia</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page" from="97" to="113" />
+			<date type="published" when="1971">1971</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">The auditory-motor interactions for the production of native and nonnative speech</title>
+		<author>
+			<persName><forename type="first">Parker</forename><surname>Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Kawabata Duncan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Green</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Pricel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.3289-12.2013</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="2376" to="2387" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Attention to visual speech gestures enhances hemodynamic activity in the left planum temporale</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Pekkola</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Ojanen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Autti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">P</forename><surname>Jääskeläinen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Möttönen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Sams</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hum. Brain Mapp</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="471" to="477" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Functional ontologies for cognition: the systematic definition of structure and function</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cogn. Neuropsychol</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="262" to="275" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Auditory short-term memory capacity correlates with gray matter density in the left posterior STS in cognitively normal and dyslexic adults</title>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">M</forename><surname>Richardson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ramsden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Ellis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Burnett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Megnin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Catmur</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M</forename><surname>Schofield</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Cogn. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="3746" to="3756" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Controlling for individual differences in fMRI brain activation to tones, syllables, and words</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Rimol</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Specht</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Hugdahl</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2005.10.021</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="554" to="562" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Identification of a pathway for intelligible speech in the left temporal lobe</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">K</forename><surname>Scott</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">C</forename><surname>Blank</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Rosen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J S</forename><surname>Wise</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">123</biblScope>
+			<biblScope unit="page" from="2400" to="2406" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Dissociating functional brain networks by decoding the between-subject variability</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="page" from="349" to="359" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Detection of differential speech-specific processes in the temporal lobe using fMRI and a dynamic &quot;sound morphing</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Specht</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Osnes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Hugdahl</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">technique. Hum. Brain Mapp</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="3436" to="3444" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">Examining the McGurk illusion using high-field 7 Tesla functional MRI</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">R</forename><surname>Szycik</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Stadler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Tempelmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">F</forename><surname>Münte</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Hum. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page">95</biblScope>
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">SUBTLEX-UK: a new and improved word frequency database for British English</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">J B</forename><surname>Van Heuven</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Mandera</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Keuleers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Brysbaert</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Q. J. Exp. Psychol</title>
+		<imprint>
+			<biblScope unit="volume">67</biblScope>
+			<biblScope unit="page" from="1176" to="1190" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">The importance of distributed sampling in blocked functional magnetic resonance imaging designs</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Veltman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mechelli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<idno type="DOI">10.1006/nimg.2002.1242</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="1203" to="1206" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<analytic>
+		<title level="a" type="main">Memory&apos;s echo: vivid remembering reactivates sensory-specific cortex</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Wheeler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Petersen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Buckner</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl. Acad. Sci</title>
+		<imprint>
+			<biblScope unit="volume">97</biblScope>
+			<biblScope unit="page" from="11125" to="11129" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<analytic>
+		<title level="a" type="main">Separate neural subsystems within Wernicke&apos;s area</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J S</forename><surname>Wise</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">K</forename><surname>Scott</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">C</forename><surname>Blank</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Mummery</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Murphy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Warburton</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">124</biblScope>
+			<biblScope unit="page" from="83" to="95" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<analytic>
+		<title level="a" type="main">A special role for the right posterior superior temporal sulcus during speech production</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">K</forename><surname>Yamamoto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Parker Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M H</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Prejawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Oberhuber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Ludersdorfer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">A</forename><surname>Yousry</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Green</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2019.116184</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">203</biblScope>
+			<biblScope unit="page">116184</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b50">
+	<analytic>
+		<title level="a" type="main">Mental concerts: musical imagery and auditory cortex</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Zatorre</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Halpern</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">47</biblScope>
+			<biblScope unit="page" from="9" to="12" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

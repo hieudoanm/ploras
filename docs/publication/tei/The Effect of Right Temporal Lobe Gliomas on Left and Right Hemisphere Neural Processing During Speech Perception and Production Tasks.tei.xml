@@ -1,0 +1,2551 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">The Effect of Right Temporal Lobe Gliomas on Left and Right Hemisphere Neural Processing During Speech Perception and Production Tasks</title>
+				<funder ref="#_qTjNTqr #_D3jCFwG">
+					<orgName type="full">Wellcome</orgName>
+				</funder>
+				<funder ref="#_588cECe">
+					<orgName type="full">National Institute for Health Research</orgName>
+					<orgName type="abbreviated">NIHR</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Frontiers Media SA</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2022-05-16">16 May 2022</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="consolidated" source="crossref">
+					<analytic>
+						<author role="corresp">
+							<persName><forename type="first">Adam</forename><forename type="middle">Kenji</forename><surname>Yamamoto</surname></persName>
+							<email>a.yamamoto@ucl.ac.uk</email>
+							<affiliation key="aff5">
+								<orgName type="department">Department of Brain Repair and Rehabilitation</orgName>
+								<orgName type="institution" key="instit1">Neuroradiological Academic Unit</orgName>
+								<orgName type="institution" key="instit2">UCL Queen Square Institute of Neurology</orgName>
+							</affiliation>
+							<affiliation key="aff6">
+								<orgName type="department">Lysholm Department of Neuroradiology</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ana</forename><surname>Sanjuán</surname></persName>
+							<affiliation key="aff7">
+								<orgName type="department">National Hospital for Neurology and Neurosurgery</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff10">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution" key="instit1">UCL Queen Square Institute of Neurology</orgName>
+								<orgName type="institution" key="instit2">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Rebecca</forename><surname>Pope</surname></persName>
+							<affiliation key="aff10">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution" key="instit1">UCL Queen Square Institute of Neurology</orgName>
+								<orgName type="institution" key="instit2">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Oiwi</forename><surname>Parker Jones</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Thomas</forename><forename type="middle">M H</forename><surname>Hope</surname></persName>
+							<affiliation key="aff10">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution" key="instit1">UCL Queen Square Institute of Neurology</orgName>
+								<orgName type="institution" key="instit2">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Susan</forename><surname>Prejawa</surname></persName>
+							<affiliation key="aff10">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution" key="instit1">UCL Queen Square Institute of Neurology</orgName>
+								<orgName type="institution" key="instit2">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff12">
+								<orgName type="department">Faculty of Medicine</orgName>
+								<orgName type="institution">Collaborative Research Centre 1052 &quot;Obesity Mechanisms&quot;, University Leipzig</orgName>
+								<address>
+									<settlement>Leipzig</settlement>
+									<country key="DE">Germany</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff13">
+								<orgName type="department" key="dep1">Department of Neurology</orgName>
+								<orgName type="department" key="dep2">Max Planck Institute for Human Cognitive and Brain Sciences</orgName>
+								<address>
+									<settlement>Leipzig</settlement>
+									<country key="DE">Germany</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Marion</forename><surname>Oberhuber</surname></persName>
+							<affiliation key="aff10">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution" key="instit1">UCL Queen Square Institute of Neurology</orgName>
+								<orgName type="institution" key="instit2">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Laura</forename><surname>Mancini</surname></persName>
+							<affiliation key="aff5">
+								<orgName type="department">Department of Brain Repair and Rehabilitation</orgName>
+								<orgName type="institution" key="instit1">Neuroradiological Academic Unit</orgName>
+								<orgName type="institution" key="instit2">UCL Queen Square Institute of Neurology</orgName>
+							</affiliation>
+							<affiliation key="aff6">
+								<orgName type="department">Lysholm Department of Neuroradiology</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Justyna</forename><forename type="middle">O</forename><surname>Ekert</surname></persName>
+							<affiliation key="aff10">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution" key="instit1">UCL Queen Square Institute of Neurology</orgName>
+								<orgName type="institution" key="instit2">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Andrea</forename><surname>Garjardo-Vidal</surname></persName>
+							<affiliation key="aff10">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution" key="instit1">UCL Queen Square Institute of Neurology</orgName>
+								<orgName type="institution" key="instit2">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff14">
+								<orgName type="department">Faculty of Health Sciences</orgName>
+								<orgName type="institution">Universidad del Desarrollo</orgName>
+								<address>
+									<settlement>Concepcion</settlement>
+									<country key="CL">Chile</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Megan</forename><surname>Creasey</surname></persName>
+							<affiliation key="aff10">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution" key="instit1">UCL Queen Square Institute of Neurology</orgName>
+								<orgName type="institution" key="instit2">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff9">
+								<orgName type="department">Departamento de Psicología Básica</orgName>
+								<orgName type="institution">Universitat Jaume I</orgName>
+								<address>
+									<settlement>Psicobiología Castellón de La Plana</settlement>
+									<country>Clínica Spain</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Tarek</forename><forename type="middle">A</forename><surname>Yousry</surname></persName>
+							<affiliation key="aff5">
+								<orgName type="department">Department of Brain Repair and Rehabilitation</orgName>
+								<orgName type="institution" key="instit1">Neuroradiological Academic Unit</orgName>
+								<orgName type="institution" key="instit2">UCL Queen Square Institute of Neurology</orgName>
+							</affiliation>
+							<affiliation key="aff6">
+								<orgName type="department">Lysholm Department of Neuroradiology</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff8">
+								<orgName type="department">Neuropsychology and Functional Imaging Group</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">David</forename><forename type="middle">W</forename><surname>Green</surname></persName>
+							<affiliation key="aff15">
+								<orgName type="department">Experimental Psychology</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Cathy</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+							<affiliation key="aff10">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution" key="instit1">UCL Queen Square Institute of Neurology</orgName>
+								<orgName type="institution" key="instit2">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">The Effect of Right Temporal Lobe Gliomas on Left and Right Hemisphere Neural Processing During Speech Perception and Production Tasks</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Frontiers in Human Neuroscience</title>
+						<title level="j" type="abbrev">Front. Hum. Neurosci.</title>
+						<idno type="eISSN">1662-5161</idno>
+						<imprint>
+							<publisher>Frontiers Media SA</publisher>
+							<biblScope unit="volume">16</biblScope>
+							<date type="published" when="2022-05-16">16 May 2022</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">E387C44994E166C07B1ECC7244B326C0</idno>
+					<idno type="DOI">10.3389/fnhum.2022.803163</idno>
+					<note type="submission">This article was submitted to Brain Imaging and Stimulation, a section of the journal Frontiers in Human Neuroscience Received: 27 October 2021 Accepted: 28 March 2022</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-10-16T13:21+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>gliomas</term>
+					<term>fMRI</term>
+					<term>language</term>
+					<term>speech perception</term>
+					<term>speech production</term>
+					<term>right temporal lobe</term>
+					<term>neurosurgery</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Yamamoto et al.</head><p>Right Temporal Gliomas and Language further study of how right temporal lobe tumours affect language performance and neural reorganisation. These findings may have important implications for surgical management of these patients, as knowledge of the regions showing functional reorganisation may help to avoid their inadvertent damage during neurosurgery.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Using fMRI, we investigated how right temporal lobe gliomas affecting the posterior superior temporal sulcus alter neural processing observed during speech perception and production tasks. Behavioural language testing showed that three pre-operative neurosurgical patients with grade 2, grade 3 or grade 4 tumours had the same pattern of mild language impairment in the domains of object naming and written word comprehension. When matching heard words for semantic relatedness (a speech perception task), these patients showed under-activation in the tumour infiltrated right superior temporal lobe compared to 61 neurotypical participants and 16 patients with tumours that preserved the right postero-superior temporal lobe, with enhanced activation within the (tumour-free) contralateral left superior temporal lobe. In contrast, when correctly naming objects (a speech production task), the patients with right postero-superior temporal lobe tumours showed higher activation than both control groups in the same right postero-superior temporal lobe region that was under-activated during auditory semantic matching. The task dependent pattern of under-activation during the auditory speech task and over-activation during object naming was also observed in eight stroke patients with right hemisphere infarcts that affected the right postero-superior temporal lobe compared to eight stroke patients with right hemisphere infarcts that spared it. These task-specific and site-specific cross-pathology effects highlight the importance of the right temporal lobe for language processing and motivate</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>INTRODUCTION</head><p>This study investigates how right temporal lobe gliomas, a type of primary brain tumour, alter the neural networks supporting speech perception and production tasks. Typically, gliomas present with epileptic type seizures rather than speech impairment <ref type="bibr" target="#b34">(Laws et al., 1984;</ref><ref type="bibr" target="#b11">Chang et al., 2008;</ref><ref type="bibr" target="#b26">Ius et al., 2012)</ref>, particularly in right handed patients who have tumours in the right cerebral hemisphere and so it is often assumed that the right cerebral hemisphere is less important for language function. Although early patient studies found that right hemispheric tumours do result in subtle language impairments <ref type="bibr" target="#b20">(Gainott et al., 1981;</ref><ref type="bibr" target="#b58">Thomson et al., 1998)</ref>, much of the previous research over the past 20 years has focused on tumours affecting the left hemisphere. Nevertheless, functional imaging of the healthy brain has increasingly shown that the right superior temporal lobe responds to human sounds <ref type="bibr" target="#b4">(Belin et al., 2000)</ref>, voice processing <ref type="bibr" target="#b32">(Kriegstein and Giraud, 2004;</ref><ref type="bibr" target="#b33">Lattner et al., 2005;</ref><ref type="bibr" target="#b0">Andics et al., 2010)</ref>, auditory feedback during speech production <ref type="bibr" target="#b62">(Tourville et al., 2008;</ref><ref type="bibr" target="#b3">Behroozmand et al., 2015;</ref><ref type="bibr" target="#b68">Yamamoto et al., 2019b)</ref> and speech comprehension <ref type="bibr" target="#b21">(Gajardo-Vidal et al., 2018)</ref>. One region of the right superior temporal lobe in particular, the posterior superior temporal sulcus (RpSTS), is activated during both speech perception and production tasks and we have recently proposed that it is involved in integrating auditory expectations with auditory input <ref type="bibr" target="#b68">(Yamamoto et al., 2019b)</ref>.</p><p>Here we test the causal relevance of the right superior temporal lobe, in particular the RpSTS, for supporting speech perception and production, in patients with gliomas affecting this region. First we assess whether these patients have impaired language. Second, using fMRI, we investigate how the tumour may have altered the functioning of the neural networks during specific language tasks: auditory semantic matching (a speech perception task) and object naming (a speech production task). Brain injury occurring due to a tumour offers a unique insight into brain plasticity, as the potential for functional recovery is far greater with slow growing tumours than after an acute-onset insult to the brain such as occurs with a stroke <ref type="bibr" target="#b12">(Desmurget et al., 2007)</ref>. The rationale for our approach is as follows: if regions within the right superior temporal lobe typically support accurate and efficient speech processing then perturbed function resulting from the glioma will manifest as detectable Abbreviations: BOLD, blood oxygenation level dependent; fMRI, functional magnetic resonance imaging; LGG, low grade glioma WHO (World Health Organization) grade 1-2; GOI, glioma patients of interest; GC, glioma control patients; HGG, high grade glioma WHO (World Health Organization) grade 3-4; MEG, Magnetoencephalography; PET, Positron emission tomography; pSTS, posterior superior temporal sulcus; PT, planum temporale; RpSTS, right posterior superior temporal sulcus; SC, stroke control patients; SOI, stroke patients of interest; TMS, transcranial magnetic stimulation. performance deficits on detailed language assessment unless other brain areas, such as in the contralateral hemisphere, are able to support the function as has been shown in patients harboring left hemispheric lesions <ref type="bibr" target="#b55">(Thiel et al., 2006</ref><ref type="bibr" target="#b56">(Thiel et al., , 2005;;</ref><ref type="bibr" target="#b31">Krieg et al., 2013)</ref>. In the current study three patients all with right temporal lobe gliomas of differing grades (grade 2, 3, 4) were assessed using a detailed language assessment to identify whether any had subtle language impairments which may not have been evident on clinical neurological examination performed at the bedside. A prior study <ref type="bibr" target="#b44">(Noll et al., 2016)</ref>, reported the results of three language tests administered to patients with right temporal lobe gliomas. Impaired performance was noted for 42% on verbal memory (Hopkins Verbal Learning Test), 10% on phonemic (letter) fluency and 7% on object naming; and these impairments were noted to be less severe than those reported in patients with left temporal lobe gliomas. Although there is less evidence that glioma grade influences performance on language tasks in patients (like ours) who have right hemisphere gliomas <ref type="bibr" target="#b1">(Antonsson et al., 2018)</ref>, prior studies have reported that cognitive and language impairments are more common <ref type="bibr" target="#b6">(Bizzi et al., 2012)</ref>, more severe <ref type="bibr" target="#b73">(Zhang et al., 2018)</ref> or both <ref type="bibr" target="#b42">(Noll et al., 2015a)</ref> for patients with left hemispheric high grade gliomas (HGGs) compared with low grade gliomas (LGGs). We therefore expected that language abilities would differ across our three patients given their different glioma grades.</p><p>We then performed fMRI to investigate the functioning of the speech perception and speech production networks in each of the three patients by comparing task related activation to that observed in 61 neurotypical control participants. This involved identifying: (a) any regions that the patients activated significantly more than the control participants when performing the same language task <ref type="bibr" target="#b55">(Thiel et al., 2006)</ref> and (b) how such effects depended on the task. Enhanced activation in the patients compared to the control participants could either be within (intra-tumoural) or close to (peri-tumoural) the tumour or it could occur distant to the damage either within the ipsilateral or contra-lateral hemisphere <ref type="bibr" target="#b15">(Duffau, 2005;</ref><ref type="bibr" target="#b55">Thiel et al., 2006;</ref><ref type="bibr" target="#b12">Desmurget et al., 2007)</ref>. For example, the patients with right temporal lobe tumours might have abnormally high activation within or around the tumour-infiltrated right temporal lobe or they might have increased activation in homologue areas within the contralateral left superior temporal lobe <ref type="bibr" target="#b56">(Thiel et al., 2005;</ref><ref type="bibr" target="#b63">Turkeltaub et al., 2011)</ref>.</p><p>We focused on changes in task-specific brain activation that replicated across the three patients with right temporal lobe gliomas. Finally, we investigated whether these changes were: site-specific, pathology specific, both or neither by conducting the same investigations on three other patient groups: 16 patients with gliomas not involving the right postero-superior temporal lobe, eight stroke patients with right hemisphere infarcts affecting the right postero-superior temporal lobe and eight stroke patients with right hemisphere infarcts sparing it.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>MATERIALS AND METHODS</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Participants</head><p>A total of 96 adults participated in an ethics committee approved fMRI study at the UCL Queen Square Institute of Neurology and the National Hospital for Neurology and Neurosurgery. 19 were patients, prospectively enrolled following referral for further management of their brain tumour. In 18 of these the diagnosis of glioma (WHO grade 1-4) was confirmed following surgery. 16 were patients who had previously suffered a right hemisphere infarct and were enrolled in the fMRI study after behavioural assessment and brain imaging for the PLORAS study <ref type="bibr" target="#b52">(Seghier et al., 2016)</ref> confirmed that they were able to perform the fMRI tasks with high accuracy. The remaining 61 participants were neurologically intact (neurotypical control participants: NC). The patients were assigned to one of four groups:</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Glioma Patients of Interest</head><p>Three adult neurosurgical patients (two male, one female) were the only patients enrolled in this time-limited fMRI study who had circumscribed tumours in the right postero-superior temporal lobe that infiltrated the right pSTS region that we have previously identified as involved in speech perception and production <ref type="bibr" target="#b68">(Yamamoto et al., 2019b</ref>; see lesion overlap map in Figure <ref type="figure" target="#fig_0">1</ref>). We refer to these patients as A, B and C, with A studied first and C studied last. The histological diagnoses of these patients are described below with demographic data provided in Table <ref type="table" target="#tab_0">1</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Glioma Control Patients</head><p>All other patients with supratentorial gliomas were assigned to this group (n = 16). One patient in this group did not proceed to surgery however they were included because imaging appearances of their tumour were consistent with a glioma. The histological diagnoses of these patients and additional demographic data are provided in Supplementary Appendix 1.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Stroke Patients of Interest</head><p>This group included eight patients with right hemisphere infarcts that (i) involved the right postero-superior temporal lobe and (ii) had activation in the F-map (p &lt; 0.001) in the right posterosuperior temporal region that we have previously identified as involved in speech perception and production <ref type="bibr" target="#b68">(Yamamoto et al., 2019b</ref>). An additional four patients with right posterior temporal lobe damage participated in the fMRI paradigm but were not included in the current study because there was no residual parenchyma evident on MRI or no fMRI response (F-map from first level analysis thresholded at p &lt; 0.001 uncorrected) in the region of interest within the right postero-superior temporal lobe. Demographic details for the eight included patients are provided in</p><p>Table 1. An anatomical description of each infarct site is provided in Supplementary Appendix 2. Structural MR images, and the fMRI response are shown for each patient in Supplementary Appendix 3.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Stroke Control Patients</head><p>This group (n = 8) included the stroke patients with right hemisphere infarcts that preserved the right postero-superior temporal lobe according to (i) structural imaging and (ii) the F-map from the first level fMRI analysis (see Table <ref type="table" target="#tab_0">1</ref> and Supplementary Appendix 2 for further details).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Clinical Details of Patients of Interest With Right Postero-Superior Temporal Gliomas</head><p>Both patient A and patient C's tumours were discovered on imaging shortly after the onset of generalised seizures. Patient B's tumour was discovered incidentally on brain imaging performed 3 years previously for a different indication and had been subsequently monitored with imaging and shown to be gradually increasing in size. The onset of generalised seizures during this period of observation had resulted in referral to our institution. All patients were seizure free at the time of study participation (3 weeks for patient A, 9 months for patient B and 15 months for patient C) and were on anticonvulsant medication (levetiracetam for patient A, lamotrigine for patient B, sodium valproate and topiramate for patient C). None of the patients had previously received or were receiving treatment with corticosteroids at the time of the study.</p><p>Patients A and C were right handed. Patient B was left handed but we found no evidence that Patient B had right lateralised language responses. To the contrary, their language fMRI activation was entirely consistent with that observed in the two right handed patients. As is standard practice in our institution an experienced neuroradiologist provided a clinical fMRI report on two additional fMRI tasks which are acquired as part of standard clinical management. These were reported as being in keeping with left hemisphere dominance for all three patients.</p><p>None of the three patients reported any motor or visual symptoms. Patient B self-reported subtle changes in auditory function such as difficulty holding simultaneous conversations and understanding speech in the presence of other auditory stimuli. Patient C self-reported a decline in memory and concentration following diagnosis. None of the patients complained of difficulties with speech production.</p><p>Patient A's tumour was centred on the middle temporal gyrus (MTG) and inferior temporal gyrus with the tumour extending to the superior temporal sulcus and medially into the deep and periventricular white matter bordering the lateral ventricle (Figure <ref type="figure" target="#fig_0">1</ref>). Patient B's tumour was the smallest, centred on the superior temporal lobe involving the superior temporal gyrus (STG) and planum temporale (PT) immediately adjacent to Heschl's gyrus (HG). Unlike patients A and C, patient B's tumour was surrounded by confluent white matter signal abnormality, which extended further into the anterior temporal lobe, medially to the periventricular white matter and superiorly into the inferior parietal lobule. Patient C's tumour was the largest and was also centred on the right superior temporal lobe involving The right column of images shows sections from the lesion overlap map demonstrating the three tumours superimposed on one another-brighter voxels indicate more overlap between the three tumours. The overlap was greatest in the region of the superior temporal sulcus with the cross hair centred at [+51 -25 +5] which showed significantly altered activation during the speech perception and production tasks (see section "Results").</p><p>HG, PT and STG. Medially, the tumour extended into the posterior insula.</p><p>Based upon the World Health Organization 2016 classification <ref type="bibr" target="#b35">(Louis et al., 2016)</ref> which was in use at the time of this study, the histological diagnosis of glioma was confirmed in patient A (WHO grade 2 oligoastrocytoma IDH mutant, 19q deletion), patient B (WHO grade 4 glioblastoma IDH wildtype) and patient C (WHO grade 3 anaplastic astrocytoma IDH mutant). The volume of each patient's tumour ranged from 11 to 97cm 3 (see Figure <ref type="figure" target="#fig_0">1</ref>). The structural imaging performed in patients A and C demonstrated non-enhancing tumours. Patient's B tumour demonstrated enhancement consistent with higher grade features at the time of study though the tumour had been present for at least 3 years prior to referral. Patients A and B underwent Demographic and clinical data for the different participant groups. MRI 1, imaged at location 1; MRI 2, imaged at location 2. Gender F, female; M, male. Handedness R, right; L, left. Tumour type (with WHO histological grading in brackets): OA, oligoastrocytoma; GBM, glioblastoma; AA, anaplastic astrocytoma (based upon the 2016 criteria; <ref type="bibr" target="#b35">Louis et al., 2016)</ref>. Tumour volume is in cm 3 with measurement performed using manual segmentation in ITK-SNAP 3.6.0 <ref type="bibr" target="#b71">(Yushkevich et al., 2006)</ref> by a neuroradiologist (author A.K.Y.).</p><p>surgery shortly afterward in our institution, this was performed in the intra-operative MRI surgical suite. Given the pre-operative clinical fMRI findings of left hemispheric dominance, both surgeries were performed under general anesthesia without intraoperative language mapping. Patient C underwent surgery in a different institution, this was performed after one further year of observation.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Language Testing</head><p>Each patient (glioma and stroke) underwent behavioural testing performed by a speech and language therapist using the Comprehensive Aphasia Test (CAT) <ref type="bibr" target="#b54">(Swinburn et al., 2004)</ref> which consists of twenty one language related tests and six cognitive non-language tasks taking approximately 1-2 h to complete, depending on ability. Each task generates raw scores which are expressed as T-scores relative to a reference group of 113 aphasic patients and 27 controls. This classifies each patient's performance as being either normal or impaired. Lower scores indicate lower performance.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>fMRI</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Experimental Design</head><p>All participants (all patients and NC) performed the same language fMRI paradigm with five different conditions that have previously been described <ref type="bibr" target="#b50">(Sanjuán et al., 2015)</ref> with further examples of the fMRI tasks illustrated in <ref type="bibr" target="#b17">Ekert et al. (2021)</ref>. We report data from three tasks. The first task required participants to listen to pairs of spoken object names that were either semantically related (e.g., pizza and tomato) or unrelated (e.g., fridge and camera), recognise the spoken objects (speech perception), hold these names in auditory short-term memory and press a button to indicate if the two objects referred to were semantically related or not. The index finger on the dominant hand was used if the objects were semantically related and the middle finger of the same hand was used if the two objects were semantically unrelated. The second task involved naming aloud two objects in each of a series of pictures and also linking these with "and" (e.g., "cup and piano"). The third task was a control condition that involved seeing pictures of two objects (as in Task 2) and semantically matching them (as in Task 1). Semantically related items were either from the same category (e.g., elephant and giraffe, grapes and pear, harp and piano) or the same location (e.g., dolphin and sea; mermaid and rocks; crab and shell). Half the stimuli in Tasks 1 and 3 presented semantically related objects. None of the object pairs used for object naming (Task 2) were semantically related. The two remaining conditions presented pictures of two objects interacting with one another (e.g., camera falling off the chair); and required either the production of a full sentence ("the camera is falling off the chair") or the verb only ("falling"). We did not include these conditions in the current study because they were not matched, for content, to the visual and auditory semantic matching conditions. However, we note here that there was (a) no significant difference (p &gt; 0.001) in activation for sentence production and object naming in any of the regions reported in this study and (b) significantly less activation in these regions for verb naming compared to object naming. This was expected given that only 4 verbs were used (eating, drinking, jumping, falling) and each response involved only one of these words (as opposed to two object names).</p><p>Different stimuli were presented in different conditions, but there was no rotation of stimuli across conditions in different participants and there was no counterbalancing of conditions across participants. This is because the aim of the study was to test how brain responses differ across participants and to interpret inter-subject differences, we therefore needed to hold all other experimental details (stimuli and task order) constant across participants. All participants (patients and controls) were each presented with five conditions in the following order: (1) visual semantic matching on pictures of two objects (our baseline task); (2) naming the objects in pictures (our speech production task); ( <ref type="formula">3</ref>) naming the verb in a picture of an event; (4) producing a sentence to describe the event in a picture; and (5) auditory semantic matching on two heard object names (our speech perception task).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Stimulus Selection/Preparation</head><p>Across the experiment, each participant was presented with 120 animal or object concepts, either in picture format or as spoken speech. The names associated with these objects had one to four syllables in English (mean 1.59; standard deviation (SD) 0.73). To ensure that all participants recognised the objects and produced highly accurate behavioural responses, a prior pilot study was conducted on 26 young healthy adults and inter-subject variability was evaluated in (i) the name associated with each object and animal, and (ii) whether two objects were considered to be semantically related. On the basis of the pilot results, all the objects/animals that were most consistently named during object naming were assigned to the object naming condition. From the remaining stimuli, those with the strongest semantic associations were assigned as related pairs in the semantic matching conditions (visual or auditory). The remaining stimuli were assigned as unrelated pairs.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Stimulus Presentation</head><p>Each task was presented in a separate scan run with four blocks of five object pairs, presented at a rate of one every 5 seconds (s) (i.e., 10 objects in 25s blocks). Every stimulus block was preceded by a written instruction (e.g., "Name objects"), lasting 3.08s (equivalent to one interscan interval), which indicated the start of a new block and reminded subjects of the task. Within each semantic matching block (auditory and visual), there were two or three semantically related pairs and three or two semantically unrelated pairs. All visual stimuli (pictures of objects) were presented via an LCD projector, and an adjustable head-coil mirror, onto a screen that was clearly visible to the subject. Together they subtended a visual angle of 7.4 degrees with 1,024 × 768 resolution after scaling to 350 × 350 pixels. The duration of each visual stimulus was 2.5 s, with 3.5 s fixation between stimuli (i.e., 5 s interstimulus interval).</p><p>All auditory stimuli were presented for 1.76-2.5 s via MRI compatible headphones (MR Confon, Magdeburg, Germany), which filtered ambient in-scanner noise. The mean duration of the auditory stimuli (two object names linked with "and") was 1.92 s from the onset of the first word to the offset of the second word (standard deviation of 0.13 s). Volume levels were adjusted for each subject before scanning. During stimulus presentation, participants fixated on a cross centred on the screen to control. Each stimulus block was followed by 16 s resting periods, during which participants fixated on a cross centred on the screen. These resting with fixation periods allowed activation to return to baseline between blocks, therefore ensuring maximum sensitivity to all effects of interest.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Behavioural Response Acquisition</head><p>Prior to scanning, all participants were instructed as to the task requirements and familiarised with the procedure using pictures and auditory stimuli which were separate to those being used in the scanner. During scanning, participants were reminded to keep their eyes open for all tasks, including the auditory task. They were also frequently reminded to remain as still as possible to prevent movement-induced acquisition noise.</p><p>Spoken responses were recorded for each subject via a noisecanceling MRI microphone (FOMRI III TM Optoacoustics, Or-Yehuda, Israel), and transcribed manually for off-line analysis. For auditory and visual semantic decision tasks, participants used two fingers of the same hand (left hand for 15 subjects) to press one of two buttons on an fMRI compatible button box.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Behavioural Data Processing</head><p>Responses to each stimulus were transcribed at the time of imaging and scored for accuracy off-line by listening to the audio files (for object naming) and by reviewing the recorded data from the button press tasks. Each response was categorised as correct (when the response matched the target) or incorrect. If &gt;10% of participants across the study produced a spoken response that did not match the target but did match the meaning (e.g., target = mug, response = cup), responses for these participants were also marked as "correct." Other (i.e., atypical responses) were classified as "incorrect."</p><p>Reaction times (RTs) for spoken responses were obtained from the audio files. To compute them, we used an adaptive moving window filter that was tailored to each subject. The optimal window length (i.e., the width which maximally smoothed the audio stream) was based on a portion of the audio file collected during rest. After smoothing the whole time series, we defined the onset of speech as a rise in the absolute amplitude of the smoothed audio stream beyond 1.5 standard deviations from the mean.</p><p>Accuracy and response times (from stimulus onset to response) were successfully collected for all trials for all participants except for one missing response time for visual semantic matching of one participant in the NC group; five missing responses at the end of visual semantic matching (the control task) for Patient C; and 11 missing response times from Patient C during object naming because of technical failures in the voice recording system. When semantic matching responses were missing (six in total), we could not be sure they were correct, therefore these trials were excluded from the behavioural and also fMRI statistical analyses that focused on correct responses using an event-related analysis. Accuracy during object naming was recorded by listening to participant responses during scanning and this indicated that all the object naming trials with missing response times were accurate. These trials were therefore only excluded from the analysis of in-scanner response times and not from the accuracy or fMRI analyses. Although loss of data points can influence the sensitivity of statistical contrasts, it has no bearing on the interpretation of significant effects that replicate across all three of our patients.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>MRI Acquisition</head><p>Functional and structural research sequences were performed using the same acquisition technique on 3T Siemens scanners (Erlangen, DE) with 12-channel head coils. Data were acquired at two different locations: The Wellcome Centre for Human Neuroimaging (location 1) and the National Hospital for Neurology and Neurosurgery (location 2). Location 1 was used for 51 of the NC group and all the stroke patients (n = 16); location 2 was used for the remaining 10 of the NC group and all the patients with gliomas (n = 19). Total scanning time was approximately 1 h and 30 min per subject, including set up and the acquisition of a structural scan.</p><p>Functional images for all participants were acquired using a gradient echo (GE) echo planar imaging (EPI) sequence with in plane resolution = 3 × 3 mm 2 , repetition time TR = 3,080 ms, echo time TE/flip angle = 30 ms/90 • , field of view (FOV) = 192 × 192 mm 2 and matrix size = 64 × 64. The TR (3,080 ms) was chosen to maximise whole-brain coverage and allowed us to asynchronise the slice acquisition with stimulus onset (5,000 ms) to allow for distributed sampling of stimulus onsets across slices in each condition <ref type="bibr" target="#b65">(Veltman et al., 2002)</ref>. For example, when the first stimulus in a block was presented at the start of the TR (slice 1 of 44), subsequent stimuli were presented at slices: 11, 22, 27, and 38.</p><p>For locations 1 and 2 respectively, slice thickness = 2 mm/2.5 mm, interslice gap = 1 mm/0.5 mm, number of slices = 44/49 (for whole brain coverage), volumes per time series within run = 66/64, with 5/3 dummy scans (to allow for T1 equilibration effects).</p><p>At location 1, T1-weighted anatomical images were acquired after the EPI sequences, using a 3-D modified driven equilibrium Fourier transform sequence (TR/TE/TI/flip angle = 7.92 ms/2.48 ms/910 ms/16 • , voxel size = 1 × 1 × 1 mm 3 ,176 slices). At location 2, T1-weighted anatomical images were acquired with a magnetisation prepared rapid acquisition gradient echo (MPRAGE) sequence <ref type="bibr" target="#b39">(Mugler and Brookeman, 1990)</ref> in the sagittal plane (TR/TE/TI/flip angle = 2,200 ms/2.88 ms/900 ms/10 • , voxel size = 1.1 × 1.1 × 1.1 mm 3 , 176 slices). Clinical MRI sequences were performed as part of routine pre-neurosurgical management.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>fMRI Data Pre-processing</head><p>We performed the fMRI data analysis in SPM12 (Wellcome Centre for Human Neuroimaging, London, United Kingdom), running on MATLAB 2012a (MathWorks, Natick, MA, United States). Functional volumes were (a) spatially realigned to the first EPI volume and (b) un-warped to compensate for non-linear distortions caused by the interaction between head movement and magnetic field inhomogeneity. The anatomical T1-weighted image was (c) co-registered to the mean EPI image which had been generated during the realignment step and then spatially normalised to the Montreal Neurological Institute (MNI) space using the new unified normalisationsegmentation tool of SPM12. To spatially normalise all EPI scans to MNI space, (d) we applied the deformation field parameters that were obtained during the normalisation of the anatomical T1 image. The original resolution of the different images was maintained during normalisation (voxel size 1 × 1 × 1 mm 3 for the structural T1-weighted and 3 × 3 × 3 mm 3 for the EPI images). Due to the presence of the right temporal tumours, the co-registration and normalisation images were carefully reviewed by a neuroradiologist (A.K.Y) to ensure that there were no mis-registrations apparent to the eye. After the normalisation procedure, (e) functional images were spatially smoothed with a 6 mm full-widthhalf-maximum isotropic Gaussian Kernel to compensate for residual anatomical variability and to permit application of Gaussian random-field theory for statistical inference <ref type="bibr" target="#b18">(Friston et al., 1995)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>First Level Statistical Analyses</head><p>In the first-level statistical analyses, each pre-processed functional volume was entered into a subject specific fixed-effect analysis using the general linear model. An event-related analysis was performed, which allows for the modeling of brain responses for correct trials with the exclusion of incorrect trials <ref type="bibr" target="#b38">(Mechelli et al., 2003)</ref>. All stimulus onset times were modeled as single events, with only the correct response trials as regressors of interest and three extra regressors that included the instructions, incorrect or "other" (self-corrected, delayed or no-response) trials. Stimulus functions were then convolved with a canonical hemodynamic response function. To exclude low-frequency confounds, the data were highpass filtered using a set of discrete cosine basis functions with a cut-off period of 128 s. The contrasts of interest compared each of the different conditions (correct trials only) to fixation.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Second Level Statistical Analyses Second Level Analysis 1</head><p>To identify regions of interest, we compared the fMRI response for our three tasks of interest in the three patients with gliomas of interest (GOI) to the 61 NC. The patients were modeled as three independent groups (one patient per group) and the NC were modeled as two independent groups (51 scanned at location 1 and 10 scanned at location 2). We then identified group differences in activation for: (1) auditory semantic matching vs. rest, (2) visual object naming vs. rest, (3) auditory semantic matching vs. visual semantic matching, and (4) visual object naming vs. visual semantic matching. Contrasts ( <ref type="formula">3</ref>) and (4) allowed us to focus on activation that was more likely to be related to speech perception and production respectively (after controlling for semantic and perceptual or motor responses).</p><p>We only report group differences that are (i) highly significant (p &lt; 0.05 with family wise error correction across the whole brain) when comparing activation across the three patients to that across the two NC groups; (ii) also significant for each patient compared to the NC groups (using an uncorrected threshold of p &lt; 0.05) and (iii) not sensitive to scanner differences (i.e., at location 1 or 2). The combination of statistical criteria that all needed to be satisfied to infer abnormal activation are detailed in Table <ref type="table" target="#tab_1">2</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Second Level Analysis 2</head><p>To identify site specific and pathology specific effects, the results from second level analysis 1 were further investigated in a post hoc analysis that included the first level contrasts for the auditory semantic matching and object naming tasks for all 96 participants. These two tasks were modeled separately for 5 groups: NC (n = 61), GOI (n = 3), GC (n = 16), SOI (n = 8) and SC (n = 8). Focusing on regions of interest from Second level analysis 1, we plot the data from each task for each participant and report the significance of the statistics for the interactions between task (object naming vs. auditory semantic matching) and group (GOI vs. GC and SOI vs. SC).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>RESULTS</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>The Effect of Right Posterior Superior Temporal Sulcus Damage on Standardised Language Scores</head><p>All three patients with RpSTS gliomas had non-aphasic scores on test of speech comprehension and object recognition including: word-to-picture matching, sentence-to-picture matching, sentence repetition, semantic matching (with pictures) and paragraph comprehension. However, they had reduced scores (in the mildly impaired range) when naming objects in pictures and when matching written words to pictures (a written word comprehension test). There was no evidence to suggest these impairments could be explained by difficulties in recognising pictures or semantic matching because all three patients had normal scores when matching pictures on the basis of their semantic relationships and when matching heard speech (spoken words and sentences) to complex pictures. Patient C also had impaired scores on repeating phonologically complex words, reading words aloud, and recognition memory (see Table <ref type="table" target="#tab_2">3</ref>). Importantly the overall scores between the three patients for written comprehension and object naming were very similar, with patient B with the grade 4 glioma no more impaired than patient A with the grade 2 glioma.</p><p>For stroke patients with damage to RpSTS, we found that, like the patients with RpSTS gliomas none had impaired speech comprehension, object recognition or semantic matching. Mild impairments were recorded for: comprehension of written words (n = 2); repetition of words (n = 2) and repetition of nonwords (n = 1). However, unlike the patients with RpSTS gliomas, none of the stroke patients with RpSTS damage had impaired object naming scores. Plausibly, this is because they were all tested years after their strokes (1.9-14.2 years) (see Table <ref type="table" target="#tab_0">1</ref> and Supplementary Appendix 2).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>In Scanner Behavioural Results</head><p>All but three participants scored at least 75% correct on each task. The exceptions were one stroke control patient who scored 60% on the auditory semantic matching, one neurotypical control participant who scored 70% for object naming and another neurotypical control participant who scored 55% for visual semantic matching. Accuracy for patients of interest (with RpSTS gliomas or stroke patients) was within the normal range for each of the three tasks. Table <ref type="table" target="#tab_3">4</ref> summarises the in scanner behavioural performance for the NC group and patients with RpSTS gliomas.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>fMRI Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Auditory Semantic Matching (Second Level Analysis 1)</head><p>In NC, auditory semantic matching increased activation (compared to rest and visual semantic matching) in bilateral superior temporal gyri (red and cyan regions in Figure <ref type="figure" target="#fig_1">2</ref>) with no significant difference between those imaged in Location 1 or 2.</p><p>Compared to the NC group, the three patients with right pSTS gliomas showed significantly less activation in the right superior temporal lobe (Table <ref type="table" target="#tab_4">5A</ref>). This was observed, for all three patients, in the region infiltrated by the tumours, sited between the right posterior superior temporal sulcus (pSTS) and right planum temporale (PT) (red cluster in Figure <ref type="figure">3</ref>) with peaks at MNI [+51 -25 +5] and [+45 -28 +5]. In contrast, activation in the left homologue, bordering the left pSTS and left PT [-39 -34 +5], was higher (enhanced) in each of the patients compared to the controls (Table <ref type="table" target="#tab_4">5A</ref>, blue clusters Figure <ref type="figure">3</ref>). These group and individual patient effects were seen for auditory semantic matching compared to both rest and visual semantic matching (Table <ref type="table" target="#tab_4">5A</ref>).</p><p>Individual responses, from all three patients with right pSTS gliomas and 61 controls, are plotted in Figure <ref type="figure" target="#fig_2">4</ref> to illustrate that each patient showed reduced and increased activation relative to the average control response within the right and left superior temporal lobes respectively. This effect is most notable at [+51 -25 +5] where all three patients' responses were below the normal range. Outside the auditory cortices, there were no other significant abnormalities in activation during auditory semantic matching that were observed in each of the three patients. The table lists the statistical criteria used to identify regions of abnormal activation in the glioma patients of interest (GOI) compared to the neurotypical control participants (NC) for auditory semantic matching &gt; rest/visual semantic matching; and object naming &gt; rest/visual semantic matching. Group effects (contrasts 1-2) were assessed at a statistical threshold of p &lt; 0.05 with family wise error correction across the whole brain (p &lt; 0.05c) and individual patient effect (contrasts 3-5) were assessed, within these regions, at an uncorrected threshold of p &lt; 0.05 (p &lt; 0.05u). Results are reported for contrast (2) to ( <ref type="formula">5</ref>) in Tables <ref type="table" target="#tab_4">5A</ref>,<ref type="table">B</ref>.   for the speech perception task (auditory semantic matching &gt; visual semantic matching) and the speech production task (object naming &gt; visual semantic matching). Cyan represents activated voxels for both auditory semantic matching and object naming. Red represents activated voxels for auditory semantic matching only and green represents activated voxels for object naming only. The statistical threshold was p &lt; 0.05 with family wise error correction across the whole brain.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Object Naming (Second Level Analysis 1)</head><p>In NC, visual object naming (compared to either rest or visual semantic matching) increased activation in bilateral superior temporal gyri, pre-central and post-central gyri and superoinferior medial cerebellar and subcortical regions (green and cyan regions in Figure <ref type="figure" target="#fig_1">2</ref>). The only activation difference for NC imaged at Location 1 or 2 was in bilateral cerebellum which is not relevant to the current results. Across the three patients with right pSTS gliomas, there were no brain regions, including RpSTS that were consistently less activated than the neurotypical control participants. Even more surprisingly, patients showed higher than normal activation in RpSTS during naming where we found lower than normal activation during auditory semantic matching (see Table <ref type="table" target="#tab_4">5</ref> and Figures <ref type="figure">3</ref>, <ref type="figure" target="#fig_2">4</ref>). Table <ref type="table" target="#tab_4">5C</ref> shows the significance of this task by group interaction, along with the opposite pattern of effects in the left superior temporal lobe where patient activation was significantly higher than normal during auditory semantic matching, but not during object naming (see plots in Figures <ref type="figure">3</ref>, <ref type="figure" target="#fig_2">4</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Other Patient Groups (Second Level Analysis 2)</head><p>Our final analysis demonstrated that the task dependent group differences in RpSTS (under-activation during auditory semantic matching and over-activation during object naming) were also observed when (i) our three patients with RpSTS gliomas were compared to 16 patients with gliomas that spared RpSTS and (ii) in the comparison of right hemisphere stroke patients with damage vs. preservation of RpSTS (Table <ref type="table" target="#tab_5">6</ref>). Figure <ref type="figure" target="#fig_3">5</ref> compares the group and individual responses at the peak RpSTS region [+51, -25, +5]. Almost all the control participants (61 neurotypical and 22 patients) show more or equivalent activation for auditory semantic matching (light brown) than object naming (blue). This pattern reverses for the three patients with RpSTS gliomas and the eight patients with (incomplete) RpSTS stroke damage.</p><p>In the left temporal lobe, enhanced activation during auditory semantic matching was observed for our three glioma patients of interest (with RpSTS damage) compared to the 16 patients with gliomas that spared RpSTS (Z = 6.5; p &lt; 0.05 corrected at -39, -34, +5), but activation in this region was not higher than normal in any of the 16 stroke patients during either task.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>DISCUSSION</head><p>The aim of this study was to investigate if gliomas within the right postero-superior temporal lobe, involving speech sensitive language regions, result in language impairment and how they affect the functioning of the neural networks involved in the perception and production of speech. We searched for atypical neural activation that was common to patients with three differing grades of right temporal lobe gliomas (grade 2, 3, 4) compared to (i) neurotypical control participants and (ii) patients with gliomas in other supratentorial regions. We also tested whether the same effects were observed when comparing brain activation from patients with right hemisphere stroke damage that affected, or did not affect, the right postero-superior temporal lobe. This revealed cross-pathology effects that were task specific and site specific. Below, we describe the effect of RpSTS gliomas on speech and language abilities and the neural processing associated with speech perception and production tasks in the context of prior literature, before discussing the role of tumour plasticity, study limitations and clinical implications.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>The Effect of Right Posterior Superior Temporal Sulcus Damage on Speech and Language Behaviour</head><p>Despite having tumours that infiltrated the right temporal lobe regions implicated in speech perception and production, none of the three patients with RpSTS gliomas showed language impairments on clinical examination or speech perception impairments on standardised speech and language assessments. However, all three of these patients had mild impairments on tests of object naming and written comprehension. This finding complements and extends prior literature. For example, <ref type="bibr" target="#b44">Noll et al. (2016)</ref> found that 2/29 (7%) of their patients with right temporal lobe gliomas had object naming impairments, 3/29 (10%) had letter fluency impairments and 12/30 (40%) had impaired verbal learning (total recall). <ref type="bibr" target="#b1">Antonsson et al. (2018)</ref> also reported the pre-operative results of language assessment in a patient who had a tumour that infiltrated the temporal lobe (in addition to frontal, insula and thalamic regions) with this patient having below cut off scores on word definitions and comprehension of logico-grammatical sentences and sentence analysis but not object naming. Group differences in fMRI activation, for patients with RpSTS gliomas (A, B, C) compared to 61 neurotypical control participants (NC) for: (A) auditory semantic matching, (B) object naming and (C) the interaction of auditory semantic matching and object naming. Co-ordinates (MNI) are from the comparison of all three patients (A, B, and C) to NC. Z-scores for individual patients are all within a 3 mm sphere of these co-ordinates. Statistical thresholds: Z scores ≥ 4.8 = p &lt; 0.05 after family wise error correction across the whole brain (shown in bold), ≥ 3.1 = p &lt; 0.001 uncorrected and ≥ 1.7 = p &lt; 0.05 uncorrected. ns = not significant at p &lt; 0.05 uncorrected. See Figure <ref type="figure">3</ref> and text for anatomical localisation.</p><p>Variability in the effect of right temporal lobe damage on language function was also observed in our sample of eight patients with stroke damage to RpSTS, half of which had mild impairments with written comprehension and/or repetition of words/non-words. Further studies are required to understand whether the variability observed in our own data and prior studies is the consequence of: the degree and location of damage within the right temporal lobe and the extent of damage to other brain regions, the histological grading and speed of growth of the tumours and the degree of functional reorganisation of the language networks which is likely to depend on pathology duration.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Neural Processing Associated With Speech Perception and Production Tasks</head><p>Evidence that the neural processing of speech perception and production was altered in patients with RpSTS gliomas, FIGURE 3 | Altered responses during auditory semantic matching, object naming and visual semantic matching in the three RpSTS glioma patients compared with neurotypical control participants. The plots (top) illustrate the fMRI responses in the left [-39 -34 +5] and right [+51 -25 +5] superior temporal lobes for the three fMRI tasks: auditory semantic matching (auditory), object naming (naming) and visual semantic matching (visual). Y-axis represent the fMRI responses (first eigenvariate extracted from SPM). The images below show the sites of abnormal fMRI activation (p &lt; 0.05 after family wise error correction across the whole brain) in the patients compared to the neurotypical controls participants (NC), overlaid on a normalised T1-weighted image in neurological convention (right of subject on right of image). Blue indicates the left superior temporal region where patients showed an enhanced response during auditory semantic matching (11 voxels). Red (in the right pSTS) shows where the patients under-activated during auditory semantic matching compared to NC (19 voxels).</p><p>compared to a large sample of neurotypical control participants and a large sample of control patients with gliomas affecting other parts of the cerebrum, was identified in the left and right temporal lobes. The left superior temporal cortex showed enhanced activation during auditory semantic matching but not object naming; and the right superior temporal cortex showed abnormally low activation during auditory semantic matching but enhanced activation during object naming. These atypical effects cannot be explained by patients failing to perform the fMRI tasks <ref type="bibr" target="#b49">(Price and Friston, 1999)</ref> because (i) the fMRI tasks were, by design, not particularly challenging and patients had accuracy in the range of the controls and (ii) the analysis was based on correct trials only. Nor can they be explained by tumour related disruptions to the hemodynamic response <ref type="bibr" target="#b28">(Jiang et al., 2010;</ref><ref type="bibr" target="#b67">Wang et al., 2012)</ref> because (i) we observed abnormal responses in the tumour free left cerebral hemisphere; and (ii) the abnormalities in the right superior temporal cortex observed were task-specific in all three patients. Additionally, these effects were not seen in any of the further 16 patients with gliomas within other parts of the cerebrum indicating this is not a sequela of a non-specific tumour-induced disruption to language networks. Alternative interpretations are considered below.  </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Abnormal fMRI Activation During Auditory Semantic Matching</head><p>Auditory input to each ear normally results in bilateral responses in the auditory cortices because ascending sensory afferent fibers from the brainstem cochlear nuclei project to both ipsilateral and contralateral auditory cortices <ref type="bibr" target="#b47">(Parker Jones and Schnupp, 2021)</ref>. In the context of right postero-superior temporal tumours or ischemic damage, it is not surprising that we observed reduced activation during auditory processing in the right auditory cortex. Although this did not result in abnormally slow responses or low accuracy during the auditory semantic matching task, speech perception impairments might have been observed with more stringent assessments, particularly when stimuli are only presented to the left ear given prior evidence that the crossed connections between ascending sensory afferent fibers and contralateral auditory cortices are more effective and functionally more important <ref type="bibr" target="#b29">(Kimura, 1961;</ref><ref type="bibr" target="#b40">Nakasato et al., 1997;</ref><ref type="bibr" target="#b27">Jafari et al., 2016)</ref>. For example, <ref type="bibr" target="#b40">Nakasato et al. (1997)</ref> demonstrated that the presence of a tumour in the superior temporal lobe delays the auditory evoked potential to a stimulus when it is presented in the ear contralateral to the tumour but not when it is presented in the ear ipsilateral to the tumour. Plausibly, normal behavioural responses during auditory semantic matching in the context of abnormally low responses in the right auditory cortex could be explained by the exaggerated response we observed in the undamaged left superior temporal lobe in the patients with right postero-superior temporal gliomas. For example, the enhanced response in the left hemisphere during auditory semantic matching might reflect enhanced, selective attention to right ear processing in the left temporal lobe because of impaired right temporal lobe function <ref type="bibr" target="#b24">(Hugdahl and Andersson, 1986)</ref>. Neurophysiologically, this can be supported through the presence of both ascending cochlear afferents projecting to bilateral auditory cortices and the presence of cortico-fugal projections to subcortical structures <ref type="bibr" target="#b53">(Suga and Ma, 2003)</ref> through which top-down modulation can occur <ref type="bibr" target="#b70">(Yan and Suga, 1998;</ref><ref type="bibr" target="#b74">Zhang and Suga, 2000)</ref>. In our patients, these topdown effects are likely to be strategic because enhanced left temporal activation was not observed during object naming, even though bilateral auditory cortices are involved in processing the sound of the spoken response. Enhanced left temporal lobe activation was also not observed in any of the stroke patients even though three had no detectable activation in their right auditory cortex during auditory semantic matching. Plausibly this is because most of these patients were imaged at least 2 years following the time of their stroke. Future fMRI studies of stroke patients with right temporal lobe infarcts are required to test whether left temporal lobe activation is enhanced during auditory semantic matching in the immediate period following the onset of damage rather than later on following recovery.</p><p>An alternative explanation of enhanced left temporal lobe activation is that it represents contralateral disinhibition <ref type="bibr" target="#b9">(Bloom and Hynd, 2005)</ref> from the damaged right auditory cortex but this would not explain why left temporal activation was not enhanced during object naming or in any of the stroke patients who had damage to the right auditory cortex. As we were only able to study three patients with right posterosuperior temporal lobe gliomas, further studies are needed to determine whether enhanced left temporal activation during speech perception tasks is a result of (a) different neuroplasticity mechanisms following gliomas and infarcts; or (b) other individual differences (e.g., strategic, functional anatomy) that are independent of pathology.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Abnormal fMRI Activation During Object Naming</head><p>Given the reduction in the right pSTS response during auditory semantic matching, it is surprising that no such reduction was observed during the speech production task (object naming). To the contrary, RpSTS activation during object naming was either higher than normal (patients A,B) or in the high normal range (patient C). This enhanced RpSTS activation during object naming, but not during the auditory semantic matching task was also observed in stroke patients with right hemisphere infarcts affecting, but not destroying, the right postero-superior temporal lobe. In other words, it was observed across two pathologies that are associated with different onsets (slow vs. acute), neuroplasticity mechanisms (continuous in the context of actively progressing damage with growing tumours vs. time limited in the case of a suddenly occurring infarct).</p><p>The fact that right temporal lobe object naming activation is not reduced within tumour infiltrated auditory cortex is informative in three ways. The first is that, despite RpSTS being infiltrated by the tumours, its task-specific activation during object naming indicates that it could still respond during accurate (in-scanner) speech production. Second, this task-specific effect (under-activation during auditory semantic matching, enhanced activation during object naming) is unlikely to represent the sequela of a perturbed hemodynamic response function which has been described when functional imaging has been performed in patients with brain tumours <ref type="bibr" target="#b46">(Ojemann et al., 1998;</ref><ref type="bibr" target="#b28">Jiang et al., 2010;</ref><ref type="bibr" target="#b67">Wang et al., 2012)</ref>. To the contrary, the task-specific responses provide evidence that the RpSTS region is functionally active despite being infiltrated by tumour. This is in keeping with previous studies demonstrating preserved function within tumour infiltrated cortices using intra-operative mapping in both low <ref type="bibr" target="#b16">(Duffau et al., 2003;</ref><ref type="bibr" target="#b5">Benzagmout et al., 2007)</ref> and high grade gliomas <ref type="bibr" target="#b45">(Ojemann et al., 1996)</ref>, magnetoencephalography (MEG) <ref type="bibr" target="#b51">(Schiffbauer et al., 2001)</ref> and fMRI <ref type="bibr" target="#b30">(Krainik et al., 2003)</ref>. It is also in keeping with our observations that the same pattern of response (under-activation during auditory semantic matching and enhanced activation during object naming) was observed in patients with RpSTS gliomas and stroke patients with right postero-superior temporal lobe infarcts. Third, if activity within tumour infiltrated auditory cortex does support object naming, complete loss of RpSTS (e.g., after resection) may result in more object naming errors, especially given that deficits were already detectable on behavioural language testing in all three patients.</p><p>In terms of how RpSTS contributes to object naming, we have previously proposed that it is normally responsive to auditory bottom up inputs and top down attention to the expected auditory output during speech production <ref type="bibr" target="#b68">(Yamamoto et al., 2019b)</ref>. Both these observations implicate RpSTS in the auditory monitoring of one's own spoken response, which is necessary to ensure that sounds produced by the subjects' articulators correspond to the sounds they were intended to produce <ref type="bibr" target="#b68">(Yamamoto et al., 2019b)</ref>. This is consistent with the current observation that RpSTS is a speech perception area that responds during auditory semantic matching and object naming but not visual semantic matching (see cyan areas in Figure <ref type="figure" target="#fig_1">2</ref>). Prior studies have also shown how RpSTS activation increases when the auditory feedback is perturbed during speech production creating a mismatch between heard speech and intended speech <ref type="bibr" target="#b23">(Houde and Jordan, 1998;</ref><ref type="bibr" target="#b62">Tourville et al., 2008;</ref><ref type="bibr" target="#b75">Zheng et al., 2010;</ref><ref type="bibr" target="#b41">Niziolek and Guenther, 2013;</ref><ref type="bibr" target="#b3">Behroozmand et al., 2015)</ref>.</p><p>According to this theoretical account of RpSTS function, the continued RpSTS activation in our patients with RpSTS damage, during object naming but not auditory semantic matching, might reflect the increased demands on a disrupted speech monitoring system that attempts to minimises errorprone speech by increasing attention to top-down predictions relative to the perturbed auditory inputs from their own speech (brought about by the tumour). Such a top-down processing mechanism is more effective during speech production than speech perception because the patients can predict the sounds they are about to produce but cannot so easily predict the auditory signals produced during speech perception tasks <ref type="bibr" target="#b8">(Blank et al., 2018)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Tumour-Related Plasticity in the Patients With Low and High Grade Gliomas</head><p>Our findings of altered fMRI activation that was common across all three patients may be surprising given the generally held view that more slowly growing low grade gliomas have the potential for neural plasticity <ref type="bibr" target="#b14">(Duffau, 2006</ref><ref type="bibr" target="#b15">(Duffau, , 2005;;</ref><ref type="bibr" target="#b12">Desmurget et al., 2007)</ref> while more aggressive high grade gliomas have limited potential for remodeling. On the other hand, there have been previous reports of both low and high grade gliomas inducing the same pattern of reorganisation in language networks. This has been demonstrated with intra-operative mapping <ref type="bibr" target="#b36">(Lubrano et al., 2010)</ref>, positron emission tomography <ref type="bibr" target="#b57">(Thiel et al., 2001)</ref>, repetitive transcranial magnetic stimulation <ref type="bibr" target="#b56">(Thiel et al., 2005)</ref>, language fMRI <ref type="bibr" target="#b6">(Bizzi et al., 2012)</ref> and resting state fMRI <ref type="bibr" target="#b10">(Briganti et al., 2012)</ref>. Tumour grading alone is therefore not sufficient to predict the potential for tumour-related plasticity, which likely relates to a multitude of factors which include the tumour's rate of growth, its size, location and which eloquent brain regions are infiltrated.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>LIMITATIONS AND FUTURE DIRECTIONS</head><p>The main limitation of this study was the small cohort size of patients with right postero-superior temporal gliomas. We attempted to mitigate the reporting of spurious (subject specific) findings, by focusing on fMRI abnormalities that were consistent across all three participants despite differences in their age, tumour histology and size. We also demonstrate that the task specific responses in RpSTS were observed in stroke patients with right hemisphere infarcts that involved the right posterosuperior temporal lobe. Nevertheless, future studies are required to determine how well our findings replicate over larger cohorts of patients with right postero-superior temporal gliomas, and any factors that influence functional reorganisation of language processing in these patients. Repeated longitudinal language testing would also help determine whether progressive language impairments in speech production tasks are accompanied by a reduction in compensatory RpSTS activation and whether this is accompanied by contra-lateral hemispheric functional reorganisation, as observed during speech perception. Additional studies will also be required post-operatively to determine the effect of the tumour resection on both language assessment and the pattern of fMRI activation. Whilst the effect on language function is not as severe as with left temporal lobe resection, decline in verbal learning and memory and letter fluency have still been observed in 31% and 26% of patients undergoing resection of right temporal gliomas <ref type="bibr" target="#b43">(Noll et al., 2015b)</ref>. The aim will be to determine if any post-operative decline in language function is influenced by the presence or absence of altered activation in right pSTS.</p><p>A second potential limitation is that abnormal fMRI responses may reflect dysfunctional neurovascular coupling. Previous studies performed in patients with gliomas have demonstrated reduced fMRI BOLD activation across the tumour affected hemisphere <ref type="bibr" target="#b28">(Jiang et al., 2010;</ref><ref type="bibr" target="#b67">Wang et al., 2012)</ref>. This has been proposed to be due to tumour-related perturbation of the normal brain environment leading to neurovascular uncoupling <ref type="bibr" target="#b72">(Zacà et al., 2014)</ref> that impacts the assessment of language hemispheric dominance <ref type="bibr" target="#b64">(Ulmer et al., 2004</ref>). An altered BOLD response resulting from close proximity of a glioma is however not always the case <ref type="bibr">(Yamamoto et al., 2019a)</ref> and even high grade gliomas have been shown to retain the normal task-evoked response resulting in localised cerebral oxygenation alteration and preserved BOLD activation close to the tumour <ref type="bibr" target="#b19">(Fujiwara et al., 2004)</ref>. Additional MRI perfusion studies could help to assess whether perfusion is abnormal within and/or close to tumour-infiltrated parenchyma. Examination of resting state fMRI in the RpSTS region would also be informative. The atypical language activations observed in the current study are however unlikely to be the consequence of neurovascular uncoupling because the direction of the BOLD response in the tumour affected hemisphere varied between tasks (Figure <ref type="figure" target="#fig_2">4</ref>). Future experiments are, nonetheless, required to investigate whether right posterosuperior temporal intra-tumoural fMRI activation, during object naming, represents preserved intra-tumoural function. This could be achieved using a non-invasive technique such as navigated-TMS or could also be performed intra-operatively with electrical stimulation techniques for cortical mapping <ref type="bibr" target="#b48">(Picht et al., 2013)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>SUMMARY AND CONCLUSION</head><p>The current study found evidence for mild language impairments and atypical language activation in patients with gliomas (low and high grade) infiltrating the right postero-superior temporal lobe. Neural differences that were consistent across patients, compared to neurotypical controls participants and glioma control patients, were observed both within the tumour infiltrated right temporal lobe and within the contra-lateral hemisphere, representing two of the previously proposed patterns of plasticity <ref type="bibr" target="#b12">(Desmurget et al., 2007)</ref>.</p><p>One of the most striking results was that atypical neural activation in all three patients was task specific with abnormally low RpSTS activation during auditory semantic matching that was not seen during object naming. Our explanation for these effects is as follows. During auditory semantic matching, the processing of auditory inputs to right auditory cortex is perturbed. The abnormally high activation we observed in the left auditory cortex for the patients with right temporal lobe gliomas but none of the eight patients with right temporal lobe stroke damage suggest individual differences in the strategic re-directing of attention to the left auditory cortex but further studies are required to confirm this. In contrast during object naming, activation with right posterosuperior temporal damage increases rather than decreases in the RpSTS, a region which is implicated in speech production in the healthy brain <ref type="bibr">(Tian and</ref><ref type="bibr">Poeppel, 2013, 2010;</ref><ref type="bibr" target="#b61">Tian et al., 2016;</ref><ref type="bibr" target="#b68">Yamamoto et al., 2019b)</ref>. We propose that these results are being driven top-down, rather than bottom up, and reflect the special role that RpSTS plays in monitoring selfgenerated speech.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>CLINICAL IMPLICATIONS</head><p>Our findings have several clinical implications. First, to reduce the risk of post-operative language deficits it is important for neurosurgeons to understand which brain regions might be compensating for the function of the region affected by the tumour so that these compensatory regions can be preserved during resection <ref type="bibr" target="#b14">(Duffau, 2006</ref><ref type="bibr" target="#b15">(Duffau, , 2005))</ref>. In addition to performing routine clinical fMRI tasks which can help to identify interhemispheric lateralisation of language activation <ref type="bibr" target="#b7">(Black et al., 2017;</ref><ref type="bibr" target="#b2">Bargalló et al., 2020)</ref> additional preoperative fMRI tasks could be tailored depending upon which particular brain regions are affected by the tumour, and what is known about the function of these regions in the neurologically intact brain. For tumours affecting the right postero-superior temporal lobe, given the pre-existing knowledge of the function of RpSTS and the findings from this study, we would recommend using a two-object naming task performed with overt speech production (as has been used in this study) which has high consistency of reproducible activation across participants <ref type="bibr" target="#b17">(Ekert et al., 2021)</ref>.</p><p>In addition to fMRI, both intra-tumoural and peri-tumoural functional centres could be further assessed pre-operatively with other non-invasive techniques such as MEG <ref type="bibr" target="#b76">(Zimmermann et al., 2019)</ref> and navigated-TMS <ref type="bibr" target="#b25">(Ille et al., 2015)</ref>. This combined increased pre-operative knowledge of sites of language function could lead to modification of the surgical technique such as the decision to perform the surgery awake with intra-operative mapping of the language system, particularly for right hemispheric tumours which are more likely to be operated on under general anesthesia than those in the left hemisphere <ref type="bibr" target="#b22">(Hervey-Jumper et al., 2015;</ref><ref type="bibr" target="#b66">Vilasboas et al., 2017)</ref>. If atypical activation occurs in the contra-lateral hemisphere as was shown with speech perception, it may also be important to confirm that these regions have been recruited prior to surgery in order to minimise any post-operative deficit. It has been suggested that surgery performed for low grade gliomas, particularly in patients with no or only minimal deficits, should be performed awake irrespective of the hemisphere <ref type="bibr" target="#b13">(Duffau, 2018)</ref>. If pre-operative investigations, fMRI with corroborative evidence from MEG/TMS, do identify right intra-or peritumoural language centres then we would be in agreement with this recommendation, which should also be extended to include patients with higher grade tumours such as those reported in the current study.</p><p>Second, insight into the mechanisms which support speech perception and production could allow for better predictions of long term outcomes for future patients. For example, if we know which regions can compensate for loss of another region infiltrated with tumour, then recovery or maintenance of function will depend on whether the tumour has spared compensatory pathways.</p><p>Finally, our study motivates further pre-operative language fMRI studies of patients with right hemispheric tumours which has historically not been the case <ref type="bibr" target="#b37">(Manan et al., 2020)</ref>. These may further reveal how right sided gliomas alter language performance and reorganisation within the language network.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>FIGURE 1 |</head><label>1</label><figDesc>FIGURE 1 | Tumours in patients (A-C). Selected MR images for patients (A-C) are shown in neurological convention, with the right of the image corresponding to the right of the patient. The upper row, for each patient, displays (from left to right) axial, coronal and sagittal T1-weighted images. For patients A and C only unenhanced sequences are shown as their tumours were both non-enhancing. For patient B the coronal and sagittal images T1-weighted images are contrast enhanced and display a central enhancing component. The lower row for each patient (from left to right), displays axial and coronal T2-weighted images and the axial apparent diffusion coefficient (ADC) image from the diffusion weighted imaging (DWI).The right column of images shows sections from the lesion overlap map demonstrating the three tumours superimposed on one another-brighter voxels indicate more overlap between the three tumours. The overlap was greatest in the region of the superior temporal sulcus with the cross hair centred at [+51 -25 +5] which showed significantly altered activation during the speech perception and production tasks (see section "Results").</figDesc><graphic coords="4,128.31,69.02,336.60,458.90" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>FIGURE 2 |</head><label>2</label><figDesc>FIGURE 2 | fMRI activation for neurotypical control participants. fMRI activation clusters are shown for the 61 neurotypical control participants (NC) for the speech perception task (auditory semantic matching &gt; visual semantic matching) and the speech production task (object naming &gt; visual semantic matching). Cyan represents activated voxels for both auditory semantic matching and object naming. Red represents activated voxels for auditory semantic matching only and green represents activated voxels for object naming only. The statistical threshold was p &lt; 0.05 with family wise error correction across the whole brain.</figDesc><graphic coords="10,70.37,69.02,193.80,185.54" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>FIGURE 4 |</head><label>4</label><figDesc>FIGURE 4 | Inter-subject task variability plots for the right and left temporal regions of interest. The plots show the individual responses for the three patients (black circles) and 61 neurotypical control participants (grey circles) for the right superior temporal [+51 -25 +5] (upper row) and left superior temporal [-39 -34 +5] (lower row) regions showing group differences. These are shown for each of the three fMRI tasks: auditory semantic matching (Auditory) (left column plots), object naming (Naming) (centre column plots) and visual semantic matching (Visual) (right column plots). The black horizontal line indicates the average response across the 61 NC. Y-axis represent the fMRI responses (first eigenvariate extracted from SPM).</figDesc><graphic coords="13,57.28,69.02,478.67,310.75" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>FIGURE 5 |</head><label>5</label><figDesc>FIGURE 5 | Task-specific fMRI response in RpSTS [+51 -25 +5]. The task-specific responses (blue = object naming, light brown = auditory semantic matching) in Right pSTS [+51 -25 +5] are shown for the five groups of participants (NC, GC, SC, GOI, and SOI). The uppermost chart shows the mean group response for the two tasks for each of the five groups. The lower plots show the individual responses for the two tasks for each participant in each of the five groups (in total n = 96). Y-axis represent the fMRI responses (first eigenvariate extracted from SPM).</figDesc><graphic coords="14,130.56,69.02,332.10,380.17" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><graphic coords="12,132.99,69.02,327.24,412.00" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>TABLE 1 |</head><label>1</label><figDesc>Participant details.</figDesc><table><row><cell>Neurotypical control participants (NC)</cell><cell>Group 1 (MRI 1)</cell><cell>Group 2 (MRI 2)</cell><cell></cell></row><row><cell>Number</cell><cell>51</cell><cell>10</cell><cell></cell></row><row><cell>Gender (n female/n male)</cell><cell>31/20</cell><cell>7/3</cell><cell></cell></row><row><cell>Median age in years (range)</cell><cell>37.1 (20-75.6)</cell><cell>23 (20.3-28.5)</cell><cell></cell></row><row><cell>Handedness (right/left)</cell><cell>51/0</cell><cell>5/5</cell><cell></cell></row><row><cell>RpSTS glioma patients (GOI) (MRI 2)</cell><cell>A</cell><cell>B</cell><cell>C</cell></row><row><cell>Age</cell><cell>25.5</cell><cell>41.2</cell><cell>19.8</cell></row><row><cell>Gender</cell><cell>M</cell><cell>F</cell><cell>M</cell></row><row><cell>Handedness</cell><cell>R</cell><cell>L</cell><cell>R</cell></row><row><cell>Clinical presentation</cell><cell>Seizure</cell><cell>Seizure</cell><cell>Seizure</cell></row><row><cell>Tumour type</cell><cell>OA (2)</cell><cell>GBM (4)</cell><cell>AA (3)</cell></row><row><cell>Tumour volume/cm 3</cell><cell>60</cell><cell>11</cell><cell>97</cell></row><row><cell>Glioma control patients (GC) (MRI 2)</cell><cell></cell><cell></cell><cell></cell></row><row><cell>Number</cell><cell>16</cell><cell></cell><cell></cell></row><row><cell>Gender (n female/n male)</cell><cell>8/8</cell><cell></cell><cell></cell></row><row><cell>Median age in years (range)</cell><cell>42.6 (21.6-58.5)</cell><cell></cell><cell></cell></row><row><cell>Handedness (right/left)</cell><cell>13/3</cell><cell></cell><cell></cell></row><row><cell>Stroke patients (MRI 1)</cell><cell>RpSTS damage (SOI)</cell><cell>RpSTS preserved (SC)</cell><cell></cell></row><row><cell>Number</cell><cell>8</cell><cell>8</cell><cell></cell></row><row><cell>Gender (n female/n male)</cell><cell>2/6</cell><cell>2/6</cell><cell></cell></row><row><cell>Median age in years (range)</cell><cell>61.5 (45-73)</cell><cell>54.5 (26-72)</cell><cell></cell></row><row><cell>Handedness (right/left)</cell><cell>7/1</cell><cell>8/0</cell><cell></cell></row><row><cell>Median Years post stroke (range)</cell><cell>5.0 (1.9-14.2)</cell><cell>3.9 (0.8-15.4)</cell><cell></cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_1"><head>TABLE 2 |</head><label>2</label><figDesc>Statistical criteria and thresholds used for identifying abnormal activation.</figDesc><table><row><cell>Task:</cell><cell cols="2">Auditory semantic matching</cell><cell>Object naming</cell><cell></cell></row><row><cell>Baseline:</cell><cell>&gt;Rest</cell><cell>&gt;Vis Sem Mat</cell><cell>&gt;Rest</cell><cell>&gt;Vis Sem Mat</cell></row><row><cell>Abnormally low activation</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>(1) NC only</cell><cell>p &lt; 0.05c</cell><cell>p &lt; 0.05c</cell><cell>p &lt; 0.05c</cell><cell>p &lt; 0.05c</cell></row><row><cell>(2) NC &gt; All 3 Patients</cell><cell>p &lt; 0.05c</cell><cell>p &lt; 0.05c</cell><cell>p &lt; 0.05c</cell><cell>p &lt; 0.05c</cell></row><row><cell>(3) NC &gt; Patient A</cell><cell>p &lt; 0.05u</cell><cell>p &lt; 0.05u</cell><cell>p &lt; 0.05u</cell><cell>p &lt; 0.05u</cell></row><row><cell>(4) NC &gt; Patient B</cell><cell>p &lt; 0.05u</cell><cell>p &lt; 0.05u</cell><cell>p &lt; 0.05u</cell><cell>p &lt; 0.05u</cell></row><row><cell>(5) NC &gt; Patient C</cell><cell>p &lt; 0.05u</cell><cell>p &lt; 0.05u</cell><cell>p &lt; 0.05u</cell><cell>p &lt; 0.05u</cell></row><row><cell>Abnormally high activation</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>(1) All 3 patients</cell><cell>p &lt; 0.05c</cell><cell>p &lt; 0.05c</cell><cell>p &lt; 0.05c</cell><cell>p &lt; 0.05c</cell></row><row><cell>(2) All 3 Patients &gt; NC</cell><cell>p &lt; 0.05c</cell><cell>p &lt; 0.05c</cell><cell>p &lt; 0.05c</cell><cell>p &lt; 0.05c</cell></row><row><cell>(3) Patient A &gt; NC</cell><cell>p &lt; 0.05u</cell><cell>p &lt; 0.05u</cell><cell>p &lt; 0.05u</cell><cell>p &lt; 0.05u</cell></row><row><cell>(4) Patient B &gt; NC</cell><cell>p &lt; 0.05u</cell><cell>p &lt; 0.05u</cell><cell>p &lt; 0.05u</cell><cell>p &lt; 0.05u</cell></row><row><cell>(5) Patient C &gt; NC</cell><cell>p &lt; 0.05u</cell><cell>p &lt; 0.05u</cell><cell>p &lt; 0.05u</cell><cell>p &lt; 0.05u</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_2"><head>TABLE 3 |</head><label>3</label><figDesc>CAT test results for patients with gliomas of interest.Results</figDesc><table><row><cell>CAT Test</cell></row></table><note><p>from the Comprehensive Aphasia Test (CAT) are shown for the subtests that were impaired for patients A, B and C. Raw scores are converted to T-scores following comparison to a reference population of 113 patients. If the score is equal or below the cut-off value, this is classified as impaired performance, marked by † in bold. The raw score indicates how many errors the patients made, or in the cut-off column, the total number of points available (denominator), and the highest number associated with impaired performance (numerator). The patients performed in the normal range for the remainder of the subtests from the CAT.</p></note></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_3"><head>TABLE 4 |</head><label>4</label><figDesc>In scanner behavioural performance for patients with RpSTS gliomas.</figDesc><table><row><cell>Task</cell><cell></cell><cell>NC group 1</cell><cell>NC group 2</cell><cell>A</cell><cell>B</cell><cell>C</cell></row><row><cell>Auditory matching</cell><cell>Accuracy</cell><cell>96 (4)</cell><cell>96 (6)</cell><cell>95</cell><cell>100</cell><cell>100</cell></row><row><cell></cell><cell></cell><cell>[85-100]</cell><cell>[80-100]</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>RT</cell><cell>2,600 (203)</cell><cell>2,539 (194)</cell><cell>2,404</cell><cell>2,366</cell><cell>2,517</cell></row><row><cell></cell><cell></cell><cell>[2,250-3,291]</cell><cell>[2,248-2,945]</cell><cell></cell><cell></cell><cell></cell></row><row><cell>Object naming</cell><cell>Accuracy</cell><cell>94 (5)</cell><cell>91 (10)</cell><cell>90</cell><cell>80</cell><cell>100</cell></row><row><cell></cell><cell></cell><cell>[80-100]</cell><cell>[70-100]</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>RT</cell><cell>1,310 (157)</cell><cell>996 (380)</cell><cell>1,126</cell><cell>1,107</cell><cell>n/a</cell></row><row><cell></cell><cell></cell><cell>[1,006-1,917]</cell><cell>[426-1,803]</cell><cell></cell><cell></cell><cell></cell></row><row><cell>Visual matching</cell><cell>Accuracy</cell><cell>96 (7)</cell><cell>99 (2)</cell><cell>95</cell><cell>100</cell><cell>93</cell></row><row><cell></cell><cell></cell><cell>[55-100]</cell><cell>[95-100]</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>RT</cell><cell>1,287 (263)</cell><cell>1,131 (189)</cell><cell>1,180</cell><cell>1,262</cell><cell>1,037</cell></row><row><cell></cell><cell></cell><cell>[860-2,212]</cell><cell>[881-1,386]</cell><cell></cell><cell></cell><cell></cell></row></table><note><p>NC groups 1 and 2 refer to the two groups of neurotypical control participants (according to the location used for data acquisition). A, B, and C refer to the three patients with RpSTS gliomas. Accuracy is the mean percentage of correct responses for each task with (standard deviation) and[range]</p><p>. RT is the response time in milliseconds with (standard deviation) and[range]</p><p>. n/a = not applicable because the response times could not be collected for technical reasons as detailed in the Materials and Methods section.</p></note></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_4"><head>TABLE 5 |</head><label>5</label><figDesc>Comparison of patients with RpSTS gliomas to neurotypical control participants.</figDesc><table><row><cell>(A) Auditory semantic matching</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Contrast</cell><cell>Patients</cell><cell>NC &gt; Patients</cell><cell></cell><cell>Patients &gt; NC</cell></row><row><cell></cell><cell></cell><cell>+51 -25 +5</cell><cell>+45 -28 +5</cell><cell>-39 -34 +5</cell></row><row><cell>Auditory semantic</cell><cell>A, B, and C</cell><cell>5.1</cell><cell>5.4</cell><cell>6.8</cell></row><row><cell>matching &gt; Rest</cell><cell>Patient A</cell><cell>2.7</cell><cell>3.2</cell><cell>1.9</cell></row><row><cell></cell><cell>Patient B</cell><cell>3.2</cell><cell>3.5</cell><cell>5.1</cell></row><row><cell></cell><cell>Patient C</cell><cell>3.3</cell><cell>3.0</cell><cell>5.4</cell></row><row><cell>Auditory &gt; Visual</cell><cell>A, B, and C</cell><cell>5.9</cell><cell>4.5</cell><cell>5.1</cell></row><row><cell>semantic matching</cell><cell>Patient A</cell><cell>3.5</cell><cell>3.3</cell><cell>1.7</cell></row><row><cell></cell><cell>Patient B</cell><cell>4.8</cell><cell>3.0</cell><cell>3.7</cell></row><row><cell></cell><cell>Patient C</cell><cell>2.4</cell><cell>1.9</cell><cell>4.1</cell></row><row><cell>(B) Object naming</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Contrast</cell><cell>Patients</cell><cell>Patients &gt; NC</cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>+51 -25 +5</cell><cell>+42 -34 -4</cell><cell>+39 -40 +11</cell></row><row><cell>Object naming</cell><cell>A, B, and C</cell><cell>5.2</cell><cell>5.5</cell><cell>7.9</cell></row><row><cell>&gt; Rest</cell><cell>Patient A</cell><cell>3.3</cell><cell>5.3</cell><cell>8.5</cell></row><row><cell></cell><cell>Patient B</cell><cell>5.3</cell><cell>2.0</cell><cell>1.8</cell></row><row><cell></cell><cell>Patient C</cell><cell>ns</cell><cell>2.8</cell><cell>2.7</cell></row><row><cell>Object naming</cell><cell>A, B, and C</cell><cell>ns</cell><cell>4.9</cell><cell>7.4</cell></row><row><cell>&gt; Visual semantic</cell><cell>Patient A</cell><cell>1.8</cell><cell>3.9</cell><cell>7.9</cell></row><row><cell>matching</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>Patient B</cell><cell>3.8</cell><cell>1.9</cell><cell>2.7</cell></row><row><cell></cell><cell>Patient C</cell><cell>ns</cell><cell>2.3</cell><cell>2.3</cell></row><row><cell>(C) Task by group interactions</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Contrast</cell><cell>Patients</cell><cell>Patients &gt; NC</cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>+51 -25 +5</cell><cell>+45 -28 +5</cell><cell>-39 -34 +5</cell></row><row><cell>Auditory semantic</cell><cell>A, B, and C</cell><cell>ns</cell><cell>ns</cell><cell>3.6</cell></row><row><cell>matching &gt; Naming</cell><cell>Patient A</cell><cell>ns</cell><cell>ns</cell><cell>1.7</cell></row><row><cell></cell><cell>Patient B</cell><cell>ns</cell><cell>ns</cell><cell>2.2</cell></row><row><cell></cell><cell>Patient C</cell><cell>ns</cell><cell>ns</cell><cell>2.9</cell></row><row><cell>Naming &gt; Auditory</cell><cell>A, B, and C</cell><cell>7.1</cell><cell>5.3</cell><cell>ns</cell></row><row><cell>semantic matching</cell><cell>Patient A</cell><cell>4.2</cell><cell>4.1</cell><cell>ns</cell></row><row><cell></cell><cell>Patient B</cell><cell>5.9</cell><cell>3.3</cell><cell>ns</cell></row><row><cell></cell><cell>Patient C</cell><cell>3.1</cell><cell>2.3</cell><cell>ns</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_5"><head>TABLE 6 |</head><label>6</label><figDesc>Enhanced right temporal lobe activation for object naming &gt; auditory semantic matching.Statistical significance (Z scores) of group differences in activation for object naming more than (&gt;) auditory semantic matching at each of the right temporal lobe coordinates identified in the comparison of RpSTS gliomas to neurotypical control participants (see Table5 fordetails). The results are shown for the comparisons of the Glioma patients of interest (GOI) &gt; Glioma control patients (GC) (upper row) and the Stroke patients of interest (SOI) &gt; Stroke control patients (SC).</figDesc><table><row><cell></cell><cell>+51 -25 +5</cell><cell>+45 -28 +5</cell><cell>+39 -40 +11</cell><cell>+42 -34 -4</cell></row><row><cell>GOI &gt; GC</cell><cell>4.6</cell><cell>3.5</cell><cell>4.3</cell><cell>2.2</cell></row><row><cell>SOI &gt; SC</cell><cell>5.6</cell><cell>5.9</cell><cell>4.1</cell><cell>1.7</cell></row></table></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p>Frontiers in Human Neuroscience | www.frontiersin.org</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_1"><p>May 2022 | Volume 16 | Article 803163</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>ACKNOWLEDGMENTS</head><p>For the purpose of <rs type="person">Open Access</rs>, the author has applied a CC BY public copyright license to any author accepted manuscript version arising from this submission. We thank <rs type="person">Eldad Druks</rs> for creating the picture stimuli.</p></div>
+			</div>
+			<div type="funding">
+<div><head>FUNDING</head><p>This research was funded by <rs type="funder">Wellcome</rs> (<rs type="grantNumber">205103/Z/16/Z</rs>; <rs type="grantNumber">203147/Z/16/Z</rs>) and a grant provided by the <rs type="funder">National Institute for Health Research (NIHR) UCLH/UCL Comprehensive Biomedical Research Centre</rs> (Project Award reference <rs type="grantNumber">74</rs>).</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_qTjNTqr">
+					<idno type="grant-number">205103/Z/16/Z</idno>
+				</org>
+				<org type="funding" xml:id="_D3jCFwG">
+					<idno type="grant-number">203147/Z/16/Z</idno>
+				</org>
+				<org type="funding" xml:id="_588cECe">
+					<idno type="grant-number">74</idno>
+				</org>
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>DATA AVAILABILITY STATEMENT</head><p>The raw data supporting the conclusions of this article are available upon request from the senior author CJP, <ref type="url" target="mailto:c.j.price@ucl.ac.uk">c.j.price@ucl.ac.uk</ref>.</p></div>
+			</div>
+
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conflict of Interest:</head><p>The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>AUTHOR CONTRIBUTIONS</head><p>AKY and CJP conceived, designed the study, analysed and interpreted the tumour patient and control data, drafted the manuscript. AKY, RP, and LM acquired and processed the tumour patient data. AGV and MC were involved with the acquisition and analysis of the stroke patient data with CJP. JE was involved with the analysis of the patient fMRI data. AS, OPJ, TMHH, SP, and MO acquired and processed the control data. AS, OPJ, TMHH, SP, CJP, DWG, and MO designed and optimised the fMRI paradigms. TAY provided overview to the study. All authors contributed to the article and approved the submitted version.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>ETHICS STATEMENT</head><p>The studies involving human participants were approved by the NHS Research Ethics Committee-London Bridge and the London Queen Square Research Ethics Committee. The patients/participants provided their written informed consent to participate in this study.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>SUPPLEMENTARY MATERIAL</head><p>The Supplementary Material for this article can be found online at: <ref type="url" target="https://www.frontiersin.org/articles/10.3389/fnhum.2022.803163/full#supplementary-material">https://www.frontiersin.org/articles/10.3389/fnhum.  2022.803163/full#supplementary-material</ref> Publisher's Note: All claims expressed in this article are solely those of the authors and do not necessarily represent those of their affiliated organizations, or those of the publisher, the editors and the reviewers. Any product that may be evaluated in this article, or claim that may be made by its manufacturer, is not guaranteed or endorsed by the publisher.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Neural mechanisms for voice recognition</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Andics</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Mcqueen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">M</forename><surname>Petersson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Gál</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Rudas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Vidnyánszky</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2010.05.048</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">52</biblScope>
+			<biblScope unit="page" from="1528" to="1540" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Pre-operative language ability in patients with presumed low-grade glioma</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Antonsson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Longoni</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Jakola</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Tisell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Thordstein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Hartelius</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s11060-017-2699-y</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurooncol</title>
+		<imprint>
+			<biblScope unit="volume">137</biblScope>
+			<biblScope unit="page" from="93" to="102" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Clinical practice of language fMRI in epilepsy centers: a European survey and conclusions by the ESNR Epilepsy Working Group</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Bargalló</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Cano-López</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Rosazza</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">W</forename><surname>Vernooij</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Smits</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Vitali</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s00234-020-02397-w</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroradiology</title>
+		<imprint>
+			<biblScope unit="volume">62</biblScope>
+			<biblScope unit="page" from="549" to="562" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Sensory-motor networks involved in speech production and motor control: an fMRI study</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Behroozmand</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Shebek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Hansen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Oya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Robin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Howard</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2015.01.040</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">109</biblScope>
+			<biblScope unit="page" from="418" to="428" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Voice-selective areas in human auditory cortex</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Belin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Zatorre</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Lafaille</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Ahad</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Pike</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/35002078</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">403</biblScope>
+			<biblScope unit="page" from="309" to="312" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Resection of world health organization Grade II gliomas involving Broca&apos;s area: methodological and functional considerations</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Benzagmout</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Gatignol</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Duffau</surname></persName>
+		</author>
+		<idno type="DOI">10.1227/01.NEU.0000280069.13468.B2</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neurosurgery</title>
+		<imprint>
+			<biblScope unit="volume">61</biblScope>
+			<biblScope unit="page" from="741" to="753" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<author>
+			<persName><forename type="first">A</forename><surname>Bizzi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Nava</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Ferrè</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Castelli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Aquino</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Ciaraffa</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.cortex.2011.11.015</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Aphasia induced by gliomas growing in the ventrolateral frontal region: assessment with diffusion MR tractography, functional MR imaging and neuropsychology</title>
+		<imprint>
+			<date type="published" when="2012">2012</date>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="page" from="255" to="272" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">American Society of Functional Neuroradiology-recommended fMRI paradigm algorithms for presurgical language assessment</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">F</forename><surname>Black</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Vachha</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H</forename><surname>Faro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Maheshwari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">I</forename><surname>Sair</surname></persName>
+		</author>
+		<idno type="DOI">10.3174/ajnr.A5345</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Am. J. Neuroradiol</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="page" from="65" to="E73" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Neural prediction errors distinguish perception and misperception of speech</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Blank</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Spangenberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">H</forename><surname>Davis</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.3258-17.2018</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="page" from="6076" to="6089" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">The role of the corpus callosum in Interhemispheric Transfer of Information: Excitation or Inhibition?</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Bloom</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">W</forename><surname>Hynd</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s11065-005-6252-y</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychol. Rev</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="59" to="71" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Reorganization of functional connectivity of the language network in patients with brain gliomas</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Briganti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Sestieri</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Mattei</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Esposito</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Galzio</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Tartaro</surname></persName>
+		</author>
+		<idno type="DOI">10.3174/ajnr.A3064</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Am. J. Neuroradiol</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<date type="published" when="1983">2012. 1983-1990</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Seizure characteristics and control following resection in 332 patients with low-grade gliomas</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">F</forename><surname>Chang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">B</forename><surname>Potts</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">E</forename><surname>Keles</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">R</forename><surname>Lamborn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Chang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">M</forename><surname>Barbaro</surname></persName>
+		</author>
+		<idno type="DOI">10.3171/JNS/2008/108/2/0227</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosurg</title>
+		<imprint>
+			<biblScope unit="volume">108</biblScope>
+			<biblScope unit="page" from="227" to="235" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Contrasting acute and slow-growing lesions: a new door to brain plasticity</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Desmurget</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Bonnetblanc</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Duffau</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/brain/awl300</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">130</biblScope>
+			<biblScope unit="page" from="898" to="914" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Is non-awake surgery for supratentorial adult low-grade glioma treatment still feasible?</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Duffau</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10143-017-0918-9</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neurosurg. Rev</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="page" from="133" to="139" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">New concepts in surgery of WHO grade II gliomas: functional brain mapping, connectionism and plasticity -a review</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Duffau</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s11060-005-9109-6</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurooncol</title>
+		<imprint>
+			<biblScope unit="volume">79</biblScope>
+			<biblScope unit="page" from="77" to="115" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Lessons from brain mapping in surgery for low-grade glioma: insights into associations between tumour and brain plasticity</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Duffau</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S1474-4422(05)70140-X</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Lancet Neurol</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page" from="476" to="486" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Functional recovery after surgical resection of low grade gliomas in eloquent brain: hypothesis of brain compensation</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Duffau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Capelle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Denvil</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Sichez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Gatignol</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Lopes</surname></persName>
+		</author>
+		<idno type="DOI">10.1136/jnnp.74.7.901</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurol. Neurosurg. Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">74</biblScope>
+			<biblScope unit="page" from="901" to="907" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">A Data-based approach for selecting pre-and intra-operative language mapping tasks</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">O</forename><surname>Ekert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Kirkman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Green</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/fnins.2021.743402</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page">743402</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Characterizing evoked hemodynamics with fMRI</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">D</forename><surname>Frith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Turner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">S</forename><surname>Frackowiak</surname></persName>
+		</author>
+		<idno type="DOI">10.1006/nimg.1995.1018</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page" from="157" to="165" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Evoked-cerebral blood oxygenation changes in false-negative activations in BOLD contrast functional MRI of patients with brain tumors</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Fujiwara</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Sakatani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Katayama</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Murata</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Hoshino</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Fukaya</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2003.10.042</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page" from="1464" to="1471" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Selective semanticlexical impairment of language comprehension in right brain damaged patients</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Gainott</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Caltagirone</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Miceli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Masullo</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/0093-934X(81)90090-0</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Lang</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page" from="201" to="211" />
+			<date type="published" when="1981">1981</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">How right hemisphere damage after stroke can impair speech comprehension</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gajardo-Vidal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Lorca-Puls</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M H</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Parker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Prejawa</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/brain/awy270</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">141</biblScope>
+			<biblScope unit="page" from="3389" to="3404" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Awake craniotomy to maximize glioma resection: methods and technical nuances over a 27-year period</title>
+		<author>
+			<persName><forename type="first">Hervey-Jumper</forename></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">L</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Lau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Molinaro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Perry</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Meng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename></persName>
+		</author>
+		<idno type="DOI">10.3171/2014.10.jns141520</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosurg</title>
+		<imprint>
+			<biblScope unit="volume">123</biblScope>
+			<biblScope unit="page" from="325" to="339" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Sensorimotor adaptation in speech production</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Houde</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">I</forename><surname>Jordan</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/science.279.5354.1213</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">279</biblScope>
+			<biblScope unit="page" from="1213" to="1216" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">The &quot;forced-attention paradigm&quot; in dichotic listening to CV-syllables: a comparison between adults and children</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Hugdahl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Andersson</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S0010-9452(86)80005-3</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cortex</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="417" to="432" />
+			<date type="published" when="1986">1986</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Combined noninvasive language mapping by navigated transcranial magnetic stimulation and functional MRI and its comparison with direct cortical stimulation</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ille</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Sollmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Hauck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Maurer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Tanigawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Obermueller</surname></persName>
+		</author>
+		<idno type="DOI">10.3171/2014.9.JNS14929</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosurg</title>
+		<imprint>
+			<biblScope unit="volume">123</biblScope>
+			<biblScope unit="page" from="212" to="225" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Low-grade glioma surgery in eloquent areas: volumetric analysis of extent of resection and its impact on overall survival. A single-institution experience in 190 patients: clinical article</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Ius</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Isola</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Budai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Pauletto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Tomasino</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Fadiga</surname></persName>
+		</author>
+		<idno type="DOI">10.3171/2012.8.JNS12393</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosurg</title>
+		<imprint>
+			<biblScope unit="volume">117</biblScope>
+			<biblScope unit="page" from="1039" to="1052" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Auditory temporal processing deficits in chronic stroke: a comparison of brain damage lateralization effect</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Jafari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Esmaili</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Delbari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mehrpour</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">H</forename><surname>Mohajerani</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.jstrokecerebrovasdis.2016.02.030</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Stroke Cerebrovasc. Dis</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="page" from="1403" to="1410" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Impaired fMRI activation in patients with primary brain tumors</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Jiang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Krainik</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>David</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Salon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Troprès</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Hoffmann</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2010.04.194</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">52</biblScope>
+			<biblScope unit="page" from="538" to="548" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Some effects of temporal-lobe damage on auditory perception</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Kimura</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/h0083218</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Can. J. Psychol</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="156" to="165" />
+			<date type="published" when="1961">1961</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Postoperative speech disorder after medial frontal surgery: role of the supplementary motor area</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Krainik</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Lehéricy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Duffau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Capelle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Chainay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Cornu</surname></persName>
+		</author>
+		<idno type="DOI">10.1212/01.WNL.0000048206.07837.59</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neurology</title>
+		<imprint>
+			<biblScope unit="volume">60</biblScope>
+			<biblScope unit="page" from="587" to="594" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Functional language shift to the right hemisphere in patients with languageeloquent brain tumors</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Krieg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Sollmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Hauck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ille</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Foerschler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Meyer</surname></persName>
+		</author>
+		<idno type="DOI">10.1371/journal.pone.0075403</idno>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS One</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page">75403</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Distinct functional substrates along the right superior temporal sulcus for the processing of voices</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">V</forename><surname>Kriegstein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Giraud</forename></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A.-L</forename></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2004.02.020</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="948" to="955" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Voice perception: sex, pitch, and the right hemisphere</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Lattner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Meyer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Friederici</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/hbm.20065</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Hum. Brain Mapp</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="11" to="20" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Neurosurgical management of low-grade astrocytoma of the cerebral hemispheres</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">R</forename><surname>Laws</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">F</forename><surname>Taylor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">B</forename><surname>Clifton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Okazaki</surname></persName>
+		</author>
+		<idno type="DOI">10.3171/jns.1984.61.4.0665</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosurg</title>
+		<imprint>
+			<biblScope unit="volume">61</biblScope>
+			<biblScope unit="page" from="665" to="673" />
+			<date type="published" when="1984">1984</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">The 2016 World Health Organization classification of tumors of the central nervous system: a summary</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">N</forename><surname>Louis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Perry</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Reifenberger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Von Deimling</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Figarella-Branger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">K</forename><surname>Cavenee</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s00401-016-1545-1</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Neuropathol</title>
+		<imprint>
+			<biblScope unit="volume">131</biblScope>
+			<biblScope unit="page" from="803" to="820" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">What makes surgical tumor resection feasible in Broca&apos;s area? Insights into intraoperative brain mapping</title>
+		<author>
+			<persName><forename type="first">V</forename><surname>Lubrano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Draper</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">E</forename><surname>Roux</surname></persName>
+		</author>
+		<idno type="DOI">10.1227/01.NEU.0000368442.92290.04</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neurosurgery</title>
+		<imprint>
+			<biblScope unit="volume">66</biblScope>
+			<biblScope unit="page" from="868" to="875" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Utilization of functional MRI language paradigms for pre-operative mapping: a systematic review</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">A</forename><surname>Manan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Franz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Yahya</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s00234-019-02322-w</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroradiology</title>
+		<imprint>
+			<biblScope unit="volume">62</biblScope>
+			<biblScope unit="page" from="353" to="367" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Comparing eventrelated and epoch analysis in blocked design fMRI</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mechelli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">N</forename><surname>Henson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S1053-8119(02)00027-7</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="page" from="806" to="810" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Three-dimensional magnetizationprepared rapid gradient-echo imaging (3D MP RAGE)</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Mugler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Brookeman</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/mrm.1910150117</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Magn. Reson. Med</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="152" to="157" />
+			<date type="published" when="1990">1990</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Neuromagnetic evaluation of cortical auditory function in patients with temporal lobe tumors</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Nakasato</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Kumabe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kanno</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ohtomo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Mizoi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Yoshimoto</surname></persName>
+		</author>
+		<idno type="DOI">10.3171/jns.1997.86.4.0610</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosurg</title>
+		<imprint>
+			<biblScope unit="volume">86</biblScope>
+			<biblScope unit="page" from="610" to="618" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Vowel category boundaries enhance cortical and behavioral responses to speech feedback alterations</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Niziolek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">H</forename><surname>Guenther</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.1008-13.2013</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="12090" to="12098" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Relationships between tumor grade and neurocognitive functioning in patients with glioma of the left temporal lobe prior to surgical resection</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">R</forename><surname>Noll</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Sullaway</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ziu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Weinberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Wefel</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/neuonc/nou233</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuro Oncol</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="580" to="587" />
+			<date type="published" when="2015">2015a</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Neurocognitive changes associated with surgical resection of left and right temporal lobe glioma</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">R</forename><surname>Noll</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Weinberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ziu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Benveniste</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Suki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Wefel</surname></persName>
+		</author>
+		<idno type="DOI">10.1227/NEU.0000000000000987</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neurosurgery</title>
+		<imprint>
+			<biblScope unit="volume">77</biblScope>
+			<biblScope unit="page" from="777" to="785" />
+			<date type="published" when="2015">2015b</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">Neurocognitive functioning in patients with glioma of the left and right temporal lobes</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">R</forename><surname>Noll</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ziu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Weinberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Wefel</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s11060-016-2114-0</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurooncol</title>
+		<imprint>
+			<biblScope unit="volume">128</biblScope>
+			<biblScope unit="page" from="323" to="331" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Preserved function in brain invaded by tumor</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">G</forename><surname>Ojemann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Miller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Silbergeld</surname></persName>
+		</author>
+		<idno type="DOI">10.1097/00006123-199608000</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neurosurgery</title>
+		<imprint>
+			<biblScope unit="volume">39</biblScope>
+			<biblScope unit="page" from="253" to="258" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Increased functional vascular response in the region of a Glioma</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">G</forename><surname>Ojemann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Neil</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A.-M</forename><surname>Macleod</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Silbergeld</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">G</forename><surname>Dacey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Petersen</surname></persName>
+		</author>
+		<idno type="DOI">10.1097/00004647-199802000-00004</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Cereb. Blood Flow Metab</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="page" from="148" to="153" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<analytic>
+		<title level="a" type="main">How does the brain represent speech?</title>
+		<author>
+			<persName><forename type="first">Parker</forename><surname>Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Schnupp</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">The Handbook of Speech Perception</title>
+		<editor>
+			<persName><forename type="first">L</forename><forename type="middle">C</forename><surname>Nygaard</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Pardo</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">D</forename><forename type="middle">B</forename><surname>Pisoni</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Remez</surname></persName>
+		</editor>
+		<meeting><address><addrLine>Oxford</addrLine></address></meeting>
+		<imprint>
+			<publisher>Wiley-Blackwell</publisher>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<analytic>
+		<title level="a" type="main">A Comparison of language mapping by preoperative navigated transcranial magnetic stimulation and direct cortical stimulation during awake surgery</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Picht</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Krieg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Sollmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Rösler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Niraula</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Neuvonen</surname></persName>
+		</author>
+		<idno type="DOI">10.1227/NEU.0b013e3182889e01</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neurosurgery</title>
+		<imprint>
+			<biblScope unit="volume">72</biblScope>
+			<biblScope unit="page" from="808" to="819" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<analytic>
+		<title level="a" type="main">Scanning patients with tasks they can perform</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/(sici)1097-0193(1999)8:2/3&lt;102::aid-hbm6&gt;3.0.co;2-j</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Hum. Brain Mapp</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page" from="102" to="108" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b50">
+	<analytic>
+		<title level="a" type="main">Dissociating the semantic function of two neighbouring subregions in the left lateral anterior temporal lobe</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Sanjuán</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M H</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Parker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Prejawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Oberhuber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Guerin</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuropsychologia.2014.12.004</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychologia</title>
+		<imprint>
+			<biblScope unit="volume">76</biblScope>
+			<biblScope unit="page" from="153" to="162" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b51">
+	<analytic>
+		<title level="a" type="main">Functional activity within brain tumors: a magnetic source imaging study</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Schiffbauer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Ferrari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">A</forename><surname>Rowley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Berger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">P</forename><surname>Roberts</surname></persName>
+		</author>
+		<idno type="DOI">10.1097/00006123-200112000-00005</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neurosurgery</title>
+		<imprint>
+			<biblScope unit="volume">49</biblScope>
+			<biblScope unit="page" from="1313" to="1320" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b52">
+	<analytic>
+		<title level="a" type="main">The PLORAS database: a data repository for predicting language outcome and recovery after stroke</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Patel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Prejawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ramsden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Selmer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Lim</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2015.03.083</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">124</biblScope>
+			<biblScope unit="page" from="1208" to="1212" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b53">
+	<analytic>
+		<title level="a" type="main">Multiparametric corticofugal modulation and plasticity in the auditory system</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Suga</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Ma</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nrn1222</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Rev. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page" from="783" to="794" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b54">
+	<monogr>
+		<author>
+			<persName><forename type="first">K</forename><surname>Swinburn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Porter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Howard</surname></persName>
+		</author>
+		<title level="m">The Comprehensive Aphasia Test</title>
+		<meeting><address><addrLine>Hove</addrLine></address></meeting>
+		<imprint>
+			<publisher>Psychology Press</publisher>
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b55">
+	<analytic>
+		<title level="a" type="main">From the left to the right: how the brain compensates progressive loss of language function</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Thiel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Habedank</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Herholz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kessler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Winhuisen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">F</forename><surname>Haupt</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.bandl.2006.01.007</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Lang</title>
+		<imprint>
+			<biblScope unit="volume">98</biblScope>
+			<biblScope unit="page" from="57" to="65" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b56">
+	<analytic>
+		<title level="a" type="main">Essential language function of the right hemisphere in brain tumor patients</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Thiel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Habedank</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Winhuisen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Herholz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kessler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">F</forename><surname>Haupt</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/ana.20342</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Ann. Neurol</title>
+		<imprint>
+			<biblScope unit="volume">57</biblScope>
+			<biblScope unit="page" from="128" to="131" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b57">
+	<analytic>
+		<title level="a" type="main">Plasticity of language networks in patients with brain tumors: a positron emission tomography activation study</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Thiel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Herholz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Koyuncu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ghaemi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">W</forename><surname>Kracht</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Habedank</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/ana.1253</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Ann. Neurol</title>
+		<imprint>
+			<biblScope unit="volume">50</biblScope>
+			<biblScope unit="page" from="620" to="629" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b58">
+	<analytic>
+		<title level="a" type="main">Assessment of communication impairment and the effects of resective surgery in solitary, right-sided supratentorial intracranial tumours: a prospective study</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Thomson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Taylor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">R</forename><surname>Whittle</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/02688699844628</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Br. J. Neurosurg</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="423" to="429" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b59">
+	<analytic>
+		<title level="a" type="main">The effect of imagination on stimulation: the functional specificity of efference copies in speech processing</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Tian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Poeppel</surname></persName>
+		</author>
+		<idno type="DOI">10.1162/jocn_a_00381</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Cogn. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="page" from="1020" to="1036" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b60">
+	<analytic>
+		<title level="a" type="main">Mental imagery of speech and movement implicates the dynamics of internal forward models</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Tian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Poeppel</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/fpsyg.2010.00166</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Psychol</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page">166</biblScope>
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b61">
+	<analytic>
+		<title level="a" type="main">Mental imagery of speech implicates two mechanisms of perceptual reactivation</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Tian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Zarate</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Poeppel</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.cortex.2016.01.002</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cortex</title>
+		<imprint>
+			<biblScope unit="volume">77</biblScope>
+			<biblScope unit="page" from="1" to="12" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b62">
+	<analytic>
+		<title level="a" type="main">Neural mechanisms underlying auditory feedback control of speech</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Tourville</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Reilly</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">H</forename><surname>Guenther</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2007.09.054</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">39</biblScope>
+			<biblScope unit="page" from="1429" to="1443" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b63">
+	<analytic>
+		<title level="a" type="main">Are networks for residual language function and recovery consistent across aphasic patients?</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">E</forename><surname>Turkeltaub</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Messing</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Norise</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">H</forename><surname>Hamilton</surname></persName>
+		</author>
+		<idno type="DOI">10.1212/WNL.0b013e31821a44c1</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neurology</title>
+		<imprint>
+			<biblScope unit="volume">76</biblScope>
+			<biblScope unit="page" from="1726" to="1734" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b64">
+	<analytic>
+		<title level="a" type="main">Lesion-induced pseudo-dominance at functional magnetic resonance imaging: implications for preoperative assessments</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Ulmer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Hacein-Bey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">P</forename><surname>Mathews</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">M</forename><surname>Mueller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Deyoe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">W</forename><surname>Prost</surname></persName>
+		</author>
+		<idno type="DOI">10.1227/01.NEU.0000134384.94749.B2</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neurosurgery</title>
+		<imprint>
+			<biblScope unit="volume">55</biblScope>
+			<biblScope unit="page" from="569" to="579" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b65">
+	<analytic>
+		<title level="a" type="main">The importance of distributed sampling in blocked functional magnetic resonance imaging designs</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Veltman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mechelli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<idno type="DOI">10.1006/nimg.2002.1242</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="1203" to="1206" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b66">
+	<analytic>
+		<title level="a" type="main">Challenging the myth of right nondominant hemisphere: lessons from corticosubcortical stimulation mapping in awake surgery and surgical implications</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Vilasboas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Herbet</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Duffau</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.wneu.2017.04.021</idno>
+	</analytic>
+	<monogr>
+		<title level="j">World Neurosurg</title>
+		<imprint>
+			<biblScope unit="volume">103</biblScope>
+			<biblScope unit="page" from="449" to="456" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b67">
+	<analytic>
+		<title level="a" type="main">Reexamine tumor-induced alterations in hemodynamic responses of BOLD fMRI: implications in presurgical brain mapping</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Olson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Fan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Mao</surname></persName>
+		</author>
+		<idno type="DOI">10.1258/ar.2012.120118</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Radiol</title>
+		<imprint>
+			<biblScope unit="volume">53</biblScope>
+			<biblScope unit="page" from="802" to="811" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b68">
+	<analytic>
+		<title level="a" type="main">A special role for the right posterior superior temporal sulcus during speech production</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">K</forename><surname>Yamamoto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Parker Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M H</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Prejawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Oberhuber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Ludersdorfer</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2019.116184</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">203</biblScope>
+			<biblScope unit="page">116184</biblScope>
+			<date type="published" when="2019">2019b</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b69">
+	<analytic>
+		<title level="a" type="main">Acquisition of sensorimotor fMRI under general anaesthesia: assessment of feasibility, the BOLD response and clinical utility</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">K</forename><surname>Yamamoto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Magerkurth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Mancini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>White</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Miserocchi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">W</forename><surname>Mcevoy</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.nicl.2019.101923</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage Clin</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="8" to="11" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b70">
+	<analytic>
+		<title level="a" type="main">Corticofugal modulation of the midbrain frequency map in the bat auditory system</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Yan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Suga</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/255</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page" from="54" to="58" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b71">
+	<analytic>
+		<title level="a" type="main">User-guided 3D active contour segmentation of anatomical structures: significantly improved efficiency and reliability</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Yushkevich</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Piven</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">C</forename><surname>Hazlett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">G</forename><surname>Smith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ho</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Gee</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2006.01.015</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="1116" to="1128" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b72">
+	<analytic>
+		<title level="a" type="main">Cerebrovascular reactivity mapping in patients with low grade gliomas undergoing presurgical sensorimotor mapping with BOLD fMRI</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Zacà</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Jovicich</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">R</forename><surname>Nadar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">T</forename><surname>Voyvodic</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Pillai</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/jmri.24406</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Magn. Reson. Imaging</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="page" from="383" to="390" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b73">
+	<analytic>
+		<title level="a" type="main">Reorganization of cerebro-cerebellar circuit in patients with left hemispheric gliomas involving language network: a combined structural and resting-state functional MRI study. Hum</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Xia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Qiu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">P</forename><surname>Lin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Guo</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/hbm.24324</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Mapp</title>
+		<imprint>
+			<biblScope unit="volume">39</biblScope>
+			<biblScope unit="page" from="4802" to="4819" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b74">
+	<analytic>
+		<title level="a" type="main">Modulation of responses and frequency tuning of thalamic and collicular neurons by cortical activation in mustached bats</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Suga</surname></persName>
+		</author>
+		<idno type="DOI">10.1152/jn.2000.84.1.325</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurophysiol</title>
+		<imprint>
+			<biblScope unit="volume">84</biblScope>
+			<biblScope unit="page" from="325" to="333" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b75">
+	<analytic>
+		<title level="a" type="main">Functional overlap between regions involved in speech perception and in monitoring one&apos;s own voice during speech production</title>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">Z</forename><surname>Zheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">G</forename><surname>Munhall</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">S</forename><surname>Johnsrude</surname></persName>
+		</author>
+		<idno type="DOI">10.1162/jocn.2009.21324</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Cogn. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="1770" to="1781" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b76">
+	<analytic>
+		<title level="a" type="main">Comparative fMRI and MEG localization of cortical sensorimotor function: bimodal mapping supports motor area reorganization in glioma patients</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Zimmermann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Rössler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kaltenhäuser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Grummich</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Brandner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Buchfelder</surname></persName>
+		</author>
+		<idno type="DOI">10.1371/journal.pone.0213371</idno>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS One</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page">213371</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

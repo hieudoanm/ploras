@@ -1,0 +1,44 @@
+{
+  "name": "@ploras/workspace",
+  "version": "0.0.1",
+  "private": true,
+  "description": "ploras - Workspace",
+  "keywords": [
+    "ploras",
+    "stroke",
+    "aphasia",
+    "prognosis",
+    "neuroscience"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "hieudoanm",
+    "email": "hieu.doan.professional@gmail.com",
+    "url": "https://hieudoanm.github.io"
+  },
+  "packageManager": "pnpm@12.26.0",
+  "engines": {
+    "node": "26.14.0"
+  },
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "typecheck": "turbo run typecheck",
+    "format": "turbo run format",
+    "prepare": "husky || true"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
+    "husky": "9.1.7",
+    "lint-staged": "17.6.3",
+    "prettier": "3.10.2",
+    "prettier-plugin-tailwindcss": "0.8.1",
+    "turbo": "2.11.13"
+  },
+  "lint-staged": {
+    "*.{js,jsx,ts,tsx,mjs,cjs,json,jsonc,md,mdx,css,scss,html,yml,yaml}": "prettier --cache --write"
+  }
+}

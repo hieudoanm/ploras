@@ -1,0 +1,1716 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Better long-term speech outcomes in stroke survivors who received early clinical speech and language therapy: What’s driving recovery?</title>
+				<funder>
+					<orgName type="full">Research Fellowship in Biomedical Science. For the purpose of Open Access</orgName>
+				</funder>
+				<funder ref="#_FV9aBN3">
+					<orgName type="full">Stroke Association</orgName>
+				</funder>
+				<funder ref="#_4mA28DM">
+					<orgName type="full">Medical Research Council</orgName>
+				</funder>
+				<funder ref="#_FtbFuQm #_msTpu3a">
+					<orgName type="full">Wellcome</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Informa UK Limited</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2021-07-02">02 Jul 2021.</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="consolidated" source="crossref">
+					<analytic>
+						<author role="corresp">
+							<persName><forename type="first">Sophie</forename><surname>Roberts</surname></persName>
+							<email>sophie.roberts@ucl.ac.uk</email>
+							<idno type="ORCID">0000-0002-3716-0628</idno>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">UCL Queen Square Institute of Neurology</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country>UK;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Rachel</forename><forename type="middle">M</forename><surname>Bruce</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">UCL Queen Square Institute of Neurology</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country>UK;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Louise</forename><surname>Lim</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">UCL Queen Square Institute of Neurology</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country>UK;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Hayley</forename><surname>Woodgate</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">UCL Queen Square Institute of Neurology</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country>UK;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Kate</forename><surname>Ledingham</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">UCL Queen Square Institute of Neurology</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country>UK;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Storm</forename><surname>Anderson</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">UCL Queen Square Institute of Neurology</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country>UK;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Diego</forename><forename type="middle">L</forename><surname>Lorca-Puls</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">UCL Queen Square Institute of Neurology</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country>UK;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Andrea</forename><surname>Gajardo-Vidal</surname></persName>
+							<affiliation key="aff5">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">UCL Queen Square Institute of Neurology</orgName>
+								<address>
+									<addrLine>12 Queen Square</addrLine>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Alexander</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+							<idno type="ORCID">0000-0002-0831-3541</idno>
+							<affiliation key="aff2">
+								<orgName type="department">Institute of Cognitive Neuroscience</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country>UK;</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="department">Department of Brain Repair and Rehabilitation</orgName>
+								<orgName type="institution">UCL Queen Square Institute of Neurology</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country>UK;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Thomas</forename><forename type="middle">M H</forename><surname>Hope</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">UCL Queen Square Institute of Neurology</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country>UK;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">David</forename><forename type="middle">W</forename><surname>Green</surname></persName>
+							<affiliation key="aff4">
+								<orgName type="department">Department of Experimental Psychology</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Jennifer</forename><forename type="middle">T</forename><surname>Crinion</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="department">Institute of Cognitive Neuroscience</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country>UK;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Cathy</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+							<idno type="ORCID">0000-0003-0111-9364</idno>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">UCL Queen Square Institute of Neurology</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country>UK;</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Better long-term speech outcomes in stroke survivors who received early clinical speech and language therapy: What’s driving recovery?</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Neuropsychological Rehabilitation</title>
+						<title level="j" type="abbrev">Neuropsychological Rehabilitation</title>
+						<idno type="ISSN">0960-2011</idno>
+						<idno type="eISSN">1464-0694</idno>
+						<imprint>
+							<publisher>Informa UK Limited</publisher>
+							<biblScope unit="volume">32</biblScope>
+							<biblScope unit="issue">9</biblScope>
+							<biblScope unit="page" from="2319" to="2341"/>
+							<date type="published" when="2021-07-02">02 Jul 2021.</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">3B1F3A6CADCB867B30014EFDB0E3BFE7</idno>
+					<idno type="DOI">10.1080/09602011.2021.1944883</idno>
+					<note type="submission">Received 8 January 2021 Accepted 14 June 2021</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-10-16T14:48+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>Aphasia</term>
+					<term>speech and language therapy</term>
+					<term>lesion site</term>
+					<term>patient-reported outcome measures</term>
+					<term>observational study</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Establishing whether speech and language therapy after stroke has beneficial effects on speaking ability is challenging because of the need to control for multiple non-therapy factors known to influence recovery. We investigated how speaking ability at three time points poststroke differed in patients who received varying amounts of clinical therapy in the first month post-stroke. In contrast to prior studies, we factored out variance from: initial severity of speaking impairment, amount of later therapy, and left and right hemisphere lesion size and site. We found that speaking ability at one month post-stroke was significantly better in patients who received early therapy (n = 79), versus those who did not (n = 64), and the number of hours of early therapy was positively related to recovery at one year post-stroke. We offer two non-mutually exclusive interpretations of these data: (1) patients may benefit from the early provision of self-management strategies; (2) therapy is more likely to be provided to patients who have a better chance of recovery (e.g., poor physical and/or mental health may impact suitability for therapy and chance of recovery). Both interpretations have implications for future studies aiming to predict individual patients' speech outcomes after stroke, and their response to therapy.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Introduction</head><p>The goal of this study was to investigate whether recovery of speaking ability was related to the provision, and/or amount, of clinical speech and language therapy received in the first month after stroke, after controlling for initial severity, amount of later therapy, handedness, comprehension ability, time poststroke and lesion size and site. Prior studies have yielded inconsistent conclusions about the benefit of early speech and language therapy for poststroke aphasia (see Supplemental Material Section 1 for a full review). Even when positive effects of therapy are reported, there are concerns that these effects are weak, not clinically meaningful, and without generalization or maintenance <ref type="bibr" target="#b6">(Brady et al., 2016)</ref>. For example, in several pilot studies into early therapy, <ref type="bibr" target="#b16">Godecke et al. (2012</ref><ref type="bibr" target="#b15">Godecke et al. ( , 2014) )</ref> reported a significant benefit of higher intensity therapy in the first month after stroke that was lost at 6-month follow up. More recently, the same authors found no significant benefit of higher-intensity therapy in a randomized controlled trial <ref type="bibr" target="#b14">(Godecke et al., 2020)</ref>. This may be because establishing true therapy effects requires strictly controlled trials where patients who did and did not receive therapy are matched for other known predictors of outcome such as initial symptom severity, lesion site and size <ref type="bibr" target="#b37">(Watila &amp; Balarabe, 2015)</ref>. The latter was not possible in prior studies because neuroimaging data were not available.</p><p>The current study constituted a retrospective analysis of how speaking outcomes in stroke survivors with aphasia differed in those who did and did not receive non-experimental, clinical speech and language therapy, administered by health services, in the first month after stroke; and whether any benefit of therapy was enhanced by the number of hours received. In contrast to previous studies, we investigated (1) clinical therapy rather than experimental therapy and (2) long-term maintenance of the therapy gains. We controlled for (i) initial severity in the first week after stroke; (ii) intervening therapy between one month and one year and (iii) left and right hemisphere lesion size and site, and were still able to keep participant numbers high (total n = 143) because stroke survivors were selected from a much larger cohort of patients who have participated in the Predicting Language Outcome and Recovery After Stroke (PLORAS) study <ref type="bibr" target="#b31">(Seghier et al., 2016)</ref>. Critically, the selected patients had reported, via questionnaires, how many hours of therapy they had received and when this therapy took place.</p><p>By controlling for multiple variables that are known to affect outcome and recovery of speech after stroke, we aimed to sensitize our study to the effects of early clinical therapy. If recovery is better in patients who (A) did, versus did not, receive early therapy and (B) had greater versus fewer hours of early therapy, we could infer that early therapeutic activities had a beneficial effect. If only (B) is true, we could infer that early therapy had a beneficial effect when the hours of therapy were sufficiently high. If only (A) is true, we could infer that either the patients benefitted from the early provision of selfmanaged relearning strategies, or that therapy was only available or suitable for patients who had the most chance of recovery (e.g., those with better physical and/or mental health); see Figure <ref type="figure" target="#fig_0">1</ref>. Both interpretations have important implications for understanding how speech and language recovery, and the effect of therapy, can be predicted in the future.</p><p>We assessed the effect of early clinical therapy on speaking ability using scores from both patient-reported outcome questionnaires and objective behavioural assessments conducted by speech and language therapists. The two major advantages of using patient-reported outcome measures (PROMS) are: (i) the impact of therapy is assessed from the patient's perspective; and (ii) the time points at which the effect of therapy was assessed (i.e., one month and one year post-stroke) were controlled across patients. The disadvantage of PROMS is that they are acquired retrospectively and therefore depend on the patients' memories of, and insight into their ability to communicate at different times post-stroke. Although we excluded patients whose memory of therapy time was vague or inconsistent, a false negative result (i.e., the absence of a therapy effect) could occur if inter-patient variability in memory accuracy was greater than a true therapy effect. In contrast, false positives could result if patients were more likely to perceive an improvement over time when they received more, rather than less, therapy. To avoid such bias, we also measured speaking abilities with objective, behavioural tests (Naming, Repetition, and Spoken Picture Description) at the time that patients entered the PLORAS study. The disadvantages of our objective scores are: (i) they were obtained at different time points post-stroke (months to years), depending on when the patient entered the study and, (ii) performance on any one task depends on many interrelated perceptual, cognitive and motor functions (the task impurity problem), therefore isolating speaking outcomes requires us to dissociate variance that is related or unrelated to speech production: e.g., auditory word repetition from auditory word comprehension and object naming from object recognition; dissociations we were able to address in our investigation (for details, see section on Comprehensive Aphasia Test in Methods).</p><p>A robust outcome would be one where an effect of early therapy on the ability to speak was observed in both PROMS and objective assessments after controlling for time post-stroke at test, and other cognitive abilities. In addition, unlike prior studies, we used left and right hemisphere lesion size as an estimate of the brain's capacity to recover <ref type="bibr" target="#b3">(Benghanem et al., 2019;</ref><ref type="bibr" target="#b26">Meier et al., 2019;</ref><ref type="bibr" target="#b36">Thye &amp; Mirman, 2018)</ref>. If patients who did not receive early speech and language therapy had larger lesions, worse speaking outcomes may have been the consequence of less capacity for recovery (because of the larger lesions) rather than the absence of therapy. In addition, patients with larger lesions may have had less time and cognitive resources for speech and language therapy because of the presence of concomitant impairments that needed a variety of interventions, such as physiotherapy and occupational therapy.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Materials and methods</head><p>The study was approved by the London Queen Square Research Ethics Committee, and all participants (or consultees) gave written informed consent to participate.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Patient selection</head><p>Our participants were 143 stroke survivors, with no other neurological or psychiatric conditions that might influence their speech and language abilities. All were native English speakers who (i) had a left hemisphere lesion that was larger than 1cm 3 , (ii) had fully completed our in-house Aphasia Recovery and Therapy Questionnaire, (iii) were severely or moderately aphasic one week after their stroke (defined as unable to produce speech, or only able to produce single words), and (iv) were assessed in full with the Comprehensive Aphasia Test (CAT). Details of these 143 participants can be found in Table <ref type="table" target="#tab_0">1</ref>.</p><p>Our sample did not include patients who were medically unwell (e.g., in a coma, or mechanically ventilated) in the first week after their stroke because the inability to produce speech in these patients was not necessarily related to the presence of aphasia and these patients would not have been well enough to engage in, or benefit from, therapy. This is crucially different from the patients in the Severe category, who were conscious, and physically capable of attempting to speakbut could not produce any words, due to aphasia (and/or dysarthria/apraxia). We also excluded patients with Mild initial difficulties (defined as being able to generate short sentences in the first week after stroke) because, of the 63 patients we identified with Mild initial severity: (i) only 3 (5%) received more than 4 h of early therapy (within the first month) and (ii) only 12 (19%) of those who did not receive any early therapy failed to recover to normal within a year poststroke. Therefore, we did not have sufficient data to assess the effect of therapy in these patients.</p><p>Patients were selected from the PLORAS database; see <ref type="bibr" target="#b31">Seghier et al. (2016)</ref> for details. The PLORAS study recruits from a broad variety of settings, including approximately 70 English hospitals via the National Institute for Health Research (NIHR) Clinical Research Network, stroke clubs, and speech and language therapy clinics, as well as self-referrals and word-of-mouth recommendations. As such, each patient's experience of rehabilitation differs due to regional variation in service provision. The benefit of this is that the data accurately reflects typical clinical speech and language therapy provision around England (see below for more detail). The disadvantage is that we were unable to control for therapy type and approach.  <ref type="formula">27</ref>) 3 (20) 5 (25) ▴ Early therapy data are self-reported retrospectively when patients enter the PLORAS study; see Table <ref type="table">2</ref> for questions asked. *Time post-stroke of PROM is missing for: 8 in the No Therapy-Severe group, 8 in the Therapy-Severe group, 6 in the No Therapy-Moderate group, and 4 in the Therapy-Moderate group. ^8 patients had not reached one-year post-stroke when the one-week and one-month data were collected. The time post-stroke data reflects the time the one-year data were collected. ◊One-week understanding scores are missing for: 1 in the No Therapy-Severe group and 1 in the Therapy-Severe group.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Speech and language therapy</head><p>Using an in-house questionnaire administered when patients enter the PLORAS study, we asked each patient: (i) how many hours of speech and language therapy they had received, (ii) when speech and language therapy was received (start and end points and frequency) and (iii) therapy activities (see Table <ref type="table">2</ref>).</p><p>Patients are supported in providing this information by a speech and language therapist, who facilitates both the patients' understanding of the questions, and their responses, and helps them to differentiate direct language therapy from other typical therapist input delivered during the acute stage post-stroke; e.g., assessment, dysphagia management, or information and monitoring. The speech and language therapy received by our patients can be described as "clinical" (i.e., part of routine care) rather than "experimental" (i.e., delivered as part of a research project). Speech and language therapy provision in the UK is guided by NICE (National Institute for Health and Care Excellence) clinical guidelines, which recommend screening for communication impairments within 72 h of stroke <ref type="bibr" target="#b27">(NICE, 2013)</ref>. If speech therapy is required, it should be provided in 45 min-long sessions (or less, for those who cannot tolerate this amount), for a minimum of 5 days per week. Further rehabilitation can then be offered for those who can participate and continue to make functional gains. There are no additional specific recommendations for the timing, amount, intensity and duration of therapy. If communication difficulties persist at 6-month or annual review, patients can be re-referred to speech therapy services, and offered further treatment if they have the potential for functional improvement. Clinical aphasia therapy typically comprises two broad approaches: (1) functional, and (2) impairment-based, targeting expressive and/or receptive language as required. All therapy aims to reduce impairment severity, increase communicative ability, and/or implement alternative methods of communicating, as well as to provide information and support to both the patient and the carer or communication partner. Impairmentbased therapy may target speech sounds, single words, or sentences, and therapists provide support and guidance through strategies such as modelling and cues.</p><p>As our patients were recruited from a broad range of geographical locations and clinical settings across England, we were not able to control for therapy content or approach in our sample, and we recognize that there are many ways a speech therapist could have contact with a patient which do not</p><p>Table 2. Questions asked to participants about their speech and language therapy. Have you received any speech and language therapy since your stroke? Yes/No If yes: When did therapy start When did therapy end? How often did you do therapy? (e.g., one hour every week) What sort of activities did you do in therapy?</p><p>include language therapy; e.g., assessment time or dysphagia management. Nonetheless, because all our patients had difficulties producing speech in the first week after their stroke, we were able to assume that the clinical therapy they received included some therapy or strategies aimed to improve their speaking difficulties. In summary, it is highly likely that therapy included activities to improve speaking ability, although the actual amount of therapeutic input may be over-estimated.</p><p>The amount of therapy received by each of our patients can be seen in Figure <ref type="figure" target="#fig_1">2</ref>, and we observe that the majority of our patients received less than currently recommended (3-4 h per week) <ref type="bibr" target="#b27">(NICE, 2013)</ref>. Nevertheless, it might be close to the actual amount of therapy typically received, given that recent national audit data shows that the target amount of therapy is frequently unmet due to time spent on administration (therapy planning and documenting), and patient factors (medical instability and fatigue) <ref type="bibr" target="#b9">(Clarke et al., 2018)</ref>. There may also be a regional disparity in the amount of therapy provided by the National Health Service in the UK due to differences in service structure <ref type="bibr">(SSNAP, 2017)</ref>. Our study capitalized on this regional variability to reveal the influence of therapy.</p><p>An advantage of clinical therapy, over experimental therapy, is that clinical therapy is tailored around the patient's personal needs, goals and learning style. A natural disadvantage follows, namely that therapy differs for everybody, even if the overall goal of improving speaking remains the same. Another disadvantage is that the amount of clinical therapy received is typically lower than that reported in experimental trials. Although fewer hours of therapy could have desensitized our study and resulted in false negative results, (i) this was not the case and (ii) by analysing effects of what is typically received, rather than ideally received, we reduce the gap between what is often researched, and what is actually being delivered. Focusing retrospectively on clinical therapy also allows us to assess how well patients recovered after receiving no speech and language therapy, without facing ethical issues related to prospectively withholding therapy.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Patient-reported outcome measures of speaking ability</head><p>Participants retrospectively and categorically rated their communicative ability at three fixed time points after stroke onset: one week, one month and one year. For each time point, they rated their ability to speak. We categorized these ratings as: Severe when patients were unable to produce any voluntary speech due to aphasia, dysarthria and/or apraxia, as opposed to a lack of consciousness; Moderate when patients were able to produce words but not sentences; Mild when they could produce lexically meaningful short sentences; or Normal when they did not report an impairment. Speech therapists support and encourage patients to provide more details where necessary, to ensure a correct understanding of their difficulties (for example, differentiating fluent aphasia from non-fluent aphasia). Specific types of speech production impairments, e.g., word-finding difficulty versus articulatory difficulty were not differentiated in the patient-reported outcome measure but were examined in our objective assessments (see below). Carers were encouraged to provide their own report of patients' abilities and therapy, either to supplement the patient's report, or to substitute it if the patient had memory or other cognitive impairments that prevent them from providing sufficient details. Our sample of 143 patients did not include any patients where the carer and patient gave inconsistent reports (15 had already been excluded for this reason).</p><p>'Improvement' from one time point to another was denoted by any change in category (Severe → Moderate → Mild → Normal), as this represents a clinically meaningful improvement, being both functionally important, and indicating a reduction in impairment. The degree of improvement was calculated by assigning each patient a score of 0 (no change in category), 1 (from Severe to Moderate, or from Moderate to Mild), 2 (from Severe to Mild, or from Moderate to Normal), or 3 (from Severe to Normal).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Comprehensive Aphasia Test</head><p>All patients were assessed with an objective language and cognitive assessment, the Comprehensive Aphasia Test (CAT) <ref type="bibr" target="#b35">(Swinburn et al., 2004)</ref>. The CAT is a fully standardized test battery, which consists of a total of 27 different tasks. The current study selected 3 speaking measures from the CAT to evaluate therapy effects: (1) repetition, a composite measure of a patient's ability to repeat heard words (e.g., plant), non-words (e.g., trimpy), complex words (e.g., president), sentences and digit strings; (2) spoken naming, a composite measure of object naming, action naming and verbal fluency, and (3) spoken picture description, which measures connected speech, including appropriateness of information-carrying words, grammatical accuracy, syntactic variability and speed of production. Additionally, we controlled for the impact of nonspeech (perceptual and semantic) impairments on the ability to perform our speaking tasks by factoring out performance on two other CAT tasks: (4) auditory word comprehension, which measures the patient's ability to match pictures to a heard word, in the presence of phonological and semantic distractors. This was included because poor auditory word comprehension will affect the ability to repeat words; and (5) semantic memory, which measures the ability to perceive pictures and identify semantic links (e.g., monkey and banana). This was included because poor performance on this task will affect the ability to name objects and describe pictures.</p><p>To compare performance on different tasks, raw scores are converted (through a non-linear transformation, see the CAT manual for more details) into T-scores, which represent how well the patient performed relative to an independent sample of patients with aphasia. A T-score of 50 indicates the mean of the patient sample used to standardize the CAT, whereas a T-score of 60 represents one standard deviation above the mean. Lower scores indicate poorer performance. T-scores can be compared using parametric statistics because they are normally distributed.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Statistical analysis of therapy effects on behaviour</head><p>All statistical analyses of recovery related to therapy were performed in IBM SPSS Statistics (version 25.0), using 2-tailed p values. Two different types of regression analysis were used for the two different outcome measures. Binary logistic regression was used to assess the effect of therapy (i.e., a binary outcome of improvement or no improvement) on patient-reported outcome measures between one week and one month, and between one month and one year. Multiple linear regression was used to assess the effect of therapy on the linear CAT Naming, Repetition, and Spoken Picture Description scores. Each of these 5 analyses were performed twice (10 analyses in total) with therapy either treated as a binary variable (presence versus absence of therapy in the first month after stroke) or a continuous variable (number of therapy hours in the first month after stroke).</p><p>All 10 analyses factored out variance of no interest by including the following covariates: initial severity (Severe or Moderate), age at stroke, handedness, left hemisphere lesion size and right hemisphere lesion size. In addition, amount of later therapy (between one month and one year) was factored out of all analyses except improvement between one week and one month. For the analyses using CAT scores, we also factored out time post-stroke that the CAT was administered, semantic matching scores from the CAT (to control for object recognition and semantic memory) and auditory word comprehension scores from the CAT (to control for auditory perception and comprehension).</p><p>We are confident that there was minimal collinearity in the data because none of the analyses yielded Tolerance values of less than 0.1, nor Variance Inflation Factor (VIF) values that were greater than 10. Moreover, none of our independent variables have correlation values greater than 0.7 (see Supplemental Figure <ref type="figure" target="#fig_0">1</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Lesion analyses</head><p>High-resolution (1 mm x 1 mm x 1 mm), whole brain T1-weighted structural brain images were acquired for all patients on research-dedicated scanners at the Wellcome Centre for Human Neuroimaging and the Birkbeck-UCL Centre for Neuroimaging. The MRI scanners used were all from Siemens Healthcare (Erlangen, Germany): 40 patients were imaged on a 3 T Trio scanner, 42 on a 3 T Prisma scanner, 23 on a 1.5 T Sonata scanner, 37 on a 1.5 T Avanto scanner, and 1 on a 3 T Allegra scanner.</p><p>Using standard procedures within SPM software (Wellcome Centre for Human Neuroimaging, London, UK; <ref type="url" target="https://www.fil.ion.ucl.ac.uk/spm/">https://www.fil.ion.ucl.ac.uk/spm/</ref>), running in MATLAB environment (2018a Mathworks, Sherbon, MA, USA), each T1-weighted image was spatially normalized (to the MNI template) and converted into a quantitative assessment of structural abnormality that is independent of the scanner used <ref type="bibr" target="#b32">(Seghier et al., 2008)</ref>. At each voxel, this "fuzzy lesion image" encodes the degree of abnormality on a continuous scale from 0 (completely normal) to 1 (completely abnormal) relative to normative data from a sample of 64 neurologically-intact controls. To delineate the lesions, estimate lesion volume, and generate lesion overlap maps, each fuzzy lesion image was thresholded into a "binary lesion image" (i.e., lesion/no lesion). The abnormality threshold used was 0.3 (U value, on the 0-1 scale described above), as recommended in <ref type="bibr" target="#b32">Seghier et al. (2008)</ref>, after optimization from data collected on our scanners.</p><p>To investigate whether lesion site differed in patients who did and did not receive early clinical therapy, we entered the whole brain fuzzy images into a voxel-based morphometry (VBM; <ref type="bibr" target="#b1">(Ashburner &amp; Friston, 2000)</ref>) analysis performed in SPM12, using the general linear model. Like other voxel-based lesion symptom mapping (VLSM) methods, VBM searches the whole brain for voxels where local brain structure varies with a symptom or other variable of interest (here the presence or absence of therapy or the amount of therapy). Many previous studies have demonstrated the sensitivity of VBM/VSLM but there are also limitations to the approach <ref type="bibr" target="#b13">(Gajardo-Vidal et al., 2018;</ref><ref type="bibr" target="#b20">Ivanova et al., 2021;</ref><ref type="bibr" target="#b39">Zhang et al., 2014)</ref>. For example, the effect of damage to one area may depend on the presence or absence of damage to another area. Understanding such combinatorics requires multivariate lesion analyses on large samples of patients but as these methods are still in their infancy and have numerous interpretation problems <ref type="bibr" target="#b20">(Ivanova et al., 2021)</ref> they were not used in the current study.</p><p>The fuzzy images used in our VBM analysis index the degree to which each voxel differs from the normal range and therefore avoids reliance on binary cut-offs <ref type="bibr" target="#b13">(Gajardo-Vidal et al., 2018)</ref>. The statistical model for our VBM was an ANOVA with four different independent groups of fuzzy images, with unequal variance: (1) Severe initial severity and early clinical therapy (n = 59); (2) Severe initial severity and no early therapy (n = 49); (3) Moderate initial severity and early clinical therapy (n = 20); and (4) Moderate initial severity and no early therapy (n = 15). The statistical contrasts computed the main effects of Therapy versus No Therapy (across initial severity), Severe versus Moderate initial severity (across therapy groups), and the interaction between therapy and initial severity.</p><p>To investigate whether lesion site differed in patients who received more versus less therapy, we repeated the four-group analysis again, this time including two covariates (i.e., ANCOVA): (1) number of hours of early therapy; and (2) number of hours of later therapy. The results from both analyses (ANOVA and ANCOVA) are reported at a significance level of p &lt; 0.05 corrected for multiple comparisons in extent or in height within our left hemisphere search volume, defined as all the voxels (36,037 = 288.3 cm 3 ) that were damaged in at least 10 of the 143 patients in our sample.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head><p>When early clinical therapy was treated as a binary measure, we identified two significant effects (Table <ref type="table" target="#tab_1">3</ref>): compared to no therapy, patients who received early clinical therapy had better (i) patient-reported improvement at one month and (ii) Naming scores when objectively assessed with the Comprehensive Aphasia Test (CAT). A significant effect of hours of later therapy was also seen on Naming (p = 0.036) at the time of the CAT assessment.</p><p>When early clinical therapy was treated as a continuous measure, we also found that patient-reported improvement at one year was positively related to the number of hours of early therapy. This was observed across the whole sample (n = 143, see Table <ref type="table" target="#tab_1">3</ref>). These results remained significant when the one patient who received an exceptional amount of early therapy (30 h, see Figure <ref type="figure" target="#fig_1">2</ref> in the Moderate initial severity group) was removed from the analyses. Furthermore, the results did not change when patients with outlying scores on Naming (n = 6) and Repetition (n = 4) were also removed from the relevant analyses (see Table <ref type="table" target="#tab_2">4</ref>). There were no significant improvements related to later therapy in the analyses using continuous measures.</p><p>The differing one-month and one-year outcomes after varying therapy amounts are illustrated in Figure <ref type="figure" target="#fig_2">3</ref>. At one month (upper part of Figure <ref type="figure" target="#fig_2">3</ref>), the number of patients with no improvement is lower for those who reported receiving more than 4 h of therapy, but it does not continue to decrease as the number of hours of therapy increases. In contrast, at one year (lower part of Figure <ref type="figure" target="#fig_2">3</ref>), the number of patients who improved is higher after 13-30 h of early therapy compared to 4-12 h of early therapy.</p><p>Figure <ref type="figure" target="#fig_3">4</ref> illustrates patient outcomes from one week through to one year in four different groups of patients who either had: (1) Severe initial severity and early clinical therapy (n = 39), (2) Severe initial severity and no early clinical therapy (n = 34), (3) Moderate initial severity and early clinical therapy (n =  15), or (4) Moderate initial severity and no early clinical therapy (n = 11). To maximize between-group differences in the amount of early therapy, we excluded 14 patients who received 1-3 h of early therapy (in first month). To focus on the influence of early therapy, we also excluded 30 patients who received 50 h or more of later therapy (between one month and one year). After these exclusions, the average number of hours of early therapy was: 9 (Severe group, with therapy) and 7 (Moderate group with therapy), compared to zero in both the groups with No Therapy. The average amount of later therapy was 21.7 (Severe group with early therapy), 20.5 (Severe group with no early therapy), 22.5 (Moderate group with early therapy) and 10.9 h (Moderate group with no early therapy). It was not possible to match later therapy in the Moderate groups more closely because of the smaller group size. Finally, the lesion analyses show that poorer outcomes in patients who did not receive early therapy could not be explained by (A) larger lesion sites or (B) more damage to regions required for recovery because global and local brain structure did not vary between therapy groups; nor did it depend on the number of hours of early therapy received. The same analyses were, nevertheless, highly sensitive to two other effects. First, in both analyses (with and without covariates), patients who had Severe initial severity had more extensive damage to the left premotor cortex and underlying white matter (see row A of Figure <ref type="figure" target="#fig_4">5</ref>). This was significant, after correction for multiple comparisons within the left hemisphere search volume in both height and extent (peak Z score = 4.5 at MNI co-ordinates [-48, -2, +24], with 3679 voxels at p &lt; 0.001 uncorrected). Second, in the analysis with early and later therapy added as covariates, there was a significant effect of later therapy: Patients who received more hours of later therapy had more extensive lesions in the white matter beneath the left  superior temporal gyrus. This was significant, after correction for multiple comparisons within the left hemisphere search volume in both height and extent (peak Z score = 4.34 at MNI co-ordinates [-42, -40, +8], with 384 voxels at p &lt; 0.001 uncorrected). The latter result suggests that patients with damage involving this part of the left temporal lobe required, or were offered, more therapy.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>In a review of the literature comparing the effect of speech and language therapy on speaking outcomes, we found no evidence that therapy in the first month after stroke resulted in long-term behavioural gains (see Supplemental Material, Section 1). The majority of these studies investigated experimental therapy, in varying amountsbut even the study by <ref type="bibr" target="#b5">Bowen et al. (2012)</ref>, which closely resembled our study by investigating a relatively little amount of early clinical therapy, did not find a significant benefit of therapy. We hypothesized that these studies might not have been able to detect the beneficial effect of therapy because of their small sample sizes, or because they did not control for the multiple non-therapy factors that are known to influence recovery, including initial severity, left and right hemisphere lesion size and site, age at stroke, therapy received between the intervention period and the follow-up time point, and other neuropsychological impairments. When we controlled for all these factors, we found evidence for both short-and long-term speaking improvements in those who received early therapy.</p><p>In the Introduction, we distinguished between three different scenarios. The first is when better recovery is observed in patients who (A) did versus did not receive early clinical speech and language therapy (i.e., binary therapy analyses), and (B) had greater versus fewer hours of early therapy (i.e., continuous therapy analyses). We did not find an effect of both (A) and (B) on the same outcome measure, therefore this scenario is not relevant here.</p><p>The second scenario is when only (B) is true (better recovery in patients who had greater versus fewer hours of early therapy). The positive relationship we found between the number of hours of early therapy and patient-reported outcome at one year post-stroke may be explained by therapy being more beneficial when the amount delivered is sufficiently high. At one month post-stroke, proportionally more patients recovered if they received 4-12 h of therapy compared to 0-3 h of therapy (see Figure <ref type="figure" target="#fig_2">3</ref>) but this did not reach significance.</p><p>The third scenario is when only (A) is true (i.e., better recovery in patients who did, versus did not, receive early clinical speech and language therapy). This was the case for one month outcomes, and Naming ability at the time of the CAT. Below, we discuss alternative interpretations of our findings in relation to these two scenarios, along with the limitations of our study, and new directions for future studies.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Interpreting the long-term benefits in those who received early therapy</head><p>We offer two different speculative explanations that might individually, or in combination with one another, explain our findings. First, a few hours of early therapy in the first month after stroke may be sufficient to (i) impart learning strategies that can be used by the patient with their families to facilitate recovery, (ii) motivate patients to self-manage extensive practice and training of functional skills, and/or (iii) encourage and facilitate patients to join communication support groups that positively influence their recovery. Such activities could explain why we found a significantly greater improvement for patient-rated outcomes from one month to one year (i.e., after the early therapy period) when patients received more early therapy. In other words, we are suggesting that the patients who received therapy may have continued to practise and benefit from the self-management strategies that they were taught early post-stroke, compared to those who did not receive therapy and who had little/no guidance for recovery. Examples of self-management strategies that our patients described include (i) reading aloud from newspapers or magazine articles, (ii) identifying personally-relevant key words around the home, and increasing their salience in daily conversation, and (iii) using school literacy books. If this interpretation is correct, it motivates future research to understand more about these therapeutic activities, both those done in a clinical setting with a therapist, and those done outside of the clinic (including activities not traditionally seen as 'therapy', such as attending a stroke club).</p><p>Second, better outcomes in patients who received early clinical therapy were not the consequence of the therapy itself but instead reflect other factors which influence early therapy provision (or lack thereof). Patients may be prioritized over others for therapy if they either have greater potential to benefit, or better resources and/or social support in place to support their therapy (see Figure <ref type="figure" target="#fig_0">1</ref>). For example, if a patient has better general health, greater motivation and attention, early signs of language improvement, or extra family support, therapists may use these assets to the patient's advantage, capitalizing on their recovery potential. If those patients who received early therapy also enjoyed a positive therapeutic relationship, it may have further encouraged and enhanced the two-way engagement needed for successful rehabilitation <ref type="bibr" target="#b23">(Lawton et al., 2018)</ref>. On the other hand, patients who have poorer health, concomitant impairments, less motivation, or who are socially and/or technologically isolated may not be as able to engage in therapy as quickly, or may need rehabilitation from other professionals firstdelaying speech and language therapy. These patients may also require further support to enhance their volition to engage with the therapy <ref type="bibr" target="#b18">(Hart et al., 2019)</ref>.</p><p>If this interpretation is correct, it highlights the need to understand in much greater detail the reasons why therapy may be prioritized or delayedbe they patient factors (e.g., cognitive, physical, psychosocial etc.) or service delivery factors (e.g., limited therapy resources, long waiting lists, logistics of reaching patients in the community etc.), see Figure <ref type="figure" target="#fig_0">1</ref>. Whilst we already have some understanding of why patients do not receive the recommended amounts of therapy (medical instability, fatigue, administration and planning <ref type="bibr" target="#b9">(Clarke et al., 2018)</ref>), we propose that a holistic and multidisciplinary understanding of speech therapy prioritization and resource allocation will provide new insights into the factors that need to be entered into predictive models of outcome after stroke <ref type="bibr" target="#b17">(Godecke et al., 2013;</ref><ref type="bibr" target="#b19">Hope et al., 2013)</ref>. This will enable better treatment planning, which keeps the patient at the core of the rehabilitation model and takes into account all of the factors which may influence their recovery.</p><p>Both of these speculative interpretations warrant further investigation, and highlight important directions for future studies. Regardless of which interpretation is correct, the early interaction between the patient and the therapeutic activity may harness and boost the neuroplastic changes that take place in the early weeks after stroke, thereby improving language outcomes beyond any spontaneous recovery <ref type="bibr" target="#b29">(Nouwens et al., 2015)</ref> and leading to greater behavioural changes that are not lost in subsequent months.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Limitations and future directions</head><p>As a retrospective analysis, it was impossible to control the many variables known to affect language outcomes at the point of entry into the study. We tackled this by factoring out the influence of many variables that are not usually controlled (e.g., initial severity and lesion size). However, other sources of variance may have biased the results as discussed below.</p><p>The first issue relates to the reliability of retrospective patient-reported outcome measures (PROMs) which depend on (i) the patient's memory for the therapy received and the timing of their recovery; (ii) insight into own ability that might be more accurate for those who make a better recovery; and (iii) optimism or pessimism bias, such that patients who reported receiving more therapy may have reported better language outcomes due to recalling a positive experience with therapist input, rather than reflecting genuine language improvement. Recognizing the challenges posed by PROM data, we included objective measures of spoken language as well as the subjective measures, and demonstrated that Naming ability was better in those who did, versus did not receive early clinical therapy.</p><p>A second limitation is that we controlled variability measured in the chronic rather than acute stage post-stroke. Future studies would benefit from a detailed understanding of how the provision and benefits of early therapy depend on variables measured in the first week or two after stroke, including perceptual and cognitive impairments, initial severity of language symptoms, medical history, mental health, fatigue, attention, motivation, participation, education level, socioeconomic status (see Figure <ref type="figure" target="#fig_0">1</ref>). This would help us to distinguish whether better outcomes in those who received therapy were the consequence of the therapy itself or a better potential to recover, or a combination of the two.</p><p>A third limitation is that, although we found no evidence that the Therapy and No Therapy groups differed in lesion size or damage to any part of the brain, it remains possible that those who made a poor recovery in the No Therapy group had a critical combination of damage that precluded recovery. This could be investigated in future by multivariate lesion analyses that are constrained by prior knowledge of the critical combination of damage that impedes recovery.</p><p>A fourth limitation is the lack of specific detail of therapy content, duration and frequency, done within and outside of the clinic. Patients' estimates of their therapy may not reflect the amount of actual therapeutic input received. For example, a therapy session reported to last one hour may involve very few therapeutic activities targeting speaking impairments, e.g., if the therapist spent more time supporting psychological well-being. Further studies should i) focus on the proportion of time given to language-related therapeutic activities, rather than the less-exact 'number of hours' measure, ii) obtain more detail on the diverse contexts in which therapy may occur and (iii) ask patients to formally record their "therapy homework" and other language practice activities. By quantifying the number of specific therapeutic inputs, a measure of cumulative intervention intensity can be calculated <ref type="bibr" target="#b8">(Brogan et al., 2020)</ref>, and evaluated alongside all the other factors found to influence inter-patient variability in recovery (e.g., patients' physical and mental health, cognitive abilities, level of engagement, demographics, social support). Ultimately, this will improve predictions of outcomes and the response to therapy at the individual patient level <ref type="bibr" target="#b0">(Aguilar et al., 2018)</ref>. Such studies would also offer a deeper insight into the therapeutic ingredients driving positive behavioural change and lead to more precise guidelines in the type, content and duration of the therapy recommended to stroke survivors with severe aphasia.</p><p>Finally, we note that, although we found that patients who received more hours of early therapy had better outcomes at one year post-stroke than those who received fewer hours, we are not able to infer what the optimal number of hours would be because no patients in our sample reported receiving more than 30 h of therapy in the first month.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conclusions</head><p>In a relatively large sample of stroke survivors with moderate-to-severe aphasia, those who reported receiving clinical speech and language therapy in the first month after their stroke achieved better long-term speaking abilities than those who reported not receiving therapy. This was observed after controlling for: time post-stroke at test, left and right hemisphere lesion size, initial severity of speaking impairment, amount of later therapy and speech comprehension ability. We suggest two, non-mutually exclusive, conclusions. The first is that early therapy may help patients develop self-management strategies that have a longterm benefit on their recovery. The second is that patients who receive more early clinical therapy have a better potential for recovery due to other influencing factors (Figure <ref type="figure" target="#fig_0">1</ref>). If this conclusion is correct, we need to first understand the reasons why patients do and do not receive early therapy, and then devise a framework for measuring and entering these reasons into predictive models of individual-level outcomes and response to therapy. Our retrospective study also has implications for future therapy studies, and may inform directions for future trials: first by emphasising the factors that need to be controlled, second by identifying additional variables which may influence outcomes, and third by highlighting the benefits of combining objective behavioural assessments with patient-reported outcome measures of language function.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Figure 1 .</head><label>1</label><figDesc>Figure1. Factors that may affect the provision of speech therapy, and recovery and response to therapy.</figDesc><graphic coords="4,80.50,449.75,330.26,169.06" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Figure 2 .</head><label>2</label><figDesc>Figure2. Amount of early therapy (hours) reported by each patient, according to whether the initial severity of symptoms was Severe or Moderate.</figDesc><graphic coords="8,80.50,449.63,330.25,169.23" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Figure 3 .</head><label>3</label><figDesc>Figure 3. Degree of improvement from one week to one month, and one month to one year, according to five different patient-reported therapy amounts. The colour of the bar indicates the degree of improvement: Purple = no change in score, green = a change of one (e.g., Severe to Moderate, Moderate to Mild), orange = a change of two (Severe to Mild, Moderate to Normal) and grey = a change of three (Severe to Normal).</figDesc><graphic coords="14,80.50,53.29,329.75,388.35" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Figure 4 .</head><label>4</label><figDesc>Figure4. Degree of improvement for four patient groups with either Severe or Moderate initial severity, and who reported either no early therapy or more than 4 h of early Therapy.</figDesc><graphic coords="15,80.50,53.29,329.75,304.10" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>Figure 5 .</head><label>5</label><figDesc>Figure 5. Comparison of lesion sites across the four different groups. Lesion site results after assigning the 143 patients to four groups according to initial severity (Severe versus Moderate) and the provision of therapy (Yes versus No). Top row (A) shows the brain regions where damage was significantly greater in those with Severe versus Moderate initial severity. The sagittal, coronal and axial slices are at the co-ordinates of the most significant group difference (-48, -2, +24). Rows B to E show the lesion overlap maps (showing the frequency of damage) for the four groups at the same co-ordinates. From top to bottom, B) Patients with Severe initial severity who received Therapy (n = 59); C) Patients with Severe initial severity who did not receive therapy (n = 49); D) Patients with Moderate initial severity who received Therapy (n = 20); E) Patients with Moderate initial severity who did not receive therapy (n = 15). The colour scale indicates percentage of patients for each group.</figDesc><graphic coords="16,96.38,53.29,300.71,473.33" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1 .</head><label>1</label><figDesc>Patient characteristics.</figDesc><table><row><cell>Severe No Therapy Therapy ▴ No Therapy Therapy ▴ Moderate</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_1"><head>Table 3 .</head><label>3</label><figDesc>Outcomes in 143 patients who reported (i) whether they did versus did not receive early therapy and (ii) varying amounts of early therapy.Initial severity (Severe or Moderate), handedness, age at stroke, left hemisphere lesion size, right hemisphere lesion size, (all models), amount of later therapy (all models except one month), semantic memory CAT scores, auditory word comprehension CAT scores, and time post-stroke of CAT (for Naming, Repetition and Spoken Picture Description).</figDesc><table><row><cell></cell><cell></cell><cell></cell><cell>Model</cell><cell></cell><cell></cell></row><row><cell></cell><cell>Outcome measure</cell><cell>R 2</cell><cell>significance</cell><cell cols="2">Standardized Beta P (2 tailed)</cell></row><row><cell cols="2">Binary analyses: Early therapy or none</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>1</cell><cell>Patient-reported improvement at one</cell><cell>.203</cell><cell>.002</cell><cell>2.256</cell><cell>.045</cell></row><row><cell></cell><cell>month</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>2</cell><cell cols="2">Patient-reported improvement at one year .186</cell><cell>.020</cell><cell>1.779</cell><cell>.213</cell></row><row><cell>3</cell><cell>Naming</cell><cell>.557</cell><cell>.000</cell><cell>.158</cell><cell>.013</cell></row><row><cell>4</cell><cell>Repetition</cell><cell>.462</cell><cell>.000</cell><cell>.109</cell><cell>.112</cell></row><row><cell>5</cell><cell>Spoken Picture Description</cell><cell>.499</cell><cell>.000</cell><cell>.043</cell><cell>.517</cell></row><row><cell cols="2">Continuous analyses: hours of early therapy</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>6</cell><cell>Patient-reported improvement at one</cell><cell>.172</cell><cell>.008</cell><cell>1.018</cell><cell>.551</cell></row><row><cell></cell><cell>month</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>7</cell><cell cols="2">Patient-reported improvement at one year .222</cell><cell>.005</cell><cell>1.117</cell><cell>.045</cell></row><row><cell>8</cell><cell>Naming</cell><cell>.540</cell><cell>.000</cell><cell>.074</cell><cell>.245</cell></row><row><cell>9</cell><cell>Repetition</cell><cell>.460</cell><cell>.000</cell><cell>.099</cell><cell>.147</cell></row><row><cell cols="2">10 Spoken Picture Description</cell><cell>.499</cell><cell>.000</cell><cell>.044</cell><cell>.500</cell></row><row><cell cols="2">Covariates of no interest:</cell><cell></cell><cell></cell><cell></cell><cell></cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_2"><head>Table 4 .</head><label>4</label><figDesc>Outcomes in patients who reported (i) whether they did versus did not receive early therapy and (ii) varying amounts of early therapy, with outliers removed from analyses.</figDesc><table><row><cell></cell><cell></cell><cell></cell><cell>Model</cell><cell></cell><cell></cell></row><row><cell></cell><cell>Outcome measure</cell><cell>R 2</cell><cell>significance</cell><cell cols="2">Standardized Beta P (2 tailed)</cell></row><row><cell cols="2">Binary analyses: Early therapy or none</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>1</cell><cell>Patient-reported improvement at one</cell><cell>.216</cell><cell>.001</cell><cell>2.455</cell><cell>.030</cell></row><row><cell></cell><cell>month</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>2</cell><cell cols="2">Patient-reported improvement at one year .183</cell><cell>.023</cell><cell>1.765</cell><cell>.220</cell></row><row><cell>3</cell><cell>Naming</cell><cell>.446</cell><cell>.000</cell><cell>.189</cell><cell>.009</cell></row><row><cell>4</cell><cell>Repetition</cell><cell>.414</cell><cell>.000</cell><cell>.120</cell><cell>.101</cell></row><row><cell>5</cell><cell>Spoken Picture Description</cell><cell>.502</cell><cell>.000</cell><cell>.048</cell><cell>.467</cell></row><row><cell cols="2">Continuous analyses: hours of early therapy</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>6</cell><cell>Patient-reported improvement at one</cell><cell>.187</cell><cell>.004</cell><cell>1.039</cell><cell>.236</cell></row><row><cell></cell><cell>month</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>7</cell><cell cols="2">Patient-reported improvement at one year .218</cell><cell>.006</cell><cell>1.117</cell><cell>.046</cell></row><row><cell>8</cell><cell>Naming</cell><cell>.419</cell><cell>.000</cell><cell>.074</cell><cell>.312</cell></row><row><cell>9</cell><cell>Repetition</cell><cell>.415</cell><cell>.000</cell><cell>.125</cell><cell>.087</cell></row><row><cell cols="2">10 Spoken Picture Description</cell><cell>.504</cell><cell>.000</cell><cell>.068</cell><cell>.303</cell></row><row><cell cols="2">Covariates of no interest: same as above.</cell><cell></cell><cell></cell><cell></cell><cell></cell></row></table><note><p>Outliers: 1 outlier with 30 h of therapy removed from all models. 6 patients with outlying Naming scores removed from Naming analyses. 4 patients with outlying Repetition scores removed from Repetition analyses.</p></note></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" n="6" xml:id="foot_0"><p>S. ROBERTS ET AL.</p></note>
+		</body>
+		<back>
+
+			
+			<div type="acknowledgement">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Acknowledgements</head><p>We thank the patients and their carers for their assistance with our research.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Disclosure statement</head><p>No potential conflict of interest was reported by the author(s).</p></div>
+			</div>
+
+
+			<div type="funding">
+<div><head>Funding</head><p>This work was supported by <rs type="funder">Wellcome</rs> (<rs type="grantNumber">203147/Z/16/Z</rs> and <rs type="grantNumber">205103/Z/16/Z</rs>, C.J.P.), the <rs type="funder">Medical Research Council</rs> (<rs type="grantNumber">MR/M023672/1</rs>, C.J.P.) and the <rs type="funder">Stroke Association</rs> (<rs type="grantNumber">TSA 2014/02</rs>, C.J.P.). This research was funded in whole or in part by <rs type="funder">Wellcome</rs>, through a <rs type="funder">Research Fellowship in Biomedical Science. For the purpose of Open Access</rs>, the author has applied a CC-BY public copyright licence to any author accepted manuscript version arising from this submission.</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_FtbFuQm">
+					<idno type="grant-number">203147/Z/16/Z</idno>
+				</org>
+				<org type="funding" xml:id="_msTpu3a">
+					<idno type="grant-number">205103/Z/16/Z</idno>
+				</org>
+				<org type="funding" xml:id="_4mA28DM">
+					<idno type="grant-number">MR/M023672/1</idno>
+				</org>
+				<org type="funding" xml:id="_FV9aBN3">
+					<idno type="grant-number">TSA 2014/02</idno>
+				</org>
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>J. Price (2021): Better long-term speech outcomes in stroke survivors who received early clinical speech and language therapy: What's driving recovery?, Neuropsychological Rehabilitation,</p></div>
+			</div>
+
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data availability</head><p>The data used in this study are stored in the PLORAS database <ref type="bibr" target="#b31">(Seghier et al., 2016)</ref>.</p></div>
+			</div>
+
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Lesion-site-dependent responses to therapy after aphasic stroke</title>
+		<author>
+			<persName><forename type="first">O</forename><forename type="middle">M</forename><surname>Aguilar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Kerry</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y.-H</forename><surname>Ong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">F</forename><surname>Callaghan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Crinion</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">V J</forename><surname>Woodhead</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M</forename><surname>Hope</surname></persName>
+		</author>
+		<idno type="DOI">10.1136/jnnp-2017-317446</idno>
+		<ptr target="https://doi.org/10.1136/jnnp-2017-317446" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of neurology. Journal of Neurology</title>
+		<imprint>
+			<biblScope unit="volume">89</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page">1352</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+	<note>Neurosurgery &amp; Psychiatry</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Voxel-based morphometry-the methods</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ashburner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<idno type="DOI">10.1006/nimg.2000.0582</idno>
+		<ptr target="https://doi.org/10.1006/nimg.2000.0582" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="issue">6 Pt 1</biblScope>
+			<biblScope unit="page" from="805" to="821" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">A prospective, randomized, parallel group, controlled study of the effect of intensity of speech and language therapy on early recovery from poststroke aphasia</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M O</forename><surname>Bakheit</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Shaw</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Barrett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wood</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Carrington</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Griffiths</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Searle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Koutsi</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/0269215507078486</idno>
+		<ptr target="https://doi.org/10.1177/0269215507078486" />
+	</analytic>
+	<monogr>
+		<title level="j">Clinical Rehabilitation</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="885" to="894" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Aphasia outcome: The interactions between initial severity, lesion size and location</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Benghanem</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Rosso</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Arbizu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Moulton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Dormont</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Leger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Pires</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Samson</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s00415-019-09259-3</idno>
+		<ptr target="https://doi.org/10.1007/s00415-019-09259-3" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Neurology</title>
+		<imprint>
+			<biblScope unit="volume">266</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="1303" to="1309" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Intensity of aphasia therapy, impact on recovery</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">K</forename><surname>Bhogal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Teasell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Speechley</surname></persName>
+		</author>
+		<idno type="DOI">10.1161/01.STR.0000062343.64383.D0</idno>
+		<ptr target="https://doi.org/10.1161/01.STR.0000062343.64383.D0" />
+	</analytic>
+	<monogr>
+		<title level="j">Stroke</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="987" to="993" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Effectiveness of enhanced communication therapy in the first four months after stroke for aphasia and dysarthria: A randomised controlled trial</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Bowen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Hesketh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Patchick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Young</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Davies</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Vail</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">F</forename><surname>Long</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Watkins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Wilkinson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Pearl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A L</forename><surname>Ralph</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Tyrrell</surname></persName>
+		</author>
+		<idno type="DOI">10.1136/bmj.e4407</idno>
+		<ptr target="https://doi.org/10.1136/bmj.e4407" />
+	</analytic>
+	<monogr>
+		<title level="j">BMJ</title>
+		<imprint>
+			<biblScope unit="volume">345</biblScope>
+			<biblScope unit="page">4407</biblScope>
+			<date type="published" when="0131">2012. jul13 1</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Speech and language therapy for aphasia following stroke</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Brady</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Kelly</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Godwin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Enderby</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Campbell</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/14651858.CD000425.pub4</idno>
+		<idno>CD000425</idno>
+		<ptr target="https://doi.org/10.1002/14651858.CD000425.pub4" />
+	</analytic>
+	<monogr>
+		<title level="j">Cochrane Database of Systematic Reviews</title>
+		<imprint>
+			<biblScope unit="issue">6</biblScope>
+			<date type="published" when="2016">2016. 2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Intensive speech and language therapy in patients with chronic aphasia after stroke: A randomised, open-label, blinded-endpoint, controlled trial in a health-care setting</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Breitenstein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Grewe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Flöel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Ziegler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Springer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Martus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Huber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Willmes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">B</forename><surname>Ringelstein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">G</forename><surname>Haeusler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Abel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Glindemann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Domahs</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Regenbrecht</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K.-J</forename><surname>Schlenck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Thomas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Obrig</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>De Langen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Rocker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bamborschke</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S0140-6736(17)30067-3</idno>
+		<ptr target="https://doi.org/10.1016/S0140-6736" />
+	</analytic>
+	<monogr>
+		<title level="j">The Lancet</title>
+		<imprint>
+			<biblScope unit="volume">389</biblScope>
+			<biblScope unit="page" from="30067" to="30070" />
+			<date type="published" when="2017">2017. 10078</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">An exploration of aphasia therapy dosage in the first six months of stroke recovery</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Brogan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Ciccone</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Godecke</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/09602011.2020.1776135</idno>
+		<ptr target="https://doi.org/10.1080/09602011.2020.1776135" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychological Rehabilitation</title>
+		<imprint>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Why do stroke survivors not receive recommended amounts of active therapy? Findings from the ReAcT study, a mixed-methods case-study evaluation in eight stroke units</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Clarke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L.-J</forename><surname>Burton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">F</forename><surname>Tyson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Rodgers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Drummond</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Palmer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Hoffman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Prescott</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Tyrrell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Brkic</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Grenfell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Forster</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/0269215518765329</idno>
+		<ptr target="https://doi.org/10.1177/0269215518765329" />
+	</analytic>
+	<monogr>
+		<title level="j">Clinical Rehabilitation</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page" from="1119" to="1132" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Early Rehabilitation after stroke: A narrative review</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">R</forename><surname>Coleman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Moudgal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Lang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">I</forename><surname>Hyacinth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><forename type="middle">O</forename><surname>Awosika</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">M</forename><surname>Kissela</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Feng</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s11883-017-0686-6</idno>
+		<ptr target="https://doi.org/10.1007/s11883-017-0686-6" />
+	</analytic>
+	<monogr>
+		<title level="j">Current Atherosclerosis Reports</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page">59</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Intensive versus regular speech therapy in global aphasia: A controlled study</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Denes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Perazzolo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Piani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Piccione</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/02687039608248418</idno>
+		<ptr target="https://doi.org/10.1080/02687039608248418" />
+	</analytic>
+	<monogr>
+		<title level="j">Aphasiology</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="385" to="394" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Intensive versus distributed aphasia therapy: A nonrandomized, parallel-group, dosage-controlled study</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Dignam</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Copland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Mckinnon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Burfein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>O'brien</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Farrell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Rodriguez</surname></persName>
+		</author>
+		<idno type="DOI">10.1161/STROKEAHA.115.009522</idno>
+		<ptr target="https://doi.org/10.1161/STROKEAHA.115.009522" />
+	</analytic>
+	<monogr>
+		<title level="j">Stroke</title>
+		<imprint>
+			<biblScope unit="volume">46</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page" from="2206" to="2211" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">How distributed processing produces false negatives in voxel-based lesion-deficit analyses</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gajardo-Vidal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Lorca-Puls</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">T</forename><surname>Crinion</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>White</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M H</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Ludersdorfer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Green</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Bowman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuropsychologia.2018.02.025</idno>
+		<ptr target="https://doi.org/10.1016/j.neuropsychologia.2018.02.025" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychologia</title>
+		<imprint>
+			<biblScope unit="volume">115</biblScope>
+			<biblScope unit="page" from="124" to="133" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">A randomized control trial of intensive aphasia therapy after acute stroke: The very Early Rehabilitation for SpEech (VERSE) study</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Godecke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Armstrong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Rai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Ciccone</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Rose</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Middleton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Whitworth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Holland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Ellery</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">J</forename><surname>Hankey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Cadilhac</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Bernhardt</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/1747493020961926</idno>
+		<ptr target="https://doi.org/10.1177/1747493020961926" />
+	</analytic>
+	<monogr>
+		<title level="j">International Journal of Stroke</title>
+		<imprint>
+			<date type="published" when="2020">2020. 1747493020961926</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">A comparison of aphasia therapy outcomes before and after a Very Early Rehabilitation programme following stroke</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Godecke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">A</forename><surname>Ciccone</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">S</forename><surname>Granger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Rai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>West</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Cream</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Cartwright</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">J</forename><surname>Hankey</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/1460-6984.12074</idno>
+		<ptr target="https://doi.org/10.1111/1460-6984.12074" />
+	</analytic>
+	<monogr>
+		<title level="j">International Journal of Language &amp; Communication Disorders</title>
+		<imprint>
+			<biblScope unit="volume">49</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="149" to="161" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Very early poststroke aphasia therapy: A pilot randomized controlled efficacy trial</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Godecke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Hird</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">E</forename><surname>Lalor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Rai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">R</forename><surname>Phillips</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1747-4949.2011.00631.x</idno>
+		<ptr target="https://doi.org/10.1111/j.1747-4949.2011.00631.x" />
+	</analytic>
+	<monogr>
+		<title level="j">International Journal of Stroke</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page" from="635" to="644" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Amount of therapy matters in very early aphasia rehabilitation after stroke: A clinical prognostic model</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Godecke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Rai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Ciccone</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Armstrong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Granger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">J</forename><surname>Hankey</surname></persName>
+		</author>
+		<idno type="DOI">10.1055/s-0033-1358369</idno>
+		<ptr target="https://doi.org/10.1055/s-0033-1358369" />
+	</analytic>
+	<monogr>
+		<title level="j">Seminars in Speech and Language</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="129" to="141" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">A theory-driven system for the specification of rehabilitation treatments</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Hart</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Dijkers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Whyte</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">S</forename><surname>Turkstra</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Zanca</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Packel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Van Stan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ferraro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Chen</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.apmr.2018.09.109</idno>
+		<ptr target="https://doi.org/10.1016/j.apmr.2018.09.109" />
+	</analytic>
+	<monogr>
+		<title level="j">Archives of Physical Medicine and Rehabilitation</title>
+		<imprint>
+			<biblScope unit="volume">100</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="172" to="180" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Predicting outcome and recovery after stroke with lesions extracted from MRI images</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M H</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.nicl.2013.03.005</idno>
+		<ptr target="https://doi.org/10.1016/j.nicl.2013.03.005" />
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage: Clinical</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page" from="424" to="433" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">An empirical comparison of univariate versus multivariate methods for the analysis of brain-behavior mapping</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">V</forename><surname>Ivanova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Herron</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">F</forename><surname>Dronkers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">V</forename><surname>Baldo</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/hbm.25278</idno>
+		<ptr target="https://doi.org/10.1002/hbm.25278" />
+	</analytic>
+	<monogr>
+		<title level="j">Human Brain Mapping</title>
+		<imprint>
+			<biblScope unit="volume">42</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="1070" to="1101" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Effectiveness of speech language therapy either alone or with add-on computer-based language therapy software (Malayalam version) for early post stroke aphasia: A feasibility study</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Kesav</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">L</forename><surname>Vrinda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Sukumaran</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">S</forename><surname>Sarma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">N</forename><surname>Sylaja</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.jns.2017.07.010</idno>
+		<ptr target="https://doi.org/10.1016/j.jns.2017.07.010" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of the Neurological Sciences</title>
+		<imprint>
+			<biblScope unit="volume">380</biblScope>
+			<biblScope unit="page" from="137" to="141" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">A randomized controlled trial on very early speech and language therapy in acute stroke patients with aphasia</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">C</forename><surname>Laska</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Kahan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Hellblom</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Murray</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Von Arbin</surname></persName>
+		</author>
+		<idno type="DOI">10.1159/000329835</idno>
+		<ptr target="https://doi.org/10.1159/000329835" />
+	</analytic>
+	<monogr>
+		<title level="j">Cerebrovascular Diseases Extra</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="66" to="74" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">People with aphasia&apos;s perception of the therapeutic alliance in aphasia rehabilitation post stroke: A thematic analysis</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Lawton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Haddock</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Conroy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Serrant</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Sage</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/02687038.2018.1441365</idno>
+		<ptr target="https://doi.org/10.1080/02687038.2018.1441365" />
+	</analytic>
+	<monogr>
+		<title level="j">Aphasiology</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page" from="1397" to="1417" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">A randomized, rater-blinded, parallel trial of intensive speech therapy in sub-acute post-stroke aphasia: The SP-I-R-IT study</title>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">P</forename><surname>Martins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Leal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Fonseca</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Farrajota</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Aguiar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Fonseca</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Lauterbach</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Gonçalves</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Cary</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Ferreira</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Ferro</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/1460-6984.12018</idno>
+		<ptr target="https://doi.org/10.1111/1460-6984.12018" />
+	</analytic>
+	<monogr>
+		<title level="j">International Journal of Language &amp; Communication Disorders</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="421" to="431" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Early aphasia rehabilitation is associated with functional reactivation of the left inferior frontal gyrus: A pilot study</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Mattioli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Ambrosi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Mascaro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Scarpazza</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Pasquali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Frugoni</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Magoni</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Biagi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Gasparotti</surname></persName>
+		</author>
+		<idno type="DOI">10.1161/STROKEAHA.113.003192</idno>
+		<ptr target="https://doi.org/10.1161/STROKEAHA.113.003192" />
+	</analytic>
+	<monogr>
+		<title level="j">Stroke</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="545" to="552" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">The utility of lesion classification in predicting language and treatment outcomes in chronic stroke-induced aphasia</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">L</forename><surname>Meier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Johnson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Pan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kiran</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s11682-019-00118-3</idno>
+		<ptr target="https://doi.org/10.1007/s11682-019-00118-3" />
+	</analytic>
+	<monogr>
+		<title level="j">Brain Imaging and Behavior</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="1510" to="1525" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<monogr>
+		<title level="m" type="main">Stroke rehabilitation in adults</title>
+		<author>
+			<persName><surname>Nice Nifhace</surname></persName>
+		</author>
+		<ptr target="https://www.nice.org.uk/guidance/cg162/resources/stroke-rehabilitation-in-adults-pdf-35109688408261" />
+		<imprint>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Efficacy of early cognitive-linguistic treatment for aphasia due to stroke: A randomised controlled trial (rotterdam aphasia therapy study-3)</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Nouwens</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>De Lau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">G</forename><surname>Visch-Brink</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">(</forename><surname>Van De Sandt-Koenderman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">F</forename><surname>Lingsma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Goosen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Blom</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Koudstaal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Dippel</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/2396987317698327</idno>
+		<ptr target="https://doi.org/10.1177/2396987317698327" />
+	</analytic>
+	<monogr>
+		<title level="j">European Stroke Journal</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="126" to="136" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Optimal timing of speech and language therapy for aphasia after stroke: More evidence needed</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Nouwens</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">G</forename><surname>Visch-Brink</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Van De Sandt-Koenderman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Dippel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Koudstaal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>De Lau</surname></persName>
+		</author>
+		<idno type="DOI">10.1586/14737175.2015.1058161</idno>
+		<ptr target="https://doi.org/10.1586/14737175.2015.1058161" />
+	</analytic>
+	<monogr>
+		<title level="j">Expert Review of Neurotherapeutics</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page" from="885" to="893" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">A meta-analysis of clinical outcomes in the treatment of aphasia</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">R</forename><surname>Robey</surname></persName>
+		</author>
+		<idno type="DOI">10.1044/jslhr.4101.172</idno>
+		<ptr target="https://doi.org/10.1044/jslhr.4101.172" />
+	</analytic>
+	<monogr>
+		<title level="m">Royal College of Physicians CEaEUobotISWP. Changes over Time: 4 years of data</title>
+		<imprint>
+			<date type="published" when="1998-04">1998. April 2013. March 2017</date>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="page" from="172" to="187" />
+		</imprint>
+	</monogr>
+	<note>Sentinel Stroke National Audit Programme</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Patel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Prejawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ramsden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Selmer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Lim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Browne</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Rae</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Haigh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Ezekiel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M H</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2015.03.083</idno>
+		<ptr target="https://doi.org/10.1016/j.neuroimage.2015.03.083" />
+	</analytic>
+	<monogr>
+		<title level="m">The PLORAS database: A data repository for Predicting Language Outcome and Recovery After stroke</title>
+		<imprint>
+			<date type="published" when="2016">2016</date>
+			<biblScope unit="volume">124</biblScope>
+			<biblScope unit="page" from="1208" to="1212" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Lesion identification using unified segmentation-normalisation models and fuzzy clustering</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ramlackhansingh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Crinion</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2008.03.028</idno>
+		<ptr target="https://doi.org/10.1016/j.neuroimage.2008.03.028" />
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="1253" to="1266" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<monogr>
+		<title level="m" type="main">Clinical audit: Regional results</title>
+		<author>
+			<persName><surname>Ssnap</surname></persName>
+		</author>
+		<ptr target="https://www.strokeaudit.org/results/Clinical-audit/Regional-Results.aspx" />
+		<imprint/>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Efficacy of intensive aphasia therapy in patients with chronic stroke: A randomised controlled trial</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Stahl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Mohr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Büscher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">R</forename><surname>Dreyer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Lucchese</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Pulvermüller</surname></persName>
+		</author>
+		<idno type="DOI">10.1136/jnnp-2017-315962</idno>
+		<ptr target="https://doi.org/10.1136/jnnp-2017-315962" />
+	</analytic>
+	<monogr>
+		<title level="j">Neurosurgery &amp; Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">89</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="586" to="592" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+	<note>Journal of Neurology</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<monogr>
+		<author>
+			<persName><forename type="first">K</forename><surname>Swinburn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Howard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Porter</surname></persName>
+		</author>
+		<title level="m">Comprehensive Aphasia test</title>
+		<imprint>
+			<publisher>Psychology Press</publisher>
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Relative contributions of lesion location and lesion size to predictions of varied language deficits in post-stroke aphasia</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Thye</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Mirman</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.nicl.2018.10.017</idno>
+		<ptr target="https://doi.org/10.1016/j.nicl.2018.10.017" />
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage: Clinical</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="1129" to="1138" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Factors predicting post-stroke aphasia recovery</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Watila</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Balarabe</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.jns.2015.03.020</idno>
+		<ptr target="https://doi.org/10.1016/j.jns.2015.03.020" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of the Neurological Sciences</title>
+		<imprint>
+			<biblScope unit="volume">352</biblScope>
+			<biblScope unit="issue">1-2</biblScope>
+			<biblScope unit="page" from="12" to="18" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Constraint-induced aphasia therapy in the acute stage:What is the key factor for efficacy? A randomized controlled study</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Woldag</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Voigt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Hummelsheim</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/1545968316662707</idno>
+		<ptr target="https://doi.org/10.1177/1545968316662707" />
+	</analytic>
+	<monogr>
+		<title level="j">Neurorehabilitation and Neural Repair</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="72" to="80" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Multivariate lesionsymptom mapping using support vector regression</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">Y</forename><surname>Kimberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">B</forename><surname>Coslett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">F</forename><surname>Schwartz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Wang</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/hbm.22590</idno>
+		<ptr target="https://doi.org/10.1002/hbm.22590" />
+	</analytic>
+	<monogr>
+		<title level="j">Human Brain Mapping</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page" from="5861" to="5876" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

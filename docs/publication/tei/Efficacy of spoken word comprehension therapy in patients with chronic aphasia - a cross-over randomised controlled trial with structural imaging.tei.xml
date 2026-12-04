@@ -1,0 +1,1188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Efficacy of spoken word comprehension therapy in patients with chronic aphasia: A cross-over randomised controlled trial with structural imaging</title>
+				<funder ref="#_G9kcmGf #_EThREBx">
+					<orgName type="full">National Institute for Health Research</orgName>
+					<orgName type="abbreviated">NIHR</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author role="corresp">
+							<persName><forename type="first">Victoria</forename><surname>Fleming</surname></persName>
+							<email>victoria.fleming@ucl.ac.uk</email>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Brain Repair and Rehabilitation</orgName>
+								<orgName type="institution">UCL Queen Square Institute of Neurology</orgName>
+								<address>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Sonia</forename><surname>Brownsett</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="department">School of Health and Rehabilitation Sciences</orgName>
+								<orgName type="institution">The University of Queensland</orgName>
+								<address>
+									<country key="AU">Australia</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff10">
+								<orgName type="department">Centre of Research Excellence in Aphasia Recovery and Rehabilitation</orgName>
+								<address>
+									<country key="AU">Australia</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Anna</forename><surname>Krason</surname></persName>
+							<affiliation key="aff3">
+								<orgName type="department">Department of Psychology and Language Sciences</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Maria</forename><forename type="middle">Andree</forename><surname>Maegli</surname></persName>
+							<affiliation key="aff4">
+								<orgName type="department">Department of Psychology</orgName>
+								<orgName type="institution">Universidad del Valle de Guatemala</orgName>
+								<address>
+									<country key="GT">Guatemala</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Henry</forename><surname>Coley-Fisher</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Brain Repair and Rehabilitation</orgName>
+								<orgName type="institution">UCL Queen Square Institute of Neurology</orgName>
+								<address>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Yean-Hoon</forename><surname>Ong</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Brain Repair and Rehabilitation</orgName>
+								<orgName type="institution">UCL Queen Square Institute of Neurology</orgName>
+								<address>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Davide</forename><surname>Nardo</surname></persName>
+							<affiliation key="aff5">
+								<orgName type="laboratory">MRC Cognition and Brain Sciences Unit</orgName>
+								<orgName type="institution">University of Cambridge</orgName>
+								<address>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Rupert</forename><surname>Leach</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Brain Repair and Rehabilitation</orgName>
+								<orgName type="institution">UCL Queen Square Institute of Neurology</orgName>
+								<address>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">David</forename><surname>Howard</surname></persName>
+							<affiliation key="aff6">
+								<orgName type="department">School of Education, Communication and Language Sciences</orgName>
+								<orgName type="institution">Newcastle University</orgName>
+								<address>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Holly</forename><surname>Robson</surname></persName>
+							<affiliation key="aff7">
+								<orgName type="department">Psychology and Clinical Language Sciences</orgName>
+								<orgName type="institution">University of Reading</orgName>
+								<address>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Elizabeth</forename><surname>Warburton</surname></persName>
+							<affiliation key="aff8">
+								<orgName type="department">Department of Medicine</orgName>
+								<orgName type="institution">University of Cambridge</orgName>
+								<address>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">John</forename><surname>Ashburner</surname></persName>
+							<affiliation key="aff9">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Cathy</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+							<affiliation key="aff9">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Jenny</forename><surname>Crinion</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Institute of Cognitive Neuroscience</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Alexander</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+							<affiliation key="aff11">
+								<orgName type="department">Institute of Cognitive Neuroscience</orgName>
+								<address>
+									<addrLine>17-19 Alexandra House</addrLine>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<region>Queen Square</region>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Efficacy of spoken word comprehension therapy in patients with chronic aphasia: A cross-over randomised controlled trial with structural imaging</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date/>
+						</imprint>
+					</monogr>
+					<idno type="MD5">08A1980D862A2D45C42485E97647265A</idno>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-10-16T14:49+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Objective</head><p>The efficacy of spoken language comprehension therapies for persons with aphasia remains equivocal. We investigated the efficacy of a self-led therapy app, 'Listen-In', and examined the relation between brain structure and therapy response.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Methods</head><p>A cross-over randomised repeated measures trial with five testing time points (12-week intervals), conducted at the university or participant's homes, captured baseline (T1), therapy (T2-T4), and maintenance (T5) effects. Participants with chronic post-stroke aphasia and spoken language comprehension impairments completed consecutive Listen-In and standard care blocks (both 12-weeks with order randomised). Repeated measures ANOVAs compared change in spoken language comprehension on two co-primary outcomes over therapy versus standard care. Three structural MRI scans (T2-T4) for each participant (subgroup, n=25) were analysed using cross-sectional and longitudinal voxel-based morphometry.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head><p>Thirty-five participants completed, on average, 85 hours (IQR=70-100) of Listen-In (therapy first, n=18). The first study-specific co-primary outcome (Auditory Comprehension Test, ACT) showed large and significant improvements for trained spoken words over therapy versus standard care (11%, Cohen's d=1.12). Gains were largely maintained at 12 and 24 weeks. There were no therapy effects on the second standardised co-primary outcome (Comprehensive Aphasia Test: Spoken Words and Sentences). Change on ACT trained words was associated with volume of pre-therapy right hemisphere white matter and post-therapy grey matter tissue density changes in bilateral temporal lobes.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conclusions</head><p>Individuals with chronic aphasia can improve spoken word comprehension many years after stroke. Results contribute to hemispheric debates implicating the right hemisphere in therapy-driven language recovery. Listen-In will soon be available on GooglePlay.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>INTRODUCTION</head><p>Auditory spoken language comprehension impairments are common in individuals with aphasia <ref type="bibr" target="#b0">[1]</ref>, and for many, these remain chronic. Those with severe spoken language comprehension impairments have worse outcomes and higher drop-out rates from rehabilitation programs <ref type="bibr" target="#b1">[2]</ref>. Developing effective evidence-based therapies for such impairments is a priority.</p><p>A recent Cochrane review, and two further randomised controlled trials (RCTs), have provided unequivocal evidence that speech and language therapy (SLT) benefits people with aphasia across multiple language domains <ref type="bibr" target="#b2">[3]</ref><ref type="bibr" target="#b3">[4]</ref><ref type="bibr" target="#b4">[5]</ref>. However, surprisingly few investigations have focused on spoken language comprehension therapies. Several single cases and small group studies have investigated several different approaches (e.g., phonological discrimination training <ref type="bibr" target="#b5">[6,</ref><ref type="bibr" target="#b6">7]</ref>, semantic-based therapies <ref type="bibr" target="#b7">[8]</ref>, or a mixture of both [9]) with inconclusive results. These equivocal findings are unsurprising given the overall small numbers of participants and variability of therapy tasks employed.</p><p>The majority of these studies delivered small doses of therapy (under 20 hours in total). However, reviews of speech and language intervention studies for PWA have revealed that high dose therapies are associated with superior outcomes (~100 hours) <ref type="bibr" target="#b4">[5,</ref><ref type="bibr">10]</ref>. These single case and small group interventions have typically targeted a specific aspect of auditory comprehension (e.g., phonological discrimination). As spoken language comprehension necessitates effective integration of acoustic, phonological, and semantic processing, therapies that only target specific aspects may fail to adequately capture the interactive nature of the system. RCTs of high dose spoken language comprehension therapy are needed, and the absence of such trials motivated this study.</p><p>In Phase 1 we collaborated with persons with aphasia (PWA) and game developers to create a novel gamified therapy application ('Listen-In') that would support self-led high dose therapy by PWA (submitted elsewhere). The therapeutic component of Listen-In involved massed practice of spoken word-to-picture matching (SWPM) challenges that captured the spoken language comprehension system more broadly by incorporating phonological processing (e.g., minimal pair foils) and semantic processing (e.g., semantic foils) as well as the processing of spoken words within more naturalistic auditory scenes (i.e., within phrases and sentences, and within background noise). Here, we present the results of the Phase 2 RCT of Listen-In. We hypothesised that Listen-In would improve spoken word comprehension for trained items in persons with chronic post-stroke aphasia, and that generalisation might occur for untrained items through improvements in phonological processing.</p><p>Previously, patterns of left-hemisphere brain damage have been associated with lexicalbased therapy outcomes in individuals with chronic aphasia <ref type="bibr" target="#b10">[11]</ref>; however, there have been no equivalent studies for spoken word comprehension. Given that specific predictions are clearly premature and that some models of speech processing posit a role for the right hemisphere <ref type="bibr" target="#b11">[12]</ref>, we used a whole-brain analysis with structural MRI (sMRI) to investigate whether the volume of pre-therapy grey and white matter was associated with any therapy effects.</p><p>We also wanted to investigate whether Listen-In therapy induced changes in brain structure, given that experience-dependent changes in grey and white matter structure have been reported in response to these types of repetitive training tasks in healthy individuals <ref type="bibr" target="#b12">[13]</ref>.</p><p>Whilst there have been no longitudinal structural imaging studies of spoken language comprehension therapy, two functional imaging studies of auditory therapy in PWA identified functional changes in the auditory cortex, part of the superior temporal gyrus <ref type="bibr" target="#b6">[7,</ref><ref type="bibr">14]</ref>.</p><p>Functional imaging studies in healthy individuals have identified an antero-lateral gradient of speech processing, away from the auditory cortex along the superior temporal gyrus (STG) <ref type="bibr" target="#b14">[15]</ref>. Given that Listen-In engages the speech perception system, we expected that if brain changes were observed they may be located in the region of the STG. In this analysis, we present a novel application of longitudinal sMRI.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>MATERIALS AND METHODS</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Study design</head><p>We used a cross-over randomised repeated measures design, with five evenly-spaced (iii) scores below 26/30 for comprehension of Spoken Words and 28/32 for Spoken Sentences on the Comprehensive Aphasia Test (CAT) <ref type="bibr" target="#b16">[17]</ref>. Exclusion criteria were: (i) a premorbid significant neurological (e.g., degenerative brain disease) or psychiatric (e.g., major depression) disorder (self-report at screen); (ii) unable to give informed consent. Thirty-eight individuals were enrolled over the course of the study; data are presented for 35 participants who completed both cross-over study blocks (Fig. <ref type="figure" target="#fig_3">2</ref>). All participants gave written informed consent before commencing the study. Participants had a mean age of 61 years (SD=12 years), and mean time since stroke of 76 months (SD=59) (Supplementary Table <ref type="table">3</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>[Figure 2 -CONSORT flow diagram)</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Randomisation and blinding</head><p>A researcher blinded to participants' identities and not involved in enrolment or testing used a randomisation minimisation procedure <ref type="bibr" target="#b17">[18]</ref> to allocate participants to therapy first (Group 1, n=18) or standard care (Group 2, n=17) to minimise potential differences between groups. This method considered severity of spoken language comprehension impairment (Comprehensive Aphasia Test, Spoken Word and Sentence subtests <ref type="bibr" target="#b16">[17]</ref>) and time since stroke with equal weighting.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Intervention and standard care blocks</head><p>The intervention block consisted of 12 weeks of daily self-managed spoken word comprehension therapy (Listen-In) on a computer tablet with a target dose of 100 hours (~80 minutes per day). The standard care block consisted of participants' usual daily activities. The app was developed for the trial, in collaboration with software developers (SoftV) and PWA <ref type="bibr" target="#b18">[19]</ref>. Listen-In therapy consisted of spoken word/phrase/sentence-to-picture matching challenges that users progressed through based on an adaptive algorithm (see Supplementary Material). In each challenge, the participant heard a word presented on its own, or within a phrase or sentence (e.g. 'clock', 'an old clock, 'the man holds a clock') (Supplementary Tables <ref type="table" target="#tab_0">1</ref> and <ref type="table">2</ref>). The target picture (e.g., 'clock') was always flanked by two to five foils, that were a combination of semantic (e.g., 'stopwatch'), phonological (e.g., 'lock' and 'rock'), and unrelated (e.g., 'shoe') foils (Supplementary Fig. <ref type="figure" target="#fig_2">1</ref>). Time participants spent on therapy challenges (in seconds) was recorded by the app daily; automated shut-down after 3 minutes of inactivity ensured high fidelity data on dose.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Outcomes</head><p>The first co-primary outcome assessed spoken language comprehension on two standardised subtests of the CAT <ref type="bibr" target="#b16">[17]</ref>, Spoken Words and Spoken Sentences. Each subtest contained 15 and 16 spoken word and sentence-to-picture matching trials respectively, where the target was always flanked by three foils. Maximum scores were 30 for Spoken Words and 32 for Spoken Sentences, with each trial scored as follows: correct=2 points; correct but repeated or delayed (&gt;5 seconds)=1 point; incorrect=0 points. Raw scores were converted to a percentage for statistical analyses, and are presented as raw scores in Supplementary Table <ref type="table">4</ref>.</p><p>A second study specific co-primary assessment was created (prior to the trial commencing) to measure comprehension of trained and untrained spoken words (see Supplementary Material). The Auditory Comprehension Test (ACT) contained 220 spoken word/phrase/sentence-to-picture matching trials ('items'), that always contained one target picture, and five foils (phonological, semantic, and unrelated) (Supplementary Fig. <ref type="figure" target="#fig_3">2</ref>). The ACT consisted of two sets of psycholinguistically matched items (Set A/Set B) that formed participants' trained (n=110) and untrained (n=110) items (Supplementary Fig. <ref type="figure" target="#fig_1">3</ref>). To reduce possible stimulus-response binding effects (identity priming), all images used in the ACT were different from those used in Listen-In therapy. Verbal stimuli in the ACT and Listen-In were also randomly selected on each trial from a small pool of male and female versions of the audio recording. Participants scored 1 point for a correct response, and this was converted to percentage correct for trained (n=110) and untrained (n=110) items.</p><p>Three secondary outcomes measured change in other auditory tasks (phoneme discrimination, environmental sound discrimination, spoken vocabulary comprehension) to assess the specificity of any therapy effects (see Supplementary Material).</p><p>Primary and secondary outcomes were collected at every time point (T1-T5) by three speech and language therapists and one research assistant. Testing sessions were conducted at the Institute of Cognitive Neuroscience (UCL) or in participants' homes and were carried out over sessions of 1-2 days within the same week.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Baseline data</head><p>Baseline data are presented in Supplementary Table <ref type="table">3</ref>. All participants met diagnostic criteria for aphasia in accordance with the CAT for both receptive and expressive subtests. By definition, all participants performed below aphasia cut-off criterion on Spoken Word and Sentence comprehension subtests at a screen prior to T1. Hearing levels were tested using puretone free field audiometry at 1000, 2000, and 4000 Hz, and participants were encouraged to wear hearing aids if prescribed.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>MRI data acquisition and lesion identification</head><p>Structural MRI scans were obtained for all participants who met safety requirements for scanning (n=25) and were acquired at T2, T3, and T4 on the day of testing or within a week if there were scheduling constraints (mean days between scans: T2-T3=85, SD=4; T3-T4=86 SD=6). T1-weighted images were acquired on a Siemens 1.5T Avanto (n=7) or Siemens 3T Trio (n=18) scanner with standard 20 channel head coils using standard acquisition sequences with a voxel resolution of 1mm 3 (see Supplementary Material). damage throughout the left perisylvian middle cerebral artery territory. Three participants had additional right hemisphere (non-aphasic) lesions (prior to their left hemisphere infarct) and one of these participants also had a lesion in the left cerebellum. [Figure 3 -Lesion overlap map]</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Statistical analysis</head><p>We conducted an a-priori power calculation, which indicated that 32 participants would enable us to detect a small effect size (Cohen's dz=0.45) with 80% power using a paired samples t-test (one way alpha 0.05). We anticipated a dropout rate of 20%, and therefore aimed to recruit 38 participants (see Supplementary Material).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Behavioural outcomes</head><p>To test the efficacy of Listen-In, and in-line with the crossover study design, we compared change over therapy and standard care for all primary and secondary outcomes.</p><p>Change was calculated as raw percentage change over study blocks (i.e., Group 1 therapy [Δ(T3-T2)], standard care [Δ(T4-T3)]; Group 2 therapy [Δ(T4-T3)]; standard care [Δ(T3-T2)]).</p><p>For the ACT, we used repeated-measures ANOVA with two within-subject factors: change (Δ therapy, Δ standard care) and item condition (trained/untrained). For all other outcomes, oneway repeated measures ANOVAs were conducted. All ANOVAs included Group as a betweensubjects factor. Planned post-hoc paired samples t-tests (two-tailed) explored significant interactions and assessed change over baseline and maintenance. The alpha-level for all analyses was p &lt; 0.05.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Cross-sectional voxel-based morphometry</head><p>To investigate whether the pre-therapy brain structure was associated with response to therapy, we used whole-brain voxel-based morphometry (VBM) (see Supplementary Material) <ref type="bibr" target="#b19">[20]</ref>. This produced two tissue images (grey and white matter) for each participant at baseline (n=25) that were entered into two multiple linear regression models to identify regions where pre-therapy volume correlated with significant behavioural therapy effects. Effects of age, time since stroke, and lesion volume were included as covariates of no interest. The statistical voxellevel threshold was set at a standard level of p &lt;0.001 with voxel and cluster-level significance set at p&lt;0.05 after family-wise error (FWE) correction for multiple comparisons across the whole search volume.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Longitudinal voxel-based morphometry</head><p>To investigate possible changes in brain structure associated with therapy, we explored whether behavioural therapy effects covaried with any changes in tissue density. First, we quantified change in tissue density (using unprocessed whole-brain scans) over therapy (Group 1 [Δ(T3-T2)]; Group 2 [Δ(T4-T3)]) and standard care blocks (Group 1 [Δ(T4-T3)]; Group 2 [Δ(T3-T2)]) for each participant. To carry out the aforementioned process, we used serial longitudinal registration in SPM12 <ref type="bibr" target="#b20">[21]</ref> (for methodology see Supplementary Material).</p><p>Resultant probabilistic change images were subtracted within-subject (therapy minus standard care) to produce one final image for each participant that represented a change in voxel density over the therapy block, over and above the period of standard care. Finally, images were normalised to MNI space and smoothed with an isotropic kernel of 6mm FWHM. These images were entered into simple linear regression models in SPM12 to identify any regions where a change in tissue density correlated with significant behavioural therapy effects. No other regressors were modelled as participants acted as their own control. Our statistical voxel-level threshold was p &lt;0.001 with voxel and cluster-level significance set at p &lt; 0.05 after FWE correction for multiple comparisons across the whole brain, and within a bilateral STG mask (WFU PickAtlas toolbox, voxels=10496).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>RESULTS</head><p>There were no significant differences between Group 1 and Group 2 for age, time since stroke, or CAT Spoken Words and Spoken Sentences at baseline (T1), in line with the minimisation randomisation method (all p≥0.20). On the ACT, Group 1 scored significantly better than Group 2 at baseline (t(33)=2.52, p=.02). Between T1 and T2 (baseline change) performance on CAT Spoken Words and Sentences remained stable across the whole group (both t≤1.75, p≥0.09). For the ACT, there was a small significant improvement between T1 and T2 (M=2%, SD=6%, t(34)=2.37, p=0.02) (for reliability analysis see Supplementary Fig. <ref type="figure" target="#fig_5">4</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Listen-In dose</head><p>Participants spent an average of 85 hours (interquartile range (IQR)=70-100) on Listen-In therapy over 12-weeks, completed ~27,000 individual challenges each (IQR=21,000-33,000), and of these 18% (IQR=14-21%) targeted words probed within the ACT (trained items). For each trained word, participants completed an average of 43 (IQR=35-52) challenges.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Behavioural therapy effects</head><p>Post-hoc analyses indicated this study was sensitive to small therapy effects (Cohen's α=0.05; 1-β=0.80, dz=0.49, see Supplementary Material). Results for all outcomes are presented in Supplementary Table <ref type="table">4</ref>.</p><p>There was no significant difference in performance change between therapy (Group 1 [Δ(T3-T2)]; Group 2 [Δ(T4-T3)]) and standard care (Group 1 [Δ(T4-T3)]; Group 2 [Δ(T3-T2)]) for CAT Spoken Words (F(1, 33)=1.87, p=0.18, η 2 =0.05) and Spoken Sentences (F(1, 33)=0.52, p=0.48, η 2 =0.02). For the ACT, there was a significant interaction between block (Δ therapy, Δ standard care) and item condition (trained items, untrained items) (F(1, 33)=39.16, p&lt;0.001, η 2 p=0.54) (Fig. <ref type="figure" target="#fig_5">4</ref>). This was driven by improvements for trained items (Fig. <ref type="figure" target="#fig_5">4A</ref>) over therapy versus standard care (t(34)=4.09, p&lt;0.001, Cohen's dz=1.32). For trained items, from pre to post therapy, effect sizes were large for both unstandardised and standardised measures: 11% (absolute change), 30% (%back2normal); and Cohen's d=1.12 (see Supplementary Material). Figure <ref type="figure" target="#fig_5">4B</ref> shows the variability in magnitude of therapy effects across participants.</p><p>There was a small but non-significant loss of therapy effects for Group 1 at 12 weeks (T4-T3, t(17)=-2.01, p=0.06). For the remaining maintenance periods (Group 1 T5-T4; Group 2 T5-T4, n=15) there were no significant declines in performance (both p≥0.70). All secondary outcomes showed no significant changes in performance over therapy versus standard care (one way ANOVAs all p≥0.11).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>[Figure 4 -Behavioural therapy effects]</head><p>Pre-therapy brain structure and response to therapy Two multiple linear regression models were conducted separately for grey and white matter with change on trained items as the behavioural variable (Group 1 [Δ(T3-T2)]; Group 2 [Δ(T4-T3)]) and age, time since stroke, and lesion volume as covariates of no interest (Fig. <ref type="figure" target="#fig_6">5A</ref>).</p><p>Figure <ref type="figure" target="#fig_6">5B</ref> displays significant clusters of voxels where greater volume at baseline covaried with greater response to therapy. In grey matter, one significant cluster was identified in the right head of the caudate nucleus (Cluster 1). In white matter, four significant clusters were identified. In the right hemisphere, these were Cluster 3 (white matter intrinsic to the temporal lobe) and Cluster 4 (white matter extending from the fusiform cortex to subcortical structures).</p><p>In bilateral hemispheres, these were Cluster 2 (right ventrolateral prefrontal cortex) and Cluster 5 (subcortical white matter, mainly in the left body of the cerebellum). [Figure <ref type="figure" target="#fig_6">5</ref> -Cross-sectional VBM results]</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Change in brain structure induced by therapy</head><p>No clusters or peaks survived family-wise error correction (p&lt;0.05) across the whole brain. Figure <ref type="figure" target="#fig_7">6</ref> shows significant cluster level results from white (Fig. <ref type="figure" target="#fig_7">6A</ref>) and grey (Fig. <ref type="figure" target="#fig_7">6B</ref>) matter VBM analyses, following small volume correction with a bilateral STG mask and correction for multiple comparisons (Table <ref type="table" target="#tab_0">1</ref>). Two clusters were identified: grey matter in the right posterior STG, and white matter in the left middle STG bordering the superior temporal sulcus. The scatterplots show individual participant results for change in performance on trained items by the change in relative tissue density. (For overall density change over time (T1-T4) see Supplementary Fig. <ref type="figure" target="#fig_6">5</ref>).</p><p>[Figure <ref type="figure" target="#fig_7">6</ref> -Longitudinal VBM results]</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>DISCUSSION</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Behavioural therapy effects</head><p>We present the first cross-over RCT of spoken language comprehension therapy, using a novel tablet-based therapy app, Listen-In. We observed large, item-specific improvements in spoken word comprehension when comparing the therapy block with an equivalent period of no therapy. Participants achieved a large average dose of therapy, much larger than previous speech comprehension studies <ref type="bibr" target="#b5">[6]</ref><ref type="bibr" target="#b6">[7]</ref><ref type="bibr" target="#b7">[8]</ref><ref type="bibr">[9]</ref>, and much closer to the large doses observed in positive intervention studies <ref type="bibr">[10]</ref>. The effect size compares favourably with other lexical based interventions in reading <ref type="bibr" target="#b21">[22]</ref> and naming <ref type="bibr" target="#b22">[23]</ref>. Importantly, considering the amount of time and effort participants contributed, improvements for trained items were maintained up to 24 weeks after the therapy blocks were completed. Participants varied in the severity of their spoken language comprehension impairments, suggesting Listen-In therapy is suitable for a range of PWA.</p><p>Improvements did not generalise to untrained items, consistent with item-specific effects frequently observed in lexical based therapies <ref type="bibr" target="#b23">[24]</ref>. However, while effects were item specific, they were not exemplar specific, as images and verbal stimuli varied between therapy and the assessment task (ACT), such that participants were able to generalise their improvements to novel exemplars of that word. This RCT demonstrates that item-specificity should be expected for some interventions, and necessitates that clinicians tailor 'to be trained' items to each individual. In the public release of Listen-In, users will be able to choose sets of items to practise.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Role of pre-therapy brain structure</head><p>We investigated whether variation in response to therapy could be partly accounted for by differences in pre-therapy brain structure. With the exception of one cluster (head of the caudate), the significant clusters were located in white matter underlying frontal and temporal cortices, as well as subcortical structures, suggesting that greater integrity of white matter networks facilitated participants' response to therapy.</p><p>It is not possible to distinguish whether variability in volume is due to normal premorbid individual differences in white matter volume, neurobiological sequelae of stroke, or, most likely, a mixture of both. Pre-morbid possibilities include differences in cognitively active lifestyles, white matter asymmetries <ref type="bibr" target="#b24">[25]</ref>, and declines in volume due to normal ageing <ref type="bibr" target="#b25">[26]</ref>;</p><p>post-stroke possibilities include accelerated stroke-related atrophy <ref type="bibr" target="#b26">[27]</ref> and Wallerian (dying back or retrograde degeneration of white matter connections) and transcallosal (trans-synaptic, anterograde degeneration of white matter connections ) degeneration. It is also possible that post-stroke reorganisation may play some role, as increased right hemisphere grey matter volume has been reported in chronic aphasic participants <ref type="bibr">[28]</ref>. Regardless of the underlying cause of variability, these findings demonstrate a link between the neuroanatomical regions identified in our data and therapy-related language recovery.</p><p>The role of the right hemisphere in language recovery is a topic of much debate <ref type="bibr" target="#b28">[29]</ref>.</p><p>A common finding is increased right hemisphere activity in regions homologous to the lesioned left hemisphere <ref type="bibr">[30]</ref>. However, the nature of this activity is widely debated. Three prominent accounts are adaptive compensation <ref type="bibr" target="#b30">[31]</ref>, upregulation of domain-general neural networks rather than language-specific reorganisation <ref type="bibr">[32]</ref>, and maladaptive interference due to release of transcallosal disinhibition <ref type="bibr" target="#b32">[33]</ref>. The majority of significant clusters in our data were located in the right hemisphere, in frontal and temporal regions homotopic to key left hemisphere language nodes. Given that participants with greater volume in these regions made greater gains in spoken word comprehension, our interpretation is that greater volume reflects a better functioning system in accordance with a facilitatory account of right hemisphere involvement (e.g., upregulation of support mechanisms, or reorganisation).</p><p>We also identified subcortical structures known to support and monitor languagespecific cortical activity. These include the head of the caudate nucleus, a region with extensive cortical connectivity <ref type="bibr">[34]</ref> and implicated in cognitive control of language in the dominant hemisphere <ref type="bibr" target="#b34">[35]</ref>; deep white matter which may relate to language monitoring functions that have been ascribed to some of the basal ganglia-thalamocortical circuits <ref type="bibr" target="#b35">[36]</ref>; and the cerebellum, which is involved in a range of motor, cognitive and language tasks [37].</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Therapy related changes in tissue density</head><p>We identified two clusters where change in tissue density covaried with a change in trained item performance. In the left hemisphere, we identified a white matter cluster underlying the middle STG. As the scatterplot illustrates (Fig. <ref type="figure" target="#fig_7">6C</ref>), many participants show a lesion at this location, and the remaining correlation is being driven by two outlying participants who show striking declines in density relative to the group. For these reasons, any interpretation is highly speculative. However, this cluster is located in close proximity to part of the cortex implicated in phonetic speech processing and learning new words in healthy individuals <ref type="bibr" target="#b14">[15,</ref><ref type="bibr" target="#b37">38,</ref><ref type="bibr">39]</ref>, a plausible region to predict neuroplasticity given the demands of Listen-In.</p><p>In the right hemisphere, we observed a grey matter cluster in the posterior STG (Wernicke's area homologue), a region proposed to be part of bilateral and parallel early speech processing streams <ref type="bibr" target="#b11">[12,</ref><ref type="bibr" target="#b37">38]</ref>. When the data from this region was plotted (Fig. <ref type="figure" target="#fig_7">6D</ref>), two types of participants were identified: those with a relative increase in tissue density during therapy and who responded well (upper right quadrant); and those with a relative decrease in tissue density and who responded poorly (lower quadrants). The relative changes in tissue density within the right hemisphere are of a small magnitude and are on a background of the global, and somewhat accelerated, atrophy seen in individuals with stroke (~1% per year) <ref type="bibr" target="#b26">[27]</ref>. Given this background of likely atrophy over time, maintenance of tissue density, or lesser decline, may well be regarded as a demonstration of experience-dependent plasticity in this particular population <ref type="bibr">[40]</ref>. Further studies are needed to specifically address this mechanism.</p><p>Nevertheless, we have demonstrated more broadly, for the first time, a relationship between the structural integrity of this right hemisphere region and therapy-induced improvements in understanding spoken language after stroke.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Limitations and future directions</head><p>Whilst some may consider lack of generalisation (to untrained words) to diminish the clinical utility of Listen-In, it is important to note that participants showed generalisation across different exemplars of trained items, and improvements were maintained as long as 24 weeks later. As relatively little research has been reported for spoken language comprehension therapies, improvements, whether item specific or otherwise, are an important step forward for aphasia rehabilitation. Future work is now required to investigate possible mechanisms of generalisation, to maximise benefits for PWA . We have a manuscript in preparation that will investigate one aspect of this.</p><p>It is also unclear how task-based item-specific improvements may relate to improved spoken word comprehension in everyday environments. This is a methodological challenge given the often hidden nature of comprehension. Future research may investigate how improvements generalise across tasks and settings.</p><p>We aimed to investigate the efficacy of high dose (hours) therapy, as well as its' feasibility. One limitation is that early phase dosing investigations were not conducted prior to the start of the trial. These may have helped to identify a different, perhaps more suitable, target dose. Listen-In would benefit from employing a systematic therapy development pipeline to specify the suitable parameters for delivery.</p><p>This efficacy study showed improvements in the context of a well-controlled RCT with a highly specific population. The effectiveness of Listen-In now needs to be evaluated in the real world setting, and a pragmatic trial will be soon be underway.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>CONCLUSION</head><p>We report the first RCT of high-dose spoken language comprehension therapy in individuals with chronic aphasia using a novel, self-led tablet-based spoken word comprehension therapy 'Listen-In'. These results demonstrate that individuals with chronic aphasia can significantly improve their comprehension of spoken words many years after stroke, given a sufficient dose. Future work is needed to investigate optimal dose, intensity, and distribution, as well as generalisation of improvements to communication environments.</p><p>Structural imaging results add to the topical debate of hemispheric contributions to language recovery, by providing novel indirect evidence that right-hemisphere regions support the recovery of language in PWA. Researchers, clinicians, and individuals with aphasia can access the public release of Listen-In soon, with a free trial period: <ref type="url" target="www.ucl.ac.uk/ion/Listen-In">www.ucl.ac.uk/ion/Listen-In</ref>. Figure 1. Group randomised cross-over study design.     Below, scatterplots show percentage change on trained items from pre-to post-therapy plotted against change in tissue density for (C) white and (D) grey matter clusters. Tissue density values taken as an average of a 5mm sphere around the peak voxel in each cluster. Unfilled circles are participants with a lesion at the peak voxel in that cluster. Note: on the y-axis, a negative value reflects a relative decrease in density, while a positive value reflects a relative increase (where relative change is within-subject change in tissue density over therapy more than standard care).</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><figDesc>testing time points (T1-T5) at 12-week intervals (Fig. 1). Ethical approval was obtained from the National Research Ethics Service, Hampstead Committee (15/LO/0569), and the trial protocol was pre-registered on ClinicalTrials.gov (NCT02540889). [Figure 1 -study design] Participants Participants were recruited between 22 March 2016 and 7 April 2017 from the Predicting Language Outcome and Recovery After Stroke (PLORAS) database [16]; a local outpatient aphasia clinic; and focus groups in Phase 1. Inclusion criteria at the screening assessment were: (i) more than six months post-stroke; (ii) English as a dominant language;</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Figure 3</head><label>3</label><figDesc>Figure3displays the distribution of lesions across 25 participants. All had extensive</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>FIGURESFigure 1 .</head><label>1</label><figDesc>FIGURES</figDesc><graphic coords="20,150.72,117.96,310.08,146.16" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Figure 2 .</head><label>2</label><figDesc>Figure 2. Consolidated Standards of Reporting Trials (CONSORT) flow diagram.</figDesc><graphic coords="20,138.96,321.96,333.72,298.92" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>Figure 3 .</head><label>3</label><figDesc>Figure 3. Lesion overlap map for 25 participants in MNI space. Numbers represent MNI coordinates of brain slices along the x-axis. The colour bar represents the number of participants with a lesion at that location, from 1 to 25.</figDesc><graphic coords="21,93.72,67.56,424.32,114.96" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><head>Figure 4 .</head><label>4</label><figDesc>Figure 4. Therapy effects on spoken word comprehension ability. (A) Performance on the ACT, for trained and untrained items, by group. G1=Group 1; G2=Group 2. Error bars are within-subject standard error of the mean (for G2, two participants data were excluded from all standard error calculations due to no T5 data). (B) Pre and post-therapy performance on ACT trained items, for all participants (n=35).</figDesc><graphic coords="21,93.84,258.84,423.96,250.68" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><head>Figure 5 .</head><label>5</label><figDesc>Figure 5. Pre-therapy brain regions associated with therapy effects (VBM). (A) Multiple linear regression design matrix in SPM12; (B) Average grey matter slices from 25 participants, showing grey (blue) and white (yellow) matter clusters where volume at baseline positively covaried with change on trained items (%) from pre-to post-therapy. Voxel-wise threshold set at p&lt;0.001. All clusters survived FWE correction at p&lt;0.05. Numbered regions are as follows: (1) right caudate nucleus; (2) right ventrolateral prefrontal cortex, genu of the corpus callosum, anterior corona radiata; left: paracingulate cortex; (3) temporal lobe; (4) cluster extending from the right fusiform cortex to thalamus; (5) bilateral cerebellum.</figDesc><graphic coords="22,93.84,67.68,423.96,176.76" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_7"><head>Figure 6 .</head><label>6</label><figDesc>Figure6. Changes in brain structure associated with therapy effects (VBM). Average grey matter slices from 25 participants showing regions of (A) white and (B) grey matter where a change in tissue probability over therapy significantly covaried with change on trained items (%) from pre-to post-therapy. Voxel-wise threshold set at p&lt;0.001, with FWE correction at p&lt;0.05, following small volume correction with a bilateral superior temporal gyrus mask. Below, scatterplots show percentage change on trained items from pre-to post-therapy plotted against change in tissue density for (C) white and (D) grey matter clusters. Tissue density values taken as an average of a 5mm sphere around the peak voxel in each cluster. Unfilled circles are participants with a lesion at the peak voxel in that cluster. Note: on the y-axis, a negative value reflects a relative decrease in density, while a positive value reflects a relative increase (where relative change is within-subject change in tissue density over therapy more than standard care).</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1 .</head><label>1</label><figDesc>Brain regions associated with response to Listen-In therapy. Coordinates are in MNI space and</figDesc><table><row><cell>Region</cell></row></table><note><p>represent the peak voxel in that cluster. FWE=family wise error. Voxel wise threshold set at p&lt;0.001, p&lt;0.05 FWE correction following small volume correction with a bilateral superior temporal gyrus mask (voxels=10496). B=bilateral; L=left; R=right; kE=cluster size (voxels); T=t-value.</p></note></figure>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>ACKNOWLEDGEMENTS</head><p>We would like to thank all of the participants who helped complete this study. We would also like to acknowledge SoftV who developed the Listen-In software. FUNDING This study is funded by the <rs type="funder">National Institute for Health Research (NIHR) Invention for Innovation</rs> (<rs type="programName">i4i) Programme</rs> (Award Reference Number II-LB-0813-20004). The views expressed are those of the author(s) and not necessarily those of the NIHR or the <rs type="institution">Department of Health and Social Care</rs>. Brain imaging was supported at the <rs type="affiliation">Wellcome Centre for Human Neuroimaging</rs> (<rs type="grantNumber">203147/Z/16/Z</rs>) with additional funding to C.J.P. (<rs type="grantNumber">205103/Z/16/Z</rs>).</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_G9kcmGf">
+					<idno type="grant-number">203147/Z/16/Z</idno>
+					<orgName type="program" subtype="full">i4i) Programme</orgName>
+				</org>
+				<org type="funding" xml:id="_EThREBx">
+					<idno type="grant-number">205103/Z/16/Z</idno>
+				</org>
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>DATA AVAILABILITY</head><p>Data is available by email request to the Principal Investigator (a.leff@ucl.ac.uk)</p></div>
+			</div>
+
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>COMPETING INTERESTS</head><p>The authors report no competing interests.</p></div>
+			</div>
+
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Auditory comprehension: Is multiple choice really good enough?</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">L</forename><surname>Breese</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">E</forename><surname>Hillis</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S0093-934X(03)00412-7</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Lang</title>
+		<imprint>
+			<biblScope unit="volume">89</biblScope>
+			<biblScope unit="page" from="3" to="8" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<monogr>
+		<title level="m" type="main">Rehabilitation of Left {Brain-Damaged} Ischemic Stroke Patients: The Role of Comprehension Language Deficits</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Paolucci</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Matano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bragoni</surname></persName>
+		</author>
+		<idno type="DOI">10.1159/000088671</idno>
+		<imprint>
+			<date type="published" when="2005">2005</date>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="400" to="406" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Intensive speech and language therapy in patients with chronic aphasia after stroke: a randomised, open-label, blinded-endpoint, controlled trial in a health-care setting</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Breitenstein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Grewe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Flöel</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S0140-6736</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Lancet</title>
+		<imprint>
+			<biblScope unit="volume">389</biblScope>
+			<biblScope unit="page" from="30067" to="30070" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Self-managed, computerised speech and language therapy for patients with chronic aphasia post-stroke compared with usual care or attention control (Big CACTUS): a multicentre, single-blinded, randomised controlled trial</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Palmer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Dimairo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Cooper</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S1474-4422(19)30192-9</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Lancet Neurol</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="page" from="821" to="833" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Speech and language therapy for aphasia following stroke</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Brady</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Kelly</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Godwin</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/14651858.CD000425.pub4</idno>
+	</analytic>
+	<monogr>
+		<title level="s">Cochrane Database Syst Rev Published Online First</title>
+		<imprint>
+			<biblScope unit="issue">1</biblScope>
+			<date type="published" when="2016-06">June 2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Direct and indirect therapy for word sound deafness</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Maneta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Marshall</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Lindsay</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Int J Lang Commun Disord</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page" from="91" to="106" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Auditory training changes temporal lobe connectivity in &apos;Wernicke&apos;s aphasia&apos;: a randomised trial</title>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">V</forename><surname>Woodhead</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Crinion</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Teki</surname></persName>
+		</author>
+		<idno type="DOI">10.1136/jnnp-2016-314621</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurol Neurosurg Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">88</biblScope>
+			<biblScope unit="page" from="586" to="594" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Investigating the effect of a semantic therapy on comprehension in aphasia</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Morris</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Franklin</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/02687038.2012.702885</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Aphasiology</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="1461" to="1480" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Therapy for auditory processing impairment in aphasia: An evaluation of two approaches</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Woolf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Panton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Rosen</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/02687038.2014.931921</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Aphasiology</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="page" from="1481" to="1505" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Intensity of Aphasia Therapy, Impact on Recovery</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">K</forename><surname>Bhogal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Teasell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Speechley</surname></persName>
+		</author>
+		<idno type="DOI">10.1161/01.STR.0000062343.64383.D0</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Stroke</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="page" from="987" to="993" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Lesion-site-dependent responses to therapy after aphasic stroke</title>
+		<author>
+			<persName><forename type="first">O</forename><forename type="middle">M</forename><surname>Aguilar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Kerry</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y-H</forename><surname>Ong</surname></persName>
+		</author>
+		<idno type="DOI">10.1136/jnnp-2017-317446</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurol Neurosurg Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">89</biblScope>
+			<biblScope unit="page" from="1352" to="1354" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">The cortical organization of speech processing</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Hickok</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Poeppel</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nrn2113</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nat Rev Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page" from="393" to="402" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Structural brain plasticity in adult learning and development</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Lövdén</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Wenger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Mårtensson</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neubiorev.2013.02.014</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neurosci Biobehav Rev</title>
+		<imprint>
+			<biblScope unit="volume">37</biblScope>
+			<biblScope unit="page" from="2296" to="2310" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Training-induced brain plasticity in aphasia</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Musso</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Weiller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kiebel</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/brain/122.9.1781</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">122</biblScope>
+			<biblScope unit="page" from="1781" to="1790" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Phoneme and word recognition in the auditory ventral stream</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Dewitt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Rauschecker</surname></persName>
+		</author>
+		<idno type="DOI">10.1073/pnas.1113427109</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci</title>
+		<imprint>
+			<biblScope unit="volume">109</biblScope>
+			<biblScope unit="page" from="505" to="514" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">The PLORAS Database: A data repository for Predicting Language Outcome and Recovery After Stroke</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Patel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Prejawa</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2015.03.083</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">124</biblScope>
+			<biblScope unit="page" from="1208" to="1212" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<monogr>
+		<title level="m" type="main">CAT : comprehensive aphasia test</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Swinburn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Howard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Porter</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Treatment allocation by minimisation</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">G</forename><surname>Altman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Bland</surname></persName>
+		</author>
+		<idno type="DOI">10.1136/bmj.330.7495.843</idno>
+	</analytic>
+	<monogr>
+		<title level="j">BMJ</title>
+		<imprint>
+			<biblScope unit="volume">330</biblScope>
+			<biblScope unit="page">843</biblScope>
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Listen-In: The development and testing of a tablet-based therapy application for patients with impaired speech comprehension caused by stroke: Phase 1 Development and Testing. Stem-, Spraak-en Taalpathologie 16th</title>
+		<author>
+			<persName><forename type="first">V</forename><surname>Fleming</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Brownsett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Crinion</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Int Sci Aphasia Conf</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="45" to="47" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Voxel-based morphometry -The methods</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ashburner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<idno type="DOI">10.1006/nimg.2000.0582</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="805" to="821" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Symmetric diffeomorphic modeling of longitudinal structural MRI</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ashburner</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/fnins.2012.00197</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Front Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page">197</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Randomized trial of iReadMore word reading training and brain stimulation in central alexia</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Woodhead</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Kerry</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><forename type="middle">M</forename><surname>Aguilar</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/brain/awy138</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">141</biblScope>
+			<biblScope unit="page" from="2127" to="2141" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Aphasia rehabilitation: Does generalisation from anomia therapy occur and is it predictable? A case series study</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Best</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Greenwood</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Grassly</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.cortex.2013.01.005</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cortex</title>
+		<imprint>
+			<biblScope unit="volume">49</biblScope>
+			<biblScope unit="page" from="2345" to="2357" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">A meta-analysis of word-finding treatments for aphasia</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Wisenburn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Mahoney</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/02687030902732745</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Aphasiology</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="1338" to="1352" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Symmetries in human brain language pathways correlate with verbal recall</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Catani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Allin</forename><surname>Matthew</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">G</forename><surname>Husain</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci</title>
+		<imprint>
+			<biblScope unit="volume">104</biblScope>
+			<biblScope unit="page" from="17163" to="17168" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Regional specificity of MRI contrast parameter changes in normal ageing revealed by voxel-based quantification (VBQ)</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Draganski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ashburner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Hutton</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2011.01.052</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">55</biblScope>
+			<biblScope unit="page" from="1423" to="1434" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Gradual lesion expansion and brain shrinkage years after stroke</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ramsden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Lim</surname></persName>
+		</author>
+		<idno type="DOI">10.1161/STROKEAHA.113.003587</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Stroke</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="page" from="877" to="879" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Right hemisphere structural adaptation and changing language skills years after left hemisphere stroke</title>
+		<author>
+			<persName><forename type="first">Tmh</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Prejawa</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/brain/awx086</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">140</biblScope>
+			<biblScope unit="page" from="1718" to="1728" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Neuroimaging of stroke recovery from aphasia -Insights into plasticity of the human language network</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Hartwigsen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Saur</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2017.11.056</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">190</biblScope>
+			<biblScope unit="page" from="14" to="31" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Are networks for residual language function and recovery consistent across aphasic patients?</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">E</forename><surname>Turkeltaub</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Messing</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Norise</surname></persName>
+		</author>
+		<ptr target="http://ovidsp.ovid.com/ovidweb.cgi?T=JS&amp;PAGE=reference&amp;D=emed10&amp;NEWS=N&amp;AN=2011288592" />
+	</analytic>
+	<monogr>
+		<title level="j">Neurology</title>
+		<imprint>
+			<biblScope unit="volume">76</biblScope>
+			<biblScope unit="page" from="1726" to="1734" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Imaging short-and long-term training success in chronic aphasia</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Menke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Meinzer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Kugel</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/1471-2202-10-11832</idno>
+	</analytic>
+	<monogr>
+		<title level="j">BMC Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page">118</biblScope>
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Cognitive control and its impact on recovery from aphasic stroke</title>
+		<author>
+			<persName><forename type="first">Sle</forename><surname>Brownsett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Warren</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Geranmayeh</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/brain/awt289</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">137</biblScope>
+			<biblScope unit="page" from="242" to="254" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<monogr>
+		<title level="m" type="main">Behavioral and Neurophysiologic Response to Therapy for Chronic Aphasia</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">I</forename><surname>Breier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Juranek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Maher</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.apmr.2009.08.144</idno>
+		<imprint>
+			<date type="published" when="2009">2009</date>
+			<biblScope unit="volume">90</biblScope>
+			<biblScope unit="page" from="2026" to="2033" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<monogr>
+		<title level="m" type="main">Evidence for Segregated and Integrative Connectivity Patterns in the Human Basal Ganglia</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Draganski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Kherif</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Klöppel</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.1486-08.2008</idno>
+		<imprint>
+			<date type="published" when="2008">2008</date>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="page" from="7143" to="7152" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">The role of dominant striatum in language: a study using intraoperative electrical stimulations</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">S</forename><surname>Robles</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Gatignol</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Capelle</surname></persName>
+		</author>
+		<idno type="DOI">10.1136/jnnp.2004.045948</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurol Neurosurg Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">76</biblScope>
+			<biblScope unit="page" from="940" to="946" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Functional roles of the thalamus for language for language capacities</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Klostermann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">K</forename><surname>Krugel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Ehlen</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/fnsys.2013.00032</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Front Syst Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="1" to="8" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Functional topography in the human cerebellum: A meta-analysis of neuroimaging studies</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Stoodley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Schmahmann</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2008.08.039</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">44</biblScope>
+			<biblScope unit="page" from="489" to="501" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Combining functional and anatomical connectivity reveals brain networks for auditory language comprehension</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Saur</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Schelter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Schnell</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2009.11.009</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">49</biblScope>
+			<biblScope unit="page" from="3187" to="3197" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Growth of language-related brain areas after foreign language learning</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>39 Mårtensson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Eriksson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">C</forename><surname>Bodammer</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2012.06.043</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">63</biblScope>
+			<biblScope unit="page" from="240" to="244" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Spatial navigation training protects the hippocampus against age-related changes during early and late adulthood</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>40 Lövdén</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Schaefer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Noack</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neurobiolaging.2011.02.013</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neurobiol Aging</title>
+		<imprint>
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+	<note>33:620.e9-620.e22</note>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

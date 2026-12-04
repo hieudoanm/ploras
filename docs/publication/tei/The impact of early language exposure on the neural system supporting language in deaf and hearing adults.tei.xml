@@ -1,0 +1,1041 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">The impact of early language exposure on the neural system supporting language in deaf and hearing adults</title>
+				<funder ref="#_D8XsT8F">
+					<orgName type="full">Economic and Social Research Council</orgName>
+					<orgName type="abbreviated">ESRC</orgName>
+				</funder>
+				<funder ref="#_BtsnmJv #_buHNQvG">
+					<orgName type="full">unknown</orgName>
+				</funder>
+				<funder ref="#_DAT4J4w">
+					<orgName type="full">Wellcome (UK)</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Elsevier BV</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2019-12-16">16 December 2019</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="consolidated" source="crossref">
+					<analytic>
+						<author>
+							<persName><forename type="first">Tae</forename><surname>Twomey</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Institute of Cognitive Neuroscience</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<postCode>WC1N 3AZ</postCode>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Deafness, Cognition and Language Research Centre</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<postCode>WC1H 0PD</postCode>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Cathy</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="department">Institute of Neurology</orgName>
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<postCode>WC1N 3BG</postCode>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Dafydd</forename><surname>Waters</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Institute of Cognitive Neuroscience</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<postCode>WC1N 3AZ</postCode>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Mairéad</forename><surname>Macsweeney</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Institute of Cognitive Neuroscience</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<postCode>WC1N 3AZ</postCode>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Deafness, Cognition and Language Research Centre</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<postCode>WC1H 0PD</postCode>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="department">Institute of Cognitive Neuroscience</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<addrLine>17 Queen Square</addrLine>
+									<postCode>WC1N 3AZ</postCode>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">The impact of early language exposure on the neural system supporting language in deaf and hearing adults</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">NeuroImage</title>
+						<title level="j" type="abbrev">NeuroImage</title>
+						<idno type="ISSN">1053-8119</idno>
+						<imprint>
+							<publisher>Elsevier BV</publisher>
+							<biblScope unit="volume">209</biblScope>
+							<biblScope unit="page">116411</biblScope>
+							<date type="published" when="2019-12-16">16 December 2019</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">6DACCCE58D908756B1DD725EA90011C2</idno>
+					<idno type="DOI">10.1016/j.neuroimage.2019.116411</idno>
+					<note type="submission">Received 21 June 2019; Received in revised form 25 November 2019; Accepted 27 November 2019</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-10-16T14:49+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>fMRI Age of language acquisition Sign language Deaf Plasticity Nonsense sign</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Deaf late signers provide a unique perspective on the impact of impoverished early language exposure on the neurobiology of language: insights that cannot be gained from research with hearing people alone. Here we contrast the effect of age of sign language acquisition in hearing and congenitally deaf adults to examine the potential impact of impoverished early language exposure on the neural systems supporting a language learnt later in life. We collected fMRI data from deaf and hearing proficient users (N ¼ 52) of British Sign Language (BSL), who learnt BSL either early (native) or late (after the age of 15 years) whilst they watched BSL sentences or strings of meaningless nonsense signs.</p><p>There was a main effect of age of sign language acquisition (late &gt; early) across deaf and hearing signers in the occipital segment of the left intraparietal sulcus. This finding suggests that late learners of sign language may rely on visual processing more than early learners, when processing both linguistic and nonsense sign inputregardless of hearing status. Region-of-interest analyses in the posterior superior temporal cortices (STC) showed an effect of age of sign language acquisition that was specific to deaf signers. In the left posterior STC, activation in response to signed sentences was greater in deaf early signers than deaf late signers. Importantly, responses in the left posterior STC in hearing early and late signers did not differ, and were similar to those observed in deaf early signers. These data lend further support to the argument that robust early language experience, whether signed or spoken, is necessary for left posterior STC to show a 'native-like' response to a later learnt language.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.">Introduction</head><p>In the language literature, 'age of language acquisition' effects are typically discussed in the context of second language learning, with the assumption that a robust first language has been established. This situation applies in the vast majority of hearing individuals: only in situations of extreme neglect or severe disability might hearing children not develop a spoken language. In contrast, impoverished early access to language is unfortunately the situation for many children born deaf. Approximately 90-95% of deaf children are born to hearing parents. For these individuals, the first language is typically a spoken language, established on the basis of impoverished auditory input and visual speech (lipreading), which can only afford limited access to the speech signal since many articulators are invisible. The majority of deaf children born to hearing parents are not exposed to sign language in early childhood and often past the point that would normally be considered the sensitive period for language development (see <ref type="bibr" target="#b20">Mayberry and Lock, 2003;</ref><ref type="bibr" target="#b21">Mayberry et al., 2002)</ref>. Therefore, for many deaf people, unlike hearing people, late sign language acquisition is often related to impoverished exposure to a first language. Here we contrast the impact of age of sign language acquisition in deaf and hearing adults. This allows a unique perspective on the impact of impoverished early language exposure on the neural systems supporting a language learnt later in life.</p><p>Two previous studies have examined age of sign language acquisition effects on the neural systems supporting sign language processing in deaf signers <ref type="bibr" target="#b17">(MacSweeney et al., 2008;</ref><ref type="bibr" target="#b19">Mayberry et al., 2011)</ref>. Differences between early signers and late signers were shown by both <ref type="bibr" target="#b17">MacSweeney et al. (2008)</ref> and <ref type="bibr" target="#b19">Mayberry et al. (2011)</ref>. However, these were not consistent across studies, which used different tasks. <ref type="bibr" target="#b19">Mayberry et al. (2011)</ref> reported that activation during a grammatical judgement task and a phonemic-hand judgement task in American Sign Language (ASL) was correlated with age of acquisition positively (i.e. late &gt; early signers) in occipital regions; and negatively (early &gt; late) in frontotemporal language regions, including bilateral superior temporal cortices (STC). In contrast, <ref type="bibr" target="#b17">MacSweeney et al. (2008)</ref> used a British Sign Language (BSL) phonological judgement task with picture stimuli and reported greater activation in deaf late signers relative to deaf early signers in the posterior part of the left inferior frontal gyrus. There were no regions recruited to a greater extent by deaf early signers than deaf late signers. In both studies, differences between deaf early and late signers could reflect age of sign language acquisition effects and/or the interaction of age of sign language acquisition and deafness. If such effects reflect age of sign language acquisition alone, then the same effects would be expected in a contrast of hearing early and late signers. <ref type="bibr" target="#b22">Newman et al. (2002)</ref> are the only group to have examined this question. They reported activation in the right angular gyrus during viewing ASL sentences in hearing early signers but not in hearing late signers. No regions were recruited more by hearing late than early signers. Although results in deaf signers from <ref type="bibr" target="#b19">Mayberry et al. (2011)</ref> and <ref type="bibr" target="#b17">MacSweeney et al. (2008)</ref> differ from each other, neither show increased right angular gyrus activation in early compared to late signers, as reported in hearing signers <ref type="bibr" target="#b22">(Newman et al., 2002)</ref>. In summary, the existing literature suggests that effects of age of sign language acquisition are different in deaf signers and hearing signers. This discrepancy may be due to differences in the task used or it may indeed reflect the impact of hearing status or a consequence of hearing status: impoverished exposure to a first language, which is related to late sign language acquisition in deaf but not hearing signers.</p><p>To fully address the impact of impoverished early language exposure alone on the neural systems supporting language in deaf people, ideally one would manipulate age of BSL acquisition (early/late) and first language experience (full/impoverished). However, by definition, early signers have BSL as their first language and therefore the early signers/ impoverished first language group does not exist. In the current study, we therefore used a full factorial design with hearing status (deaf/hearing) and age of BSL acquisition (early/late) as between subject factors. This design allows us to investigate the effects of late sign language acquisition in groups with very different early language experience. We predicted that any observed age of acquisition effects (early vs. late) would differ between hearing signers and deaf signers, possibly reflecting the impact of impoverished early spoken language exposure. It should be noted that the participants recruited in the current study did not learn BSL in adulthood as a first language (L1), as reported in studies by Mayberry and colleagues (e.g. Ferjan- <ref type="bibr" target="#b9">Ramirez et al., 2016)</ref>. Rather the participants had learnt a spoken language as an L1, and BSL as a second language (L2), after the age of 15yrs. Nevertheless, it was the case that all these participants were profoundly deaf from birth and therefore had learnt English on the basis of very impoverished auditory speech input. It is the impact of this impoverished input that is addressed in the current study.</p><p>We were particularly interested in age of sign language acquisition effects in superior temporal cortex (STC). In hearing individuals, middle STC primarily responds to auditory input. In deaf people however, parts of STC have been shown to reliably respond to sign stimuli <ref type="bibr" target="#b3">(Capek et al., 2010;</ref><ref type="bibr" target="#b4">Cardin et al., 2013</ref><ref type="bibr" target="#b5">Cardin et al., , 2016;;</ref><ref type="bibr" target="#b16">MacSweeney et al., 2004)</ref> as well as other visual stimuli <ref type="bibr" target="#b11">(Finney et al., 2001;</ref><ref type="bibr" target="#b10">Fine et al., 2005;</ref><ref type="bibr" target="#b28">Vachon et al., 2013;</ref><ref type="bibr" target="#b8">Ding et al., 2015;</ref><ref type="bibr" target="#b1">Bola et al., 2017;</ref><ref type="bibr" target="#b26">Shiell et al., 2014)</ref>, and this is significantly greater than the response to the same stimuli in hearing signers (e.g., <ref type="bibr" target="#b18">MacSweeney et al., 2002)</ref>. This difference has typically been interpreted as being driven by some degree of crossmodal plasticity due to hearing status. However, as mentioned earlier, <ref type="bibr" target="#b19">Mayberry et al. (2011)</ref> reported a negative correlation in deaf participants between age of ASL acquisition (0-14 years) and activation of the posterior superior temporal gyrus (STGs) bilaterally (greater activation in earlier learners) in response to ASL sentences relative to a still image of the signer. It could be argued therefore that the earlier use of a signed language by a deaf child may lead to greater recruitment of the posterior STCs for visual processing, than in a deaf child who learns a signed language later in life. Thus, activation in the posterior part of the STC in response to sign stimuli in deaf signers may reflect the interaction between deafness and early sign language exposure. Alternatively, it could be that the region indentified by <ref type="bibr" target="#b19">Mayberry et al. (2011)</ref> is a multisensory region, and also responds to signed input in hearing early signers. A group not tested by <ref type="bibr" target="#b19">Mayberry et al. (2011)</ref>.</p><p>In the current study we investigated the impact of age of sign language acquisition on STC activation in deaf signers and hearing signers in a whole brain analysis and also using the findings of <ref type="bibr" target="#b19">Mayberry et al. (2011)</ref> as a region of interest. In addition, we were interested in examining whether any age of sign language acquisition effects in the STCs were observed only for meaningful sign language stimuli or also for nonsense sign sentences. This design allows us to determine whether any effects we observe are due to sign language specific processing or reflects more general activation driven by the visual perception of complex manual actions.</p><p>To address these questions we matched deaf and hearing early signers (age of acquisition ¼ from birth) and late signers (age of acquisition &gt; 15 years) on a BSL grammaticality judgement task <ref type="bibr" target="#b7">(Cormier et al., 2012 )</ref>. We then contrasted their BOLD responses while perceiving BSL sentences and nonsense sign sequences. We predicted that any observed age of acquisition effects (early vs. late) would differ between hearing signers and deaf signers, possibly reflecting the impact of impoverished early spoken language exposure. On the basis of the <ref type="bibr" target="#b19">Mayberry et al. (2011)</ref> findings we predicted that activation in the posterior STCs would be greater in deaf early signers relative to deaf late signers. Activation patterns in hearing early and late signers would be critical in determining whether this was due to early sign language exposure or early language exposure, regardless of modality. Finally, any interaction between age of sign language acquisition and stimulus type (BSL &gt; nonsense signs) in the STCs would indicate that any difference between deaf early and deaf late signers may be associated with linguistic processing.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.">Materials and methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.">Participants</head><p>Sixty-two participants were scanned. All participants had learnt BSL, had normal or corrected-to-normal vision and gave informed, written consent to participate in the study, which was approved by the University College London Research Ethics Committee. One participant was excluded due to a data acquisition problem. A further 9 participants were excluded because of poor performance on the experimental task (response sensitivity measured by d'&lt;1.7). See below for which group these participants belonged to. Thus, data from 52 participants were included in the analyses. All participants were right-handed (measured by the Edinburgh inventory; <ref type="bibr" target="#b23">Oldfield, 1971)</ref> and without any known neurological abnormality.</p><p>Four participant groups were tested: [1] Deaf native signers who learnt BSL from birth from deaf parents (henceforth DE (deaf early); n ¼ 15 (male ¼ 6)); [2] deaf non-native signers who began to learn BSL aged 15 or older (henceforth DL (deaf late), 2 were excluded; n ¼ 11(male ¼ 5) usable datasets); [3] hearing native signers who learnt BSL from birth (henceforth HE (hearing early), 2 were excluded; n ¼ 14 (male ¼ 2) usable datasets); [4] hearing non-native signers who began to learn BSL aged 15 or older (henceforth HL (hearing late), 5 were excluded; n ¼ 12 (male ¼ 6) usable datasets). There were no significant age differences between groups (F(3,48)¼.922, p ¼ .437, ω 2 ¼.000; see Table <ref type="table" target="#tab_0">1</ref>).</p><p>Participants were tested on a BSL grammaticality judgement task <ref type="bibr" target="#b7">(Cormier et al., 2012)</ref>, performance IQ (PIQ; block design subtest of the WAIS-R), reading comprehension (Vernon-Warden Reading Comprehension Test, <ref type="bibr">Hedderley, 1996)</ref> and English vocabulary (shortened version of the Boston Naming Test, <ref type="bibr" target="#b14">Kaplan et al., 1983)</ref>. The number of participants whose behavioural data were available is indicated in Table <ref type="table" target="#tab_0">1</ref> as data were missing from some participants. There were no significant differences among the groups on the BSL grammaticality judgement task (F(3,45)¼.895, p ¼ .451, ω 2 ¼.000) or PIQ (F(3,48) ¼ 1.400, p ¼ .254,ω 2 ¼.023). Although there was a significant difference across groups on English vocabulary (F(3,46) ¼ 2.865, p ¼ .047, ω 2 ¼.101), none of the post-hoc tests survived the Bonferroni-corrected statistical threshold. There were group differences on reading attainment (F(3,44) ¼ 10.38, p &lt; .001, ω 2 ¼.370) such that HL scored significantly better than HE (t(21) ¼ 3.316, p ¼ .011, d¼.479), DE (t(24) ¼ 5.424, p &lt; .001, d¼.783) and DL (t(19) ¼ 3.964, p ¼ .002, d¼.572) (all p-values Bonferroni-corrected). There were no significant differences in reading comprehension between the HL, DE and DL groups (p &gt; .05).</p><p>All deaf participants reported being born severely or profoundly deaf. Past audiogram data were available for only half of the participants (DE -8/15; DL -5/11). The mean hearing loss in the better ear for the DE participants was 95.13 dB; range: 81-108. The mean hearing loss in the DL group was 100.0 dB; range: 91-116. Fourteen out of 26 hearing participants were BSL interpreters (6/14 HE participants and 8/12 HL Fig. <ref type="figure">1</ref>. Additional background information on the deaf signers. A: language use in everyday life. BSL ¼ British Sign Language; SSE ¼ Sign Supported English; ENG: spoken English. Many participants selected more than one language in a given situation. B: Hearing aid use.</p><p>participants). See Table <ref type="table" target="#tab_0">1</ref> for a summary of participant characteristics, including the mean age of BSL acquisition and the mean duration of BSL experience, which were inevitably negatively correlated (r ¼ -.66, p &lt; .001).</p><p>Given that deaf and hearing people learn a signed language later in life for very different reasons, it is not surprising that deaf late signers learnt BSL significantly earlier than hearing late signers (t(21) ¼ 2.542, p ¼ .019, d ¼ 1.061). However, deaf and hearing late signers did not differ significantly in their duration of BSL experience (t(21) ¼ 1.010, p ¼ .324, d¼.422). Additional background information of the deaf participants is reported in Fig. <ref type="figure">1</ref> (language and hearing aid use) and in Table 2 (education).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.">Experimental design</head><p>Two between-subject factors: hearing status (deaf/hearing) and age of BSL acquisition (early/late); and one within-subject factor, stimulus type (BSL/strings of nonsense signs) were included, resulting in a balanced, 2 Â 2 Â 2 factorial design.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3.">Stimuli and task</head><p>One hundred and twenty full colour video clips, 4 s in length, were presented. In each clip, the signer's hands started from and returned to a rest position in his lap to mark the start and end of each utterance. Sixty of the clips were signed BSL sentences, containing BSL-appropriate mouth and face actions and 60 were nonsense sign sequences. For the signed sentences, participants were required to make a speeded, button response whenever a BSL sentence contained a semantic anomaly. Of the 60 BSL clips, six were 'yes' targets containing a semantic anomaly. An example semantic anomaly in English is 'my favourite colour is a bike'.</p><p>During the nonsense sign sequences, participants were required to respond to a target nonsense sign in which the signer placed his left hand in front of his nose with his thumb extended. The 60 nonsense sign sequences consisted of four or five distinct actions, with each action composed of phonotactically legal sub-lexical components (handshapes, movements, locations) of BSL. Of these 60 clips, six featured a target nonsense sign. During the nonsense sign sequences, the signer displayed meaningless face actions similar to those used during the real sentences, with no mouthing. The anomalous word or target nonsense sign appeared towards the end of the sentence or string of nonsense signs. The mean duration was 2525 ms (SE ¼ 50) for the BSL sentences and 2975 ms (SE ¼ 38) for the nonsense signs. The nonsense sign sequences were longer than the BSL sentences (t(118) ¼ 7.235, p &lt; .001, d ¼ 1.321).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>To view example videos, click on the image visible below (online version only).</head><p>Supplementary video related to this article can be found at <ref type="url" target="https://doi.org/10.1016/j.neuroimage.2019.116411">https://d  oi.org/10.1016/j.neuroimage.2019.116411</ref> </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.">Procedure</head><p>Participants practiced the tasks prior to going into the scanner, with stimuli not included in the experiment. For all participants, the right index finger was used to respond to 'yes' trials. 'No' trials did not require a response. There was one target sentence/nonsense sign string in each block.</p><p>Each participant completed two fMRI runs, each of which lasted 6 min. These runs consisted of twelve 21-sec blocks alternating between BSL sentences (six blocks) and nonsense sign sequences (six blocks). One run began with BSL sentences and the other with nonsense sign sequences. The order of the blocks was counterbalanced across participants within group. Video blocks were interspersed with ten 9-sec fixation blocks and two longer 18-sec fixation blocks. Each block began with a 1sec printed English task prompt: 'nonsense?' for the BSL condition or 'nose?' for the nonsense sign condition. Five 4-sec video clips followed the task prompt. In each clip, the signer's hands started from and returned to a rest position in his lap to mark the start and end of each utterance. While each clip (trial) lasted 4 s, the duration of the individual BSL sentences or the nonsense sign strings varied between 1707 ms and 3486 ms, effectively providing jittered inter-stimulus intervals, during which participants saw the signer with his hands on his lap. Stimuli were projected onto a screen positioned at the top of the scanner bore. Participants viewed the stimuli via a mirror placed on the MRI head coil.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.1.">MRI acquisition</head><p>Anatomical images were acquired from all participants using a Siemens 1.5-T Sonata scanner. Anatomical T1-weighted images were acquired using a 3-D MDEFT (modified driven equilibrium Fourier transform) sequence. One hundred and seventy-six sagittal partitions with an image matrix of 256 Â 224 and a final resolution of one mm 3 were acquired (repetition time (TR): 12.24 msec; echo time (TE): 3.5 msec; inversion time (TI): 530 msec). Functional T2*-weighted echoplanar images with BOLD contrast comprised 38 axial slices of 2 mm thickness (1 mm gap), with 3 Â 3 mm in-plane resolution. One hundred and twenty-one volumes were acquired per run (repetition time (TR): 3.42 s; echo time (TE): 50 msec; flip angle ¼ 90 ). TR and stimulus onset asynchrony were mismatched, allowing for distributed sampling of slice acquisition across the experiment <ref type="bibr" target="#b29">(Veltman et al., 2002)</ref>, and therefore no need for explicit jittering. To avoid Nyquist ghost artifacts, a generalized (trajectory-based) reconstruction algorithm was used for data processing. After reconstruction, the first six volumes of each session were discarded to ensure tissue steady-state magnetization.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2.">Statistical analysis</head><p>The d' scores and reaction times (RTs) were the dependent measures of behavioral performance. For the calculation of the d' scores, corrections of Æ0.01 were made since some participants had the hit rate of 1 and/or the false alarm rate of zero. RTs were available for 'yes' trials only and were recorded from the onset of the stimulus. The RT analysis included correct (target detection) trials only. Behavioral data were analysed in a 2 Â 2 ANOVA with hearing status (deaf/hearing) and the age of BSL acquisition (early/late) as between-subject factors; separately for each stimulus type (BSL/nonsense signs).</p><p>The imaging data were processed using SPM12 (Wellcome Trust Centre for Neuroimaging, London UK; <ref type="url" target="http://www.fil.ion.ucl.ac.uk/spm/">http://www.fil.ion.ucl.ac.uk/sp  m/</ref>). All functional volumes were spatially realigned and unwarped in order to adjust for minor distortions in the B0 field due to head movement <ref type="bibr" target="#b0">(Andersson et al., 2001)</ref>. All functional images were normalized to the Montreal Neurological Institute (MNI) space (maintaining the original 3 Â 3 Â 3 mm resolution). Functional images were then smoothed using an isotropic 6 mm full-width half-maximum (FWHM) Gaussian kernel.</p><p>First-level fixed-effects analyses were based on a least squares regression analysis using the general linear model in each voxel across the whole brain. Low-frequency noise and signal drift were removed from the time series in each voxel with high-pass filtering (1/128 Hz cutoff). Residual temporal autocorrelations were approximated by an AR(1) model and removed. At the first level, the onsets of trials (4 s video) were modelled as epoch-related responses and convolved with a canonical haemodynamic response function. Correct trials (correct 'yes' trials and correct no response trials) for each of the two conditions and the errors over two sessions were modelled separately. Button press manual responses and the task prompts were modelled as event-related responses and convolved with a canonical haemodynamic response function. Fixation was not modelled and served as an implicit baseline. The reaction time data were not used in the imaging analyses since they were only from 'yes' trials, which made up only 20% of all trials. The contrasts of interest were: 1) BSL, 2) strings of nonsense signs, 3) BSL &gt; strings of nonsense signs, 4) BSL and strings of nonsense signs, averaged over sessions.</p><p>At the second-level, the contrast images from the first level were used to run random-effects analyses. We investigated main effects of age of BSL acquisition, hearing status and stimulus type; and their interactions using the partitioned error approach. We report activation as significant at voxel-level inference of p &lt; .05, family wise error (FWE) corrected for multiple comparisons at the whole brain level.</p><p>In order to investigate whether activation is greater in deaf early than deaf late signers in the part of STC where <ref type="bibr" target="#b19">Mayberry et al. (2011)</ref> reported a negative correlation with age of ASL acquisition, we defined two a priori regions-of-interest (ROIs) based on the peak STC coordinates during ASL grammaticality judgement from <ref type="bibr" target="#b19">Mayberry et al. (2011)</ref>: the left superior temporal gyrus [x ¼ À42, y ¼ À36, z ¼ 2] and the right superior temporal gyrus [x ¼ 54, y ¼ À36, z ¼ 16]. We extracted the eigenvariate values from an 8 mm sphere centred on the peak coordinates from i) BSL sentences and ii) nonsense signs. In order to determine whether any observed effect of age of sign language acquisition in the STC ROIs was associated with linguistic processing, we also contrasted the two groups on BSL and strings of nonsense signs.</p><p>To compare the results with those in <ref type="bibr" target="#b19">Mayberry et al. (2011)</ref>, we first report results of the ROI analyses in deaf signers only. To examine whether age of sign language acquisition differentially affects deaf signers and hearing signers, we then directly contrast deaf and hearing signers (age of acquisition Â hearing status Â stimulus type). The statistical analyses were run for the left and right STC ROIs separately, with JASP (JASP Team, 2018).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.">Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.1.">Behavioural data</head><p>The behavioural data are plotted in Fig. <ref type="figure" target="#fig_0">2</ref>. Accuracy on the target detection task with the nonsense sign stimuli was very high. The d' scores for strings of nonsense signs were at the ceiling level. The following numbers of participants in each group scored the highest possible d' score of 4.65: HE: 13/14; HL: 11/12; DE: 12/15; DL: 8/11 (see Fig. <ref type="figure" target="#fig_0">2</ref>). Thus, these data were not analysed further. The analyses of the d' scores for the BSL task showed that there was a significant main effect of hearing status (F(1,48) ¼ 12.685, p &lt; .001, ω 2 ¼.180), indicating that deaf signers were better (3.471) than hearing signers (2.568) at identifying the semantically anomalous sentence. However, there was no main effect of age of BSL acquisition (F(1,48) ¼ 1.363, p ¼ .249, ω 2 ¼.006; early ¼ 3.185, late ¼ 2.846) and no interaction between hearing status and age of acquisition (F(1,48) ¼ 1.758, p ¼ .191, ω 2 ¼.012).</p><p>The reaction time analyses included target detection (correct 'yes') trials. For BSL, there was a significant main effect of age of acquisition (F(1,48) ¼ 4.340, p ¼ .043, ω 2 ¼.062), indicating that early signers were faster (3354 ms) than late signers (3431 ms). There was no significant effect of hearing status (F(1,48)¼.654, p ¼ .423, ω 2 ¼.000) and no significant interaction between hearing status and age of BSL acquisition (F(1,48)¼.004, p ¼ .950, ω 2 ¼.000). For strings of nonsense signs, there were no significant effects of hearing status (F(1,48)¼.152, p ¼ .698, ω 2 ¼.000), age of acquisition (F(1,48)¼.071, p ¼ .791, ω 2 ¼.000) and no Accuracy by all groups was at ceiling on the nonsense sign task and there were no significant effects of hearing status, age of BSL acquisition or interactions on reaction times. During the BSL task, response sensitivity was affected by hearing status (deaf &gt; hearing) whilst reaction time was affected by age of BSL acquisition (early &lt; late).</p><p>Fig. <ref type="figure">3</ref>. The main effect of age of BSL acquisition (late &gt; early) in deaf and hearing signers. Top row: the effect is shown at p &lt; .001 uncorrected. This effect was centred on the left paroccipital segment (the occipital end) of the intraparietal sulcus <ref type="bibr" target="#b24">(Petrides, 2011)</ref>. The crosshair indicates the peak coordinate at interaction (F(1,48)¼.081, p ¼ .777, ω 2 ¼.000).</p><p>In summary, these data suggest no effect of hearing status or age of BSL acquisition on response to nonsense signs. In response to BSL stimuli, the effect of hearing status was evident in response sensitivity (deaf better than hearing) but not in reaction times. In contrast, age of acquisition affected reaction times (early learners quicker than late learners) but not response sensitivity.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.2.">Imaging data 4.2.1. Age of BSL acquisitionwhole brain analyses</head><p>There was a significant main effect of age of sign language acquisition at [x ¼ À27, y ¼ À82, z ¼ 29; t(50) ¼ 6.06, Z ¼ 5.19, p ¼ .005 FWE corrected for multiple comparisons] where responses were greater in late (Z ¼ 4.16) than early signers (Z ¼ À2.24), see Fig. <ref type="figure">3</ref>. This effect was centred on the left paroccipital segment (the occipital end) of the intraparietal sulcus <ref type="bibr" target="#b24">(Petrides, 2011)</ref>. At the lower threshold (p &lt; .001 uncorrected &amp; k &gt; 10), this effect extended into both middle and superior occipital gyri (k ¼ 48). There were no significant effects for the opposite contrast of early &gt; late, at the corrected level. Nor were there any significant interactions between age of acquisition and hearing status or stimulus type.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.3.">Hearing status</head><p>Significant main effects of hearing status (deaf &gt; hearing) at p &lt; .05 FWE corrected were found within large areas of the superior temporal cortices (STCs) bilaterally (Table <ref type="table">3</ref>). The effects are displayed at a lower threshold of p &lt; .001 uncorrected (k &gt; 10) in Fig. <ref type="figure" target="#fig_2">4A</ref> in red (Z ¼ 3.09; p &lt; .001 uncorrected) to yellow (Z ¼ 5.02). The strongest effects in both height and extent were in the middle part of the STC. The effect in the right STC did not include any voxels within the right STC ROI. The effect in the left STC included just one voxel within the left STC ROI (see Methods). Both STC ROIs were more posterior to the location of the main effect reported here (Fig. <ref type="figure" target="#fig_2">4B</ref> &amp; <ref type="figure">C</ref>). The responses in deaf signers were of activation whereas those in hearing signers were mostly of deactivation (see Table <ref type="table">3</ref> for details). The opposite contrast of hearing &gt; deaf revealed no significant activation at the corrected level.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.4.">Stimulus type</head><p>Activation that was greater for BSL than strings of nonsense signs was mostly in bilateral superior temporal cortex, frontal cortex, as well as caudate, thalamus and cerebellum (Fig. <ref type="figure" target="#fig_3">5B</ref> in red). In contrast, activation was greater for strings of nonsense signs than BSL in posterior regions bilaterally, including occipital cortex, precuneus and parietal operculum; and right postcentral gyrus and supramarginal gyrus and posterior middle temporal gyrus (see Fig. <ref type="figure" target="#fig_3">5B</ref> in blue). Stimulus type also interacted with hearing status (see Fig. <ref type="figure" target="#fig_5">6</ref>). This effect was observed in the left precentral gyrus, at [x ¼ À54, y ¼ 5, z ¼ 23; t(49) ¼ 7.12, Z ¼ 5.89, p &lt; .001 FWE corrected, k ¼ 9; see Fig. <ref type="figure" target="#fig_5">6</ref>) where activation was greater for BSL than nonsense signs in hearing signers (t(25) ¼ 5.27, Z ¼ 4.28, significant at p &lt; .001 uncorrected) and greater for nonsense signs than BSL in deaf signers (t(25) ¼ 4.88, Z ¼ 4.05, significant at p &lt; .001 uncorrected). However, activation did not differ in this region between deaf and hearing signers for either BSL or strings of nonsense signs due to the greater between-subject variance than the within-subject variance.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.5.">Region of interest analysis: age of sign language acquisition effects in STC ROI</head><p>All statistical details are reported in Table <ref type="table" target="#tab_2">4</ref>. The parameter estimates for the ROIs are plotted in Fig. <ref type="figure" target="#fig_6">7</ref>. In order to compare with the findings reported by <ref type="bibr" target="#b19">Mayberry et al. (2011)</ref>, within the left and right ROIs we first report the results of the analyses in deaf signers only and then compare</p><p>Table 3 Main effects of hearing status (deaf &gt; hearing) at p &lt; .05 FWE corrected. The largest Z-scores per group relative to the baseline (within the cluster of deaf &gt; hearing) illustrate that hearing signers mostly deactivated and deaf signers activated relative to baseline. ** ¼ significant at p &lt; .05 FWE corrected; * ¼ significant at p &lt; .001 uncorrected. Deaf &gt; hearing at p &lt; .05 FWE corrected Each group relative to baseline HE HL DE DL k Regions x y z Z p x y z Z x y z Z x y z Z x y z Z Left STC 2 Heschl's gyrus À45 À13 5 5.31** 0.003 À45 À13 5 À3.83* À48 À13 5 À4.35* À45 À13 5 0.98 À45 À13 5 0.88 1 Planum temporale À45 À34 8 4.81** 0.037 À45 À34 8 À2.96 À45 À34 8 À0.22 À45 À34 8 4.00* À45 À34 8 1.34 1 Planum temporale À54 À31 8 4.78** 0.044 À54 À31 8 À2.27 À54 À31 8 À0.03 À54 À31 8 4.03* À54 À31 8 2.28 28 Planum temporale À57 À19 8 5.49** 0.001 À57 À19 8 À3.54* À57 À13 5 À3.41* À54 À19 5 3.25* À57 À16 5 2.60 Planum temporale À51 À22 2 5.07** 0.010 À48 À25 5 À2.92 À48 À25 5 À1.95 À51 À22 2 3.15* À51 À22 2 3.95* Superior temporal gyrus À60 À7 2 5.39** 0.002 À60 À7 5 À3.54* À60 À7 À2 À1.16 À60 À10 5 3.38* À60 À7 À1 4.02* 1 Superior temporal gyrus À63 À19 À1 4.78** 0.044 À63 À19 À1 0.30 À63 À19 À1 0.30 À63 À19 À1 3.89* À63 À19 À1 3.06 4 Superior temporal gyrus À63 À34 11 5.27** 0.003 À63 À34 11 0.07 À63 À34 11 0.09 À60 À34 À11 4.68* À60 À34 À11 3.80* Right STC 4 Planum polare 48 À16 À1 5.45** 0.001 48 À13 À1 À3.67* 48 À13 À1 À3.79* 48 À16 À4 3.05 48 À16 À4 3.52* 39 Superior temporal gyrus 57 À19 À1 5.76** 0.000 63 À10 5 À2.25 63 À13 2 À2.85 54 À25 À1 6.31** 57 À19 À1 4.57* Superior temporal gyrus 60 À4 À4 5.32** 0.003 60 À4 À1 À2.13 60 À4 À1 À3.40* 63 À7 À7 4.14* 60 À4 À4 3.24* Planum temporale 63 À10 2 5.51** 0.001 63 À10 5 À2.25 63 À7 2 À3.30* 63 À10 2 2.42 63 À7 2 4.49* 7 Planum temporale 63 À22 8 5.03** 0.012 60 À19 8 À2.80 63 À22 8 À2.51 66 À22 8 2.53 66 À25 8 3.77* deaf and hearing groups.</p><p>Left posterior STC ROI: Deaf participants who had learnt BSL early showed greater activation in response to BSL in the left posterior STC ROI compared to deaf participants who learnt BSL late. This effect was not observed for strings of nonsense signs. This difference was reflected in the significant age of BSL acquisition by stimulus type interaction in deaf signers. In hearing signers, there was no effect of age of acquisition for BSL or nonsense signs in this ROI. There was no main effect of hearing status. Critically, the two-way interaction between age of acquisition by hearing status interaction was significant. Activation was greater in deaf early signers than deaf late signers, while there was no difference in activation between hearing early and hearing late signers. Furthermore, responses in early deaf signers did not differ from those of the two hearing groups. The three-way interaction (age of acquisition by hearing status by stimulus type) was not significant. A significant effect of stimulus type indicated that the left posterior STC ROI was significantly more activated by BSL than nonsense signs across both groups, but there was no hearing status by stimulus type interaction.</p><p>Right posterior STC ROI: There was no significant effect of age of acquisition in the right posterior STC ROI in deaf participants during either condition or across conditions. However, there were main effects of hearing status (greater activation for deaf than hearing signers) and stimulus type (greater activation for strings of nonsense signs than BSL). There was also a significant hearing status by stimulus type interaction such that the effect of hearing status was significant for nonsense signs but not for BSL (with Bonferroni corrections).</p><p>In summary, we observed two age of BSL acquisition effects. The first was a main effect of age of BSL acquisition across task and hearing status in the occipital segment of the left intraparietal sulcus, where activation was greater in late than early signers. The second was only in deaf signers in the left posterior STC region of interest, where activation was greater in deaf early signers than deaf late signers for BSL but not nonsense signs. There was no effect of age of sign language in hearing signers in this region and no main effect of hearing status. The middle STC, that showed a significant bilateral main effect of hearing status (deaf &gt; hearing; see Fig. <ref type="figure" target="#fig_2">4</ref>), did not show an interaction with age of acquisition.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.">Discussion</head><p>Deaf and hearing people who learn a sign language after early childhood differ greatly in their early language experience. Hearing late signers learn a sign language upon the basis of a robust first spoken language. In contrast, the majority of deaf people who learn a sign language later in life have, by definition, had impoverished access to an early spoken language. The degree of access to spoken language can depend on many audiological factors. Degree of progress with spoken language acquisition depends on a range of social and cognitive factors, many of which are yet to be clearly determined. Thus, deaf late signers provide a unique perspective on the impact of different degrees of impoverished early language exposure on the neurobiology of language: insights that cannot be gained from research with hearing people alone. The very few previous group studies that have examined the influence of age of sign language acquisition on the neural systems supporting language processing have examined either deaf signers <ref type="bibr" target="#b19">(Mayberry et al., 2011;</ref><ref type="bibr" target="#b17">MacSweeney et al., 2008)</ref> or hearing signers <ref type="bibr" target="#b22">(Newman et al., 2002)</ref>. These studies suggest that effects of age of sign language acquisition are very different in deaf and hearing signers. Here, we tested hearing and deaf, from birth, early and late signers on a BSL sentence processing task. Our aim was to determine whether differences in early language exposure between deaf and hearing late signers had an impact on the neural systems supporting processing of language learnt later in life (BSL).</p><p>We found a main effect of age of sign language acquisition (late &gt; early) in the occipital segment of the left intraparietal sulcus. This effect did not differ between deaf and hearing participants. Surprisingly, despite differences in early language experience, differential effects of age of sign language acquisition between deaf and hearing signers were limited to the left STC ROI, where activation during BSL perception was greater for early than late signers in deaf participants but not in hearing participants. That more extensive group differences were not found may be due to the relatively good English language skills and BSL skills of the deaf late signers who were recruited in the current study in order to minimise differences between deaf early and late signers. Below we consider each of these key findings.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.1.">Greater activation in late than early signers, regardless of hearing status</head><p>Late signers, both deaf and hearing, recruited the occipital segment of the left intraparietal sulcus more than early signers. Similarly, <ref type="bibr" target="#b19">Mayberry et al. (2011)</ref> reported a positive correlation in deaf signers between age of ASL acquisition and activation in the left middle occipital gyrus (lateral to the occipital segment of the intraparietal sulcus) and also in the left lingual gyrus. In these regions, there was greater activation for those with later than earlier age of ASL acquisition during grammatical and phonemic judgements of ASL sentences. <ref type="bibr" target="#b19">Mayberry et al. (2011)</ref> interpret this pattern as reflecting greater reliance on a shallow/perceptual level of language processing in deaf late than early signers. They further argue that this pattern does not resemble that seen in typical 'L2' learners, but is likely to be due to the poor early language experience of deaf late learners of sign language.</p><p>Our study tests this possibility by contrasting deaf and hearing early and late signers. There was no evidence that the effect of sign language acquisition (late &gt; early) we identified, in the occipital segment of the intraparietal sulcus, was influenced by hearing status or stimulus type. Therefore, the effect we observed in occipital regions could not be explained by early language experience because the same effect (late &gt; early) was observed for deaf late signers (with impoverished L1) and hearing late signers (with a robust L1), who are typical L2 learners. Our data therefore suggest that greater activation in late than early signers in the occipital segment of the intraparietal sulcus, should be interpreted as reflecting processes common, in both deaf and hearing late signers, to both BSL sentence and nonsense sign perception.</p><p>One possible explanation is that the late and early signing groups differed in sign language proficiency. Some support for this explanation comes from the responses to the in-scanner task: early signers were quicker to respond than late signers. However, the data contributing to these analyses were sparse as responses were only required to target trials, which made up only 20% of the total number. Furthermore, the groups did not differ in accuracy on this task. Participants in the current study were also tested on an off-line test of BSL grammaticality judgment <ref type="bibr" target="#b7">(Cormier et al., 2012 )</ref>. There were no differences between the four groups on this test. Thus, on the basis of the assessments used, early and late signers in the current study did not appear to differ greatly in sign language proficiency and therefore sign language proficiency is unlikely to fully explain the pattern observed.</p><p>In line with the general proposal of <ref type="bibr" target="#b19">Mayberry et al. (2011)</ref> it is likely that late sign language learners, both deaf and hearing, may rely on shallower, more visual, processing resources when perceiving strings of nonsense signs and sign language than early learners. Further studies are necessary to determine what aspects of these stimuli are being processed in these regions. For example, the greater activation in late learners could reflect general human action processing (see e.g., <ref type="bibr" target="#b6">Corina et al., 2007)</ref> or potentially higher-level processing, given that the nonsense signs in the current study were phonotactically legal.</p><p>Other regions that have previously been shown to be sensitive to effects of age of sign language acquisition by <ref type="bibr" target="#b19">Mayberry et al. (2011)</ref>, MacSweeney et al. (2008) and Newman et al. (2002) (see Introduction)</p><p>were not identified in the current study. Discrepancies across previous studies of deaf signers and of hearing signers, and also the current study, highlight that any age of acquisition effects are likely to be dependent on tasks, stimuli and a range of participant factors, including both sign language and spoken language proficiency. In the current study, deaf late signers had good BSL proficiency and also good English proficiency, as measured by a vocabulary test and reading comprehension test. Reading level was significantly poorer than that of hearing late signers, but it was good (equivalent to approx 17yrs). In contrast, in the <ref type="bibr" target="#b19">Mayberry et al. (2011)</ref> study there was a negative correlation between self-rated ASL skills and age of acquisition in the deaf signers. No spoken language assessments were reported. Such individual differences are likely to have an important impact on any influence of age of sign language acquisition. A complete picture of the impact of profound congenital deafness on the neural systems supporting language in non-native signers will only be gained by examining the full range of language outcomes in deaf people: from those brought up as language isolates (e.g., <ref type="bibr" target="#b25">Ramirez et al., 2014)</ref>, often in developing countries, to those included in the current study who, despite impoverished early access to spoken language, have established relatively good spoken language and, later in life, sign language skills. 5.2. Greater activation in early than late signers in deaf participants, only in left posterior STC One aim of the study was to determine whether activation in the STCs in response to sign language input, was influenced by age of sign language acquisition in deaf signers. <ref type="bibr" target="#b19">Mayberry et al. (2011)</ref> reported a negative correlation between age of ASL acquisition and activation in the bilateral posterior STCs in deaf signers (greater in early than late signers) during an ASL sentence grammaticality judgement task. Using this region as an ROI in left STC our analyses replicated the results of <ref type="bibr" target="#b19">Mayberry et al. (2011)</ref> in deaf signers. During BSL perception activation was greater in deaf early than late signers in the left posterior STC. Our design furthers our understanding of this effect in the left posterior STC in the following ways. First, the effect of sign language acquisition (early &gt; late) in this region is observed only in deaf signers. No effect of age of sign language acquisition was observed in hearing signers. Second, and importantly, there was no main effect of hearing status in the left posterior STC ROI. Responses, during BSL perception, in the left STC ROI were equivalent in hearing signers (early and late) and deaf early signers: the three groups who had robust early language experience. Third, the effect in the left STC ROI in deaf signers (early &gt; late) was significant for BSL but not phonotactically legal nonsense signs. Together these findings suggest that the left posterior STC ROI identified by <ref type="bibr" target="#b19">Mayberry et al. (2011)</ref> and investigated here, is responsive to signed input in both deaf and hearing signers. However, the impact of late language exposure is different in these two groups in this region. Only in deaf late signers, with impoverished early spoken language exposure, is there a long-lasting effect on the neural processing of language.</p><p>In a recent study, we reported extensive effects of hearing status (deaf &gt; hearing) in the middle STCs but no influence of age of sign language acquisition <ref type="bibr" target="#b27">(Twomey et al., 2017)</ref>. In the <ref type="bibr" target="#b27">Twomey et al. (2017)</ref> study participants were asked to make BSL metalinguistic judgements about pictures regarding semantics and BSL phonology, as opposed to perceiving sign language stimuli as in the present design. Post-hoc analyses of the <ref type="bibr" target="#b27">Twomey et al. (2017)</ref> dataset, for the purposes of the current paper, using the STC ROI derived from <ref type="bibr" target="#b19">Mayberry et al. (2011)</ref> confirmed that there was no interaction in left or right STC ROIs between hearing status and age of acquisition (Z &lt; 1.77). This suggests that effects of age of sign language acquisition in this region may only be observed during perception of sign stimuli. Further studies are needed to determine what specific stimulus characteristics are necessary to observe an effect of age of sign language acquisition in the left posterior STC.</p><p>In contrast to the left STC ROI, the right posterior STC showed no significant effect of age of sign language acquisition in deaf or hearing signers. There was a significant main effect of hearing status (deaf &gt; hearing) and also a hearing status by stimulus type interaction, indicating that the effect of hearing status was significant for nonsense signs but not for BSL. Given that an effect of age of sign language acquisition was observed in the left posterior STC ROI for BSL stimuli but not nonsense sign sequences and the strong left lateralised processing of signed stimuli (e.g. <ref type="bibr" target="#b17">MacSweeney et al., 2008)</ref>, it is perhaps not surprising that the right STC is not engaged differently in deaf early and late signers, matched on a test of BSL grammaticality judgement, during sign language comprehension. This finding is contrary to the findings of <ref type="bibr" target="#b19">Mayberry et al. (2011)</ref> who reported a negative relationship between age of ASL acquisition and activation in the right as well as left posterior STC. The effect in right STC in <ref type="bibr">Mayberry et al.'s (2011)</ref> study may reflect the effect of sign language proficiency. <ref type="bibr" target="#b19">Mayberry et al. (2011)</ref> reported a trend towards a negative correlation between age of ASL acquisition and self-reported ASL comprehension skills. In contrast, in the current study performance on a BSL grammaticality test <ref type="bibr" target="#b7">(Cormier et al., 2012)</ref> was matched across groups. Therefore, one possibility is that ASL proficiency, rather than age of ASL acquisition, was positively correlated with the right STC activation in the <ref type="formula">Mayberry et al. (2011)</ref>  </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.3.">Hearing status effects in bilateral STCs</head><p>Replicating numerous previous studies, main effects of hearing status (deaf &gt; hearing) were found in an extensive area of the STCs bilaterally, with the strongest effects in the middle STCs. The location of these effects shared very little overlap with the posterior STC ROIs (one voxel in the left ROI). The responses in deaf signers were of activation, whereas those in hearing signers were mostly of deactivation. There was no evidence that hearing status effects were stronger for BSL than nonsense signs at the whole brain level and no influence of age of sign language acquisition. Therefore, in contrast to the age of acquisition effect in left posterior STC described above, the increased middle STC activation in deaf compared to hearing signers in the current study is likely to be due to processes common to both BSL sentences and nonsense sign sequences.</p><p>Hearing status effects (deaf &gt; hearing) in the STCs were extensive and included a region of primary auditory cortex in Heschl's gyrushere mapped only at the group level, not the individual participant level (see <ref type="bibr" target="#b5">Cardin et al., 2016)</ref>. However, activation in Heschl's gyrus in deaf early signers and deaf late signers was no different from the baseline (Table <ref type="table">3</ref>). In contrast, both hearing early and hearing late signers deactivated the left Heschl's gyrus significantly at the p &lt; .001 uncorrected level. Therefore, the significant difference between deaf signers and hearing signers in the left Heschl's gyrus was due to hearing signers suppressing task-irrelevant auditory activity, rather than deaf signers recruiting this region during the visual tasks. This interpretation supports that of our previous study <ref type="bibr" target="#b27">(Twomey et al., 2017)</ref> and that of <ref type="bibr" target="#b5">Cardin et al. (2016;</ref><ref type="bibr"></ref> see also <ref type="bibr" target="#b15">Karns et al., 2012)</ref> and again highlights the importance of examining the direction of responses in hearing participants when interpreting effects of hearing status.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.4.">Potential implications of STC findings</head><p>The finding of an age of sign language acquisition effect (early &gt; late) in left posterior STC in deaf signers has potentially important implications for advice given to parents of deaf children. In some situations hearing parents of deaf children have been advised to not expose their child to sign language for fear of 'take over' of parts of auditory cortex by visual input (see <ref type="bibr" target="#b2">Campbell et al., 2014</ref> for review). Here we did find that early deaf signers showed greater responses to BSL sentences than nonsense signs in the posterior part of the left STC, whereas the deaf late signers did not show this difference. Critically however the responses of deaf early signers did not differ to that of hearing participants. Rather, deaf late signers, with impoverished early language experience, showed reduced activation for BSL compared to the other three groups. Our data therefore suggest that impoverished early exposure to language results in subtle differences in how the neural system in the left posterior STC is recruited to process a language learnt later in life. This neural difference was observed despite the fact that deaf late signers had high BSL proficiency. The data therefore suggest that robust early language experience, whether signed or spoken, is necessary for this region to show a 'native-like' response to a later learnt language.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.5.">Differential effects of stimulus type for deaf and hearing participants in left precentral gyrus</head><p>We also found significant interaction between hearing status and stimulus type in the left precentral gyrus. The significant interaction was driven by the opposite pattern of activation in deaf (nonsense signs &gt; BSL) and hearing signers (BSL &gt; nonsense signs). <ref type="bibr" target="#b16">MacSweeney et al. (2004)</ref> reported greater activation in hearing signers compared to deaf signers in response to BSL but not to nonsense signs in the left posterior inferior frontal gyrus, which is close to the location of the significant interaction in the current study. Here, activation was also numerically greater in hearing than deaf signers for BSL but not for nonsense signs, although this difference was not significant. Although this effect does not involve age of sign language acquisition, the focus of the current paper, we report the findings in full here in order to provide input to future studies in the field. Further studies are needed to investigate the possible causes of these intriguing potential differences in recruitment of the left prefrontal cortex between deaf and hearing signers during sign language perception.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="6.">Conclusion</head><p>We investigated whether the effects of age of sign language acquisition differed between deaf and hearing signers, who differ in early language exposure. There are two main findings. First, we found an effect of age of sign language acquisition that was common to both deaf and hearing signers in the occipital segment of left intraparietal sulcus where activation was greater for late than early signers. This effect may reflect greater reliance on shallower, visual, processing resources when perceiving sign language and nonsense signs in late learners, regardless of hearing status. Second, we found an effect of age of sign language acquisition that was specific to deaf signers in the left posterior STC where activation in response to signed sentences was greater in deaf early signers than deaf late signers. This effect was not observed for nonsense sign sequences and not in hearing signers, whose responses in this region were similar to that of deaf early signers. No effect of age of sign language acquisition was found in the middle STCs. Our findings suggest that any effect of age of acquisition in the left STC is only likely to be observed in the posterior STC: a multisensory region in hearing people, as demonstrated here by the responses to sign stimuli in hearing signers. These data lend further support to the argument that robust early language experience, whether signed or spoken, is necessary for left posterior STC to show a 'native-like' response to a later learnt language. </p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Fig. 2 .</head><label>2</label><figDesc>Fig.2. Behavioural data displayed as boxplots. Top row: response sensitivity (d'); BSL on the left, strings of nonsense signs on the right. Bottom row: reaction times (ms); BSL on the left, strings of nonsense signs on the right. Each data point is displayed as a black dot. Accuracy by all groups was at ceiling on the nonsense sign task and there were no significant effects of hearing status, age of BSL acquisition or interactions on reaction times. During the BSL task, response sensitivity was affected by hearing status (deaf &gt; hearing) whilst reaction time was affected by age of BSL acquisition (early &lt; late).</figDesc><graphic coords="5,78.12,55.45,170.12,230.51" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><figDesc>Fig.3. The main effect of age of BSL acquisition (late &gt; early) in deaf and hearing signers. Top row: the effect is shown at p &lt; .001 uncorrected. This effect was centred on the left paroccipital segment (the occipital end) of the intraparietal sulcus<ref type="bibr" target="#b24">(Petrides, 2011)</ref>. The crosshair indicates the peak coordinate at [x ¼ À27, y ¼ À82, z ¼ 29]. Bottom row: bar plots showing the parameter estimates at this peak for BSL on the left, nonsense sign strings on the right. Each data point is also displayed as a black dot. Error bars indicate standard errors.</figDesc><graphic coords="5,325.30,55.45,213.82,410.97" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Fig. 4 .</head><label>4</label><figDesc>Fig. 4. Main effects of hearing status (deaf &gt; hearing). A: the effects are displayed at p &lt; .001 uncorrected (k &gt; 10), shown in red (Z ¼ 3.09) to yellow (Z ¼ 5.02). The FWE corrected threshold of p &lt; .05 equals to Z &gt; 4.75. The strongest effects in both height and extent were in the middle part of the STC. B &amp; C: the crosshairs show the centre of the ROI (8 mm) in the left ROI (B) and the right ROI (C), indicating their relative location to the main effects of hearing status.</figDesc><graphic coords="7,84.47,55.45,426.43,253.25" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Fig. 5 .</head><label>5</label><figDesc>Fig. 5. Effects of stimulus type at p &lt; .05 FWE corrected. A) The overlap of [BSL &gt; rest] and [strings of nonsense signs &gt; rest] in pink. B) BSL &gt; strings of nonsense signs in red; Strings of nonsense signs &gt; BSL in blue. Despite the overlap in the posterior regions (pink in A), some of the effects were significantly greater for nonsense signs than BSL (blue in B).</figDesc><graphic coords="8,112.82,55.45,369.83,352.80" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><figDesc>study.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><head>Fig. 6 .</head><label>6</label><figDesc>Fig. 6. The interaction between hearing status and stimulus type in the left precentral gyrus at [x ¼ À54, y ¼ 5, z ¼ 23]. Top row: the effect is shown at p &lt; .05 FWE corrected. Bottom row: bar plots showing the parameter estimates at this peak for BSL on the left, strings of nonsense signs on the right. Each data point is also displayed as a black dot. Error bars indicate standard errors.</figDesc><graphic coords="9,56.30,55.45,213.82,410.80" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><head>Fig. 7 .</head><label>7</label><figDesc>Fig.7. The bar plots of parameter estimates from the ROIs. Left STC on the top; Right STC on the bottom. In the left STC ROI, the effect of age of acquisition was significant in deaf signers only (deaf early &gt; deaf late); and activation was greater for BSL than strings of nonsense signs across groups. In the right STC ROI, there were no age of acquisition effects in deaf or hearing signers. However, activation was greater for nonsense signs than BSL. This stimulus effect was also greater in deaf than hearing signers. Each data point is also displayed as a black dot. Error bars indicate standard errors.</figDesc><graphic coords="11,63.33,55.45,199.66,339.08" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_7"><graphic coords="3,98.65,408.98,398.13,307.67" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1</head><label>1</label><figDesc>Participant characteristics. Mean [SD] and the range are displayed. The number of participants whose behavioural data were available is indicated (N) as some data were missing.</figDesc><table><row><cell></cell><cell>Hearing</cell><cell>Hearing</cell><cell>Deaf Early</cell><cell>Deaf</cell></row><row><cell></cell><cell>Early</cell><cell>Late</cell><cell></cell><cell>Late</cell></row><row><cell>Age (years; months)</cell><cell>N ¼ 14</cell><cell>N ¼ 12</cell><cell>N ¼ 15</cell><cell>N ¼ 11</cell></row><row><cell></cell><cell>34; 6 [11;</cell><cell>39; 5 [7;</cell><cell>34; 03 [10;</cell><cell>38; 2 [8;</cell></row><row><cell></cell><cell>2]</cell><cell>7]</cell><cell>02]</cell><cell>10]</cell></row><row><cell></cell><cell>20; 3-60; 0</cell><cell>25;</cell><cell>23; 5-59;</cell><cell>26;</cell></row><row><cell></cell><cell></cell><cell>10-52; 0</cell><cell>10</cell><cell>2-55; 5</cell></row><row><cell>Reading comprehension</cell><cell>N ¼ 12</cell><cell>N ¼ 11</cell><cell>N ¼ 15</cell><cell>N ¼ 10</cell></row><row><cell>(years; months)</cell><cell>17; 8 [1;</cell><cell>20; 5 [1;</cell><cell>16; 2 [1;</cell><cell>17; 0 [2;</cell></row><row><cell></cell><cell>10]</cell><cell>11]</cell><cell>10]</cell><cell>5]</cell></row><row><cell></cell><cell>14; 8-21; 0</cell><cell>15; 8-22;</cell><cell>13; 6-18; 6</cell><cell>13;</cell></row><row><cell></cell><cell></cell><cell>0</cell><cell></cell><cell>0-19; 6</cell></row><row><cell>Performance IQ (centile)</cell><cell>N ¼ 14</cell><cell>N ¼ 12</cell><cell>N ¼ 15</cell><cell>N ¼ 11</cell></row><row><cell></cell><cell>85 [8]</cell><cell>86 [10]</cell><cell>88 [12]</cell><cell>93 [10]</cell></row><row><cell></cell><cell>61-94</cell><cell>63-98</cell><cell>63-99</cell><cell>66-99</cell></row><row><cell>English vocabulary (Max ¼</cell><cell>N ¼ 14</cell><cell>N ¼ 11</cell><cell>N ¼ 14</cell><cell>N ¼ 11</cell></row><row><cell>30)</cell><cell>28[2]</cell><cell>28 [2]</cell><cell>27 [2]</cell><cell>27 [2]</cell></row><row><cell></cell><cell>24-30</cell><cell>26-30</cell><cell>23-29</cell><cell>22-30</cell></row><row><cell>BSL grammaticality</cell><cell>N ¼ 14</cell><cell>N ¼ 11</cell><cell>N ¼ 13</cell><cell>N ¼ 11</cell></row><row><cell>judgement (%)</cell><cell>80 [8]</cell><cell>84 [6]</cell><cell>83 [10]</cell><cell>85 [5]</cell></row><row><cell></cell><cell>67-95</cell><cell>73-90</cell><cell>67-92</cell><cell>77-97</cell></row><row><cell>Self-rated BSL skill (1-10</cell><cell>N ¼ 14</cell><cell>N ¼ 12</cell><cell>N ¼ 14</cell><cell>N ¼ 11</cell></row><row><cell></cell><cell>8.4 [1.2]</cell><cell>7.6 [1.1]</cell><cell>9.8 [0.4]</cell><cell>8.6[0.5]</cell></row><row><cell></cell><cell>5-10</cell><cell>5-9</cell><cell>9-10</cell><cell>8-9</cell></row><row><cell>Hearing level in the better</cell><cell>N/A</cell><cell>N/A</cell><cell>N ¼ 8</cell><cell>N ¼ 5</cell></row><row><cell>ear (dB)</cell><cell></cell><cell></cell><cell>95 [11]</cell><cell>100 [12]</cell></row><row><cell></cell><cell></cell><cell></cell><cell>81-108</cell><cell>91-116</cell></row><row><cell>Age of BSL acquisition</cell><cell>N ¼ 14</cell><cell>N ¼ 12</cell><cell>N ¼ 15</cell><cell>N ¼ 11</cell></row><row><cell>(years; months)</cell><cell>00:0</cell><cell>22; 9 [4;</cell><cell>00:0 [00:0]</cell><cell>18; 4 [2;</cell></row><row><cell></cell><cell>[00:0]</cell><cell>11]</cell><cell>00:0-00:0</cell><cell>11]</cell></row><row><cell></cell><cell>00:0-00:0</cell><cell>15; 0-30;</cell><cell></cell><cell>15;</cell></row><row><cell></cell><cell></cell><cell>0</cell><cell></cell><cell>0-25; 0</cell></row><row><cell>Duration of sign language</cell><cell>N ¼ 14</cell><cell>N ¼ 12</cell><cell>N ¼ 15</cell><cell>N ¼ 11</cell></row><row><cell>experience (years;</cell><cell>34; 7 [11;</cell><cell>16; 8 [4;</cell><cell>34; 3 [10;</cell><cell>19; 10</cell></row><row><cell>months)</cell><cell>2]</cell><cell>9]</cell><cell>2]</cell><cell>[9; 8]</cell></row><row><cell></cell><cell>20; 3-60; 0</cell><cell>09;</cell><cell>23; 5-59;</cell><cell>07;</cell></row><row><cell></cell><cell></cell><cell>10-28; 0</cell><cell>10</cell><cell>2-39; 5</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_1"><head>Table 2</head><label>2</label><figDesc>Highest level of educational background obtained by deaf participants.</figDesc><table><row><cell></cell><cell>deaf early</cell><cell>deaf late</cell></row><row><cell></cell><cell>signers</cell><cell>signers</cell></row><row><cell>Post-Grad Diploma/PhD</cell><cell>7</cell><cell>6</cell></row><row><cell>Degree</cell><cell>3</cell><cell>2</cell></row><row><cell>Further Education Teaching Certificate/BTEC/</cell><cell>3</cell><cell>2</cell></row><row><cell>Diploma</cell><cell></cell><cell></cell></row><row><cell>A levels</cell><cell>0</cell><cell>1</cell></row><row><cell>Certificate in pre-vocational education</cell><cell>1</cell><cell>0</cell></row><row><cell>Data missing</cell><cell>1</cell><cell>0</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_2"><head>Table 4</head><label>4</label><figDesc>Statistical details for the posterior STC ROI analyses. * ¼ degrees of freedom were corrected following a violation of the equal variance (t-tests) or sphericity (ANOVA) assumption. ** ¼ significant at p &lt; .05 FWE corrected. AoA ¼ age of acquisition.</figDesc><table><row><cell></cell><cell>Left STC ROI</cell><cell></cell><cell></cell><cell></cell><cell>Right STC ROI</cell><cell></cell><cell></cell><cell></cell></row><row><cell>Deaf signers</cell><cell>df</cell><cell>F</cell><cell>p</cell><cell>ω 2</cell><cell>df</cell><cell>F</cell><cell>p</cell><cell>ω 2</cell></row><row><cell>AoA</cell><cell>1,24</cell><cell>3.994</cell><cell>0.057**</cell><cell>0.103</cell><cell>1,24</cell><cell>0.152</cell><cell>0.700</cell><cell>0.000</cell></row><row><cell>Stimulus type</cell><cell>1,24</cell><cell>33.185</cell><cell>&lt;.001**</cell><cell>0.509</cell><cell>1,24</cell><cell>8.118</cell><cell>0.009</cell><cell>0.213</cell></row><row><cell>AoA * Stimulus type</cell><cell>1,24</cell><cell>5.027</cell><cell>0.034**</cell><cell>0.064</cell><cell>1,24</cell><cell>0.290</cell><cell>0.595</cell><cell>0.000</cell></row><row><cell></cell><cell>df</cell><cell>t</cell><cell>p</cell><cell>d</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Deaf early &gt; deaf late for BSL</cell><cell>21.30*</cell><cell>2.730</cell><cell>0.012**</cell><cell>1.031</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Deaf early &gt; deaf late for nonsense signs</cell><cell>24</cell><cell>1.101</cell><cell>0.282</cell><cell>0.437</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Deaf signers and hearing signers</cell><cell>df</cell><cell>F</cell><cell>p</cell><cell>ω 2</cell><cell>df</cell><cell>F</cell><cell>p</cell><cell>ω 2</cell></row><row><cell>Stimulus type</cell><cell>1,48</cell><cell>70.828</cell><cell>&lt;.001 **</cell><cell>0.556</cell><cell>1,48</cell><cell>1.127</cell><cell>0.294</cell><cell>0.002</cell></row><row><cell>Stimulus type *Hearing status</cell><cell>1,48</cell><cell>1.402</cell><cell>0.242</cell><cell>0.003</cell><cell>1,48</cell><cell>10.715</cell><cell>0.002**</cell><cell>0.159</cell></row><row><cell>Stimulus type * AoA</cell><cell>1,48</cell><cell>0.980</cell><cell>0.327</cell><cell>0.000</cell><cell>1,48</cell><cell>0.100</cell><cell>0.753</cell><cell>0.000</cell></row><row><cell>Hearing status</cell><cell>1,48</cell><cell>0.267</cell><cell>0.608</cell><cell>0.000</cell><cell>1,48</cell><cell>10.528</cell><cell>0.002**</cell><cell>0.159</cell></row><row><cell>AoA</cell><cell>1,48</cell><cell>0.535</cell><cell>0.468</cell><cell>0.000</cell><cell>1,48</cell><cell>0.028</cell><cell>0.868</cell><cell>0.000</cell></row><row><cell>AoA *Hearing status</cell><cell>1,48</cell><cell>4.739</cell><cell>0.034 **</cell><cell>0.069</cell><cell>1,48</cell><cell>0.278</cell><cell>0.600</cell><cell>0.000</cell></row><row><cell>AoA *Hearing status *Stimulus type</cell><cell>1,48</cell><cell>3.330</cell><cell>0.074</cell><cell>0.019</cell><cell>1,48</cell><cell>0.252</cell><cell>0.618</cell><cell>0.000</cell></row><row><cell></cell><cell>df</cell><cell>t</cell><cell>p</cell><cell>d</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Deaf early &gt; deaf late</cell><cell>21.64*</cell><cell>2.200</cell><cell>0.039**</cell><cell>0.832</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Hearing early &gt; hearing late</cell><cell>24</cell><cell>À1.053</cell><cell>0.303</cell><cell>À0.414</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>df</cell><cell>t</cell><cell>p</cell><cell>d</cell></row><row><cell>Deaf &gt; Hearing for BSL</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>38.00*</cell><cell>2.285</cell><cell>0.028**</cell><cell>0.634</cell></row><row><cell>Deaf &gt; Hearing for nonsense signs</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>38.50*</cell><cell>4.109</cell><cell>&lt;.001**</cell><cell>1.140</cell></row></table></figure>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgements</head><p>This research was funded by a <rs type="funder">Wellcome (UK)</rs> funds: <rs type="grantName">Senior Research Fellowship</rs> awarded to MM [<rs type="grantNumber">100229/Z/12/Z</rs>]. CP is supported by a <rs type="grantName">Wellcome Principal Research Fellowship</rs> [<rs type="grantNumber">205103/Z/16/Z</rs>]. The work was also supported an <rs type="funder">Economic and Social Research Council (ESRC)</rs>, <rs type="institution">Research Centre Grant (Deafness Cognition and Language Research Centre (DCAL)</rs> [<rs type="grantNumber">RES-620-28-0002</rs>] and a <rs type="grantName">Wellcome Centre Grant</rs> (<rs type="grantNumber">203147/Z/16/Z</rs>). We would also like to thank <rs type="person">David Corina</rs> and <rs type="person">Velia Cardin</rs> for helpful discussions about this research.</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_DAT4J4w">
+					<idno type="grant-number">100229/Z/12/Z</idno>
+					<orgName type="grant-name">Senior Research Fellowship</orgName>
+				</org>
+				<org type="funding" xml:id="_D8XsT8F">
+					<idno type="grant-number">205103/Z/16/Z</idno>
+					<orgName type="grant-name">Wellcome Principal Research Fellowship</orgName>
+				</org>
+				<org type="funding" xml:id="_BtsnmJv">
+					<idno type="grant-number">RES-620-28-0002</idno>
+					<orgName type="grant-name">Wellcome Centre Grant</orgName>
+				</org>
+				<org type="funding" xml:id="_buHNQvG">
+					<idno type="grant-number">203147/Z/16/Z</idno>
+				</org>
+			</listOrg>
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Declaration of competing interest</head><p>None.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Author contributions section</head><p>Ref: NIMG 19-1410. Tae Twomey: Data analysis; Manuscript writing. Cathy J. Price: Data analysis supervision; Manuscript writing. Dafydd Waters: Methodology; Data Collection. Mair ead MacSweeney: Conceptualization; Data collection; Supervision; Manuscript writing.</p></div>
+			</div>
+
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Modeling geometric deformations in EPI time series</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Andersson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Hutton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ashburner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Turner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Friston</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page" from="903" to="919" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Task-specific reorganization of the auditory cortex in deaf humans</title>
+		<author>
+			<persName><forename type="first">Ł</forename><surname>Bola</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Zimmermann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Mostowski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Jednor Og</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Marchewka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Rutkowski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Szwed</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl. Acad. Sci</title>
+		<imprint>
+			<biblScope unit="volume">114</biblScope>
+			<biblScope unit="page" from="600" to="E609" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Cochlear implantation (CI) for prelingual deafness: the relevance of studies of brain organization and the role of first language acquisition in considering outcome success</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Campbell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Macsweeney</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Woll</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Hum. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page" from="834" to="834" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Superior temporal activation as a function of linguistic knowledge: insights from deaf native signers who speechread</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Capek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Woll</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Macsweeney</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Waters</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">K</forename><surname>Mcguire</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">S</forename><surname>David</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Brammer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Campbell</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Lang</title>
+		<imprint>
+			<biblScope unit="volume">112</biblScope>
+			<biblScope unit="page" from="129" to="134" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Dissociating cognitive and sensory neural plasticity in human superior temporal cortex</title>
+		<author>
+			<persName><forename type="first">V</forename><surname>Cardin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Orfanidou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ronnberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Capek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Rudner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Woll</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Commun</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page">1473</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Differential activity in Heschl&apos;s gyrus between deaf and hearing individuals is due to auditory deprivation rather than language modality</title>
+		<author>
+			<persName><forename type="first">V</forename><surname>Cardin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename><surname>Smittenaar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Orfanidou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ronnberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Capek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Rudner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Woll</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">124</biblScope>
+			<biblScope unit="page" from="96" to="106" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Neural correlates of human action observation in hearing and deaf subjects</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Corina</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">S</forename><surname>Chiu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Knapp</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Greenwald</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">San</forename><surname>Jose-Robertson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Braun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">1152</biblScope>
+			<biblScope unit="page" from="111" to="129" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">First language acquisition differs from second language acquisition in prelingually deaf signers: evidence from sensitivity to grammaticality judgement in British Sign Language</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Cormier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Schembri</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Vinson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Orfanidou</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cognition</title>
+		<imprint>
+			<biblScope unit="volume">124</biblScope>
+			<biblScope unit="page" from="50" to="65" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Cross-modal activation of auditory regions during visuo-spatial working memory in early deafness</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Ding</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Qin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Liang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Ming</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Wan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Yu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">138</biblScope>
+			<biblScope unit="page" from="2750" to="2765" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Neural language processing in adolescent first-language learners: longitudinal case studies in American sign language</title>
+		<author>
+			<persName><forename type="first">Ferjan</forename><surname>Ramirez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Leonard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">K</forename><surname>Davenport</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">S</forename><surname>Torres</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Halgren</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Mayberry</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">I</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cerebr. Cortex</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="1015" to="1026" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Comparing the effects of auditory deprivation and sign language within the auditory and visual cortex</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Fine</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">M</forename><surname>Finney</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">M</forename><surname>Boynton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">R</forename><surname>Dobkins</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Cogn. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="1621" to="1637" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Visual stimuli activate auditory cortex in the deaf</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">M</forename><surname>Finney</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Fine</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">R</forename><surname>Dobkins</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page" from="1171" to="1173" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Vernon-warden reading comprehension test, restandardised 1993 and 1994</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Hedderly</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Dyslexia Review</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="11" to="16" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title/>
+	</analytic>
+	<monogr>
+		<title level="j">JASP Team</title>
+		<imprint>
+			<date type="published" when="2000-10">2018. Version 0.10.0</date>
+		</imprint>
+	</monogr>
+	<note>JASP Computer software</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<monogr>
+		<title level="m" type="main">The Boston Naming Test, 2nd</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Kaplan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Goodglass</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Weintraub</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1983">1983</date>
+			<publisher>Lea &amp; Febiger</publisher>
+			<pubPlace>Philadelphia</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Altered cross-modal processing in the primary auditory cortex of congenitally deaf adults: a visual-somatosensory fMRI study with a double-flash illusion</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Karns</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">W</forename><surname>Dow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">J</forename><surname>Neville</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="issue">28</biblScope>
+			<biblScope unit="page" from="9626" to="9638" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Dissociating linguistic and nonlinguistic gestural communication in the brain</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Macsweeney</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Campbell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Woll</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Giampietro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">S</forename><surname>David</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">K</forename><surname>Mcguire</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">A</forename><surname>Calvert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Brammer</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="1605" to="1618" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Phonological processing in deaf signers and the impact of age of first language acquisition</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Macsweeney</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Waters</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Brammer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Woll</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Goswami</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="page" from="1369" to="1379" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Neural systems underlying British Sign Language and audiovisual English processing in native users</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Macsweeney</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Woll</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Campbell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">K</forename><surname>Mcguire</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">S</forename><surname>David</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">C</forename><surname>Williams</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Brammer</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">125</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page" from="1583" to="1593" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Age of acquisition effects on the functional organization of language in the adult brain</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">I</forename><surname>Mayberry</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">K</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Witcher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Klein</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Lang</title>
+		<imprint>
+			<biblScope unit="volume">119</biblScope>
+			<biblScope unit="page" from="16" to="29" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Age constraints on first versus second language acquisition: evidence for linguistic plasticity and epigenesis</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">I</forename><surname>Mayberry</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Lock</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Lang</title>
+		<imprint>
+			<biblScope unit="volume">87</biblScope>
+			<biblScope unit="page" from="369" to="384" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Development: linguistic ability and early language exposure</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">I</forename><surname>Mayberry</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Lock</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Kazmi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">417</biblScope>
+			<biblScope unit="page">38</biblScope>
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">A critical period for right hemisphere recruitment in American Sign Language processing</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Newman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Bavelier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Corina</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Jezzard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">J</forename><surname>Neville</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page" from="76" to="80" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">The assessment and analysis of handedness: the Edinburgh inventory</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename><surname>Oldfield</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychologia</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page" from="97" to="113" />
+			<date type="published" when="1971">1971</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<monogr>
+		<title level="m" type="main">The Human Cerebral Cortex: an MRI Atlas of the Sulci and Gyri in MNI Stereotaxic Space</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Petrides</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2011">2011</date>
+			<publisher>Elsevier Science</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Neural language processing in adolescent first-language learners</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">F</forename><surname>Ramirez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">K</forename><surname>Leonard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Torres</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Hatrak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Halgren</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">I</forename><surname>Mayberry</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cerebr. Cortex</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="2772" to="2783" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Enhancement of visual motion detection thresholds in early deaf people</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Shiell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Champoux</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Zatorre</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS One</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page">90498</biblScope>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">How auditory experience differentially influences the function of left and right superior temporal cortices</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Twomey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Waters</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Evans</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Macsweeney</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">37</biblScope>
+			<biblScope unit="page" from="9564" to="9573" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Reorganization of the auditory, visual and multimodal areas in early deaf individuals</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Vachon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Voss</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Lassonde</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Leroux</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Mensour</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Beaudoin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Bourgouin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Lepore</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">245</biblScope>
+			<biblScope unit="page" from="50" to="60" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">The importance of distributed sampling in blocked functional magnetic resonance imaging designs</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Veltman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mechelli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="1203" to="1206" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

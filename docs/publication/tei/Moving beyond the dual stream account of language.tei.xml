@@ -1,0 +1,408 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Moving beyond the dual stream account of language</title>
+				<funder ref="#_gZaK9wT">
+					<orgName type="full">National Institutes of Health Research</orgName>
+				</funder>
+				<funder ref="#_AynDPEt">
+					<orgName type="full">Stroke Association</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Oxford University Press (OUP)</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2020-08-01">2020-08-01</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="consolidated" source="crossref">
+					<analytic>
+						<author>
+							<persName><forename type="first">Emily</forename><surname>Upton</surname></persName>
+							<idno type="ORCID">0000-0003-4856-5433</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Institute of Cognitive Neuroscience</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author role="corresp">
+							<persName><forename type="first">Thomas</forename><forename type="middle">M H</forename><surname>Hope</surname></persName>
+							<email>t.hope@ucl.ac.uk</email>
+							<idno type="ORCID">0000-0003-0714-8545</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Institute of Cognitive Neuroscience</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Moving beyond the dual stream account of language</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Brain</title>
+						<idno type="ISSN">0006-8950</idno>
+						<idno type="eISSN">1460-2156</idno>
+						<imprint>
+							<publisher>Oxford University Press (OUP)</publisher>
+							<biblScope unit="volume">143</biblScope>
+							<biblScope unit="issue">8</biblScope>
+							<biblScope unit="page" from="2336" to="2338"/>
+							<date type="published" when="2020-08-01" />
+						</imprint>
+					</monogr>
+					<idno type="MD5">B1B5C5EE7D120A40F0B11D4DF5F59559</idno>
+					<idno type="DOI">10.1093/brain/awaa197</idno>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-10-16T14:49+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>This scientific commentary refers to 'Structural white matter connectometry of word production in aphasia: an observational study', by Hula et al.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>The dual stream account of language distinguishes (i) a ventral stream, involving the anterior and posterior temporal lobe and the inferior parietal lobe, and concerned primarily with sound-to-meaning mapping; from (ii) a dorsal stream, involving the parietal lobe, the posterior superior temporal lobe and the posterior frontal lobe, and with an emphasis on soundto-articulation mapping <ref type="bibr" target="#b6">(Hickok and Poeppel, 2004)</ref> (Fig. <ref type="figure" target="#fig_0">1A</ref>). Though very well supported, this distinction also leaves a lot of detail unresolved, including how these streams interact with other 'off-stream' cognitive functions, and how distinct they really are. In this issue of Brain, Hula and colleagues address these questions by interrogating the relationships between the errors that a sample of stroke survivors make when naming common objects, and the white matter disruption caused by their strokes <ref type="bibr" target="#b8">(Hula et al., 2020)</ref>.</p><p>One enduring challenge for studies like this, is that the behavioural performance we can measure is likely the result of a complex interaction between multiple cognitive components. To name the object displayed in a picture for example, we must (at least) understand and remember the task instructions, look at the picture and recognize the object, all before we can retrieve and articulate its name. Impaired task performance might emerge from disruption to any of these stages, either singly or in combination, thus complicating the inference from behavioural impairment to cognitive impairment. One response to this problem has been to extract latent variables from scores on wide-ranging batteries of tasks: the intuition being that these variables might better correspond to those putatively separable (e.g. semantic versus phonological) underlying cognitive processes <ref type="bibr" target="#b1">(Butler et al., 2014)</ref>. But this is a data-hungry method that ideally requires large sample sizes, and there is no guarantee that it will yield interpretable results. Hula and colleagues take the more unusual but certainly less data-hungry approach of distinguishing the separable cognitive processes presumed to underlie the error types observed in naming, in terms of the key parameters of a generative model that can produce those same errors.</p><p>The semantic-phonological interactive two-step (SP) model is a localist neural network, consisting of semantic, lexical and phonological layers of units <ref type="bibr" target="#b2">(Dell et al., 1997)</ref> (Fig. <ref type="figure" target="#fig_0">1B</ref>). SP models construe naming as a two-step process, starting with a jolt of activity to the semantic units associated with a target word, which flows through the model for a set number of iterations until the winning (most activated) lexical or word unit is selected. A further jolt of activity to this unit begins the second step, spreading through the model for another fixed number of iterations before the winning phonological units are selected. Noise in the system interacts with the spreading activation, causing occasional semantic or phonological errors, and particular profiles of errors can also be encouraged by changing (weakening) the weights on connections between either the semantic and lexical layers (s), or the lexical and phonological layers (p). These parameters can therefore be tuned to match the types and frequencies of naming errors generated by the model, to the empirical error distributions recorded when individual patients engage in naming. Hula and colleagues fit SP models to each of their patients' empirical error profiles, deriving a simple, two-parameter representation corresponding to a rich, generative model of each patient's naming performance.</p><p>The authors relate these fitted parameters to white matter connectivity derived from diffusion imaging data, via a relatively unusual 'bottomup' form of connectometry analysis focused on defining the local orientations and integrity of fibre bundles within white matter tracts. This is in contrast to (and may be more sensitive than) more common 'top-down' analyses, focused on finding tracks to connect predefined cortical parcels <ref type="bibr" target="#b10">(Yeh et al., 2016)</ref>. Identifying potentially disrupted tracts by comparison to neurologically normal controls, the authors then used multiple regression to measure associations between disrupted connectivity and both s and p, while controlling for lesion volume.</p><p>Their results illustrate both the strengths and the weaknesses of dual stream accounts of language. On the one hand, the tracts identified with s and p were arranged in a ventral-dorsal configuration (see Fig. <ref type="figure">4</ref> in <ref type="bibr">Hula et al.)</ref>. But both parameters were significantly associated with connectivity in the middle longitudinal fasciculus, and there were also significant associations between s and p with tracts beyond the plausible purview of either of the streams.</p><p>The dual stream account can accommodate the blurring of the dorsal-ventral distinction implied by these results: given increasing evidence that many (perhaps most) neurobiological structures support multiple functions <ref type="bibr" target="#b0">(Anderson, 2010)</ref>, a completely discrete division of labour between the streams was already implausible. And that result is also consistent with another recent report, relating rates of semantic paraphasias in naming to disruption in both streams <ref type="bibr" target="#b5">(Fridriksson et al., 2018)</ref>. But it is also possible that both results reflect the reorganization of the language system after stroke, rather than its neurologically normal organization-and in some ways this would be the more compelling result, because we know so little about how that reorganization occurs. As Hula and colleagues note, this latter interpretation is consistent with a prior observation of ventral (semantic) stream recruitment in a (primarily phonological) word repetition task, after lesions to a neuroanatomically constrained model of word production called Lichteim2 <ref type="bibr" target="#b9">(Ueno et al., 2011)</ref>. Perhaps the most direct way to test this interpretation would be to study analogous damage-deficit associations in stroke survivors at a more acute stage. If the tract-sharing that Hula and colleagues observe here is a function of neuroplasticity in recovery, it should be less evident or absent sooner after stroke.</p><p>Crucially though, s and p are parameters in an abstract neurocognitive model which, while certainly useful and also at least plausibly consistent with the dual stream account of language, is only indirectly related to the cognitive architecture of naming. The temptation to interpret these connectivity parameters literally, as characteristics of the ventral and dorsal stream connectivity, respectively, is-as the authors noteunfortunately unsustainable. Indeed, this was one conclusion of the most comprehensive, prior analysis of these parameters' neurobiological correlates <ref type="bibr" target="#b3">(Dell et al., 2013)</ref>, which offered expanded interpretations of both: adding somatosensory influences on phonological errors to the scope of p, and adding semantic control and even semantic representation (over-andabove semantic-lexical connections) to the scope of s. Hula and colleagues' 'off-stream' associations between both parameters and tracts implicated in hippocampal and default mode networks further extend this trend, emphasizing the wider cognitive context in which the dual streams likely operate to produce behaviour. These extensions are natural next steps in our models of basic language skills. In an interconnected brain, the dual streams were never going to tell the whole story on their own <ref type="bibr" target="#b7">(Hickok and Poeppel, 2015)</ref>.</p><p>In allowing for extended interpretations of s and p, we are effectively using the SP model as another form of dimensionality reduction-like principal component analysis (and subject to analogous interpretability challenges), but with different assumptions and constraints. This is both necessary and productive in Hula and colleagues' study, but it does also whet the appetite for generative models of basic language skills that might support more literal interpretations of derived parameters.</p><p>Glimpses of how such a computational cognitive neurology of stroke might work, are increasingly abundant, but no single approach yet combines all the necessary features. SP models capture behavioural performance with individual-level specificity, but are only ambiguously related to neurobiology. Connectome network models, inverted from individual patients' structural and functional brain imaging data, have the opposite profile of strengths and weaknesses: they employ both explicit and individually specific neurobiology, but cannot yet account for behavioural performance in desirable levels of detail <ref type="bibr" target="#b4">(Falcon et al., 2016)</ref>. And while neuroanatomically constrained models, like Lichteim2, are explicit at both the behavioural and the neurobiological levels, they currently lack individual-level specificity at either level.</p><p>The coherent combination of these different approaches' benefits-of integrated, individual-level specificity at both the brain and the behavioural levels-could dramatically accelerate our understanding of the neurobiology of basic cognitive skills in health and disease. Hula and colleagues' study encourages us to look beyond the simple constructs that have dominated our understanding of language so far, and also offers a glimpse of a more detailed and productive, model-based future for analyses relating brain damage to profiles of consequent cognitive impairment.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Persistence of the 'broken escalator' phenomenon in functional gait disorder: mechanistic insights</head><p>This scientific commentary refers to 'Dissociated motor learning and deadaptation in patients with functional gait disorders', by Lin et al. (doi:10.1093/brain/awaa190).</p><p>Functional movement disorder, a condition at the intersection of neurology and psychiatry, is among the most common and disabling functional neurological disorder subtypes. In 2006, the combination of a high prevalence, limited pathophysiological understanding, and few evidencebased treatments led Mark Hallett to describe functional movement disorder as a 'crisis' in the field <ref type="bibr">(Hallett, 2006)</ref>. Thankfully, just shy of 15 years later, the clinical and research landscape for functional movement disorder has improved considerably. There is renewed and growing clinical and research interest across the neurosciences in advancing the phenomenology, diagnosis, mechanistic understanding and evidence-based treatment of this population <ref type="bibr">(Espay et al., 2018)</ref>. In this issue of Brain, Lin and co-workers use a novel experimental approach to quantify important phenotypic and mechanistic insights in patients with functional gait difficulties <ref type="bibr">(Lin et al., 2020)</ref>.</p><p>In their study, Lin et al. compared 14 patients with an isolated functional gait disorder (FGD) to 17 healthy individuals performing the 'broken escalator' paradigm <ref type="bibr">(Bronstein et al., 2009)</ref>, while also measuring kinematic gait features, EMG responses and subjective emotional states. The 'broken escalator' paradigm probes implicit (non-conscious) and explicit (conscious) motor learning across three distinct experimental phases. In the first phase called 'Before', participants step from a fixed platform onto a stationary sled (five trials). In the second phase called 'Moving', participants step from a fixed platform onto a moving sled (10 trials), while in the third experimental phase ('After') participants again step from a fixed platform onto a stationary sled (five</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Figure 1</head><label>1</label><figDesc>Figure 1 The dual streams in vivo and in silico. (A) Left hemisphere brain regions implicated in the dorsal (top) and ventral (bottom) streams, respectively. (B) A schematic representation of an SP two-step interactive model, with semantic, lexical and phonological units highlighted for a target word 'CAT'. Images of brains courtesy of Julius Fridriksson (Aphasia Lab).</figDesc><graphic coords="2,93.03,62.02,435.30,160.55" type="bitmap" /></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p>Scientific CommentariesDownloaded from academic.oup.com/brain/article/143/8/2336/5897100 by Health Services Management Centre Library user on 16 October 2026</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_1"><p>Scientific Commentaries BRAIN 2020: 143; 2330-2340 | 2337 Downloaded from academic.oup.com/brain/article/143/8/2336/5897100 by Health Services Management Centre Library user on 16 October 2026</p></note>
+		</body>
+		<back>
+
+			<div type="funding">
+<div><head>Funding</head><p>This work was supported by the <rs type="funder">Stroke Association</rs> (<rs type="grantNumber">TSA PDF 2017/ 02</rs>) and the <rs type="funder">National Institutes of Health Research</rs> (<rs type="grantNumber">RP-2015-06-012</rs>).</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_AynDPEt">
+					<idno type="grant-number">TSA PDF 2017/ 02</idno>
+				</org>
+				<org type="funding" xml:id="_gZaK9wT">
+					<idno type="grant-number">RP-2015-06-012</idno>
+				</org>
+			</listOrg>
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Competing interests</head><p>The authors report no competing interests.</p></div>
+			</div>
+
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Neural reuse: a fundamental organizational principle of the brain</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Anderson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behav Brain Sci</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="66" to="313" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Capturing multidimensionality in stroke aphasia: mapping principal behavioural components to neural structures</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Butler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Lambon</forename><surname>Ralph</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Woollams</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">137</biblScope>
+			<biblScope unit="page" from="3248" to="3266" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Lexical access in aphasic and nonaphasic speakers</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">S</forename><surname>Dell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">F</forename><surname>Schwartz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Martin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">M</forename><surname>Saffran</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Gagnon</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychol Rev</title>
+		<imprint>
+			<biblScope unit="volume">104</biblScope>
+			<biblScope unit="page">801</biblScope>
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Branch Coslett H. Voxel-based lesionparameter mapping: identifying the neural correlates of a computational model of word production</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">S</forename><surname>Dell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">F</forename><surname>Schwartz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Nozari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Faseyitan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cognition</title>
+		<imprint>
+			<biblScope unit="volume">128</biblScope>
+			<biblScope unit="page" from="380" to="396" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">A new neuroinformatics approach to personalized medicine in neurology: the Virtual Brain</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">I</forename><surname>Falcon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Jirsa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Solodkin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr Opin Neurol</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page" from="429" to="436" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Anatomy of aphasia revisited</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Fridriksson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D-B</forename><surname>Den Ouden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">E</forename><surname>Hillis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Hickok</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Rorden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Basilakos</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">141</biblScope>
+			<biblScope unit="page" from="848" to="862" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Dorsal and ventral streams: a framework for understanding aspects of the functional anatomy of language</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Hickok</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Poeppel</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cognition</title>
+		<imprint>
+			<biblScope unit="volume">92</biblScope>
+			<biblScope unit="page" from="67" to="99" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Neural basis of speech perception</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Hickok</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Poeppel</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Handb Clin Neurol</title>
+		<imprint>
+			<biblScope unit="volume">129</biblScope>
+			<biblScope unit="page" from="149" to="160" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Structural white matter connectometry of word production in aphasia: an observational study</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Hula</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Panesar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Gravier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Fang-Cheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Dresang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Dickey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Fernandez-Miranda</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">143</biblScope>
+			<biblScope unit="page" from="2532" to="2544" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Lichtheim 2: synthesizing aphasia and the neural basis of language in a neurocomputational model of the dual dorsalventral language pathways</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Ueno</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Saito</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">T</forename><surname>Rogers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Lambon</forename><surname>Ralph</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">72</biblScope>
+			<biblScope unit="page" from="385" to="396" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Connectometry: a statistical approach harnessing the analytical potential of the local connectome</title>
+		<author>
+			<persName><forename type="first">F-C</forename><surname>Yeh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Badre</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Verstynen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">125</biblScope>
+			<biblScope unit="page" from="162" to="171" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

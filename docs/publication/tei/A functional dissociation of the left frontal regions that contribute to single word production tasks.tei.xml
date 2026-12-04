@@ -1,0 +1,1548 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">A functional dissociation of the left frontal regions that contribute to single word production tasks</title>
+				<funder ref="#_4ChfceG #_Ref6fzA">
+					<orgName type="full">Wellcome</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Middlesex Hospital Medical School General Charitable Trust. For the purpose of Open Access</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Elsevier BV</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2021-11-16">16 November 2021.</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="consolidated" source="crossref">
+					<analytic>
+						<author role="corresp">
+							<persName><forename type="first">Justyna</forename><forename type="middle">O</forename><surname>Ekert</surname></persName>
+							<email>justyna.ekert.14@ucl.ac.uk</email>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">UCL Queen Square Institute of Neurology</orgName>
+								<address>
+									<addrLine>12 Queen Square</addrLine>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Diego</forename><forename type="middle">L</forename><surname>Lorca-Puls</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">UCL Queen Square Institute of Neurology</orgName>
+								<address>
+									<addrLine>12 Queen Square</addrLine>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">Department of Speech, Language and Hearing Sciences</orgName>
+								<orgName type="department" key="dep2">Faculty of Medicine</orgName>
+								<orgName type="institution">Universidad de Concepcion</orgName>
+								<address>
+									<settlement>Concepcion</settlement>
+									<country key="CL">Chile</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Andrea</forename><surname>Gajardo-Vidal</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">UCL Queen Square Institute of Neurology</orgName>
+								<address>
+									<addrLine>12 Queen Square</addrLine>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="department">Faculty of Health Sciences</orgName>
+								<orgName type="institution">Universidad del Desarrollo</orgName>
+								<address>
+									<settlement>Concepcion</settlement>
+									<country key="CL">Chile</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Jennifer</forename><forename type="middle">T</forename><surname>Crinion</surname></persName>
+							<affiliation key="aff3">
+								<orgName type="department">Institute of Cognitive Neuroscience</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Thomas</forename><forename type="middle">M H</forename><surname>Hope</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">UCL Queen Square Institute of Neurology</orgName>
+								<address>
+									<addrLine>12 Queen Square</addrLine>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">David</forename><forename type="middle">W</forename><surname>Green</surname></persName>
+							<affiliation key="aff4">
+								<orgName type="department">Department of Experimental Psychology</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Cathy</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">UCL Queen Square Institute of Neurology</orgName>
+								<address>
+									<addrLine>12 Queen Square</addrLine>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">A functional dissociation of the left frontal regions that contribute to single word production tasks</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">NeuroImage</title>
+						<title level="j" type="abbrev">NeuroImage</title>
+						<idno type="ISSN">1053-8119</idno>
+						<imprint>
+							<publisher>Elsevier BV</publisher>
+							<biblScope unit="volume">245</biblScope>
+							<biblScope unit="page">118734</biblScope>
+							<date type="published" when="2021-11-16">16 November 2021.</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">53709EBEEAD205E14C25E5133D872D3C</idno>
+					<idno type="DOI">10.1016/j.neuroimage.2021.118734</idno>
+					<note type="submission">Received 12 May 2021; Received in revised form 6 October 2021; Accepted 14 November 2021</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-10-16T14:11+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Controversy surrounds the interpretation of higher activation for pseudoword compared to word reading in the left precentral gyrus and pars opercularis. Specifically, does activation in these regions reflect: (1) the demands on sublexical assembly of articulatory codes, or (2) retrieval effort because the combinations of articulatory codes are unfamiliar? Using fMRI, in 84 neurologically intact participants, we addressed this issue by comparing reading and repetition of words (W) and pseudowords (P) to naming objects (O) from pictures or sounds. As objects do not provide sublexical articulatory cues, we hypothesis that retrieval effort will be greater for object naming than word repetition/reading (which benefits from both lexical and sublexical cues); while the demands on sublexical assembly will be higher for pseudoword production than object naming. We found that activation was: (i) highest for pseudoword reading [P &gt; O&amp;W in the visual modality] in the anterior part of the ventral precentral gyrus bordering the precentral sulcus (vPCg/vPCs), consistent with the sublexical assembly of articulatory codes; but (ii) as high for object naming as pseudoword production [P&amp;O &gt; W] in dorsal precentral gyrus (dPCg) and the left inferior frontal junction (IFJ), consistent with retrieval demands and cognitive control. In addition, we dissociate the response properties of vPCg/vPCs, dPCg and IFJ from other left frontal lobe regions that are activated during single word speech production. Specifically, in both auditory and visual modalities: a central part of vPCg (head and face area) was more activated for verbal than nonverbal stimuli [P&amp;W &gt; O]; and the pars orbitalis and inferior frontal sulcus were most activated during object naming [O &gt; W&amp;P]. Our findings help to resolve a previous discrepancy in the literature, dissociate three functionally distinct parts of the precentral gyrus, and refine our knowledge of the functional anatomy of speech production in the left frontal lobe.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.">Introduction</head><p>The left frontal lobe plays a well-researched role in speech production <ref type="bibr" target="#b2">( Basilakos et al., 2018 ;</ref><ref type="bibr" target="#b14">Flinker et al., 2015 ;</ref><ref type="bibr" target="#b22">Long et al., 2016 ;</ref><ref type="bibr" target="#b28">Mugler et al., 2018 )</ref>. However, there is controversy as to the specific roles that distinct left frontal regions play in the generation of a speech plan. For example, as detailed below, some studies have associated the assembly of sublexical articulatory codes (e.g. phonemes and syllables) with activation in the left dorsal precentral gyrus, whereas others have claimed that sublexical assembly is supported by a more ventral region of the precentral gyrus (see Table <ref type="table" target="#tab_0">1</ref> ). Here we consider the challenges of assigning specific functions to discrete regions and tackle this problem by using a multi-factorial design that enables us to tease apart the demands on articulatory planning from more general, non-linguistic processes such as working memory, attention and cognitive control.</p><p>From an extensive literature review (see Table <ref type="table" target="#tab_0">1</ref> for details), we note that the majority of the functional neuroimaging studies investigating neural processing related to sublexical assembly compared activation for reading unfamiliar "pseudowords " to reading familiar words. Pseudowords (e.g. pholat) can only be read successfully by applying sublexical spelling to sound associations (e.g. ph + o + l + a + t or ph + ol + at or pho + lat). In contrast, reading familiar words (e.g. photos) is not dependant on sublexical assembly because it is facilitated by lexical (i.e. whole-word) knowledge. Thus, although reading words and pseudowords both involve the conversion of orthographic input into articulatory codes, the demands on integrating sublexical articulatory codes are higher when reading pseudowords.</p><p>A critical limitation of this approach is that enhanced activation for reading pseudowords compared to familiar words may not necessarily reflect greater demands on sublexical assembly. Instead, activation may reflect slower, more demanding speech production when the stimulus is unfamiliar. Indeed, the results detailed in Table <ref type="table" target="#tab_0">1</ref> illustrate the similarity between the peak co-ordinates reported for reading aloud (A) pseudowords compared to words and (B) familiar words with "irregular " spelling-to-sound correspondences that are "inconsistent " with other words in the same language (e.g. yacht which is pronounced Reading aloud Pseudowords Regular words (consistent spelling-sound mappings) <ref type="bibr" target="#b13">Fiez et al. (1999)</ref> -51, 14, 8 * ˆ 67% 5% <ref type="bibr" target="#b19">Herbster et al. (1997)</ref> -44, 4, 16 11% 10% <ref type="bibr" target="#b24">Mechelli et al. (2005)</ref> -54, 8, 18 38% 44% <ref type="bibr" target="#b6">Carreiras et al. (2007)</ref> -46, 8, 28 33% 33% <ref type="bibr" target="#b3">Binder et al. (2005)</ref> -43, 2, 27 11% 45% <ref type="bibr" target="#b6">Carreiras et al. (2007)</ref> -56, 0, 34 -69% <ref type="bibr" target="#b26">Mei et al. (2014)</ref> -52, 0, 40 -69% Words <ref type="bibr" target="#b25">Mechelli et al. (2003)</ref> -48, 8, 22 35% 25% <ref type="bibr" target="#b4">Brunswick et al. (1999)</ref> -48, 6, 26 38% 36% Irregular words (inconsistent spelling-sound mappings) <ref type="bibr" target="#b3">Binder et al. (2005)</ref> -51, 2, 13 5% 34% <ref type="bibr" target="#b3">Binder et al. (2005)</ref> -48, 0, 28 -42% <ref type="bibr" target="#b24">Mechelli et al. (2005)</ref> -56, 0, 40 -83% Irregular words (inconsistent spelling-sound mappings) Regular words (consistent spelling-sound mappings)</p><p>Herbster et al. (1997) -46, 6, 16 23% 17% Mechelli et al. (2005) -52, 2, 18 -46% Binder et al. (2005) -50, 7, 21 27% 41% Binder et al. (2005) -51, 0, 36 -65% Binder et al. (2005) -44, -4, 43 -37% Word matching Syllables Semantic Poldrack et al. (1999) -47, 0, 13 --Price et al. (1997) -52, -2, 24 -40% Devlin et al. (2003) -50, 6, 24 28% 43% Devlin et al. (2003) -42, 0, 28 -50% Yen et al. (2019) -52, 4, 30 6% 54% Mummery et al. (1998) -52, -8, 38 -37% Rhyme Semantic Yen et al. (2019) -50, 3, 30 5% 64% Synonym Roskies et al. (2001) -49, 3, 16 17% 31% -49, 1, 26 -43% Attention to: Phonology Semantics McDermott et al. (2003) -55, 3, 15 -65% Lexical decision Pseudowords Words Fiebach et al. (2002) * -49, 12, 12 45% -Words Sequential Words Simultaneous Twomey et al. (2015) -57, 17, 7 62% 5% -51, 8, 22 28% 42% -54, 4, 43 -48% Perception decision Words (after assembled training) Words (after addressed training) Mei et al. (2014) -56, 6, 24 13% 55% Pseudowords Words -48, 6, 18 29% 36%</p><p>Left precentral gyrus (PCg) and pars opercularis (pOp) activation associated with sublexical processing in past studies -grouped by: task, activation condition, baseline condition and MNI z co-ordinate (ventral to dorsal). The Harvard-Oxford atlas <ref type="bibr" target="#b9">( Desikan et al., 2006 )</ref> was used to indicate the likelihood that the peak co-ordinates were in pOp or PCg.</p><p>* Coordinates mapped from Talairach to MNI space using BioImage Suite <ref type="bibr" target="#b20">( Lacadie et al., 2008 )</ref>.ˆ This effect was not observed in <ref type="bibr" target="#b13">Fiez et al. (1999)</ref> when pseudowords were compared to low frequency consistent words (or low or high frequency inconsistent words).</p><p>"yot " not "yatched ") compared to "regular " spelling-to-sound correspondences that are "consistent " with most other words in the same language (e.g. mint, hint, tint, flint, stint, print, splint). A plausible explanation is that this common activation reflects the demands on executive control <ref type="bibr" target="#b13">( Fiez et al., 1999 )</ref> because, in both cases, there is a conflict between lexical and sublexical processing -and the reader therefore has to attend to one and inhibit the other. For example, when reading the word "yacht ", the sublexical spelling-to-sound association ( "yatched ") is inconsistent with the lexical spelling-to-sound association ( "yot "). The output from sublexical assembly ( "yatched ") therefore needs to be inhibited. Conversely, when reading the pseudoword "chiden ", the reader must inhibit the production of real words that look alike (e.g. children and chicken).</p><p>For regularly spelled words, the demands on executive control are less because lexical and sublexical codes are, by definition, consistent. Several studies have attempted to dissociate processing related to sublexical assembly and generic processing demands during speech production, but the conclusions have been inconsistent. For example, <ref type="bibr" target="#b13">Fiez et al. (1999)</ref> and <ref type="bibr" target="#b24">Mechelli et al. (2005)</ref> found that, compared to regular words, reading pseudowords and irregularly spelled words increased activation in the vicinity of the pars opercularis ( Table <ref type="table" target="#tab_0">1</ref> ), consistent with generic demands on mapping orthography-to-phonology, as opposed to sublexical assembly. In contrast, <ref type="bibr" target="#b26">Mei et al. (2014)</ref> and <ref type="bibr" target="#b42">Twomey et al. (2015)</ref> showed that activation at the same site (in standard space) is involved in sublexical assembly even when response times (reflective of general processing demands) are controlled. The role of the left dorsal precentral gyrus is also unclear. While <ref type="bibr" target="#b24">Mechelli et al. (2005)</ref> and <ref type="bibr" target="#b42">Twomey et al. (2015)</ref> associated it with sublexical processing; <ref type="bibr" target="#b3">Binder et al. (2005)</ref> reported increased activation in this region for irregular than regular word reading, which is more consistent with generic demands. Further investigation is therefore required to understand these inconsistent conclusions.</p><p>In the current study, we considered how areas that were more activated for pseudoword than word production responded during object naming. Considering their response to object naming provides three advantages. First, object naming relies on lexical retrieval of articulatory codes and can be compared to reading and repeating the same object names, thereby controlling for speech output. Second, it is slower and more attention demanding than word reading <ref type="bibr" target="#b18">( Glaser and Glaser, 1989</ref> ), allowing us to segregate activation related to: (i) generic processing demands (object naming and pseudoword reading &gt; word reading), (ii) sublexical assembly (pseudoword reading &gt; object naming); (iii) lexical retrieval (object naming &gt; pseudoword reading); and (iv) phonologicalto-articulatory recoding (words and pseudowords &gt; object naming). Third, the perceptual parts of pictures or sounds of objects do not pro-  Factor IV = Task: Speech production or 1-back matching. Key: W = words, P = pseudowords, O = objects, B = baselines.</p><p>vide any sublexical cues as to how the name is pronounced. This contrasts to irregular word reading, where high activation may reflect automatic but unsuccessful attempts at sublexical assembly. Finally, by including the corresponding conditions in the auditory modality (repetition of heard words and pseudowords, and naming objects from their sounds), we can dissociate activation related to articulatory planning from activation related to modality-specific processing (e.g. that related to mapping orthography onto phonology). In summary, our literature review ( Table <ref type="table" target="#tab_0">1</ref> ) highlights a lack of clarity in how activation in and around the dorsal versus ventral left precentral gyrus contributes to speech production. Using a multi-factorial fMRI design, we investigated which parts of the left precentral gyrus were most consistent with: (1) the demands on sublexical assembly of articulatory codes (assumed to be higher for pseudoword reading than object naming) or (2) retrieval effort (assumed to be higher for object naming and pseudoword production than word production). Although our questions concern regions in the left frontal lobe, we also examined whole brain activation to delineate the neural networks in which different left frontal regions participate.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.">Methods</head><p>The data used in this paper have previously been reported in <ref type="bibr" target="#b32">Oberhuber et al. (2016)</ref> where the goal was to dissociate the function of different parts of the left supramarginal gyrus. Here we focused on teasing apart how distinct left frontal lobe regions contribute to speech production.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.">Experimental design</head><p>There were 8 conditions that comprised a 2 × 2 × 2 factorial design ( Table <ref type="table" target="#tab_1">2</ref> ). Factor I was stimulus modality (auditory versus visual); Factor II was verbal versus nonverbal stimuli (words and pseudowords versus objects and baseline stimuli); Factor III was the presence or absence of semantic content (familiar words and object names versus unfamiliar pseudowords and baseline stimuli). Examples of the visual stimuli are shown in Fig. <ref type="figure" target="#fig_0">1</ref> . Each condition was presented in a separate run, with blocks of stimuli alternating with rest. Full details of the experiment (e.g. regarding stimulus selection) can be found in <ref type="bibr" target="#b32">Oberhuber et al. (2016)</ref> .</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.">Participant groups</head><p>There were two non-overlapping participant groups ( n = 25 and 59) that both performed the same 8 tasks of interest embedded within one of two different experimental paradigms. In addition to the 8 speech production conditions examined in the current analysis, Group 1 completed 1-back matching tasks on the same 8 stimulus sets; while Group 2 completed 5 tasks that involved sentence production, verb production, noun production and semantic decisions on pictures of objects or their heard object names. These additional tasks were presented in separate scanning sessions and were not examined in the current analysis. Although the presentation parameters in the two paradigms were not exactly the same (see Table <ref type="table" target="#tab_2">3</ref> ), our focus is on results that were observed across both datasets. Direct comparison of the same effects in Group 1 and Group 2, did not reveal any significant differences.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3.">Counterbalancing</head><p>In Paradigm 1 ( n = 25), the same object concepts were rotated across the 4 semantic conditions -either as written object names, heard object names, pictures of objects or sounds of objects. In addition, written pseudowords were matched to spoken pseudowords. This ensured that the speech being produced was the same for the matched conditions (across subjects). The order of conditions was counterbalanced across participants in Group 1. In Group 2 ( n = 59), we used a fixed condition order so that inter-subject variability could not be attributed to differences in condition order. The figures illustrating our results demonstrate that our effects of interest were observed in both groups -which further strengthens our conclusions. Table <ref type="table" target="#tab_2">3</ref> provides participant, experimental and scanner details for each group of subjects.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.4.">fMRI data preprocessing</head><p>Data preprocessing and statistical analysis were performed in SPM12 (Wellcome Centre for Human Neuroimaging, University College London, UK), running on MATLAB 2012a. Functional volumes were spatially realigned to the first EPI volume and unwarped to compensate for non-linear distortions caused by head movement or magnetic field inhomogeneity. The unwarping procedure was used in preference to including the realignment parameters as linear regressors in the first-level analysis because unwarping accounts for non-linear movement effects by modelling the interaction between movement and any inhomogeneity in the T2 * signal. After realignment and unwarping, the realignment parameters were checked to ensure that participants moved less than one voxel (3mm 3 ) within each scanning run.</p><p>The anatomical T1w image was co-registered to the mean EPI image generated during the realignment step and then spatially normalised to the MNI space using the unified normalisation-segmentation routine in SPM12. To spatially normalise all EPI scans to MNI space, the deformation field parameters that were obtained during the normalisation of the anatomical T1w image were applied. The original resolution of the different images was maintained during normalisation (voxel size 1 × 1 × 1 mm 3 for structural T1w and 3 × 3 × 3 mm 3 for EPI images). After normalisation, functional images were spatially smoothed with a 6 mm full-width-half-maximum isotropic Gaussian Kernel to compensate for residual anatomical variability and to permit application of Gaussian random-field theory for statistical inference <ref type="bibr" target="#b15">( Friston et al., 1995 )</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.5.">First level statistical analyses</head><p>Each preprocessed functional volume was entered into a subject specific fixed effect analysis using the general linear model. Stimulus onset times were modelled as single events. For Paradigm 1 (Group 1), we used 2 regressors per task, one modelling instructions, and the other modelling each stimulus. For Paradigm 2 (Group 2), the stimulus regressor was replaced with three different regressors for correct, incorrect, and delayed/no responses, resulting in a total of 4 regressors per task. This is because Paradigm 2 was designed for patients who were expected to make errors. Importantly, the current study (with neurotypical participants) did not find significant differences between effects of interest in Paradigm 1 (activation across trials of the same stimulus type) and Paradigm 2 (activation related to correct trials only). This is not unexpected given the very low number of incorrect/no response trials in both groups. Stimulus functions were convolved with a canonical haemodynamic response function and high pass filtered with a cut-off period of 128 s.</p><p>For each scanning session/run (that alternated one condition of interest with fixation), we generated a single contrast that compared activation in response to the stimuli and task of interest to resting with fixation. This resulted in 16 different contrasts (one per condition) for each participant. Each contrast for each individual was inspected to ensure that there were no visible artefacts (e.g. edge effects, activation in ventricles) that might have been caused by within-scan head movements.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.6.">Second level statistical analysis</head><p>The first level analysis for each participant yielded 8 separate contrasts (one per condition &gt; fixation), i.e. words (W), pseudowords (P), objects (O) and baseline (B) in the visual and auditory modality (see Table <ref type="table" target="#tab_1">2</ref> ). The second level analysis modelled 16 conditions; 8 for each group of participants. Contrasts were computed across group and the consistency across groups is demonstrated in the Figures illustrating the results.</p><p>The effects of interest were: (1) the main effect of verbal compared to nonverbal stimuli (W&amp;P &gt; O&amp;B); and (2) the interaction of verbal/nonverbal and semantic/nonsemantic (i.e. P&amp;O &gt; W&amp;B). Post hoc tests were then used to segregate three different effects driving the interaction: Contrast A [P &gt; W&amp;O] segregated activation that was higher for pseudoword reading/repetition compared to word reading/repetition and object naming (i.e. consistent with the demands on sublexical assembly). We also expected that activation related to sublexical assembly would be higher for words than objects (i.e. P &gt; W &gt; O). Contrast B [P&amp;O &gt; W] segregated activation that was higher for object naming and pseudoword reading/repetition compared to word reading/repetition (consistent with generic retrieval demands). Contrast C [O &gt; W&amp;P] segregated activation that was higher for object naming compared to word reading/repetition and pseudoword reading/repetition. We did not include the baselines in these contrasts as this is less conservative (baselines put lower processing demands on sublexical processing and executive control) and our goal was to distinguish processing for P&amp;W&amp;O.</p><p>Each of these contrasts was repeated three times: once across modality, once in the visual modality and once in the auditory modality. If an effect was observed in one modality only, we checked and reported the interaction of that effect with the main effect of stimulus modality (visual versus auditory).</p><p>We report all results when the main contrast (see Table <ref type="table" target="#tab_1">2</ref> and above) was significant at p &lt; 0.05 after family-wise error correction in height. To ensure that the activation fitted the effect of interest, we used the inclusive masking option in SPM (thresholded at p &lt; 0.05 uncorrected), see Table <ref type="table" target="#tab_3">4</ref> A for details. The type of processing that we expected to be probed for each effect is provided in Table <ref type="table" target="#tab_3">4</ref> B and rationalised in the Discussion.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.">Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.1.">Behavioural results</head><p>Details of the in-scanner behavioural performance for our participants are illustrated in Fig. <ref type="figure" target="#fig_1">2</ref> and reported in <ref type="bibr" target="#b32">Oberhuber et al. (2016)</ref> . Accuracy scores for Experiment 2 were computed after two outliers (subjects with less than 50% accuracy) had been removed. In brief, the average in-scanner accuracy was 95% for Group 1 and 98% for Group 2. Response times (RTs) were only available for Group 2 (due to technical failure in Group 1) and were computed after two participants were excluded due to missing RT data. Across modality, RTs were slower for auditory than visual speech production stimuli due to the sequential delivery of each auditory stimulus, in contrast to the simultaneous delivery of all parts of each visual stimulus. Within modality, participants  W = words, P = pseudowords, O = objects, Int. = interaction of semantics and verbal input, Vx = number of contiguous voxels at p &lt; 0.001 uncorrected. All effects were significant after voxel-level correction for multiple comparisons across the whole brain. were slower on more demanding tasks, specifically: (a) object naming than word repetition or reading, consistent with object naming being more demanding; (b) object naming than pseudoword production, and (c) pseudowords than words with this effect trading with less accurate pseudoword production than object naming.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2.">fMRI results</head><p>Left frontal activation (in front of the central sulcus) was highly significant for the main effect of verbal &gt; nonverbal stimuli (W&amp;P &gt; O&amp;B) across stimulus modality. Peak activation [ -54, + 3, 27; Z-score = 6.2] was located in the left ventral precentral gyrus (head and face area; see Fig. <ref type="figure" target="#fig_2">3</ref> ). The interaction (P&amp;O &gt; W&amp;B) between verbal/nonverbal and semantic/nonsemantic also yielded highly significant frontal activation that we segregated, with post hoc tests, into three different effects (A, B and C), as described below.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2.1.">Sublexical assembly (P &gt; W&amp;O)</head><p>Activation that was highest for pseudowords (P &gt; W&amp;O) was observed for visual stimuli only, in the anterior part of the left ventral precentral gyrus that borders the ventral precentral sulcus ( Table <ref type="table" target="#tab_3">4</ref> ; red in Fig. <ref type="figure" target="#fig_2">3</ref> ) with no corresponding effect in the auditory modality. This resulted in a modality by condition (P &gt; W&amp;O) interaction that was significant at p &lt; 0.001 uncorrected: Z-scores = 4.1 at [ -57, + 9, + 18]; 4.1 at [ -54, + 6, + 27]; 4.2 at [ -48, 0, + 33]. Activation in vPCg/vPCs was, however, not specific to reading because it was greater for repeating words ( p &lt; 0.05 corrected), repeating pseudowords ( p &lt; 0.05 corrected), auditory object naming ( p &lt; 0.05 corrected), and gender naming ( p &lt; 0.005 uncorrected) than rest (see Fig. <ref type="figure" target="#fig_2">3</ref> ).</p><p>The same pattern of effects was also observed in the left anterior putamen (as reported in <ref type="bibr">Oberhuber et al., 2013)</ref> and the left postcentral sulcus.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2.2.">Generic demands on articulatory planning (P&amp;O &gt; W)</head><p>Activation was higher for pseudowords and objects than words deep in the inferior frontal junction, extending laterally through the precentral sulcus to the dorsal precentral gyrus ( Table <ref type="table" target="#tab_3">4</ref> ; blue in Fig. <ref type="figure" target="#fig_2">3</ref> ), with no significant difference between the visual or auditory modalities ( p &gt; 0.05 uncorrected). The same response pattern (P&amp;O &gt; W) was also observed in the bilateral anterior insula/frontal operculum and pre-SMA.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2.3.">Highest for naming (O &gt; W&amp;P)</head><p>Activation was higher for objects than pseudowords and words in the left inferior frontal sulcus and left pars orbitalis ( Table <ref type="table" target="#tab_3">4</ref> ; magenta in Fig. <ref type="figure" target="#fig_2">3</ref> ), with no significant difference between the visual or auditory modalities ( p &gt; 0.05 uncorrected). The same response pattern (O &gt; W&amp;P) was also observed in the left middle temporal sulcus, left fusiform, bilateral visual cortices and bilateral cerebellum.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2.4.">Other left frontal lobe activation</head><p>No activation was detected in the precentral gyrus, precentral sulcus or pars opercularis for: the main effects of semantic &gt; nonsemantic; nonsemantic &gt; semantic; nonverbal &gt; verbal; or auditory &gt; visual. However, the main effect of visual &gt; auditory stimuli identified left precentral activation [peak at -42, 3, 30] that was highest for reading pseudowords (effect A) and least for repeating words or gender naming.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Table 6</head><p>How different left frontal regions may contribute to speech production. </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.">Discussion</head><p>Prior studies have reported that increased demands on sublexical assembly of articulatory codes (e.g. phonemes and syllables) increases activation in either dorsal <ref type="bibr" target="#b24">( Mechelli et al., 2005 )</ref> or ventral <ref type="bibr" target="#b26">( Mei et al., 2014 ;</ref><ref type="bibr" target="#b42">Twomey et al., 2015 )</ref> parts of the left precentral gyrus ( Table <ref type="table" target="#tab_0">1</ref> ). However, possible confounds in the experimental designs of previous studies make it difficult to determine the type of processing that engages each region. To further dissociate the functional contribution of distinct left frontal regions to speech production, we compared activation for word and pseudoword production to that observed during object naming, which exerts high demands on the retrieval of whole-word articulatory plans.</p><p>Our results indicate that the response in the left ventral precentral gyrus (head and face area), bordering the ventral precentral sulcus (vPCg/vPCs), is most consistent with sublexical assembly of articulatory codes, because activation was higher for pseudoword reading than object naming and word reading. In contrast, we found that the response in the left dorsal precentral gyrus (dPCg) extending into the left inferior frontal junction (IFJ) is most consistent with retrieval demands, because activation was higher for object naming and pseudoword reading/repetition than word reading/repetition. This functional dissociation between ventral and dorsal parts of the precentral gyrus is consistent with the heterogeneity evidenced by multimodal connectivitybased parcellation <ref type="bibr" target="#b17">( Genon et al., 2018 )</ref>.</p><p>Our multi-task approach also allowed us to dissociate other functionally distinct regions in the left frontal lobe that are differentially engaged during single-word speech production. Below, we discuss how each of our findings confirm, extend and challenge the results of previous studies, and their relevance for refining our understanding of the functional anatomy of speech production. A summary of the findings, and interpretation related to prior literature can be found in Table <ref type="table">6</ref> .</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.1.">Sublexical assembly (P &gt; W&amp;O in the visual modality)</head><p>Left frontal activation associated with sublexical processing was identified on the anterior surface of the left ventral precentral gyrus (vPCg), bordering the ventral precentral sulcus. The MNI co-ordinates of peak activation in this area <ref type="bibr">([ -57, 9, 18]</ref> and <ref type="bibr">[ -54, 6, 27]</ref>) corresponds to those associated with sublexical assembly in <ref type="bibr" target="#b26">Mei et al. (2014)</ref> and <ref type="bibr" target="#b42">Twomey et al. (2015)</ref> using completely different experimental designs. In <ref type="bibr" target="#b26">Mei et al. (2014)</ref> , native English speakers were trained to read words presented in unfamiliar Korean Hangul characters by either recognising the words as a whole or by relying on the sublexical spelling to sound relationships. When reading the same words in the scanner, those using a sublexical assembly strategy increased activation at MNI coordinates <ref type="bibr">[ -56, 6, 24]</ref> compared to those who read the words lexically.</p><p>In <ref type="bibr" target="#b42">Twomey et al. (2015)</ref> , a very similar area (MNI co-ordinates <ref type="bibr">[ -51, 8, 22]</ref>) was more activated when words emerged on the screen sequentially compared to when they emerged as a whole.</p><p>Other reading studies <ref type="bibr" target="#b3">( Binder et al., 2005 ;</ref><ref type="bibr" target="#b24">Mechelli et al., 2005 )</ref> did not associate the vPCg with sublexical assembly because activation increased for words with irregular compared to regular spellings (see Table <ref type="table" target="#tab_0">1</ref> ) and irregular spellings cannot be read successfully using sublexical assembly. Our alternative interpretation of the enhanced vPCg/vPCs response during irregular reading is that skilled readers will automatically engage sublexical assembly when presented with familiar orthography. Moreover, unsuccessful sublexical processing may persist for irregular word reading until the correct pronunciation is retrieved via lexico-semantics.</p><p>The vPCg activation we associate with sublexical processing was on the anterior surface of vPCg, bordering the ventral precentral sulcus. Here, cortical activity has been related to the motor planning of vocal tract actions required to produce speech sounds (articulatory gestures) at discrete times <ref type="bibr" target="#b28">( Mugler et al., 2018 )</ref>. In this context, enhanced activation for pseudoword reading compared to word reading and object naming can be explained by enhanced demands on encoding novel sequences of articulatory gestures.</p><p>Although vPCg/vPCs activation was not enhanced for pseudoword repetition compared to word repetition and auditory naming, it was not specific to reading. Specifically, we also found highly significant vPCg/vPCs activation ( p &lt; 0.05 corrected) for repeating words and for repeating pseudowords ( Fig. <ref type="figure" target="#fig_2">3</ref> ), consistent with the demands on articulatory planning that is independent of stimulus modality. The increased demands that pseudoword word reading places on articulatory planning can be explained by the absence of facilitation from (i) an auditory shortterm representation of the intended speech output <ref type="bibr" target="#b39">( Strand et al., 2008 )</ref> that is available during auditory repetition; and (ii) the lexical/semantic familiarity associated with word reading.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.2.">Generic demands on articulatory planning (P&amp;O &gt; W)</head><p>The area associated with generic retrieval demands was located deep in the left frontal lobe, with one peak falling in the left inferior frontal junction (located at the junction of the inferior precentral sulcus and inferior frontal sulcus) and a second peak in the left dorsal precentral gyrus (dPCg). The inferior frontal junction (IFJ) is part of a network associated with attention, cognitive control and working memory <ref type="bibr" target="#b8">( Cole and Schneider, 2007;</ref><ref type="bibr" target="#b37">Roth et al., 2006 )</ref> <ref type="bibr" target="#b37">(Roth et al., 2006;</ref><ref type="bibr" target="#b8">Cole and Schneider, 2007;</ref><ref type="bibr" target="#b29">Muhle-Karbe et al., 2016 ;</ref><ref type="bibr" target="#b41">Tamber-Rosenau et al., 2018 ;</ref><ref type="bibr" target="#b44">Zhang et al., 2018</ref><ref type="bibr" target="#b44">( Zhang et al., 2018 )</ref>) that also includes the dorsolateral prefrontal cortex, anterior insula, and pre-SMA <ref type="bibr" target="#b40">( Sundermann and Pfleiderer, 2012</ref> ) -all regions that were co-activated with the IFJ in the current study (blue areas in Fig. <ref type="figure" target="#fig_2">3</ref> ).</p><p>The dPCg has previously been associated with sublexical assembly because it was more activated for reading pseudowords compared to reading irregularly and regularly spelled words <ref type="bibr" target="#b24">( Mechelli et al., 2005 )</ref>; and for reading text delivered sequentially rather than simultaneously <ref type="bibr" target="#b42">( Twomey et al., 2015 )</ref>. Our finding that activation was higher for object naming than word reading is not consistent with this claim. Instead, our findings are more consistent with prior studies that demonstrated a role for the left dPCg in retrieving fine-grained motor plans and anticipating rhythms <ref type="bibr" target="#b7">( Chen et al., 2008 )</ref> during speech articulation and finger movements <ref type="bibr" target="#b27">( Meister et al., 2009 )</ref>; particularly when people watch/listen to material for which they have been highly trained to generate very specific action responses, including dance movements <ref type="bibr" target="#b5">( Calvo-Merino et al., 2005 )</ref>, piano music <ref type="bibr" target="#b21">( Lahav et al., 2007 )</ref> and violin music <ref type="bibr" target="#b11">( Dick et al., 2011 )</ref>. According to this hypothesis, left dorsal precentral activation should be lower when retrieval demands are lower (i.e. for reading and repeating words), as observed in the current study.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.3.">Highest activation for object naming (O &gt; W&amp;P)</head><p>In contrast, retrieving articulatory plans from semantic stimuli (i.e. semantic-to-articulatory recoding) enhanced activation in (i) the left pars orbitalis (pOrb), a region already associated with controlled semantic retrieval <ref type="bibr" target="#b38">( Sabb et al., 2007 )</ref>, and (ii) the left inferior frontal sulcus, a region already associated with word retrieval <ref type="bibr" target="#b1">( Arya et al., 2019 ;</ref><ref type="bibr" target="#b34">Price, 2012 )</ref>. The left inferior frontal sulcus has also been associated with the integration of bottom-up and top-down multi-sensory information (semantic, nonsemantic and nonverbal) prior to response selection <ref type="bibr" target="#b0">( Adam and Noppeney, 2010 ;</ref><ref type="bibr" target="#b16">Gau and Noppeney, 2016 ;</ref><ref type="bibr" target="#b31">Noppeney et al., 2010 )</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.4.">The main effect of verbal &gt; nonverbal stimuli (W&amp;P &gt; O&amp;B)</head><p>In a central part of vPCg, we found that activation was higher for verbal stimuli (words and pseudowords) than nonverbal stimuli (object, colour and gender naming) in both auditory and visual modalities (green in Fig. <ref type="figure" target="#fig_2">3</ref> ). As activation in this part of vPCg was not higher for pseudowords than words, it is not consistent with the expected demands on sublexical assembly of articulatory plans. We therefore propose that enhanced activation in the central part of vPCg for verbal more than nonverbal stimuli reflects the association of articulatory codes with phonological representations of the stimuli (as opposed to the subsequent assembly of these codes). Although further studies are required to investigate this hypothesis, we speculate that phonological-to-articulatory recoding may be evoked faster and sustained longer when processing verbal stimuli, compared to nonverbal stimuli because (i) we are highly trained to link verbal stimuli to their speech sounds and articulatory codes and (ii) nonverbal stimuli may rely more heavily on perceptual and semantic processing.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.">Summary and conclusions</head><p>Our literature review ( Table <ref type="table" target="#tab_0">1</ref> ) highlighted inconsistency in the brain regions associated with the demands on sublexical assembly of articulatory plans. Some studies have proposed that the left dorsal precentral gyrus (dPCg) is involved in sublexical assembly, whereas others have claimed that sublexical assembly is supported by more ventral regions. Using a multi-factorial design that included object naming conditions as well as word and pseudoword reading and repetition, we associated the demands on sublexical assembly with activation in the anterior part of the left ventral precentral gyrus (vPCg), bordering the left ventral precentral sulcus (vPCs). In contrast, we show that the response in a more dorsal part of the precentral gyrus (dPCg) is more consistent with retrieval effort and demands on executive functioning.</p><p>We have also described the contrasting response properties of other left frontal lobe regions that contribute to speech production and compared our interpretation with that of previous studies ( Table <ref type="table">6</ref> ). Of par-ticular interest is the dissociation of two parts of the ventral precentral gyrus: the anterior part associated with sublexical assembly and a more central part that was activated by verbal (words and pseudowords) compared to nonverbal (objects, patterns and humming) stimuli. This motivates future studies using techniques that provide higher spatial resolution (e.g. single-subject data from 7T fMRI) to further investigate the contribution of different vPCg regions to speech production.</p><p>Overall, our findings resolve a previous discrepancy in the literature, dissociate three functionally distinct parts of the left precentral gyrus, and refine our understanding of the functional anatomy of speech production.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Fig. 1 .</head><label>1</label><figDesc>Fig. 1. Examples of visual stimuli . Verbal (words/pseudowords) and nonverbal (pictures of objects and non-objects) visual stimuli.</figDesc><graphic coords="3,37.91,57.07,360.00,114.15" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Fig. 2 .</head><label>2</label><figDesc>Fig. 2. In-scanner behavioural scores . Task specific accuracy for Group 1 (grey plots) and Group 2 (black plots, n = 58 following removal of 1 outlier) and response times (RTs) for Group 2 only ( n = 57 following exclusion of 2 subjects with missing RT data due to technical failure). Plots show mean scores with standard deviation (SD) as red bars. W = words, P = pseudowords, O = objects, C = colours (visual baseline), H = humming sounds (auditory baseline).</figDesc><graphic coords="5,90.94,443.37,414.48,145.50" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Fig. 3 .</head><label>3</label><figDesc>Fig. 3. Anatomical location of effects of interest and their condition dependant responses . Relative location of each effect shown on a standard structural template in MNI space at slices x = -48, x = -54, z = + 27. The estimated effect size is illustrated for Words (W), Pseudowords (P), Object naming (O) and Baseline conditions (B) in the visual (columns 1-4 and 9-12) and auditory modalities (columns 5-8 and 13-16). Columns 1-8 are from Group 1. Columns 9-16 are from Group 2. The coloured bars highlight the activation conditions. The error bars are standard error. Although each effect of interest was highly significant, these plots show that there is high selectivity without specificity (i.e. all regions were activated across conditions). dPCg/vPCg/vPCs = dorsal/ventral precentral gyrus/sulcus; IFJ/IFS = Inferior frontal junction/sulcus. Regions associated with sublexical assembly (P &gt; W&amp;O) are shown in red; naming (O &gt; W&amp;P) in magenta; generic retrieval demands (P&amp;O &gt; W) in blue; verbal &gt; nonverbal (W&amp;P &gt; O&amp;B) in green (For interpretation of the references to color in this figure legend, the reader is referred to the web version of this article.).</figDesc><graphic coords="6,87.93,56.97,420.00,386.25" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><figDesc>/vPCs: Dorsal/ventral precentral gyrus/sulcus. IFJ/IFS: Inferior frontal junction/sulcus. pOrb: Pars orbitalis.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1</head><label>1</label><figDesc>Literature review.</figDesc><table><row><cell>Activation</cell><cell>Baseline</cell><cell>First Author (date)</cell><cell>MNI Coordinates</cell><cell>pOp</cell><cell>PCg</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_1"><head>Table 2</head><label>2</label><figDesc>Experimental design.</figDesc><table><row><cell>Factor I</cell><cell></cell><cell></cell><cell>Factor II</cell><cell>Factor III</cell></row><row><cell></cell><cell></cell><cell></cell><cell>Verbal vs.</cell><cell>Semantic vs.</cell></row><row><cell>Input</cell><cell>Stimulus</cell><cell></cell><cell>Nonverbal</cell><cell>Nonsemantic</cell></row><row><cell>Visual</cell><cell>Written object names Written pseudowords Pictures of objects</cell><cell>W P O</cell><cell>√ √ ✗</cell><cell>√ ✗ √</cell></row><row><cell cols="2">Coloured patterns Auditory Heard object names Heard pseudowords Sounds of objects</cell><cell>B W P O</cell><cell>✗ √ √ ✗</cell><cell>✗ √ ✗ √</cell></row><row><cell></cell><cell>Humming (male or female voice)</cell><cell>B</cell><cell>✗</cell><cell>✗</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_2"><head>Table 3</head><label>3</label><figDesc>Experimental details for: Group 1 Group 2.</figDesc><table><row><cell></cell><cell>Group 1</cell><cell>Group 2</cell></row><row><cell>Participants</cell><cell></cell><cell></cell></row><row><cell>Number</cell><cell>25</cell><cell>59</cell></row><row><cell>Gender (n females/ n males)</cell><cell>12/13</cell><cell>34/25</cell></row><row><cell>Mean age in years ( + / -SD)</cell><cell>31.44 (5.74)</cell><cell>44.5 (17.66)</cell></row><row><cell>Stimulus properties</cell><cell></cell><cell></cell></row><row><cell>Stimulus duration in sec ( + / -SD)</cell><cell></cell><cell></cell></row><row><cell>Visual stimuli</cell><cell>1.5</cell><cell>2.5</cell></row><row><cell>Auditory words</cell><cell>0.64 (0.10)</cell><cell>0.63 (0.09)</cell></row><row><cell>Auditory pseudowords</cell><cell>0.68 (0.12)</cell><cell>0.65 (0.08)</cell></row><row><cell>Sounds</cell><cell>1.47 (0.12)</cell><cell>1.45 (0.15)</cell></row><row><cell>Hums</cell><cell>1.04 (0.43)</cell><cell>1.05 (0.51)</cell></row><row><cell>Average number of syllables (SD)</cell><cell></cell><cell></cell></row><row><cell>Reading words</cell><cell>1.53 (0.68)</cell><cell>1.55 (0.68)</cell></row><row><cell>Repeating words</cell><cell>1.53 (0.68)</cell><cell>1.68 (0.73)</cell></row><row><cell>Reading pseudowords</cell><cell>1.94 (0.92)</cell><cell>1.50 (0.51)</cell></row><row><cell>Repeating pseudowords</cell><cell>1.90 (0.84)</cell><cell>1.50 (0.51)</cell></row><row><cell>Naming pictures</cell><cell>1.55 (0.69)</cell><cell>1.48 (0.72)</cell></row><row><cell>Naming sounds</cell><cell>1.81 (0.92)</cell><cell>1.88 (0.94)</cell></row><row><cell>Naming gender</cell><cell>1.50 (0.51)</cell><cell>1.50 (0.51)</cell></row><row><cell>Naming colours</cell><cell>1.36 (0.49)</cell><cell>1.40 (0.50)</cell></row><row><cell>Average number of letters ( + / -SD)</cell><cell></cell><cell></cell></row><row><cell>Reading words</cell><cell>5.24 (1.68)</cell><cell>5.08 (1.61)</cell></row><row><cell>Repeating words</cell><cell>5.24 (1.68)</cell><cell>5.28 (1.38)</cell></row><row><cell>Reading pseudowords</cell><cell>5.28 (1.94)</cell><cell>4.40 (1.03)</cell></row><row><cell>Repeating pseudowords</cell><cell>5.35 (1.72)</cell><cell>4.35 (1.08)</cell></row><row><cell>Naming pictures</cell><cell>5.30 (1.75)</cell><cell>5.28 (1.75)</cell></row><row><cell>Naming sounds</cell><cell>5.64 (2.21)</cell><cell>5.65 (2.40)</cell></row><row><cell>Naming gender</cell><cell>5.00 (1.01)</cell><cell>5.00 (1.01)</cell></row><row><cell>Naming colours</cell><cell>4.89 (1.04)</cell><cell>4.80 (1.18)</cell></row><row><cell>Timing parameters</cell><cell></cell><cell></cell></row><row><cell>ISI (sec)</cell><cell>2.52</cell><cell>2.5</cell></row><row><cell>Number of stimuli per block</cell><cell>9 (&amp; 1 repeat)</cell><cell>10</cell></row><row><cell>Number of stimulus blocks per run</cell><cell>4</cell><cell>4</cell></row><row><cell>Total number of stimuli per run</cell><cell>36</cell><cell>40</cell></row><row><cell>Number of runs included/total</cell><cell>8/16</cell><cell>8/13</cell></row><row><cell>Total time for each run (min)</cell><cell>3.2</cell><cell>3.4</cell></row><row><cell>Total acquisition time (min)</cell><cell>25.6</cell><cell>27.2</cell></row><row><cell>Scanning parameters</cell><cell></cell><cell></cell></row><row><cell>TR (sec)</cell><cell>3.085</cell><cell>3.085</cell></row><row><cell>Number of slices</cell><cell>44</cell><cell>44</cell></row><row><cell>Number of volumes per run</cell><cell>62</cell><cell>66</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_3"><head>Table 4</head><label>4</label><figDesc>Statistical contrasts and interpretations.</figDesc><table><row><cell cols="3">A: Contrasts used to isolate effects of interest Main</cell><cell>Inclusive (</cell><cell>√ )masks</cell></row><row><cell></cell><cell></cell><cell cols="3">Contrast O &gt; B O &gt; W&amp;P P &gt; W P &gt; O W &gt; P W &gt; O O &gt; W O &gt; P P &gt; B √ √ √</cell></row><row><cell cols="2">B: Interpretation</cell><cell></cell><cell></cell></row><row><cell cols="2">Effect of interest</cell><cell cols="2">Main Contrast</cell><cell>Type of processing that might be probed</cell></row><row><cell>ME</cell><cell>Verbal &gt; nonverbal</cell><cell cols="2">W&amp;P &gt; O&amp;B</cell><cell>Phonological-to-articulatory recoding</cell></row><row><cell>A</cell><cell>Sublexical assembly</cell><cell>P &gt; W&amp;O</cell><cell></cell><cell>Sublexical assembly of articulatory plans (g-o-l -m)</cell></row><row><cell>B</cell><cell>Retrieval demands</cell><cell>P&amp;O &gt; W</cell><cell></cell><cell>Highest demands on retrieving articulatory plans</cell></row><row><cell>C</cell><cell>Highest for naming</cell><cell>O &gt; W&amp;P</cell><cell></cell><cell>Retrieving whole word articulatory plans</cell></row><row><cell cols="5">Key: ME = main effect, W = words, P = pseudowords, O = objects, B = baseline. √ Inclusive masks (visual &amp;/or auditory).</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_4"><head>Table 5</head><label>5</label><figDesc>Left frontal regions associated sublexical assembly, retrieval demands, and naming.</figDesc><table><row><cell cols="2">Effect of interest</cell><cell>Main</cell><cell>x</cell><cell>y</cell><cell>z</cell><cell>Vx</cell><cell>Z-scores</cell><cell></cell><cell>Location</cell></row><row><cell></cell><cell></cell><cell>contrast</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>Main</cell><cell>Int.</cell><cell></cell></row><row><cell>A</cell><cell>Sublexical assembly</cell><cell>P &gt; W&amp;O</cell><cell>-57</cell><cell>9</cell><cell>18</cell><cell>30</cell><cell>5.7</cell><cell>4.9</cell><cell>Ventral precentral</cell></row><row><cell></cell><cell></cell><cell></cell><cell>-54</cell><cell>6</cell><cell>27</cell><cell></cell><cell>5.9</cell><cell>5.5</cell><cell>sulcus/gyrus</cell></row><row><cell></cell><cell></cell><cell></cell><cell>-51</cell><cell>0</cell><cell>33</cell><cell></cell><cell>4.8</cell><cell>4.9</cell><cell></cell></row><row><cell>B</cell><cell>Retrieval demands</cell><cell>P&amp;O &gt; W</cell><cell>-39</cell><cell>6</cell><cell>27</cell><cell>88</cell><cell>&gt; 8</cell><cell>8.1</cell><cell>Inferior frontal junction</cell></row><row><cell></cell><cell></cell><cell></cell><cell>-48</cell><cell>3</cell><cell>48</cell><cell></cell><cell>5.4</cell><cell>7.1</cell><cell>Dorsal precentral gyrus</cell></row><row><cell>C</cell><cell>Highest for naming</cell><cell>O &gt; W&amp;P</cell><cell>-39</cell><cell>15</cell><cell>27</cell><cell>90</cell><cell>&gt; 8</cell><cell>5.7</cell><cell>Inferior frontal sulcus</cell></row><row><cell></cell><cell></cell><cell></cell><cell>-45</cell><cell>30</cell><cell>15</cell><cell></cell><cell>7.3</cell><cell>&gt; 8</cell><cell></cell></row><row><cell></cell><cell></cell><cell></cell><cell>-30</cell><cell>33</cell><cell>-9</cell><cell>75</cell><cell>7.6</cell><cell>7.3</cell><cell>Pars orbitalis</cell></row><row><cell></cell><cell></cell><cell></cell><cell>-30</cell><cell>27</cell><cell>3</cell><cell></cell><cell>&gt; 8</cell><cell>&gt; 8</cell><cell></cell></row></table></figure>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgements</head><p>This research was funded by <rs type="funder">Wellcome</rs> (<rs type="grantNumber">203147/Z/16/Z</rs> and <rs type="grantNumber">205103/Z/16/Z</rs>, C.J.P.) and the <rs type="funder">Middlesex Hospital Medical School General Charitable Trust. For the purpose of Open Access</rs>, the author has applied a CC BY public copyright licence to any Author Accepted Manuscript version arising from this submission. We thank <rs type="person">Eldad Druks</rs> for creating the picture stimuli.</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_4ChfceG">
+					<idno type="grant-number">203147/Z/16/Z</idno>
+				</org>
+				<org type="funding" xml:id="_Ref6fzA">
+					<idno type="grant-number">205103/Z/16/Z</idno>
+				</org>
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data availability</head><p>The data that support the findings of this study are available upon request from the senior author (C.J.P.).</p></div>
+			</div>
+
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Declaration of Competing Interest</head><p>The authors declare no competing financial interests.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>CRediT authorship contribution statement Justyna O. Ekert: Conceptualization, Writing -original draft, Writing -review &amp; editing, Formal analysis, Visualization. Diego L. Lorca-Puls: Investigation, Writing -review &amp; editing. Andrea Gajardo-Vidal: Investigation, Writing -review &amp; editing. Jennifer T. Crinion: Writing -review &amp; editing. Thomas M.H. Hope: Methodology, Writing -review &amp; editing. David W. Green: Conceptualization, Writing -review &amp; editing. Cathy J. Price: Conceptualization, Methodology, Formal analysis, Writing -original draft, Writing -review &amp; editing, Supervision, Funding acquisition. Credit authorship contribution statement Justyna O. Ekert: Conceptualization, Writing -original draft, Writing -review &amp; editing, Formal analysis, Visualization. Diego L. Lorca-Puls: Investigation, Writing -review &amp; editing. Andrea Gajardo-Vidal: Investigation, Writing -review &amp; editing. Jennifer T. Crinion: Writing -review &amp; editing. Thomas M.H. Hope: Methodology, Writing -review &amp; editing. David W. Green: Conceptualization, Writing -review &amp; editing. Cathy J. Price: Conceptualization, Methodology, Formal analysis, Writing -original draft, Writing -review &amp; editing, Supervision, Funding acquisition.</p></div>
+			</div>
+
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Prior auditory information shapes visual categoryselectivity in ventral occipito-temporal cortex</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Adam</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Noppeney</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2010.05.002</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">52</biblScope>
+			<biblScope unit="page" from="1592" to="1602" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">A model for visual naming based on spatiotemporal dynamics of ECoG high-gamma modulation</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Arya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Babajani-Feremi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">W</forename><surname>Byars</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Vannest</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">M</forename><surname>Greiner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Wheless</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">T</forename><surname>Mangano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">D</forename><surname>Holland</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Epilepsy Behav</title>
+		<imprint>
+			<biblScope unit="volume">99</biblScope>
+			<biblScope unit="page">106455</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Functional characterization of the human speech articulation network</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Basilakos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">G</forename><surname>Smith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Fillmore</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Fridriksson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Fedorenko</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/cercor/bhx100</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cereb. Cortex</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="page" from="1816" to="1830" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Some neurophysiological constraints on models of word naming</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Binder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Medler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Desai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">L</forename><surname>Conant</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Liebenthal</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="677" to="693" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Explicit and implicit processing of words and pseudowords by adult developmental dyslexics: A search for Wernicke&apos;s Wortschatz?</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Brunswick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Mccrory</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">D</forename><surname>Frith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Frith</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/brain/122.10.1901</idno>
+		<ptr target="https://doi.org/10.1093/brain/122.10.1901" />
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">122</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="1901" to="1917" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Action observation and acquired motor skills: an FMRI study with expert dancers</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Calvo-Merino</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">E</forename><surname>Glaser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Grèzes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Passingham</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Haggard</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cereb. Cortex</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="1243" to="1249" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Brain activation for lexical decision and reading aloud: two sides of the same coin</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Carreiras</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mechelli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Estévez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<idno type="DOI">10.1162/jocn.2007.19.3.433</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of cognitive neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="433" to="444" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Listening to musical rhythms recruits motor regions of the brain</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">B</forename><surname>Penhune</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Zatorre</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cereb. Cortex</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="page" from="2844" to="2854" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">The cognitive control network: Integrated cortical regions with dissociable functions</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">W</forename><surname>Cole</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Schneider</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2007.03.071</idno>
+		<ptr target="https://doi.org/10.1016/j.neuroimage.2007.03.071" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">37</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="343" to="360" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">An automated labeling system for subdividing the human cerebral cortex on MRI scans into gyral based regions of interest</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">S</forename><surname>Desikan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Ségonne</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Fischl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">T</forename><surname>Quinn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">C</forename><surname>Dickerson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Blacker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Buckner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Dale</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">P</forename><surname>Maguire</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">T</forename><surname>Hyman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="968" to="980" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Semantic processing in the left inferior prefrontal cortex: a combined functional magnetic resonance imaging and transcranial magnetic stimulation study</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">T</forename><surname>Devlin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">M</forename><surname>Matthews</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">F</forename><surname>Rushworth</surname></persName>
+		</author>
+		<idno type="DOI">10.1162/089892903321107837</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of cognitive neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="71" to="84" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Auditory-motor expertise alters &quot;speech selectivity &quot; in professional musicians and actors</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Dick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">L</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Nusbaum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cereb. Cortex</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page" from="938" to="948" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">fMRI evidence for dual routes to the mental lexicon in visual word recognition</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Fiebach</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Friederici</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Müller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">Y</forename><surname>Von Cramon</surname></persName>
+		</author>
+		<idno type="DOI">10.1162/089892902317205285</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of cognitive neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="11" to="23" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Effects of lexicality, frequency, and spelling-to-sound consistency on the functional anatomy of reading</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Fiez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Balota</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Raichle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Petersen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="205" to="218" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Redefining the role of Broca&apos;s area in speech</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Flinker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Korzeniewska</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">Y</forename><surname>Shestyuk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Franaszczuk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">F</forename><surname>Dronkers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">T</forename><surname>Knight</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">E</forename><surname>Crone</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl. Acad. Sci</title>
+		<imprint>
+			<biblScope unit="volume">112</biblScope>
+			<biblScope unit="page" from="2871" to="2875" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Characterizing evoked hemodynamics with fMRI</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">D</forename><surname>Frith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Turner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">S J</forename><surname>Frackowiak</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page" from="157" to="165" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">How prior expectations shape multisensory perception</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Gau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Noppeney</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">124</biblScope>
+			<biblScope unit="page" from="876" to="886" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">The heterogeneity of the left dorsal premotor cortex evidenced by multimodal connectivity-based parcellation and functional characterization</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Genon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Reid</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Fan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">I</forename><surname>Müller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">C</forename><surname>Cieslik</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Hoffstaedter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Langner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Grefkes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Laird</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">170</biblScope>
+			<biblScope unit="page" from="400" to="411" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Context effects in stroop-like word and picture processing</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">R</forename><surname>Glaser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">O</forename><surname>Glaser</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Exp. Psychol. Gen</title>
+		<imprint>
+			<biblScope unit="volume">118</biblScope>
+			<biblScope unit="page">13</biblScope>
+			<date type="published" when="1989">1989</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Regional cerebral blood flow during word and nonword reading</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">N</forename><surname>Herbster</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Mintun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">D</forename><surname>Nebes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">T</forename><surname>Becker</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/\050SICI\0511097-0193\0501997\0515:2ce84::AID-HBM2ce3.0.CO;2-I</idno>
+		<ptr target="https://doi.org/10.1002/(SICI)1097-0193(1997)5:2&lt;84" />
+	</analytic>
+	<monogr>
+		<title level="j">Human brain mapping</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="84" to="92" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+	<note>AID-HBM2&gt;3.0.CO;2-I</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">More accurate Talairach coordinates for neuroimaging using non-linear registration</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Lacadie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">K</forename><surname>Fulbright</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Rajeevan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">T</forename><surname>Constable</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Papademetris</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">42</biblScope>
+			<biblScope unit="page" from="717" to="725" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Action representation of sound: audiomotor recognition network while listening to newly acquired actions</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Lahav</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Saltzman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Schlaug</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="308" to="314" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Functional segregation of cortical regions underlying speech timing and articulation</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Long</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">A</forename><surname>Katlowitz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Svirsky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename><surname>Clary</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M</forename><surname>Byun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Majaj</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Oya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Howard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D W</forename><surname>Greenlee</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">89</biblScope>
+			<biblScope unit="page" from="1187" to="1193" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">A procedure for identifying regions preferentially activated by attention to semantic and phonological relations using functional magnetic resonance imaging</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">B</forename><surname>Mcdermott</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Petersen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Watson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">G</forename><surname>Ojemann</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S0028-3932\05002\05100162-8</idno>
+		<ptr target="https://doi.org/10.1016/S0028-3932(02)00162-8" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychologia</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="293" to="303" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Dissociating reading processes on the basis of neuronal interactions</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mechelli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">T</forename><surname>Crinion</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Long</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A L</forename><surname>Ralph</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Patterson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Mcclelland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Cogn. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="1753" to="1765" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Comparing eventrelated and epoch analysis in blocked design fMRI</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mechelli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">N</forename><surname>Henson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S1053-8119\05002\05100027-7</idno>
+		<ptr target="https://doi.org/10.1016/S1053-8119(02)00027-7" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="806" to="810" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Artificial language training reveals the neural substrates underlying addressed and assembled phonologies</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Mei</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Xue</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">- L</forename><surname>Lu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>He</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Wei</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Xue</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Dong</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS ONE</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page">93548</biblScope>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">The dorsal premotor cortex orchestrates concurrent speech and fingertapping movements</title>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">G</forename><surname>Meister</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Buelte</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Staedtgen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Boroojerdi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Sparing</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Eur. J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page" from="2074" to="2082" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Differential representation of articulatory gestures and phonemes in precentral and inferior frontal gyri</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">M</forename><surname>Mugler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Tate</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Livescu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Templer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Goldrick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">W</forename><surname>Slutzky</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="page" from="9803" to="9813" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Co-activation-based parcellation of the lateral prefrontal cortex delineates the inferior frontal junction area</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">S</forename><surname>Muhle-Karbe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Derrfuss</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">T</forename><surname>Lynn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">X</forename><surname>Neubert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">T</forename><surname>Fox</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Brass</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">B</forename><surname>Eickhoff</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cereb. Cortex</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="2225" to="2241" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Functional neuroanatomy of the semantic system: divisible by what</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Mummery</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Patterson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Hodges</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<idno type="DOI">10.1162/089892998563059</idno>
+		<ptr target="https://doi.org/10.1162/089892998563059" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of cognitive neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="766" to="777" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Perceptual decisions formed by accumulation of audiovisual evidence in prefrontal cortex</title>
+		<author>
+			<persName><forename type="first">U</forename><surname>Noppeney</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Ostwald</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Werner</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="7434" to="7446" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Four functionally distinct regions in the left supramarginal gyrus support word processing</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Oberhuber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M H</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Parker Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Prejawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Green</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/cercor/bhw251</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cereb. Cortex</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="4212" to="4226" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Functional specialization for semantic and phonological processing in the left inferior prefrontal cortex</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Poldrack</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Wagner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">W</forename><surname>Prull</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Desmond</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">H</forename><surname>Glover</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Gabrieli</surname></persName>
+		</author>
+		<idno type="DOI">10.1006/nimg.1999.0441</idno>
+		<ptr target="https://doi.org/10.1006/nimg.1999.0441" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="15" to="35" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">A review and synthesis of the first 20years of PET and fMRI studies of heard speech, spoken language and reading</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2012.04.062</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">62</biblScope>
+			<biblScope unit="page" from="816" to="847" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Segregating semantic from phonological processes during reading</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Moore</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">W</forename><surname>Humphreys</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Wise</surname></persName>
+		</author>
+		<idno type="DOI">10.1162/jocn.1997.9.6.727</idno>
+		<ptr target="https://doi.org/10.1162/jocn.1997.9.6.727" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of cognitive neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="727" to="733" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Task-dependent modulation of regions in the left inferior frontal cortex during semantic processing</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">L</forename><surname>Roskies</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Fiez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Balota</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Raichle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Petersen</surname></persName>
+		</author>
+		<idno type="DOI">10.1162/08989290152541485</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of cognitive neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="829" to="843" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Neural system for controlling the contents of object working memory in humans</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">K</forename><surname>Roth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">T</forename><surname>Serences</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Courtney</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/cercor/bhj096</idno>
+		<ptr target="https://doi.org/10.1093/cercor/bhj096" />
+	</analytic>
+	<monogr>
+		<title level="j">Cerebral Cortex</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page" from="1595" to="1603" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Working memory effects on semantic processing: priming differences in pars orbitalis</title>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">W</forename><surname>Sabb</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Bilder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Chou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">Y</forename><surname>Bookheimer</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">37</biblScope>
+			<biblScope unit="page" from="311" to="322" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Phonological working memory with auditory presentation of pseudo-words-an event related fMRI Study</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Strand</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Forssberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Klingberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Norrelgen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">1212</biblScope>
+			<biblScope unit="page" from="48" to="54" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Functional connectivity profile of the human inferior frontal junction: involvement in a cognitive control network</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Sundermann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Pfleiderer</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">BMC Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page">119</biblScope>
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Functional dissociation of the inferior frontal junction from the dorsal attention network in top-down attentional control</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">J</forename><surname>Tamber-Rosenau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">L</forename><surname>Asplund</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Marois</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurophysiol</title>
+		<imprint>
+			<biblScope unit="volume">120</biblScope>
+			<biblScope unit="page" from="2498" to="2512" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Identification of the regions involved in phonological assembly using a novel paradigm</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Twomey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Waters</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Kherif</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Woll</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Macsweeney</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Lang</title>
+		<imprint>
+			<biblScope unit="volume">150</biblScope>
+			<biblScope unit="page" from="45" to="53" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Adaptive paradigms for mapping phonological regions in individual participants</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Yen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">T</forename><surname>Demarco</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Wilson</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2019.01.040</idno>
+		<ptr target="https://doi.org/10.1016/j.neuroimage.2019.01.040" />
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage</title>
+		<imprint>
+			<biblScope unit="volume">189</biblScope>
+			<biblScope unit="page" from="368" to="379" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">The role of inferior frontal junction in controlling the spatially global effect of feature-based attention in human visual areas</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Mlynaryk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ahmed</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Japee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">G</forename><surname>Ungerleider</surname></persName>
+		</author>
+		<idno type="DOI">10.1371/journal.pbio.2005399</idno>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS biology</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<date type="published" when="2018">2018. 2005399</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

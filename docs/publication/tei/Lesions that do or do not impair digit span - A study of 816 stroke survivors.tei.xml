@@ -1,0 +1,1694 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Lesions that do or do not impair digit span: a study of 816 stroke survivors</title>
+				<funder ref="#_3u5Tuxm #_hB4tE6B">
+					<orgName type="full">unknown</orgName>
+				</funder>
+				<funder ref="#_daQBXX6">
+					<orgName type="full">Medical Research Council</orgName>
+				</funder>
+				<funder ref="#_4QRfMu4">
+					<orgName type="full">Wellcome Trust</orgName>
+				</funder>
+				<funder ref="#_msPSe2h">
+					<orgName type="full">Stroke Association</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Oxford University Press (OUP)</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2026-10-16">16 October 2026</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="consolidated" source="crossref">
+					<analytic>
+						<author role="corresp">
+							<persName><roleName>PhD</roleName><forename type="first">Sharon</forename><surname>Geva</surname></persName>
+							<email>s.geva@ucl.ac.uk</email>
+							<idno type="ORCID">0000-0002-1476-7048</idno>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Teodros</forename><surname>Truneh</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="institution">University College London Medical School</orgName>
+								<address>
+									<postCode>WC1E 6BT</postCode>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Mohamed</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="institution" key="instit1">Cognitive Neuroimaging Unit</orgName>
+								<orgName type="institution" key="instit2">Emirates College for Advanced Education</orgName>
+								<address>
+									<settlement>Abu Dhabi</settlement>
+									<country key="AE">UAE</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="department">Department of Biomedical Engineering</orgName>
+								<orgName type="institution">Khalifa University of Science and Technology</orgName>
+								<address>
+									<settlement>Abu Dhabi</settlement>
+									<country key="AE">UAE</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Thomas</forename><forename type="middle">M H</forename><surname>Hope</surname></persName>
+							<idno type="ORCID">0000-0003-0714-8545</idno>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Alex</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+							<idno type="ORCID">0000-0002-0831-3541</idno>
+							<affiliation key="aff4">
+								<orgName type="department">Institute of Cognitive Neuroscience</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff5">
+								<orgName type="department">Department of Brain Repair and Rehabilitation</orgName>
+								<orgName type="institution">UCL Queen Square Institute of Neurology</orgName>
+								<address>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Jennifer</forename><forename type="middle">T</forename><surname>Crinion</surname></persName>
+							<affiliation key="aff4">
+								<orgName type="department">Institute of Cognitive Neuroscience</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Andrea</forename><surname>Gajardo-Vidal</surname></persName>
+							<idno type="ORCID">0000-0003-3946-0795</idno>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff6">
+								<orgName type="department" key="dep1">Department of Speech, Language and Hearing Sciences</orgName>
+								<orgName type="department" key="dep2">Faculty of Health Sciences</orgName>
+								<orgName type="institution">Universidad del Desarrollo</orgName>
+								<address>
+									<postCode>4070001</postCode>
+									<settlement>Concepcion</settlement>
+									<country key="CL">Chile</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Diego</forename><forename type="middle">L</forename><surname>Lorca-Puls</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">David</forename><forename type="middle">W</forename><surname>Green</surname></persName>
+							<affiliation key="aff7">
+								<orgName type="department" key="dep1">Department of Experimental Psychology</orgName>
+								<orgName type="department" key="dep2">Faculty of Brain Sciences</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<postCode>WC1E 6BT</postCode>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Cathy</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Lesions that do or do not impair digit span: a study of 816 stroke survivors</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Brain Communications</title>
+						<idno type="eISSN">2632-1297</idno>
+						<imprint>
+							<publisher>Oxford University Press (OUP)</publisher>
+							<biblScope unit="volume">3</biblScope>
+							<biblScope unit="issue">2</biblScope>
+							<date type="published" when="2026-10-16">16 October 2026</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">485CDBD1FECACEEFBD1B4E306D5649B7</idno>
+					<idno type="DOI">10.1093/braincomms/fcab031</idno>
+					<note type="submission">Received September 29, 2020. Revised December 1, 2020. Accepted January 25, 2021. Advance Access publication March 10, 2021</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-10-16T14:49+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>aphasia</term>
+					<term>lesion analysis</term>
+					<term>verbal short-term memory</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Prior studies have reported inconsistency in the lesion sites associated with verbal short-term memory impairments. Here we asked: How many different lesion sites can account for selective impairments in verbal short-term memory that persist over time, and how consistently do these lesion sites impair verbal short-term memory? We assessed verbal short-term memory impairments using a forward digit span task from the Comprehensive Aphasia Test. First, we identified the incidence of digit span impairments in a sample of 816 stroke survivors (541 males/275 females; age at stroke onset 56 6 13 years; time post-stroke 4.4 6 5.2 years). Second, we studied the lesion sites in a subgroup of these patients (n ¼ 39) with left hemisphere damage and selective digit span impairmentdefined as impaired digit span with unimpaired spoken picture naming and spoken word comprehension (tests of speech production and speech perception, respectively). Third, we examined how often these lesion sites were observed in patients who either had no digit span impairments or digit span impairments that co-occurred with difficulties in speech perception and/or production tasks. Digit span impairments were observed in 222/816 patients. Almost all (199/222 ¼ 90%) had left hemisphere damage to five small regions in basal ganglia and/or temporo-parietal areas. Even complete damage to one or more of these five regions was not consistently associated with persistent digit span impairment. However, when the same regions were spared, only 5% (23/455) presented with digit span impairments. These data suggest that verbal short-term memory impairments are most consistently associated with damage to left temporo-parietal and basal ganglia structures. Sparing of these regions very rarely results in persistently poor verbal short-term memory. These findings have clinical implications for predicting recovery of verbal short-term memory after stroke.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Introduction</head><p>Verbal short-term memory (VSTM) is the passive storage of verbal information. It is limited in its capacity and in the time it can hold information. It requires minimal attentional and other executive resources. <ref type="bibr" target="#b0">1,</ref><ref type="bibr" target="#b1">2</ref> Impaired VSTM is common in patients with aphasia. It affects the ability to immediately recall long sequences of auditory verbal material such as lists of words or digit strings. Many studies suggest that a deficient VSTM can lead to difficulties with language comprehension. <ref type="bibr" target="#b2">[3]</ref><ref type="bibr" target="#b3">[4]</ref><ref type="bibr" target="#b4">[5]</ref><ref type="bibr" target="#b5">[6]</ref> Importantly, preliminary work suggests that VSTM impairments are amenable to treatment <ref type="bibr" target="#b6">7</ref> which may also facilitate language comprehension.</p><p>The goal of our study was to investigate which lesion sites do, and do not, cause persistent VSTM impairments. Such information is essential for predicting which patients will recover from early VSTM impairments and which patients may need sustained therapeutic intervention. Previous lesion studies have associated VSTM impairments with damage to several different brain regions. Early case studies of patients with post-stroke aphasia highlighted the importance of the left inferior parietal lobe (BA40). <ref type="bibr" target="#b2">[3]</ref><ref type="bibr" target="#b3">[4]</ref><ref type="bibr" target="#b4">[5]</ref><ref type="bibr" target="#b7">[8]</ref><ref type="bibr" target="#b8">[9]</ref><ref type="bibr" target="#b9">[10]</ref><ref type="bibr" target="#b10">[11]</ref> This conclusion was further endorsed by group studies of patients, <ref type="bibr" target="#b11">[12]</ref><ref type="bibr" target="#b12">[13]</ref><ref type="bibr" target="#b13">[14]</ref><ref type="bibr" target="#b14">[15]</ref> and a study of direct cortical stimulation. <ref type="bibr" target="#b15">16</ref> Other patient studies have associated VSTM with the left posterior superior temporal Graphical Abstract gyrus, <ref type="bibr" target="#b7">8,</ref><ref type="bibr" target="#b12">13,</ref><ref type="bibr" target="#b16">[17]</ref><ref type="bibr" target="#b17">[18]</ref><ref type="bibr" target="#b18">[19]</ref><ref type="bibr" target="#b19">[20]</ref> the left inferior frontal gyrus <ref type="bibr" target="#b13">14,</ref><ref type="bibr" target="#b15">16,</ref><ref type="bibr" target="#b18">19</ref> and the bilateral fronto-polar cortex. <ref type="bibr" target="#b20">21</ref> Taken together, it is clear that VSTM impairments can be caused by several different lesion sites but it is unclear: (i) how consistently damage to each of the identified regions impairs VSTM; (ii) whether there are other, as yet unidentified sites, where damage can also impair VSTM; and (iii) which lesion sites are seldom associated with persistent VSTM or cause only transient VSTM impairments. Answering these questions requires large samples of patients who do, and do not, have VSTM impairments. Moreover, we need new lesion identification methods. Current voxel-based lesion-symptom mapping techniques cannot answer the above questions because they: (i) search for the most significant effects across all lesions rather than identifying a set of regions that are each sufficient to cause a deficit, (ii) may miss lesion sites where the effect of damage is inconsistent across patients <ref type="bibr" target="#b21">22</ref> and (iii) do not identify lesion sites that are not associated with persistent VSTM impairments. To address our questions of interest, and avoid these caveats, the current study (i) included a large sample of 816 patients, with and without VSTM impairment, (ii) identified all the regions that were damaged in patients with VSTM impairments, (iii) examined how consistently damage to, or preservation of, these sites was observed in patients with normal VSTM and (iv) conducted a linear stepwise regression to test the extent to which the severity of VSTM impairment was explained by lesion site, time post-stroke, age at test and lesion volume.</p><p>We follow contemporary models distinguishing (V)STM from working memory, with the latter seen as an active storage requiring controlled and effortful processing. <ref type="bibr">2,23- 25</ref> For example, active maintenance of VSTM includes articulatory rehearsal (according to Baddeley and colleagues), <ref type="bibr" target="#b0">1,</ref><ref type="bibr" target="#b25">26</ref> active allocation of attention to the information to be remembered <ref type="bibr" target="#b1">2</ref> or a combination of these processes. <ref type="bibr" target="#b26">27,</ref><ref type="bibr" target="#b27">28</ref> While these models agree that short-term memory activates long-term memory traces, <ref type="bibr" target="#b1">2,</ref><ref type="bibr" target="#b26">27,</ref><ref type="bibr" target="#b28">29</ref> some suggest that both maintenance and refreshing of memory traces require attention, <ref type="bibr" target="#b27">28</ref> whereas others argue that maintenance of information in short-term memory can be achieved by off-loading it back to long-term memory, therefore minimizing the demands on attentional resources. <ref type="bibr" target="#b29">30</ref> In brief, although any memory task may tap into both the active (working memory) and passive (short term) memory systems, some tasks emphasize one operation over the other. <ref type="bibr" target="#b30">31</ref> VSTM is often assessed using simple span tasks which require free recall, without a delay, of words or digits presented in lists of various length. <ref type="bibr" target="#b23">24,</ref><ref type="bibr" target="#b24">25,</ref><ref type="bibr" target="#b31">32</ref> Here we used the forward digit span task, which is the trademark test of VSTM, <ref type="bibr" target="#b22">23,</ref><ref type="bibr" target="#b23">24</ref> and the most frequently used task in clinical settings today. <ref type="bibr" target="#b32">33,</ref><ref type="bibr" target="#b33">34</ref> Contrary to previous lesion-symptom mapping studies, <ref type="bibr" target="#b11">12,</ref><ref type="bibr" target="#b12">13,</ref><ref type="bibr" target="#b16">17,</ref><ref type="bibr" target="#b18">19,</ref><ref type="bibr" target="#b19">20</ref> here we (i) factored out co-occurring deficits within-rather than between-subjects, by focusing on the lesion sites of patients who had digit span impairments together with normal performance on tests of speech perception and production (i.e. 'selective digit span impairments'); (ii) minimized the influence of cooccurring damage by identifying the smallest lesions that were sufficient to explain selective digit span impairments in all participants; and (iii) investigated how consistently damage to these regions was observed in other patients with normal digit span, or non-selective digit span impairments. This allowed us to assess inter-subject consistency and inconsistency in the two-way mapping between lesion site and digit span impairments.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Materials and methods</head><p>The study was approved by the London Queen Square Research Ethics Committee. All participants gave written informed consent prior to participation according to the Declaration of Helsinki and were paid £10 per hour compensation for their time.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Participants</head><p>Participants were selected from the Predicting Language Outcome and Recovery After Stroke (PLORAS) database that records behavioural, demographic and imaging data from participants with a history of adult stroke as defined by a neurologist. <ref type="bibr" target="#b34">35</ref> At the time of study, our database included 816 patients who: (i) were raised using English as their native language; (ii) were right-handed prior to their stroke; (iii) had no documented or selfreported hearing impairments; and (iv) had structural brain damage reported by a neurologist. For demographics and behaviour of the participants see Table <ref type="table" target="#tab_0">1</ref>. For a lesion overlap map see <ref type="url" target="https://academic.oup.com/braincomms/article-lookup/doi/10.1093/braincomms/fcab031#supplementary-data">Supplementary Fig</ref>. <ref type="figure" target="#fig_0">1</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Behavioural assessment</head><p>All participants were administered the Comprehensive Aphasia Test, <ref type="bibr" target="#b35">36</ref> in a quiet room in our research facility. Selective VSTM impairment was defined as a digit span impairment that occurred in the presence of normal performance on tests of spoken picture naming and spoken word comprehension (tests of speech production and perception that both place minimal demands on VSTM). To further characterize the behavioural profile of the patients defined here as having 'selective digit span impairment', we report their performance on semantic and phonological verbal fluency tasks, and word and non-word repetition (see Table <ref type="table" target="#tab_0">1</ref> and Supplementary section 'Interaction between digit span impairment, lesion site and other behavioural measurements' for further methods and results).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Forward digit span</head><p>Participants heard a list of digits with instructions to repeat the digits immediately in the same order. The task has six progressive levels of difficulty that start with two digits and build up to seven, with a pair of digit strings at each level. Participants had to repeat one string at each level correctly to proceed to the next level. Testing stopped when both strings at one level were incorrect. Phonemic, apraxic and dysarthric errors were not penalized. A digit span of four or below is considered impaired.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Spoken picture naming and spoken word comprehension</head><p>Scores for spoken picture naming and spoken word comprehension were based on two points per trial for immediate correct responses; one point per trial for correct responses after a self-correction/delay (&gt;5 s)/repetition of stimuli by the examiner; and zero points for trials with incorrect responses.</p><p>For spoken picture naming, on each of 24 trials, a line drawing of an object (e.g. knife) was presented, with instructions to name it aloud. Articulatory errors (e.g. dysarthric distortions) not affecting the perceptual identity of the target were scored as correct. Verbal, phonemic, neologistic and dyspraxic errors were scored as incorrect. The maximum score is 48. A score of 43 or below is considered impaired.</p><p>For spoken word comprehension, on each of 15 trials, participants heard an object name and pointed to one of four black-and-white line drawings in a 2 Â 2 array to indicate which corresponded to the heard word. The three distractor drawings corresponded to object names that were either phonologically or semantically related, or unrelated to the target word (i.e. one of each). The maximum score is 30. A score of 25 or below is considered impaired.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>MRI data acquisition, pre-processing and lesion identification</head><p>Four different MRI scanners (Siemens Healthcare, Erlangen, Germany) were used to acquire the structural images, each with 176 sagittal slices, a matrix size of 256Â224 and a final spatial resolution of 1mm isotropic voxels. Four hundred and thirty participants were scanned at 3T, with a Trio or Allegra scanner (repetition time/echo time/inversion time¼7.92/2.48/910ms) and 386 were scanned at 1.5 T with a Sonata (repetition time/echo time/inversion time¼12.24/3.56/530ms) or Avanto (repetition time/echo time/inversion time¼2730/3.57/1000ms) scanner. An optimized 3D modified driven equilibrium Fourier transform (MDEFT) sequence was used for all scans, except those acquired on the Avanto (n ¼ 122), which were reconstructed using a 3D magnetization-prepared rapid acquisition gradient-echo (MPRAGE) sequence.</p><p>The T 1 -weighted anatomical whole-brain volume of each participant was analysed with our automated lesion identification toolbox implemented in the Statistical Parametric Mapping software (SPM12; Wellcome Centre for Human Neuroimaging, London, UK; <ref type="url" target="https://www.fil.ion.ucl.ac.uk/spm/">https://www.fil.  ion.ucl.ac.uk/spm/</ref>, 15 March 2021, date last accessed), running in MATLAB environment (2018a Mathworks, Sherbon, MA, USA). <ref type="bibr" target="#b36">37</ref> This converts a scanner-sensitive raw image into a quantitative assessment of structural abnormality that is independent of the scanner used. The procedure combines a modified segmentation-normalization routine with an outlier detection algorithm that identifies whether each voxel is an outlier in relation to normal (control) brains. The output is a binary image that delineates the lesion(s) and here was used to estimate lesion volume, calculate per cent overlap between different lesions, and create lesion overlap maps. All lesions were inspected by eye. The cluster size threshold for lesion identification was initially set at the default (100 contiguous voxels) for all lesions. However, this threshold failed to identify some of the lesions associated with selective digit span impairments. In these cases, we reduced the cluster extent threshold to 20 contiguous voxels and visually inspected the result. For consistency, we employed the same cluster extent threshold (i.e. 20 contiguous voxels) for all participants in the cohorts used to test the variability in the lesion-deficit relationships. In three participants with a selective digit span impairment (one with left hemisphere damage and two with bilateral damage), the lesion was incompletely identified by the automated lesion detection algorithm, even when the cluster extent threshold was 20 contiguous voxels. In these cases, we (i) illustrate the lesions by manually outlining the lesioned region on MRI images and (ii) verified how frequently damage to the identified regions was associated with digit span impairments using the PLORAS 'neurological description' records.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Lesion identification method</head><p>We previously reported a voxel-based lesion-symptom mapping study of digit span/VSTM in 210 patients, <ref type="bibr" target="#b16">17</ref> most of them included in our current sample. This analysis was repeated with our larger sample. The results show a highly significant relationship between digit span and brain structure in a very extensive left perisylvian region (see Supplementary section 'Identifying regions associated with digit span impairment using Voxel-based Morphometry' and <ref type="url" target="https://academic.oup.com/braincomms/article-lookup/doi/10.1093/braincomms/fcab031#supplementary-data">Supplementary Fig</ref>. <ref type="figure" target="#fig_1">2</ref>). This method does not allow us to distinguish the multiple different lesion sites within this area that are sufficient to impair digit span. We therefore adopted the following analysis: Lesions were identified iteratively within the group of participants with selective VSTM impairments. Our goal was to identify the smallest regions where damage was sufficient to account for the maximum number of participants with selective VSTM impairments. The lesion image of the participant with the smallest lesion acted as the first region of interest (ROI). We calculated the degree of damage to this ROI for all other participants, by quantifying the percentage of overlap between each participant's binary lesion image and the ROI (varying between 0% and 100%). The second ROI was the smallest lesion that did not substantially damage the first ROI (&lt;50% overlap). The process was repeated until all participants were defined as having !50% damage to one of the ROIs. The ROIs were then grouped by anatomical criteria. Such grouping is motivated because some of the ROIs were very close to one another and therefore commonly damaged together, making it difficult to dissociate their unique effect on behavioural performance.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Analysis steps</head><p>We divided the sample into three cohorts: participants with left hemisphere (LH) lesions, right hemisphere (RH) lesions or bilateral lesions. Each cohort included participants with: selective digit span impairments, non-selective digit span impairments or normal digit span.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Digit span impairments after unilateral damage</head><p>In Step 1, we identified lesion sites associated with selective digit span impairments (see 'Lesion identification method'). In Step 2, we tested how well the presence or absence of digit span impairments in all other participants with LH or RH damage was explained by the degree of damage to the ROIs identified in Step 1.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Digit span impairments after bilateral damage</head><p>In the case of bilateral damage, we initially determined whether participants with digit span impairments had damage to any of the LH or RH ROIs identified above and then analysed the lesion sites of participants with selective digit span impairments but with no damage to the LH or RH ROIs identified above.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Inter-participant variability in the effect of lesions on digit span ability</head><p>We investigated inter-participant variability in the effect of damage on digit span ability among all the participants with lesions affecting the left hemisphere (n ¼ 473 with left hemisphere lesions, n ¼ 154 with bilateral lesions). In this cohort of 627 patients, we studied the influence of: (i) the degree of ROI damage and co-occurring damage to multiple ROIs and (ii) the additional effect of time between stroke and testing, age at testing and lesion volume.</p><p>i. The degree of ROI damage and co-occurring damage to multiple ROIs: The influence of the degree of ROI damage was tested by subdividing participants into 12 groups, according to the degree of damage to each ROI, ranging from no damage (0%) to complete damage (100%), and 10 levels of partial damage: 1-9%, 10-19%, 20-29%, 30-39%, 40-49%, 50-59%, 60-69%, 70-79%; 80-89%, 90-99%. When the degree of damage to additional ROIs is taken into account, the number of groups escalates (e.g. with two ROIs we would have 12 Â 12 ¼ 144 groups). We therefore reduced the number of intermediate groups by collapsing over those with (i) few or no participants, or (ii) with the same proportion of participants with digit span impairments. For example, the incidence of digit span impairments was very low for participants with 1-9% or 10-19% damage to all ROIs, we therefore collapsed over these two groups. The number of groups was also reduced by pooling participants who had damage to the same anatomical area. For example, there were two ROIs in the left basal ganglia (BG ROI-1 and BG ROI-2) that were very close to one another and typically damaged together. Participant assignment was based on the maximum degree of damage to any one of the ROIs within an anatomical area (i.e. participants with 100% damage to BG ROI-1 were grouped with participants with 100% damage to BG ROI-2). This avoided empty cells and increased the number of participants in each group. We ended up with three levels of damage to two anatomical areas which together constituted 3 Â 3 ¼ 9 groups.</p><p>Group differences in the incidence of digit span impairments were tested using chi-square tests with P-values Bonferroni corrected for multiple comparisons. ii. Controlling for time post-stroke, age at testing and lesion volume: we tested whether damage to our ROIs explains variance in digit span ability, over and above variability explained by time post-stroke, age at testing and lesion volume. To this end, we used a linear regression, entering time post-stroke, age at testing and lesion volume as predictive variables in Step 1, and degree of damage to our ROIs in Step 2. Degree of damage was categorized at three levels, as described above. All assumptions for multiple regression were met in our data, and only one of 627 cases was classified as an outlier according to Cook's distance value, at P &lt; 0.05.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Digit span impairments after left hemisphere damage</head><p>Of the 473 patients with left hemisphere damage, 39 had selective digit span impairments, 152 had non-selective digit span impairments and 282 had normal digit span. These three groups did not significantly differ in time post-stroke (Mann-Whitney U Test, P ! 0.10 for all comparisons). As expected, patients with preserved digit span had the smallest lesions, whereas those with non-selective digit span impairment had the largest lesions (Mann-Whitney U Test, P &lt; 0.01 for all comparisons).</p><p>Step 1: Focusing on the 39 patients with selective digit span impairments (see Table <ref type="table" target="#tab_0">1</ref> for demographics and behavioural scores), we identified five small left hemisphere regions of interest which were damaged in more than one participant with impaired digit span. Three lesions were in temporo-parietal (TP) areas: (i) cortex either side of the superior temporal sulcus-BA 22 (Fig. <ref type="figure" target="#fig_0">1</ref>, green); (ii) planum temporale-BA 42 (Fig. <ref type="figure" target="#fig_0">1</ref>, cyan); (iii) lateral middle temporal gyrus-BA 21 and left parietal cortex-BA 40 (Fig. <ref type="figure" target="#fig_0">1</ref>, blue); and two lesions were in the BG: (iv) body of caudate nucleus and posterior putamen (Fig. <ref type="figure" target="#fig_0">1</ref>, yellow), (v) posterior putamen (Fig. <ref type="figure" target="#fig_0">1</ref>, <ref type="figure">red</ref>). Damage to one or more of these five ROIs was observed in 90% (35/39 participants) of this sample. The lesion sites in the other four participants were non-overlapping with each other or with the first five ROIs (Fig. <ref type="figure" target="#fig_1">2</ref>).</p><p>Step 2: Focusing on the remaining 434 participants with left hemisphere damage (152 with non-selective digit span impairments and 282 with normal digit span), we found that when the first five ROIs from Step 1 were all &lt;20% damaged, the incidence of digit span impairments was very low (9/160 ¼ 6%). However, the presence of ROI damage was not consistently associated with impaired digit span, even when the ROIs were 100% damaged (see Table <ref type="table" target="#tab_1">2</ref> and below for analysis of interparticipant variability in the effect of ROI damage on digit span performance).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Digit span impairments after right hemisphere damage</head><p>Of the 189 participants with RH damage, 97% (183) had normal digit span. The other 3% (six participants) had selective digit span impairments.</p><p>Step 1: We identified four regions, one or more of which was damaged in all six participants with selective digit span impairment after RH damage. The four lesions affected: the frontal and premotor cortices (ROI-A, Fig. <ref type="figure" target="#fig_2">3A</ref>, green); frontal cortex, insula and BG (ROI-B, Fig. <ref type="figure" target="#fig_2">3A</ref>, yellow); thalamus and frontal white matter (ROI-C, Fig. <ref type="figure" target="#fig_2">3A</ref>, red); and inferior parietal lobule (ROI-D, Fig. <ref type="figure" target="#fig_2">3a</ref>, <ref type="figure">blue</ref>).</p><p>Step 2: In the 183 participants with RH lesions and no digit span impairments, 28 had damage to ROI-A and/or ROI-B [i.e. the incidence of impaired digit span among all the participants with RH damage was very low (2/ 30 ¼ 7%) after damage to ROI-A and/or ROI-B]. Isolated damage to ROI-C or ROI-D was rarely seen in our sample. Only four participants had isolated damage to ROI-C. Therefore, together with the patient defining the ROI, 1/5 had impaired digit span after damage to ROI-C. Likewise, only one patient had isolated damage to ROI-D, therefore, together with the patient defining the ROI, 1/2 had impaired digit span after damage to ROI-D. In the remaining 152 patients with RH damage and normal digit span, 55 had co-occurring damage to at least two of the four RH ROIs (A-D), and 97 spared all four RH ROIs.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Digit span impairments after bilateral damage</head><p>Of the 154 participants with bilateral damage, 25 had digit span impairments (5 selective, 20 non-selective) and 129 had normal digit span. All but four of the 25 (i.e. 21/25 ¼ 84%) with digit span impairments had !20% damage to at least one of the first five ROIs identified from patients with unilateral left hemisphere lesions (Table <ref type="table" target="#tab_1">2</ref>). The lesion sites in the four participants (two with selective and two with non-selective digit span impairments) who spared all five left hemisphere ROIs, had &lt;20% overlap with each other and with all of the additional lesion sites identified in either right or left hemispheric participants (Fig. <ref type="figure" target="#fig_2">3B</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Inter-participant variability in the effect of lesions on digit span ability</head><p>The degree of ROI damage and co-occurring damage to multiple ROIs Participants were assigned to different groups according to the degree of damage to the TP and BG ROIs (see Table <ref type="table" target="#tab_2">3</ref>). High damage was categorized when one of the ROIs in an anatomical region (TP or BG) was 90-100% damaged; low damage was categorized when all regions in an anatomical region were &lt;20% damaged; medium damage was the intermediate range (20-89% damage). We found that the incidence of digit span impairments was significantly higher (chi-square test, P &lt; 0.05 Bonferroni corrected) for: i. TP damage compared to BG damage: 72% had impaired digit span when TP damage was high and BG damage was low, whereas 24% had impaired digit span when BG damage was high and TP damage was low. ii. Increasing degrees of TP damage: 72-81%, 20-62% and 6-27% were impaired when TP damage was high, medium or low (with variance within group depending on the degree of damage to BG ROIs). iii. High or medium versus low damage to BG, (24%, 27% and 6% impaired, respectively), when TP damage was low.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Controlling for time post-stroke, age at testing and lesion volume</head><p>Time post-stroke, age at testing and lesion volume together explained 21.7% of the variance in digit span scores (F(3,623) ¼ 57.5, P &lt; 0.001). In Step 2, the degree of damage to TP and BG together significantly increased the amount of variance explained by 21.7% (Fchange(2,621) ¼ 119.1, P &lt; 0.001), with both variables being significant predictors (P &lt; 0.001 for both). In this combined model, the significant predictors were damage to BG (P &lt; 0.001), damage to TP (P &lt; 0.001) and time since stroke (P ¼ 0.002), with lesion volume only showing a trend (P ¼ 0.057), and age at testing not significant (P ¼ 0.329). This indicates that less damage to our ROIs and longer time since stroke predict higher digit span ability. Results remained similar when excluding the 39 patients who were used to define the ROIs: The degree of damage to our ROIs significantly increased the amount of explained variability in digit span, over and above time post-stroke, age at testing and lesion volume together (P &lt; 0.001).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Summary</head><p>Our sample of 816 participants included 222 with digit span impairments: 90% of these (199/222) had 20% or more damage to at least one of five small left TP and BG ROIs. When these small ROIs were all &lt;20% damaged, the incidence of digit span impairments was very low after both left hemisphere (LH) damage (17/ 266 ¼ 6%, Fig. <ref type="figure" target="#fig_3">4</ref>) and RH damage (6/189 ¼ 3%).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>Findings from previous studies have been inconsistent in the lesion sites associated with VSTM impairments. Here we sought to characterize the full set of lesion sites that are, and are not, associated with persistently impaired VSTM in a large sample of 816 stroke survivors. This cannot be achieved with current voxel-based lesion-symptom mapping techniques. Our 816 participants included 222 participants who had poor digit span (a sensitive measure of VSTM). A subset of these was used to identify ROIs where damage resulted in 'selective' digit span impairments.</p><p>We then tested how often damage to these ROIs was observed in all other participants. This revealed two  <ref type="figure" target="#fig_0">1</ref>). Yellow/grey ¼ patient PS2662 who had two separate lesion sites (4.17 cm 3 lesion in total) one in superior temporal/ inferior parietal regions (yellow) and one in the lateral frontal lobe (grey contour drawn manually because this part of the lesion was not detected by the lesion identification software); Red ¼ patient PS0680 who also had two separate lesions sites (2.65 cm 3 lesion in total), one in a medial occipital region and the other in a lateral occipito-TP region; green ¼ patient PS0011, lesion in inferior and superior parietal lobules (31.61 cm 3 ); black ¼ patient PS0587 who had a very small lesion to the left thalamus [black contour drawn manually because it was too small (&lt;0.1 cm 3 ) to be identified by the automated lesion identification software].</p><p>surprising findings. First, 90% (199/222) of participants with impaired digit span had damage in just two anatomical regions (TP regions or BG). Second, when these regions were preserved, 95% (432/455) of participants had normal digit span. These findings have important implications for understanding recovery of VSTM. Specifically, they lead us to hypothesize that participants with impaired VSTM after stroke might be more likely to recover if they have preserved the left BG and left TP ROIs that we have identified here. We plan to test this hypothesis in future studies.</p><p>Our results did not lead to the hypothesis that VSTM would be consistently and persistently impaired following damage to any of our ROIs in isolation or in any combination. To the contrary, our results show that many participants with damage to these regions had normal digit span by the time we tested them. As some of the variation in digit span ability was explained by time post-stroke, we infer that slowly evolving functional reorganization and compensatory mechanisms may have supported the recovery of VSTM. Further longitudinal data are required to confirm this by monitoring how VSTM impairment recovers with time, and how this depends on lesion site.</p><p>Below we consider what is known about our five ROIs from prior literature, focusing on (i) the temporal and parietal regions that have previously been associated with VSTM, (ii) the reason why BG lesions may also impair digit span, (iii) why we found no evidence that VSTM impairment can be attributed to focal left frontal lesions, (iv) digit span impairments that occurred in patients who had spared our five ROIs and (v) study caveats.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Left temporal and parietal regions</head><p>Our three temporal and parietal ROIs have been associated with digit span impairments in prior studies. Our smallest temporal lobe ROI (Fig. <ref type="figure" target="#fig_0">1</ref>, green) was reported in Leff et al. <ref type="bibr" target="#b16">17</ref> and is very similar in size and location to the lesion described by Takayama et al. <ref type="bibr" target="#b17">18</ref> who, to the best of our knowledge, presented the only other case study of a participant with a small and focal temporal lesion accompanied by a selective digit span impairment. Our planum temporale ROI (Fig. <ref type="figure" target="#fig_0">1</ref>, cyan) corresponds to the part of the left temporal lobe most significantly associated with digit span impairments in the group studies by Baldo et al. <ref type="bibr" target="#b12">13</ref> and Ghaleh et al. <ref type="bibr" target="#b19">20</ref> The lesion affecting the parietal lobe (Fig. <ref type="figure" target="#fig_0">1</ref>, blue) encompassed the TP white matter underlying the supramarginal gyrus, in line with many previous findings, <ref type="bibr" target="#b2">[3]</ref><ref type="bibr" target="#b3">[4]</ref><ref type="bibr" target="#b4">[5]</ref><ref type="bibr" target="#b9">[10]</ref><ref type="bibr" target="#b10">[11]</ref><ref type="bibr" target="#b11">[12]</ref><ref type="bibr" target="#b12">[13]</ref> as well as a temporal region implicated in previous group studies. <ref type="bibr" target="#b12">13</ref> It is interesting to note that TMS to a supramarginal site overlapping with our ROI affected immediate recall of a short list of non-words, but not of words <ref type="bibr" target="#b37">38</ref> and direct electrical stimulation of the same site in awake patients caused order errors in digit span but not item errors. <ref type="bibr" target="#b15">16</ref> These findings suggest that our parietal ROI is required for tasks with low semantic content (like digit span) and that other neural systems might support short term maintenance of semantic content. We make three novel contributions to our understanding of the relationship between left TP damage and digit span impairments. First, by focusing on small lesion sites, we are able to say which parts of the temporal and parietal lobes are most likely to be critical for VSTM. In contrast, previous group studies have not demonstrated that focal damage to the regions showing a significant relationship between lesion and deficit would be sufficient to cause VSTM impairments. Second, we found that damage to our TP ROIs was frequently associated with digit span impairments and this was not influenced by the degree of co-occurring damage to the BG. Third, by including large cohorts of participants, with and without digit span impairments, we demonstrate that even 100% damage to TP ROIs does not consistently cause persistent digit span impairments. Further studies are required to compare the effect of damage to different parts of the anatomical areas we have identified here because in our sample, damage to one ROI tended to co-occur with damage to other parts of the same anatomical area.  <ref type="figure" target="#fig_0">1</ref>): red ¼ patient PS1399 with 4.05 cm 3 damage to the left medial superior frontal gyrus and right lateral occipital cortex; white ¼ patient PS2047 with a small, distal cortical lesion affecting the left temporal deep white matter, and a small right-sided posterior thalamic lacune, neither of which were identified by the automated lesion identification software.</p><p>Finally, we emphasize that the temporal and parietal regions identified here are also consistently implicated in studies of language processing, supporting some current views that short-term memory does not rely on distinct neural mechanisms, at least in the spatial resolution allowed by MRI. Rather, regions responsible for processing representations <ref type="bibr" target="#b38">[39]</ref><ref type="bibr" target="#b39">[40]</ref><ref type="bibr" target="#b40">[41]</ref> or maintaining them in long-term memory <ref type="bibr" target="#b29">30</ref> could also be responsible for maintaining this information short term. A support for this view comes from a recent fMRI study <ref type="bibr" target="#b41">42</ref> that associated the encoding of words and non-words lists with activation in the superior temporal gyrus (middle to posterior portion), overlapping with the regions found here. Additionally, the same study showed that activation patterns distinguished words and non-words, suggesting that long-term linguistic knowledge stored in temporal cortex is involved in encoding lists of verbal information.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Left basal ganglia regions</head><p>While BG damage was less consistently associated with digit span impairments than TP damage, we found that some participants with small and focal lesions to the BG had acquired digit span impairments. A meta-analysis of activation studies found that the left BG showed preference to verbal material during working memory storage tasks (defined as simple storage which requires manipulation). The authors suggested that the BG codes serial order. <ref type="bibr" target="#b42">43</ref> However, our finding was still unexpected because a prior (smaller) lesion study found no significant evidence of VSTM impairments after subcortical lesions. <ref type="bibr" target="#b43">44</ref> Here we can explain the previous null result in terms of inconsistency in the effect of BG damage on VSTM. Indeed, although we demonstrate that some of our participants had selective digit span impairments after damage to specific BG regions, the majority (&gt;75%) with damage to our BG ROIs had normal digit span. Additionally, it might be that, following damage to the BG, compensatory mechanisms can be established relatively quickly. Diao et al. <ref type="bibr" target="#b43">44</ref> presented data suggesting that such mechanisms exist in the contra-lesional frontal lobe.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Lack of evidence associating left frontal lesions with VSTM impairment</head><p>A number of previous studies have suggested that the left inferior frontal cortex supports VSTM. <ref type="bibr" target="#b15">16,</ref><ref type="bibr" target="#b18">19</ref> However, we found no evidence that selective VSTM impairments (as defined here) can be attributed to focal lesions to left inferior frontal regions as our database does not include any patients with focal left frontal lobe damage and selective digit span impairments. We therefore conclude that, in our large cohort of patients, selective impairments in a standard forward digit span task are not associated with focal lesions to the left inferior frontal cortex. This conclusion is in line with cumulative evidence suggesting a functional distinction between left temporal/ parietal regions supporting storage; and left motor/ inferior frontal regions supporting articulatory rehearsal processes. <ref type="bibr" target="#b12">13,</ref><ref type="bibr" target="#b19">20,</ref><ref type="bibr" target="#b44">45,</ref><ref type="bibr" target="#b45">46</ref> Dorsal prefrontal involvement in VSTM tasks is more controversial. Some suggest that even simple span tasks require attention allocation for retrieval from long-term memory and for choosing operations according to task demands. This type of attention has been associated with activation in the prefrontal cortex (see review of fMRI studies). <ref type="bibr" target="#b27">28</ref> However, the reviewed fMRI studies all used complex working memory tasks, rather than digit span; and a study directly assessing the role of frontal regions showed that superior frontal and orbitofrontal activation was only evident at higher memory loads, <ref type="bibr" target="#b46">47</ref> potentially exceeding the capacity of VSTM. <ref type="bibr" target="#b47">48</ref> More recently it has been suggested that the role of the prefrontal cortex is to re-activate disrupted memory traces in posterior (sensory) regions, or act as a relay station for higher cognitive processing. <ref type="bibr" target="#b40">41</ref> Crucially, these higher-level processes are not associated with the performance of the forward digit span task as we elaborate below. <ref type="bibr" target="#b48">49</ref> </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Digit span impairments in patients who spared our five ROIs</head><p>In addition to identifying the lesion sites that are most consistently observed in patients with digit span impairments, we also identified 23 patients who had digit span impairment, but their lesions did not affect the five ROIs identified in the TP and BG regions.</p><p>In 11 of these patients, the digit span impairment was non-selective, the majority of these (n ¼ 8) had damage to left frontal and/or insula regions with impaired speech perception and/or production. We cannot therefore rule out the possibility that impaired digit span in these 11 patients was due to concomitant language deficits rather than poor VSTM per se.</p><p>In the other 12 patients, the digit span impairment was consistent with our definition of selective. Four of these had left hemisphere lesions, 6 had RH lesions and 2 had bilateral damage. Future studies are required to determine whether these lesion sites are: (i) critical for VSTM in the general population, but are infrequently damaged in stroke patients; (ii) frequently damaged but rarely associated with VSTM impairment, perhaps because other regions are available to compensate for their The map was generated from binary lesion images of 432 participants who did not have digit span impairments and spared (&lt;20% damage) all five TP and BG ROIs; 151 had left hemisphere lesions, 183 had RH lesions and 98 had bilateral lesions. The colour bar represents the number of participants who have a lesion to each voxel, for voxels damaged in at least five participants.</p><p>role in VSTM; or (iii) a combination of these factors. For example, 5 of the 12 patients with selective digit span impairment had damage to multiple disparate regions. The exact combination of regions that are damaged is likely to be rare if damage is caused by different ischaemic events. Multiple lesion sites are also more likely to damage the compensatory neural systems that support VSTM recovery. It is also possible that digit span impairment was the consequence of using atypical premorbid cognitive strategies to perform the digit span task. For example, one of the atypical lesions associated with impaired digit span was in the occipital lobe. As occipital areas are often implicated in visual imagery <ref type="bibr" target="#b49">50,</ref><ref type="bibr" target="#b50">51</ref> and some individuals may rely on visual imagery for verbal memory, <ref type="bibr" target="#b51">52</ref> its plausible that impaired digit span after the occipital lesion might reflect poor visual imagery in a patient who previously engaged in visual imagery strategies.</p><p>Future studies are needed to (i) test this hypothesis; (ii) find new patients with focal lesions to regions that are rarely damaged after stroke and test whether these patients have long-term digit span impairments; (iii) investigate non-lesion factors and inter-patient variability to explain why damage to a region only rarely impairs digit span; and (iv) identify other lesion sites that may be associated with digit span impairments.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Study caveats</head><p>Despite reporting the largest cohort of stroke survivors with digit span impairments ever studied, lesion-deficit conclusions are always limited to the brain regions lesioned in the participants being investigated. The definition of critical lesion sites is also biased towards regions with greater ischaemic vulnerability. <ref type="bibr" target="#b52">53</ref> Therefore, there may be regions that are crucial for VSTM but not typically affected by stroke. For example, VSTM impairments have been reported following traumatic brain injury affecting the bilateral fronto-polar cortex <ref type="bibr" target="#b20">21</ref> and rTMS to the anterior temporal lobe. <ref type="bibr" target="#b37">38</ref> However, such lesions are unlikely to occur as a result of stroke.</p><p>There are limitations in assessing VSTM with digit span. Some patients with aphasia have difficulties with numerical skills. <ref type="bibr" target="#b53">54</ref> However, in our entire cohort only 24 patients had impaired numerical skills as assessed using the arithmetic subtest in the Comprehensive Aphasia Test, and only half of them had co-occurring digit span impairment, suggesting that in our sample, the two were not highly associated. Second, the use of a single task limits the ability to generalize the results. However, the digit span task we used is the most frequently used clinical assessment of VSTM, and has excellent construct validity and good predictive validity, discriminant validity and test-retest reliability. The task content and concurrent validity are similar to all other VSTM tasks used clinically, except for the digit span task of the Wechsler Adult Intelligence Scale, <ref type="bibr" target="#b32">33</ref> which, importantly, is not standardized for patients with aphasia. Indeed, in their comprehensive review, Salis et al. <ref type="bibr" target="#b33">34</ref> listed the Comprehensive Aphasia Test digit span task as one of the preferred tests for assessing VSTM in aphasia. Still, future studies should use a battery of VSTM tests <ref type="bibr" target="#b39">40</ref> or additional performance metrics. <ref type="bibr" target="#b54">[55]</ref><ref type="bibr" target="#b55">[56]</ref><ref type="bibr" target="#b56">[57]</ref> Additionally, while the digit span task used here places minimal demands on attentional mechanisms, future studies should directly evaluate the attention abilities of the patients. We note though that a recent study has shown that while patients with aphasia do exhibit attention impairments, performance on attention tasks did not correlate with performance on the forward digit span task. <ref type="bibr" target="#b48">49</ref> Another related limitation is the use of only one test for each cognitive process of interest (word comprehension and production) when defining the selectivity of the digit span impairment. Patients showing normal performance on the picture naming and picture matching tasks may nevertheless present with more subtle phonological impairment which is often associated with damage in the area of the TP ROIs identified here. However, Majerus et al. <ref type="bibr" target="#b56">57</ref> have shown that phonological abilities correlated only with some types of VSTM impairments (item errors but not order errors), and that this correlation was not applicable to all study participants. Hence, while some of our patients might have had subtle difficulties with word production and comprehension underlying their digit span impairments, it is reasonable to assume that others did not. In addition, we further investigated whether lesion sites in our group of patients with selective digit span impairments are consistently associated with performance on other related tasks, including semantic and phonological fluency, and word and non-word repetition. We found that there was no interaction between lesion site or degree of damage, and performance on any of these tasks.</p><p>Future studies with much larger cohorts of patients are needed to assess how the severity of VSTM impairment is influenced by lesion site and degree of damage. Specifically, we would need to study groups of patients with focal damage to each of our identified lesion sites, and these groups would need to be matched for time post-stroke and co-occurring behavioural impairments. This will require many more patients with VSTM impairments so adequate sample size can be obtained within each lesion site group.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conclusions</head><p>By analysing behavioural and lesion data from a large cohort of patients, we have shown that 90% of patients with digit span impairments have damage to specific sites in left TP and BG regions. We hypothesize that, if participants with VSTM impairments in the early days of their stroke have preserved all our ROIs, their VSTM is likely to recover. Our findings therefore have potential clinical</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Figure 1</head><label>1</label><figDesc>Figure 1 Five regions of interest associated with selective digit span impairments. Sagittal, coronal and axial views showing the five left hemisphere regions of interest overlaid on participants' normalized T 1 -weighted scans. Green, blue and cyan illustrate the TP lesions (green ¼ patient PS1912, 0.30 cm 3 lesion; blue ¼ patient PS1782, 1.68 cm 3 lesion; cyan ¼ patient PS2095, 0.46 cm 3 lesion). Red and yellow illustrate the BG lesions (red ¼ patient PS2002, 2.47 cm 3 lesion; yellow ¼ patient PS2081, 0.16 cm 3 lesion).</figDesc><graphic coords="7,82.49,59.87,456.15,253.02" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Figure 2</head><label>2</label><figDesc>Figure2Four other left hemisphere lesion sites associated with selective digit span impairments in one patient each. Sagittal, coronal and axial views showing the left hemisphere lesion sites in the four participants with selective digit span impairment who spared the first five ROIs (shown in Fig.1). Yellow/grey ¼ patient PS2662 who had two separate lesion sites (4.17 cm 3 lesion in total) one in superior temporal/ inferior parietal regions (yellow) and one in the lateral frontal lobe (grey contour drawn manually because this part of the lesion was not detected by the lesion identification software); Red ¼ patient PS0680 who also had two separate lesions sites (2.65 cm 3 lesion in total), one in a medial occipital region and the other in a lateral occipito-TP region; green ¼ patient PS0011, lesion in inferior and superior parietal lobules (31.61 cm 3 ); black ¼ patient PS0587 who had a very small lesion to the left thalamus [black contour drawn manually because it was too small (&lt;0.1 cm 3 ) to be identified by the automated lesion identification software].</figDesc><graphic coords="8,97.80,59.87,408.92,304.89" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Figure 3</head><label>3</label><figDesc>Figure 3 RH and bilateral lesions associated with selective digit span impairment. (A) Lesion sites in four participants with RH damage: green ¼ ROI-A, patient PS1700 with 18.80 cm 3 damage to the frontal and premotor cortices; yellow ¼ ROI-B, patient PS2554 with 50.42 cm 3 damage to the frontal cortex, insula and BG; red ¼ ROI-C, patient PS2459, with 1.49 cm 3 damage to the thalamus and frontal white matter; blue ¼ ROI-D, patient PS2515 with 5.31 cm 3 damage to the inferior parietal lobule. (B) Sagittal, coronal and axial views showing the lesion sites in the two patients with bilateral damage and a selective digit span impairment, who spared the five ROIs (shown in Fig.1): red ¼ patient PS1399 with 4.05 cm 3 damage to the left medial superior frontal gyrus and right lateral occipital cortex; white ¼ patient PS2047 with a small, distal cortical lesion affecting the left temporal deep white matter, and a small right-sided posterior thalamic lacune, neither of which were identified by the automated lesion identification software.</figDesc><graphic coords="10,97.80,59.87,408.92,358.13" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Figure 4</head><label>4</label><figDesc>Figure 4 Lesion overlap map of participants with normal digit span, who preserved all five ROIs in the left TP and BG regions.</figDesc><graphic coords="12,97.80,59.87,408.92,176.88" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><graphic coords="2,133.85,73.59,336.93,387.72" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1</head><label>1</label><figDesc>Demographic and behavioural information of the participantsTask scores were calculated according to the Comprehensive Aphasia Test manual, which also specifies the impairment thresholds. *For some participants the automated lesion identification software did not segment the lesion (see Materials and Methods) and therefore the lesion volume is defined as 0 cm<ref type="bibr" target="#b2">3</ref> . sDSI ¼ selective digit span impairment; LH ¼ left hemisphere damage; M ¼ Mean; SD ¼ standard deviation; Imp ¼ impaired, Non ¼ non-impaired.</figDesc><table><row><cell>Full sample (n 5 816)</cell><cell>sDSI and LH damage (n 5 39)</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_1"><head>Table 2</head><label>2</label><figDesc>Incidence of digit span impairment among participants with damage to the left hemisphere, according to site and degree of damage</figDesc><table><row><cell cols="2">Site and degree of damage</cell><cell cols="2">Left hemisphere s-DSI</cell><cell cols="3">Left hemisphere</cell><cell cols="2">Bilateral lesions</cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>ROIs</cell><cell>Others</cell><cell>ns-DSI</cell><cell>N</cell><cell>% DSI</cell><cell>s-DSI</cell><cell>ns-DSI</cell><cell>N</cell><cell>%</cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>DSI</cell></row><row><cell>BG</cell><cell>Total</cell><cell>2</cell><cell>5</cell><cell>16</cell><cell>95</cell><cell>17</cell><cell>1</cell><cell>5</cell><cell>26</cell><cell>23</cell></row><row><cell></cell><cell>100%</cell><cell>2</cell><cell>3</cell><cell>12</cell><cell>59</cell><cell>20</cell><cell>0</cell><cell>1</cell><cell>9</cell><cell>11</cell></row><row><cell></cell><cell>90-99%</cell><cell>$</cell><cell>0</cell><cell>1</cell><cell>6</cell><cell>1 7</cell><cell>0</cell><cell>0</cell><cell>1</cell><cell>0</cell></row><row><cell></cell><cell>50-89%</cell><cell>$</cell><cell>2</cell><cell>1</cell><cell>11</cell><cell>9</cell><cell>0</cell><cell>2</cell><cell>5</cell><cell>40</cell></row><row><cell></cell><cell>20-49%</cell><cell>$</cell><cell>$</cell><cell>2</cell><cell>9</cell><cell>22</cell><cell>1</cell><cell>1</cell><cell>6</cell><cell>33</cell></row><row><cell></cell><cell>1-19%</cell><cell>$</cell><cell>$</cell><cell>0</cell><cell>1 0</cell><cell>0</cell><cell>0</cell><cell>1</cell><cell>5</cell><cell>2 0</cell></row><row><cell>TP</cell><cell>Total</cell><cell>3</cell><cell>11</cell><cell>29</cell><cell>58</cell><cell>50</cell><cell>1</cell><cell>5</cell><cell>19</cell><cell>32</cell></row><row><cell></cell><cell>100%</cell><cell>3</cell><cell>8</cell><cell>18</cell><cell>27</cell><cell>67</cell><cell>0</cell><cell>5</cell><cell>8</cell><cell>63</cell></row><row><cell></cell><cell>90-99%</cell><cell>$</cell><cell>2</cell><cell>3</cell><cell>5</cell><cell>6 0</cell><cell>0</cell><cell>0</cell><cell>1</cell><cell>0</cell></row><row><cell></cell><cell>50-89%</cell><cell>$</cell><cell>1</cell><cell>4</cell><cell>14</cell><cell>29</cell><cell>0</cell><cell>0</cell><cell>1</cell><cell>0</cell></row><row><cell></cell><cell>20-49%</cell><cell>$</cell><cell>$</cell><cell>2</cell><cell>6</cell><cell>33</cell><cell>1</cell><cell>0</cell><cell>6</cell><cell>17</cell></row><row><cell></cell><cell>1-19%</cell><cell>$</cell><cell>$</cell><cell>2</cell><cell>6</cell><cell>3 3</cell><cell>0</cell><cell>0</cell><cell>3</cell><cell>0</cell></row><row><cell>BG-TP</cell><cell>Total</cell><cell></cell><cell>14</cell><cell>100</cell><cell>137</cell><cell>73</cell><cell>1</cell><cell>9</cell><cell>15</cell><cell>67</cell></row><row><cell></cell><cell>100%</cell><cell></cell><cell>12</cell><cell>98</cell><cell>131</cell><cell>75</cell><cell>1</cell><cell>9</cell><cell>12</cell><cell>83</cell></row><row><cell></cell><cell>90-99%</cell><cell></cell><cell>2</cell><cell>1</cell><cell>3</cell><cell>33</cell><cell>0</cell><cell>0</cell><cell>1</cell><cell>0</cell></row><row><cell></cell><cell>50-89%</cell><cell></cell><cell>0</cell><cell>1</cell><cell>3</cell><cell>33</cell><cell>0</cell><cell>0</cell><cell>1</cell><cell>0</cell></row><row><cell></cell><cell>20-49%</cell><cell></cell><cell>$</cell><cell>0</cell><cell>0</cell><cell>N/A</cell><cell>0</cell><cell>0</cell><cell>1</cell><cell>0</cell></row><row><cell></cell><cell>1-19%</cell><cell></cell><cell>$</cell><cell>0</cell><cell>0</cell><cell>N/A</cell><cell>0</cell><cell>0</cell><cell>0</cell><cell>N/A</cell></row><row><cell></cell><cell>Total</cell><cell></cell><cell>39</cell><cell>152</cell><cell>434</cell><cell>35</cell><cell>5</cell><cell>20</cell><cell>154</cell><cell>16</cell></row><row><cell>ALL 5 ROIs</cell><cell>100%</cell><cell></cell><cell>23</cell><cell>128</cell><cell>217</cell><cell>59</cell><cell>1</cell><cell>15</cell><cell>29</cell><cell>55</cell></row><row><cell></cell><cell>90-99%</cell><cell></cell><cell>4</cell><cell>5</cell><cell>14</cell><cell>36</cell><cell>0</cell><cell>0</cell><cell>3</cell><cell>0</cell></row><row><cell></cell><cell>50-89%</cell><cell></cell><cell>3</cell><cell>6</cell><cell>28</cell><cell>21</cell><cell>0</cell><cell>2</cell><cell>7</cell><cell>29</cell></row><row><cell></cell><cell>20-49%</cell><cell></cell><cell>$</cell><cell>4</cell><cell>1 5</cell><cell>2 7</cell><cell>2</cell><cell>1</cell><cell>1 3</cell><cell>2 3</cell></row><row><cell></cell><cell>1-19%</cell><cell></cell><cell>$</cell><cell>2</cell><cell>1 6</cell><cell>1 3</cell><cell>0</cell><cell>1</cell><cell>8</cell><cell>1 3</cell></row><row><cell></cell><cell>0%</cell><cell></cell><cell>4 a</cell><cell>7</cell><cell>144 b</cell><cell>5</cell><cell>2</cell><cell>1</cell><cell>9 4 b</cell><cell>3</cell></row></table><note><p>a Four atypical lesions. b Includes participants with selective damage to the atypical lesions. BG ¼ basal ganglia, TP ¼ temporo-parietal, ROI ¼ region of interest, DSI ¼ digit span impairment, ns-DSI ¼ non-selective digit span impairment, s-DSI ¼ selective digit span impairment, N ¼ total number of patients.</p></note></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_2"><head>Table 3</head><label>3</label><figDesc>Incidence of digit span impairments according to the degree of damage to TP and/or BG ROIs Superscript letters are used to indicate the cells where the incidence of digit span impairments is significantly different (in which case cells have different letters) or not significantly different (in which case cells have the same letter), according to chi-square tests, P &lt; 0.05 Bonferroni corrected. Lowercase letters denote cells in which participants have different degrees of damage to TP regions (0-19% versus 20-89% versus 90-100%), within a BG level (i.e. difference between rows); uppercase letters denote cells in which participants have different degrees of damage to BG regions (0-19% versus 20-89% versus 90-100%), within each TP level (i.e. difference between columns). BG ¼ basal ganglia; DSI ¼ digit span impairment; TP ¼ temporo-parietal; N ¼ total; SD ¼ standard deviation; number of participants; % ¼ percentage of participants with digit span impairments.</figDesc><table><row><cell>(A)</cell></row></table></figure>
+		</body>
+		<back>
+
+			
+			<div type="acknowledgement">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Acknowledgements</head><p>We are indebted to the patients and their carers for their generous assistance with our research.</p></div>
+			</div>
+
+
+			<div type="funding">
+<div><head>Funding</head><p>This work was supported by the <rs type="funder">Wellcome Trust</rs> (<rs type="grantNumber">203147/Z/ 16/Z</rs> and <rs type="grantNumber">205103/Z/16/Z</rs>, C.J.P.), the <rs type="funder">Medical Research Council</rs> (<rs type="grantNumber">MR/M023672/1</rs>, C.J.P and M.L.S.) and the <rs type="funder">Stroke Association</rs> (<rs type="grantNumber">TSA 2014/02</rs>, C.J.P. and D.W.G.; <rs type="grantNumber">TSA PDF 2017/02</rs>, T.M.H.H.).</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_4QRfMu4">
+					<idno type="grant-number">203147/Z/ 16/Z</idno>
+				</org>
+				<org type="funding" xml:id="_daQBXX6">
+					<idno type="grant-number">205103/Z/16/Z</idno>
+				</org>
+				<org type="funding" xml:id="_msPSe2h">
+					<idno type="grant-number">MR/M023672/1</idno>
+				</org>
+				<org type="funding" xml:id="_3u5Tuxm">
+					<idno type="grant-number">TSA 2014/02</idno>
+				</org>
+				<org type="funding" xml:id="_hB4tE6B">
+					<idno type="grant-number">TSA PDF 2017/02</idno>
+				</org>
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data availability statement</head><p>The data that support the findings of this study are available from the senior author, upon reasonable request.</p></div>
+			</div>
+
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Competing interests</head><p>The authors report no competing interests.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>implications for predicting and explaining recovery of VSTM after stroke as well as contributing to our understanding of the functional anatomy of VSTM.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Supplementary material</head><p><ref type="url" target="https://academic.oup.com/braincomms/article-lookup/doi/10.1093/braincomms/fcab031#supplementary-data">Supplementary  material</ref> is available at Brain Communications online.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Appendix</head><p>PLORAS Team members contributed to the acquisition and analysis of behavioural data. They include: Louise Lim, Rachel Bruce, Hayley Woodgate, Sophie Roberts, Kate Ledingham, Shamima Khan, Megan Docksey and Storm Anderson.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Working memory</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Baddeley Ahitch</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">The psychology of learning and motivation: advances in research and theory</title>
+		<editor>
+			<persName><surname>Bower</surname></persName>
+		</editor>
+		<meeting><address><addrLine>New York</addrLine></address></meeting>
+		<imprint>
+			<publisher>Academic Press</publisher>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page" from="47" to="89" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">What are the differences between long-term, shortterm, and working memory?</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Cowan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Prog Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">169</biblScope>
+			<biblScope unit="page" from="323" to="338" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Immediate memory for word lists and sentences in a patient with deficient auditory short-term-memory</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">M</forename><surname>Saffran</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Osm</forename><surname>Marin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Lang</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="420" to="433" />
+			<date type="published" when="1975">1975</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">The selective impairment of auditory verbal short-term memory</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">K</forename><surname>Warrington</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Shallice</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">92</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="885" to="896" />
+			<date type="published" when="1969">1969</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">The anatomical localisation of selective impairment of auditory verbal short-term memory</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">K</forename><surname>Warrington</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Logue</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Rtc</forename><surname>Pratt</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychologia</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="377" to="387" />
+			<date type="published" when="1971">1971</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">The phonological short term store-rehearsal system: patterns of impairment and neural correlates</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Vallar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Di</forename><surname>Betta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Silveri</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychologia</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="795" to="812" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">The link between STM and sentence comprehension: a neuropsychological rehabilitation study</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Harris</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Olson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Humphreys</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychol Rehabil</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="678" to="720" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Impairment of short-term memory in left hemispheric traumatic brain injuries</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Maeshima</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Uematsu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Ozaki</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Inj</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="279" to="286" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Short-term memory deficit after focal parietal damage</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">J</forename><surname>Markowitsch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Kalbe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kessler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Von Stockhausen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ghaemi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W-D</forename><surname>Heiss</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Clin Exp Neuropsychol</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="784" to="797" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Mechanism of short-term memory and repetition in conduction aphasia and related cognitive disorders: a neuropsychological, audiological and neuroimaging study</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Sakurai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Takeuchi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Kojima</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurol Sci</title>
+		<imprint>
+			<biblScope unit="volume">154</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="182" to="193" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Independent functioning of verbal memory stores: a neuropsychological study</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Shallice</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">K</forename><surname>Warrington</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Q J Exp Psychol</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="261" to="273" />
+			<date type="published" when="1970">1970</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">The role of inferior parietal and inferior frontal cortex in working memory</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">V</forename><surname>Baldo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">F</forename><surname>Dronkers</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychology</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="529" to="538" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Brain regions underlying repetition and auditory-verbal short-term memory deficits in aphasia: evidence from voxel-based lesion symptom mapping</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">V</forename><surname>Baldo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Katseff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">F</forename><surname>Dronkers</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Aphasiology</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="issue">3-4</biblScope>
+			<biblScope unit="page" from="338" to="354" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Working memory impairment in aphasia: he issue of stimulus modality</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Kasselimis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Angelopoulou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Simos</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurolinguistics</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="page" from="104" to="116" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">The neural correlates of auditory-verbal short-term memory: a voxel-based lesion-symptom mapping study on 103 patients after glioma removal</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Pisoni</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Mattavelli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Casarotti</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Struct Funct</title>
+		<imprint>
+			<biblScope unit="volume">224</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="2199" to="2211" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Mapping the brain network of the phonological loop</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Papagno</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Comi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Riva</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hum Brain Mapp</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="3011" to="3024" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">The left superior temporal gyrus is a shared substrate for auditory short-term memory and speech comprehension: Evidence from 210 patients with stroke</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M</forename><surname>Schofield</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">T</forename><surname>Crinion</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">132</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page" from="3401" to="3410" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Selective impairment of the auditory-verbal short-term memory due to a lesion of the superior temporal gyrus</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Takayama</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Kinomoto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Nakamura</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Eur Neurol</title>
+		<imprint>
+			<biblScope unit="volume">51</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="115" to="117" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Areas of left perisylvian cortex mediate auditoryverbal short-term memory</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Koenigs</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Acheson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">K</forename><surname>Barbey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Solomon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">R</forename><surname>Postle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Grafman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychologia</title>
+		<imprint>
+			<biblScope unit="volume">49</biblScope>
+			<biblScope unit="issue">13</biblScope>
+			<biblScope unit="page" from="3612" to="3619" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Dissociable mechanisms of verbal working memory revealed through multivariate lesion mapping</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ghaleh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">H</forename><surname>Lacey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Fama</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Anbari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">T</forename><surname>Demarco</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">E</forename><surname>Turkeltaub</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/cercor/bhz259</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cereb Cortex</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="2542" to="2554" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Evidence for a double dissociation of articulatory rehearsal and non-articulatory maintenance of phonological information in human verbal working memory</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Trost</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Gruber</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychobiology</title>
+		<imprint>
+			<biblScope unit="volume">65</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="133" to="140" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">How distributed processing produces false negatives in voxel-based lesion-deficit analyses</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gajardo-Vidal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Lorca-Puls</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">T</forename><surname>Crinion</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychologia</title>
+		<imprint>
+			<biblScope unit="volume">115</biblScope>
+			<biblScope unit="page" from="124" to="133" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<monogr>
+		<title level="m" type="main">On intelligence. Toronto: The Ontario Institute for Studies in Education</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Jensen</surname></persName>
+		</author>
+		<editor>Dockrell, WB</editor>
+		<imprint>
+			<date type="published" when="1970">1970</date>
+			<biblScope unit="page" from="119" to="190" />
+		</imprint>
+	</monogr>
+	<note>Hierarchical theories of mental ability</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Separate digits tests: a brief history, a literature review, and a reexamination of the factor structure of the Test of Memory and Learning (TOMAL)</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Ramsay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">R</forename><surname>Reynolds</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychol Rev</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="151" to="171" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Working memory, short-term memory, and general fluid intelligence: a latent-variable approach</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">W</forename><surname>Engle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Laughlin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">W</forename><surname>Tuholski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Ara</forename><surname>Conway</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Exp Psychol Gen</title>
+		<imprint>
+			<biblScope unit="volume">128</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="309" to="331" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Phonological short-term store, phonological processing and sentence comprehension-a neuropsychological case-study</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Vallar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Baddeley</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cogn Neuropsychol</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="121" to="141" />
+			<date type="published" when="1984">1984</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Time constraints and resource sharing in adults&apos; working memory spans</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Barrouillet</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bernardin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Camos</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Exp Psychol Gen</title>
+		<imprint>
+			<biblScope unit="volume">133</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="83" to="100" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Attentional and non-attentional systems in the maintenance of verbal information in working memory: the executive and phonological loops</title>
+		<author>
+			<persName><forename type="first">V</forename><surname>Camos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Barrouillet</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front Hum Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page">900</biblScope>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<monogr>
+		<title level="m" type="main">Human memory: theory and practice</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Baddeley</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1990">1990</date>
+			<publisher>Lawrence Erlbaum Associates</publisher>
+			<pubPlace>Hillsdale, NJ</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Attention in working memory: attention is needed but it yearns to be free</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Rhodes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Cowan</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/nyas.13652</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Ann N Y Acad Sci</title>
+		<imprint>
+			<biblScope unit="volume">1424</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="52" to="63" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">A latent variable analysis of working memory capacity, short-term memory capacity, processing speed, and general fluid intelligence</title>
+		<author>
+			<persName><forename type="first">Ara</forename><surname>Conway</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Cowan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">F</forename><surname>Bunting</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Therriault</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Srb</forename><surname>Minkoff</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Intelligence</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="163" to="183" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Aging and verbal memory span: a metaanalysis</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">L</forename><surname>Bopp</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Verhaeghen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Gerontol B Psychol Sci Soc Sci</title>
+		<imprint>
+			<biblScope unit="volume">60</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="223" to="P233" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">The use of standardised short-term and working memory tests in aphasia research: a systematic review</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Murray</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Salis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Martin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Dralle</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychol Rehabil</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="309" to="351" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">An international survey of assessment practices for short-term and working memory deficits in aphasia</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Salis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Murray</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Bakas</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Am J Speech-Language Pathol</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="574" to="591" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">The PLORAS database: a data repository for Predicting Language Outcome and Recovery After Stroke</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Patel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Prejawa</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">124</biblScope>
+			<biblScope unit="page" from="1208" to="1212" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+	<note>Pt B</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">K</forename><surname>Swinburn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Porter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Howard</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="s">Comprehensive Aphasia Test. East Sussex</title>
+		<imprint>
+			<date type="published" when="2004">2004</date>
+			<publisher>Psychology Press</publisher>
+			<pubPlace>UK</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Lesion identification using unified segmentation-normalisation models and fuzzy clustering</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ramlackhansingh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Crinion</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="page" from="1253" to="1266" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">rTMS evidence for a dissociation in short-term memory for spoken words and nonwords</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">J</forename><surname>Savill</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Cornelissen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Pahor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Jefferies</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cortex</title>
+		<imprint>
+			<biblScope unit="volume">112</biblScope>
+			<biblScope unit="page" from="5" to="22" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Language repetition and short-term memory: an integrative framework</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Majerus</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front Hum Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page">357</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Assessment of linguistic and verbal short-term memory components of language abilities in aphasia</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Martin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Minkina</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">P</forename><surname>Kohen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kalinyak-Fliszar</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurolinguistics</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="page" from="199" to="225" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">The representational basis of working memory</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">E</forename><surname>Nee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D'</forename><surname>Esposito</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename></persName>
+		</author>
+		<idno type="DOI">10.1007/7854_2016_456</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Behavioral neuroscience of learning and memory</title>
+		<editor>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Clark</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">S</forename><surname>Martin</surname></persName>
+		</editor>
+		<meeting><address><addrLine>Cham</addrLine></address></meeting>
+		<imprint>
+			<publisher>Springer</publisher>
+			<date type="published" when="2016">2016</date>
+			<biblScope unit="volume">37</biblScope>
+			<biblScope unit="page" from="213" to="230" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Neural patterns in linguistic cortices discriminate the content of verbal working memory</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Kowialiewski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Van Calster</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Attout</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Phillips</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Majerus</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/cercor/bhz290</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cereb Cortex</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="2997" to="3014" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Neuroimaging studies of working memory: a meta-analysis</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">D</forename><surname>Wager</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">E</forename><surname>Smith</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cogn Affect Behav Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="255" to="274" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Regional structural impairments outside lesions are associated with verbal short-term memory deficits in chronic subcortical stroke</title>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Diao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Cheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Han</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Zhang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Oncotarget</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="issue">19</biblScope>
+			<biblScope unit="page" from="30900" to="30907" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">Anatomical modularity of verbal working memory? Functional anatomical evidence from a famous patient with shortterm memory deficits</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Paulesu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Shallice</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Danelli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Sberna</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Rsj</forename><surname>Frackowiak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">D</forename><surname>Frith</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front Hum Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page">231</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">The neural correlates of the verbal component of working memory</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Paulesu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">D</forename><surname>Frith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Rsj</forename><surname>Frackowiak</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">362</biblScope>
+			<biblScope unit="issue">6418</biblScope>
+			<biblScope unit="page" from="342" to="345" />
+			<date type="published" when="1993">1993</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Attention supports verbal short-term memory via competition between dorsal and ventral attention networks</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Majerus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Attout</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Argembeau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cereb Cortex</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="1086" to="1097" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<analytic>
+		<title level="a" type="main">The magical number 4 in short-term memory: a reconsideration of mental storage capacity</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Cowan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behav Brain Sci</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="87" to="114" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<analytic>
+		<title level="a" type="main">Working memory in aphasia: peeling the onion</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">C</forename><surname>Christensen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">H</forename><surname>Wright</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Ratiu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurolinguistics</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="page" from="117" to="132" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<monogr>
+		<title level="m" type="main">Reading the mind&apos;s eye: decoding category information during mental imagery</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Reddy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Tsuchiya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Serre</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2010">2010</date>
+			<biblScope unit="volume">50</biblScope>
+			<biblScope unit="page" from="818" to="825" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b50">
+	<analytic>
+		<title level="a" type="main">Visual imagery and false memory for pictures: a functional magnetic resonance imaging study in healthy participants</title>
+		<author>
+			<persName><forename type="first">Stephan-Otto C</forename><surname>Siddi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Senior</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS One</title>
+		<imprint>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note>12e0169551</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b51">
+	<analytic>
+		<title level="a" type="main">Are forward and backward recall the same? A dual-task study of digit recall</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">L</forename><surname>St Clair-Thompson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Allen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mem Cogn</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="519" to="532" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b52">
+	<analytic>
+		<title level="a" type="main">Human brain lesion-deficit inference remapped</title>
+		<author>
+			<persName><forename type="first">Y-H</forename><surname>Mah</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Husain</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Rees</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Nachev</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">137</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page" from="2522" to="2531" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b53">
+	<analytic>
+		<title level="a" type="main">Patterns of linguistic and numerical performance in aphasia</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Rath</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Domahs</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Dressel</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behav Brain Funct</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">2</biblScope>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b54">
+	<analytic>
+		<title level="a" type="main">Cognitive effort during a shortterm memory (STM) task in individuals with aphasia</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">S</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Suleman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Hopper</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurolinguistics</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="page" from="190" to="198" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b55">
+	<analytic>
+		<title level="a" type="main">Short-term memory span in aphasia: insights from speech-timing measures</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Salis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Martin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">V</forename><surname>Meehan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Mccaffery</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurolinguistics</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="page" from="176" to="189" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b56">
+	<analytic>
+		<title level="a" type="main">The heterogeneity of verbal short-term memory impairment in aphasia</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Majerus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Attout</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Artielle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Van</forename><surname>Der Kaa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychologia</title>
+		<imprint>
+			<biblScope unit="volume">77</biblScope>
+			<biblScope unit="page" from="165" to="176" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

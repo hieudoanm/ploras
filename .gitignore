@@ -1,0 +1,18 @@
+.turbo/
+node_modules/
+.DS_Store
+*.pem
+*.tsbuildinfo
+.env*
+
+# python (docs/publication pipeline)
+.venv/
+__pycache__/
+*.pyc
+
+# misc
+coverage/
+dist/
+build/
+out/
+.next/

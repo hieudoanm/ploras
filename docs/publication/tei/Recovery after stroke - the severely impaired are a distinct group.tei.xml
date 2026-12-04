@@ -1,0 +1,1265 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Recovery after stroke: the severely impaired are a distinct group</title>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>BMJ</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2021-12-22">2021-12-22</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="consolidated" source="crossref">
+					<analytic>
+						<author>
+							<persName><forename type="first">Anna</forename><forename type="middle">K</forename><surname>Bonkhoff</surname></persName>
+							<idno type="ORCID">0000-0002-5927-1089</idno>
+							<affiliation key="aff0">
+								<orgName type="department">J. Philip Kistler Stroke Research Center</orgName>
+								<orgName type="institution" key="instit1">Massachusetts General Hospital</orgName>
+								<orgName type="institution" key="instit2">Harvard Medical School</orgName>
+								<address>
+									<settlement>Boston</settlement>
+									<region>MA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">Cognitive Neuroscience</orgName>
+								<orgName type="department" key="dep2">Institute of Neuroscience and Medicine (INM-3)</orgName>
+								<orgName type="institution">Research Centre Juelich</orgName>
+								<address>
+									<settlement>Juelich</settlement>
+									<country key="DE">Germany</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Tom</forename><surname>Hope</surname></persName>
+							<idno type="ORCID">0000-0003-0714-8545</idno>
+							<affiliation key="aff2">
+								<orgName type="department">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Danilo</forename><surname>Bzdok</surname></persName>
+							<affiliation key="aff3">
+								<orgName type="institution">Mila -Quebec Artificial Intelligence Institute</orgName>
+								<address>
+									<settlement>Montreal</settlement>
+									<country key="CA">Canada</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff4">
+								<orgName type="department" key="dep1">Department of Biomedical Engineering</orgName>
+								<orgName type="department" key="dep2">McConnell Brain Imaging Centre</orgName>
+								<orgName type="institution">Montreal Neurological Institute</orgName>
+							</affiliation>
+							<affiliation key="aff6">
+								<orgName type="institution">Canadian Institute for Advanced Research (CIFAR)</orgName>
+								<address>
+									<addrLine>7 Clinical Neuroscience</addrLine>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Adrian</forename><forename type="middle">G</forename><surname>Guggisberg</surname></persName>
+							<affiliation key="aff7">
+								<orgName type="department">Medical School</orgName>
+								<orgName type="institution">University of Geneva</orgName>
+								<address>
+									<settlement>Geneva</settlement>
+									<country key="CH">Switzerland</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Rachel</forename><forename type="middle">L</forename><surname>Hawe</surname></persName>
+							<affiliation key="aff8">
+								<orgName type="department" key="dep1">Department of Clinical Neurosciences</orgName>
+								<orgName type="department" key="dep2">Hotchkiss Brain Institute</orgName>
+								<orgName type="institution">University of Calgary</orgName>
+								<address>
+									<settlement>Alberta</settlement>
+									<country key="CA">Canada</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff9">
+								<orgName type="department">School of Kinesiology</orgName>
+								<orgName type="institution">University of Minnesota</orgName>
+								<address>
+									<settlement>Minneapolis</settlement>
+									<region>Minnesota</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Sean</forename><forename type="middle">P</forename><surname>Dukelow</surname></persName>
+							<affiliation key="aff8">
+								<orgName type="department" key="dep1">Department of Clinical Neurosciences</orgName>
+								<orgName type="department" key="dep2">Hotchkiss Brain Institute</orgName>
+								<orgName type="institution">University of Calgary</orgName>
+								<address>
+									<settlement>Alberta</settlement>
+									<country key="CA">Canada</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff5">
+								<orgName type="department">Faculty of Medicine</orgName>
+								<orgName type="institution">McGill University</orgName>
+								<address>
+									<settlement>Montreal</settlement>
+									<country key="CA">Canada</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff13">
+								<orgName type="institution">Harvard Medical School</orgName>
+								<address>
+									<settlement>Boston</settlement>
+									<region>MA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">François</forename><surname>Chollet</surname></persName>
+							<affiliation key="aff10">
+								<orgName type="department">Neurology Department</orgName>
+								<orgName type="institution" key="instit1">Centre Hospitalier Universitaire de Toulouse</orgName>
+								<orgName type="institution" key="instit2">Hôpital Purpan</orgName>
+								<address>
+									<settlement>Toulouse</settlement>
+									<country key="FR">France</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">David</forename><forename type="middle">J</forename><surname>Lin</surname></persName>
+							<affiliation key="aff12">
+								<orgName type="department" key="dep1">Center for Neurotechnology and Neurorecovery</orgName>
+								<orgName type="department" key="dep2">Department of Neurology</orgName>
+								<orgName type="institution">Massachusetts General Hospital</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Christian</forename><surname>Grefkes</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">Cognitive Neuroscience</orgName>
+								<orgName type="department" key="dep2">Institute of Neuroscience and Medicine (INM-3)</orgName>
+								<orgName type="institution">Research Centre Juelich</orgName>
+								<address>
+									<settlement>Juelich</settlement>
+									<country key="DE">Germany</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff14">
+								<orgName type="department">Department of Neurology</orgName>
+								<orgName type="institution">University Hospital Cologne</orgName>
+								<address>
+									<settlement>Cologne</settlement>
+									<country key="DE">Germany</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Howard</forename><surname>Bowman</surname></persName>
+							<affiliation key="aff15">
+								<orgName type="department">School of Psychology</orgName>
+								<orgName type="institution">University of Birmingham</orgName>
+								<address>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff16">
+								<orgName type="department">School of Computing</orgName>
+								<orgName type="institution">University of Kent</orgName>
+								<address>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff11">
+								<orgName type="department">Institut des Sciences du Cerveau de Toulouse (INSERM</orgName>
+								<orgName type="institution" key="instit1">CNRS</orgName>
+								<orgName type="institution" key="instit2">Université de Toulouse)</orgName>
+								<address>
+									<settlement>Toulouse</settlement>
+									<country key="FR">France</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Recovery after stroke: the severely impaired are a distinct group</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Journal of Neurology, Neurosurgery &amp; Psychiatry</title>
+						<title level="j" type="abbrev">J Neurol Neurosurg Psychiatry</title>
+						<idno type="ISSN">0022-3050</idno>
+						<idno type="eISSN">1468-330X</idno>
+						<imprint>
+							<publisher>BMJ</publisher>
+							<biblScope unit="volume">93</biblScope>
+							<biblScope unit="issue">4</biblScope>
+							<biblScope unit="page" from="369" to="378"/>
+							<date type="published" when="2021-12-22" />
+						</imprint>
+					</monogr>
+					<idno type="MD5">75FDE2B2A8F47D18DC23546DA1628A5A</idno>
+					<idno type="DOI">10.1136/jnnp-2021-327211</idno>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-10-16T13:42+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>Creative Commons: Attribution-NonCommercial (CC BY-NC) Acute ischemic stroke</term>
+					<term>recovery</term>
+					<term>Bayesian hierarchical models</term>
+					<term>Fugl-Meyer Scale</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Link to publication on Research at Birmingham portal</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>General rights</head><p>Unless a licence is specified above, all rights (including copyright and moral rights) in this document are retained by the authors and/or the copyright holders. The express permission of the copyright holder must be obtained for any use of this material other than for purposes permitted by law.</p><p>•Users may freely distribute the URL that is used to identify this publication.</p><p>•Users may download and/or print one copy of the publication from the University of Birmingham research portal for the purpose of private study or non-commercial research.</p><p>•User may use extracts from the document in line with the concept of 'fair dealing' under the Copyright, Designs and Patents Act 1988 (?) •Users may not further distribute the material nor use it for the purposes of commercial gain.</p><p>Where a licence is displayed above, please note the terms and conditions of the licence govern your use of this document.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>When citing, please reference the published version.</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Take down policy</head><p>While the University of Birmingham exercises care and attention in making items available there are rare occasions when an item has been uploaded in error or has been deemed to be commercially or otherwise sensitive.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Abstract Introduction</head><p>Stroke causes different levels of impairment and the degree of recovery varies greatly between patients. The majority of recovery studies are biased towards patients with mild-to-moderate impairments, challenging a unified recovery process framework. Our aim was to develop a statistical framework to analyze recovery patterns in patients with severe and non-severe initial impairment and concurrently investigate whether they recovered differently.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Methods</head><p>We designed a Bayesian hierarchical model to estimate three-to-six-months upper limb Fugl-Meyer(FM) scores after stroke. When focusing on the explanation of recovery patterns, we addressed confounds affecting previous recovery studies and considered patients with FM-initial-scores&lt;45 only. We systematically explored different FM-breakpoints between severe/non-severe patients(FM-initial=5-30). In model comparisons, we evaluated whether impairment-levelspecific recovery patterns indeed existed. Finally, we estimated the out-of-sample prediction performance for patients across the entire initial impairment range.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head><p>Recovery data was assembled from eight patient cohorts(n=489). Data were best modelled by incorporating two subgroups(breakpoint: FM-initial=10). Both subgroups recovered a comparable constant amount, but with different proportional components: severely affected patients recovered more the smaller their impairment, while non-severely affected patients recovered more the larger their initial impairment. Three-to-six-months outcomes could be predicted with an R-squared=63.5% (95%-confidence interval=51.4%-75.5%).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conclusions</head><p>Our work highlights the benefit of simultaneously modelling recovery of severely-to-non-severely impaired patients and demonstrates both shared and distinct recovery patterns. Our findings provide evidence that the severe/non-severe subdivision in recovery modelling is not an artifact of previous confounds. The presented out-of-sample prediction performance may serve as benchmark to evaluate promising biomarkers of stroke recovery.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Introduction</head><p>Almost half of stroke patients are confronted with permanent impairments, such as motor weakness. <ref type="bibr" target="#b0">1</ref> A comprehensive and more mechanistic understanding of recovery after stroke is thus indispensable to successfully guide clinical decision-making and neurorehabilitation treatments. This understanding may comprise two main dimensions: (i) the explanation and (ii) prediction of recovery after stroke. <ref type="bibr" target="#b1">2,</ref><ref type="bibr" target="#b2">3,</ref><ref type="bibr" target="#b3">4,</ref><ref type="bibr" target="#b4">5,</ref><ref type="bibr" target="#b5">6</ref> With respect to explanation, relevant questions are: what can we infer about motor recovery patterns at a patient group level? In what way is the initial impairment associated with the outcome? Is this association the same for severely and non-severely affected patients? With respect to prediction, we may wonder: How well can we forecast motor recovery for individual patients?</p><p>The dominant perspective in the field of upper limb motor recovery is that patients should be divided into severely and non-severely affected groups, <ref type="bibr" target="#b6">7</ref> when modelling stroke motor recovery in general and investigating biomarker and rehabilitative treatment development in particular. <ref type="bibr" target="#b7">8,</ref><ref type="bibr" target="#b8">9</ref> Central to the emergence of this division between severe and non-severe groups has been the identification of a strong proportional (to lost) recovery pattern in the non-severe group: less severely affected stroke patients were repeatedly found to recover proportional to their initially lost motor function. This proportionality implied greater recovery, the more substantial the initial impairment <ref type="bibr" target="#b9">10,</ref><ref type="bibr" target="#b10">11,</ref><ref type="bibr" target="#b11">12,</ref><ref type="bibr" target="#b12">13,</ref><ref type="bibr" target="#b13">14,</ref><ref type="bibr" target="#b14">15</ref> and was termed "proportional recovery". <ref type="bibr" target="#b6">7</ref> However, these studies in nonseverely affected patients were shown to considerably overestimate the explained variance, i.e., derive an excessively high estimate of how well motor recovery could be explained. Confounding effects, such as ceiling and mathematical coupling, led to the false belief that recovery could be predicted with very high certainty. <ref type="bibr" target="#b15">16,</ref><ref type="bibr" target="#b16">17</ref> De-confounding, especially by excluding patients with mild initial impairments and a high likelihood of achieving maximum performance at follow-up ("being at ceiling"), resulted in a substantially lower variance explained (e.g., 94% in <ref type="bibr" target="#b12">13</ref> before and 32% in <ref type="bibr" target="#b17">18</ref> after addressing confounds). Interestingly, a larger explained variance of 53% could be observed when deriving a single recovery pattern across all degrees of initial impairment, i.e., severely and non-severely affected patients combined, even after addressing confounds. <ref type="bibr" target="#b17">18</ref> The findings of lower explained variances for the original non-severe case in combination with the higher explained variance when combining severe and non-severe patients thus challenged the validity of the "proportional recovery" rule in regard to the explanation and prediction of stroke recovery. These insights furthermore questioned the practice of treating severely and non-severely affected patients as distinct groups.</p><p>It is the accurate prediction of recovery for new patients, who have just experienced a stroke and whose outcome is yet unknown, which is of most clinical value. Such prediction of outcomes could guide decision-making for clinicians, patients and their proxies. <ref type="bibr" target="#b18">19</ref> In particular, accurate predictions could allow clinicians to stratify patients for additional interventions based on their predicted potential for neurobiological recovery and could even help to demonstrate benefits of novel rehabilitative therapies. Here, effective treatments would, for example, consistently lead to a higher recovery than predicted. <ref type="bibr" target="#b8">9,</ref><ref type="bibr" target="#b19">20,</ref><ref type="bibr" target="#b20">21</ref> Importantly, the predictive capacity of the initial upper limb impairment has mostly been tested in-sample, i.e., outcome models were fitted and evaluated on the same sample of patients. <ref type="bibr" target="#b6">7</ref> As a result, effect sizes, such as the explained variance, were likely too optimistic. <ref type="bibr" target="#b2">3</ref> In addition, this (in-sample) overestimation was probably compounded by ceiling and mathematical coupling confounds as mentioned earlier. In contrast, an out-of-sample estimate, based on a strict separation of patients used for fitting and performance evaluation, combined with procedures to mitigate ceiling and mathematical coupling, will capture the prediction performance for previously unseen patients more veridically as all of these factors can otherwise lead to inflated estimates.</p><p>In the present study, we aimed to enhance both the explanation as well as the out-of-sample prediction of motor recovery after severe and non-severe stroke. Key objectives of this paper were firstly (i) the assessment of the validity of the severe versus non-severe separation, after carefully addressing ceiling effects to mitigate the risk of any biases. That is, we evaluated whether the level of initial impairment substantially influenced the inferred recovery pattern or whether it would be the same no matter the initial impairment. To compensate for the focus on moderate-to-mildly affected patients in numerous previous recovery studies, <ref type="bibr" target="#b9">10,</ref><ref type="bibr" target="#b10">11,</ref><ref type="bibr" target="#b11">12,</ref><ref type="bibr" target="#b12">13,</ref><ref type="bibr" target="#b13">14,</ref><ref type="bibr" target="#b14">15</ref> we additionally analyzed recovery patterns in severely affected patients. We hypothesized that we would identify impairment-specific recovery patterns, indicating biologically distinct cerebral processes after acute ischemic stroke for severe or non-severe impairment. Secondly, with the objective to progress precision neurology and individual patient-level outcome predictions, we (ii) shifted the focus from interpreting recovery patterns to obtaining an out-of-sample prediction performance.</p><p>To enhance the generalizability of our results, we assembled the largest stroke recovery data set, comprising information on the upper limb motor recovery of 489 stroke patients from eight individual studies. We chose a modelling framework that had the capacity to reflect potential similarities and differences between studies, as well as severely and non-severely affected patients. Specifically, we employed Bayesian hierarchical models <ref type="bibr" target="#b21">22</ref> to model long-term motor outcome post-stroke.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Material &amp; Methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Participants</head><p>Analyses presented here rely on recovery data of 489 stroke patients originating from eight individual studies (Table <ref type="table">1</ref>, Figure <ref type="figure" target="#fig_0">1</ref>). <ref type="bibr" target="#b9">10,</ref><ref type="bibr" target="#b10">11,</ref><ref type="bibr" target="#b11">12,</ref><ref type="bibr" target="#b13">14,</ref><ref type="bibr" target="#b14">15,</ref><ref type="bibr" target="#b22">23,</ref><ref type="bibr" target="#b23">24,</ref><ref type="bibr" target="#b24">25</ref> The inclusion process included a literature research based on keywords "poststroke", "recovery", "motor function", "longitudinal", "Fugl-Meyer" on PubMed as well as referenced literature. Further criteria comprised: &gt; 20 stroke patients, initial and follow-up FM Score of the upper limb; initial: acute and early subacute phase post-stroke, follow-up: 3-6 months post-stroke. Corresponding authors of eleven resulting studies were contacted, featuring longitudinal data on Fugl-Meyer (FM) scale-based motor function poststroke were contacted. Three author teams <ref type="bibr" target="#b14">15,</ref><ref type="bibr" target="#b15">16,</ref><ref type="bibr" target="#b22">23</ref> were able to share their data (c.f., supplementary materials for further details). Furthermore, individual-level data from <ref type="bibr" target="#b9">10</ref> was openly available, and data from <ref type="bibr" target="#b23">24</ref> became available after the initial literature search. Recovery data comprised individual-level Fugl-Meyer scores measuring upper limb motor impairment at two time instants: once in the early subacute stage, and once in the late subacute stage, <ref type="bibr" target="#b19">20</ref> three to six months after the cerebrovascular event (FM-UL: 0: No upper limb movement including reflexes, 66: maximal score, c.f., supplementary materials). The majority of included patients were recruited as part of studies that considered first-ever stroke patients only. <ref type="bibr" target="#b25">26,</ref><ref type="bibr" target="#b11">12,</ref><ref type="bibr" target="#b12">13,</ref><ref type="bibr" target="#b13">14</ref> Chollet et al. <ref type="bibr" target="#b22">23</ref> and Guggisberg et al. <ref type="bibr" target="#b14">15</ref> excluded patients with prior stroke in case of residual motor symptoms. Subjects provided informed consent and ethics approvals had in general been granted for all of the individual primary studies. The FLAME study <ref type="bibr" target="#b22">23</ref> had been approved by the Toulouse Ethics Committee, the SMaHRT study <ref type="bibr" target="#b23">24</ref> had been approved by the Institutional Review Board at Partners Healthcare, the study by Guggisberg and colleagues <ref type="bibr" target="#b14">15</ref> had been approved by the Geneva Ethics Committee.</p><p>Study 1 Zarahn et al. 2011 Study 2 Byblow et al. 2015 Study 3 Feng et al. 2015 Study 4 Winters et al. 2015 Study 5 Buch et al. 2016 Study 6 Guggisberg et al. 2017 Study 7 Chollet et al. 2011 Control group Study 8 Lin et al. 2019 Total number of subjects 30 44 57 166 25 63 56 48 Mean age in years (SD) 60.3 (9.9) 67 (range 31 -97) 58.8 (14.0) Fitters: 66.1 (14.1) Non-Fitters: 67.3 (14.1) 61 63.7 (12.4) 62.9 (13.4) 64.8 (1.7) Sex 70 % male 38 % male 61 % male Fitters: 49 % male Non-Fitters: 42 % male 56 % male 57 % male 59 % male 52 % male Mean FMinitial score (SD) 37.8 (22.0) 26.4 (19.0) 17.5 (17.9) 25.6 (21.8) 37.1 (23.1) 31.9 (26.9) 4.44 (4.0) 26.7 (24.1) Initial time point First ~2 days Within first 2 weeks First 2-7 days Within first 72 hours First 2 weeks Within first 2 to 4 weeks Within first 5 to 10 days First ~4 days Mean FM-end 50.1 (17.8) 21.4 (21.4) 31.7 (23.6) 46.8 (21.9) 52.0 (20.3) 43.6 (24.6) 16.2 (16.6) 43.2 (24.7) score (SD) End time point ~3 months ~3 months ~3 months ~6 months ~3 months ~3 months 90 days after initial ~3 months Table 1. Descriptive statistics of each of the eight studies included. Patient age and sex were extracted as summary statistics from original publications, resulting in minor differences in the specification of uncertainty and fitter/non-fitter distinction. The stated number of patients, as well as mean FM-initial and FM-end scores may differ slightly from the information stated in the original publications due to our data extraction technique (c.f., supplementary materials). </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Impairment-level-aware modelling of motor stroke outcome</head><p>To reduce confounding ceiling effects and facilitate the identification of more accurate recovery patterns, we employed the FM-initial cut-off established in <ref type="bibr" target="#b17">18</ref> and considered all patients with a moderate to severe initial impairment only (i.e., FM-Initial&lt;45, n=359). We additionally refrained from fitting the classic change models, i.e., linking initial impairment to recovery (FMend -FM-initial), to avoid effects of mathematical coupling (c.f., <ref type="bibr" target="#b15">16,</ref><ref type="bibr" target="#b16">17</ref> for in depth discussions).</p><p>Instead, we predicted FM-end scores directly from FM-initial scores. Altogether, we constructed multi-level Bayesian hierarchical linear regression models with varying intercepts and slopes. <ref type="bibr" target="#b26">27</ref> This hierarchical structure could address both the differences and similarities between the eight individual studies, as well as two patient groups (severely and non-severely affected patients).</p><p>Thus, on the first level, we estimated full probability distributions of intercept and slope for severely and non-severely affected patients in each of the eight included studies. Therefore, we obtained 2x8 individual sets of parameters (two severity groups within eight different studies). On the intermediate level, we estimated two pairs of intercepts and slopes, this time characterizing recovery pattern from only severely and non-severely affected patients. Information originating from the various studies was thus pooled. The priors of severely and non-severely affected patients were eventually merged through joint hyperpriors for intercepts and slopes to complement the hierarchical model structure (c.f. Figure <ref type="figure" target="#fig_1">2B</ref> for precise model specifications). While an FM-Initial=10 has been chosen to differentiate between severe/non-severe patients in previous studies, <ref type="bibr" target="#b11">12</ref> we here tested six breakpoints from FM-Initial=5 to FM-Initial=30 in steps of five to create patient subgroups. This approach resulted in six individual models that were fitted to the data. Additionally, we implemented an "impairment-level-unaware" model, which did not differentiate between the two groups of severely and non-severely affected patients (c.f., Figure <ref type="figure" target="#fig_1">2A</ref>). We performed Bayesian model comparisons to evaluate whether recovery pattern differed between severely and non-severely affected patients or whether they were the same for stroke patients with any degree of initial impairment. Furthermore, we also assessed which breakpoint was the most suitable one to assign patients to severe/non-severe groups.</p><p>Notably, we deliberately focused on investigating whether recovery data was best explained by only one or two unique recovery patternsespecially once previous confounds such as ceiling effects and mathematical coupling were addressed. The existence of one versus two recovery patterns was the research question directly emerging from previous work that primarily separated patients into severely and less severely affected patients (i.e., non-fitter vs. fitter). <ref type="bibr" target="#b6">7,</ref><ref type="bibr" target="#b9">10,</ref><ref type="bibr" target="#b11">12</ref> However, we neither tested the existence of more than two subgroups, nor whether the assumption of more than two subgroups enhanced our prediction performance further (c.f., our Potential limitations for further considerations).</p><p>Analyses were conducted in a nested cross-validation framework. For the outer loop, we first applied a leave-one-study-out scheme. Thus, we iteratively fitted the six impairment-levelaware models and the one impairment-level-unaware model in seven out of eight studies and performed a Bayesian model comparison to adjudicate between those seven models. The model comparison itself was based on leave-one-patient-out-cross-validation (LOOCV), which represented the inner loop. <ref type="bibr" target="#b27">28</ref> The model that was assigned the highest weight in each of the eight model comparisons was lastly applied to the left-out, eighth study in each outer loop to obtain a reliable out-of-sample effect size estimate (here: R-squared). These estimates were averaged across all eight leave-one-study-out loops. It is important to note that the likelihood of overfitting was countered by employing this nested cross-validation scheme. <ref type="bibr" target="#b28">29</ref> As our focus was on the interpretation of recovery pattern in this analysis, we also re-fitted the impairment-level-unaware and the model with the highest assigned average weight to all eight studies at once and interpreted resulting posteriors of intercepts and slopes with respect to proportional to lost, proportional to spared and constant recovery (c.f. supplementary materials). To interpret results in this fashion, we transformed the fitted linear model that linked FM-initial with FM-end, to the previously most frequently used change form, linking FM-initial or Potential (66 -FM-initial) to recovery (FM-end -FM-initial) (c.f., supplementary materials).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Prediction of motor stroke outcome</head><p>In contrast to the first two analyses, we were here exclusively interested in the out-ofsample prediction and not in the extraction of the veridical recovery pattern, or quantification of the effect-size uncontaminated by ceiling or mathematical coupling (c.f., Limitations in the Discussion section for elaboration on this issue). We refrained from applying an upper boundary on FM-Initial, instead including all patients (n=458), even those that were close to or at ceiling.</p><p>We, once again, fitted hierarchical Bayesian linear regression models in a nested cross-validation fashion. We determined the optimal FM-initial breakpoint between groups of severely and nonseverely affected patients in Bayesian model comparisons within inner cross-validation loops. The model ranked first in the model comparison was then fitted to the study left out in the outer crossvalidation loop. The performance measure obtained was the averaged R-squared value across all eight left-out studies.</p><p>For reasons of comparison, we also determined the out-of-sample (out-of-study) performance for the "impairment-level-unaware" model that did not include a hierarchical level for severe/non-severe patients. Lastly, we computed the out-of-sample performance for the group often called "fitters", <ref type="bibr" target="#b6">7</ref> i.e., we fitted our Bayesian model to all patients with an FM-initial score of more than 10 and calculated out-of-sample R-squared effect sizes. We excluded the control group participants by Chollet et al. 2011 in the "fitters" only analysis, since there were only three patients in the range of FM-initial&gt;10.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Inference and statistical analysis</head><p>Samples from the posterior distributions of the model parameters were drawn by the No U-Turn Sampler (NUTS, draws=2000, tuning=1000). <ref type="bibr" target="#b29">30</ref> The performance measure we used was the out-of-sample R-squared value.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Impairment-level-aware modelling of motor stroke outcome</head><p>The impairment-level-aware Bayesian model that differentiated patient subgroups (n=359 in total) based on an FM-initial=10, was assigned the overall highest model weight in the eight LOOCV-based model comparisons (average weight=0.56, 95% confidence interval (CI)=0.44 -0.68). This model was furthermore ranked first in six out of eight LOOCV-based model comparisons. Additionally, if not ranked first, the estimate from the best performing model was always within the confidence interval of the difference of deviances (Figure <ref type="figure" target="#fig_2">3</ref>). Taking all of these results together, FM-initial=10 was the best breakpoint to model stroke outcome. Model comparisons themselves were based on leave-one-out-cross-validation. The model that did not differentiate between patient groups with severe or non-severe initial impairment, but fitted a single regression line across all levels of impairment, consistently performed the worst.</p><p>Second and third highest ranked models were the ones relying on FM-initial breakpoints of 15 and 20, achieving average model weights of 0.19 (95%CI=0.12 -0.26) and 0.16 (95%CI=0.08 -0.24), respectively. The model that consistently performed the worst, i.e., being ranked last in all eight model comparisons, was the impairment-level-unaware Bayesian model.</p><p>The cross-validated out-of-sample effect size, estimated for the highest ranked models in the leftout studies, was R-squared=47.4% (95%-CI=34.6% -60.2%). Taken together, models that took the level of initial impairment into account, specifically with a breakpoint of FM-initial=10, performed best for modelling upper limb motor outcome after stroke across all eight studies.</p><p>Overall, there were 214 patients with FM-initial scores below and 145 above a score of 10.</p><p>We re-fitted the impairment-level-unaware Bayesian model to all eight studies at once (Figure <ref type="figure" target="#fig_3">4A</ref>) and could infer a combination of constant and proportional to spared recovery.</p><p>Importantly, the interpretation with respect to constant and proportional recovery was possible only after transforming all formulations to their change form, i.e., exchanging FM-end as outcome with the change FM-end -FM-initial (c.f., supplementary materials for details). Nonetheless, in view of the model comparison results, the assumption of a fixed recovery pattern across patients of all initial impairment levels did not lead to competitive out-of-sample performance of motor outcome prediction. When instead interpreting the parameters of the winning model, i.e., the impairment-level-aware model with the FM-initial=10 breakpoint, we observed similarities, yet also marked differences in recovery patterns for patients with FM-initial scores below ten and those with scores above ten. Both patient groups were characterized by comparable amounts of constant recovery (8-9 points on the FM-scale). In patients with the highest degree of initial impairment (FM-initial≤10), this constant recovery was however combined with a proportional to spared function recovery component (Figure <ref type="figure" target="#fig_3">4B</ref>). Among these severely impaired patients, this pattern implied that reacquisition of function was greater the more function was preserved in the first place. In contrast, patients with a more moderate initial impairment (FM-initial&gt;10) featured a combination of constant and proportional to lost function recovery (c.f. supplementary material for explicit transformations to the change formulation). In their case, recovery was greater the higher their initial impairment (Figure <ref type="figure" target="#fig_3">4B</ref>). Of note, we addressed potential biases, such as ceiling effects and mathematical coupling, by modelling FM-end instead of a change score and only considering those subjects with FM-initial&lt;45. The patient group of initially severely impaired patients (FM-initial≤10, dark-blue) recovered according to a combination of constant and proportional to spared recovery pattern. However, the group with initial FM-scores above ten (light-blue) featured a combination of constant and proportional to lost recovery (c.f., supplementary material for transformations to the change formulation and clarification of combinations of recovery patterns).</p><p>In both A and B, the upper row illustrates the individual posterior distributions of intercepts and slopes, the middle row presents the joint density of both parameters, intercepts and slopes, and the bottom row highlights the actual fitted linear regression line (thick line: mean, thinner lines: 500 randomly sampled marginal posterior parameter fits).</p><p>Individual patient data points, color-coded for the study of origin and slightly jittered on the vertical axis to reduce overlap, are shown in the background.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Prediction of motor outcome after stroke</head><p>Considered models (six impairment-level-aware models: FM-initial breakpoints: 5, 10, 15, 20, 25, 30; impairment-level-unaware model) were first fit to seven out of the eight studies, without excluding patients with mild initial impairments. Hence, we did not account for ceiling effects.</p><p>The ensuing Bayesian model comparisons ranked the impairment-level-aware models with breakpoints FM-initial=15 five times and FM-initial=10 three times as the best performing ones.</p><p>The highest ranked model after each of these model comparisons was then applied to the left-out eighth study to obtain an out-of-sample effect size. By these means, we could predict the individual Fugl-Meyer score in the chronic phase in the entire group of stroke patients (FM-initial=0-66) with an out-of-sample explained variance of 63.5% (R-squared, 95%CI: 51.4% -75.5%).</p><p>In contrast, when instead exclusively focusing on the impairment-level-unaware model, the out-of-sample performance to predict the FM-end score of all patients across the entire impairment range amounted to only 32.1% explained variance (R-squared, 95%-CI: 15.2% -49%).</p><p>Since 95%-confidence intervals did not overlap, the impairment-level-aware model significantly outperformed the impairment-level-unaware model. When considering the group of fitters (FM-initial&gt;10) only and fitting an impairment-level-unaware model (i.e., the typically used model, assuming the same recovery pattern for all mildly to moderately affected patients), <ref type="bibr" target="#b6">7</ref> we obtained an R-squared out-of-sample prediction performance of 28.4% (95%-CI: 19.1% -37.7%). These estimates have to be regarded with some caution, since the decrease in variability due to ceiling can underly an overestimation of the R-squared estimate of explained variance (c.f., Limitations).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>Motor recovery of moderately-to-severely affected patients was best modelled by assuming two distinct subgroups of patients. When simultaneously modelling and interpreting recovery trajectories for these severely and non-severely affected stroke patients, we found clear similarities and differences in recovery patterns. Both patient groups recovered a comparable constant amount in FM performance of their affected upper limb. However, severely affected patients (FM-initial≤10) additionally exhibited a proportional to spared component and non-severely affected patients (FM-initial&gt;10) featured an additional proportional to lost recovery component. The explained variance of motor outcomes in unseen data was 49% after adjusting for confounds, such as ceiling effects. In further analyses, we predicted chronic motor impairment for patients across the entire spectrum of initial impairment and thus accepted the probable presence of ceiling effects due to the inclusion of patients with mild initial impairments. However, we could here generate predictions for all patients. We observed an out-of-sample prediction performance of an explained variance of 64%. These presented out-of-sample prediction performances may serve as benchmarks to evaluate additional, novel biomarkers of stroke recovery.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Interpretation of motor recovery pattern</head><p>Previous studies on recovery pattern had derived a "70% proportional recovery" for nonseverely affected patients. <ref type="bibr" target="#b9">10,</ref><ref type="bibr" target="#b10">11,</ref><ref type="bibr" target="#b11">12,</ref><ref type="bibr" target="#b12">13,</ref><ref type="bibr" target="#b13">14,</ref><ref type="bibr" target="#b14">15</ref> Nonetheless, these studies were markedly affected by confounds, such as ceiling effects and mathematical coupling. <ref type="bibr" target="#b15">16,</ref><ref type="bibr" target="#b16">17</ref> Addressing these confounds in a prior study led to a substantial decrease in explained variance for the proportional recovery pattern in non-severely affected patients to only 32%. <ref type="bibr" target="#b17">18</ref> In contrast, this study also showed that concurrently modelling severely and non-severely affected patients resulted in an (in-sample) explained variance of 53%. <ref type="bibr" target="#b17">18</ref> This increase indicated a benefit of extracting recovery patterns across all degrees of initial impairments, instead of only non-severe stroke patients, which were the primary focus in previous studies. <ref type="bibr" target="#b9">10,</ref><ref type="bibr" target="#b10">11,</ref><ref type="bibr" target="#b11">12,</ref><ref type="bibr" target="#b12">13,</ref><ref type="bibr" target="#b13">14,</ref><ref type="bibr" target="#b14">15</ref> However, this finding conflicted with the longstanding notion of distinctly varying recoveries for severely and non-severely affected stroke patients in view of assumed differences in biological starting positions. <ref type="bibr" target="#b8">9,</ref><ref type="bibr" target="#b18">19</ref> In fact, our current analysis suggests that it is precisely the combination of both ideas: simultaneous modelling of severe and non-severe stroke patients, while allowing for impairment-level-dependent recovery patterns, provides the best fit to upper limb motor impairment recovery data. The obtained out-ofsample R-squared of 49% in the current severe-non-severe analysis surpasses the reported 32% for non-severe patients. <ref type="bibr" target="#b17">18</ref> Also, Bayesian model comparisons consistently suggested separate recovery patterns for severely and non-severely affected patients. Of note, we considered only moderately-to-severely affected patients in these analyses (FM&lt;45) to ensure that subgroups did not artificially emerge due to ceiling effects and paid great attention to additionally avoid confounds due to mathematical coupling. With respect to the nature of recovery patterns after addressing these confounds affecting previous studies: severely and non-severely affected patients were both characterized by a similar constant amount in FM recovery, which we here determined to be ~8-9 points. However, they differed in the additional proportional recovery contribution. A proportional to spared component to recovery in severely affected patients was contrasted with a proportional to lost component to recovery in non-severely affected patients. Proportional to spared recovery implied a greater recovery in case of more preserved original motor function.</p><p>Conceivably, for patients with initially severe motor impairments, any residual abilities to move limbs could facilitate the reacquisition of further motor abilities. The opposite relationship was true for proportional to lost, in which a patient recovered more, the greater the initial impairment.</p><p>For patients with moderate motor impairments, neural injury is likely to be milder. Likewise, functional MRI data indicated categorical differences in cerebral organization after severe and non-severe stroke, which furthermore suggests the existence of impairment-specific recovery processes. <ref type="bibr" target="#b31">32</ref> The varying types of proportional recovery that our analyses uncover (i.e.</p><p>proportional to spared and proportional to lost) remain to be explained; we speculate that they might reflect the action of biologically distinct recovery processes. Our results would also be in line with the assumption that impairment-adapted neurorehabilitation intervention strategies may be most effective: an individual with severe motor impairment may benefit from a different neurorehabilitation strategy than an individual with more moderate impairment. Our present work does not allow for direct conclusions on which specific kinds of neurorehabilitation treatment may be more fruitful for the more or less severe initial impairment category. Rather, our findings generally motivate the inclusion of both more and less severely affected patients in rehabilitation trials and, importantly, an initial impairment-specific analysis. We would hypothesize that some specific (e.g., pharmaceutical) therapies could have a substantially stronger effect in only severe or only non-severe stroke, perhaps improving recovery beyond that predicted by the proportional recovery rule. In other words, initial impairment severity may well confound the measurement of therapy effects. Importantly, our insights were gleaned from analyses that enabled and exploited the inclusion of severely affected patients, which could eventually decrease the excess of conducted research on only non-severely affected patients. <ref type="bibr" target="#b32">33</ref> Prediction Accurate models and predictions of recovery promise both better information for patients to plan for the future, and more efficient trials of therapies that might accelerate recovery. <ref type="bibr" target="#b8">9</ref> However, to date, FM-based recovery studies mainly report in-sample effect sizes. <ref type="bibr" target="#b9">10,</ref><ref type="bibr" target="#b10">11,</ref><ref type="bibr" target="#b12">13</ref> Thus, models were fitted and evaluated by considering exactly the same sample of patients. Effect sizes originating from these evaluations are likely to be too high and estimates cannot be taken as faithful predictions for unseen, new patients. <ref type="bibr" target="#b2">3</ref> A recent study of recovery after stroke represents an important exception, as cross-validated, i.e., out-of-sample, performance estimates were computed. <ref type="bibr" target="#b33">34</ref> This study deviates from the classic recovery work <ref type="bibr" target="#b6">7</ref> by incorporating not only a single initial motor impairment measurement, but several measurements, i.e. a time series, over the first few weeks to predict the final motor outcome. The consideration of multiple baseline scores can conceivably augment the overall prediction performance by increasing the available information per patient. However, we here chose to rely on an approach that is closer to the original proportional recovery studies <ref type="bibr" target="#b6">7</ref> and likely clinically more feasible by requiring only one initial motor impairment score. The prediction models presented here relied on only a single, first FM measurement as input and did not necessitate repeated examinations (other than to obtain the final FM score).</p><p>Altogether, we present two such prediction models and their out-of-sample performance estimates of long-term motor outcomes. On the one hand, we excluded mildly affected patients to reduce the confounding impact of ceiling. We therefore built prediction models in a subset of the entire data sample. We obtained an out-of-sample explained variance of 49%. On the other hand, we accepted the presence of confounding effects and repeated these analyses in the entire dataset to generate an out-of-sample estimate for all patients across the entire range of initial impairments.</p><p>Explained variance was at 64%. Our cross-validation scheme to obtain out-of-sample estimates of explained variance addressed potential inflation due to models overfitting to data in both cases.</p><p>However, the increase in explained variance, from 49% in the first to 64% in the second prediction model, may be attributed, at least partially, to ceiling-induced inflation. <ref type="bibr" target="#b17">18,</ref><ref type="bibr" target="#b34">35</ref> Eventually, both of our performance estimates may represent helpful baselines to which models employing novel biomarkers can be compared.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Potential limitations</head><p>A first limitation can be seen in the prior decision to only test two subgroups of stroke patients, rather than to extend this evaluation to an arbitrary number of patient subgroups or even estimate the number of subgroups from the data themselves. We, however, opted for two impairment-severity defined groups, instead of three or more, for predominantly two reasons:</p><p>Firstly, most of the previous literature differentiates between two groups of fitters and non-fitters (i.e., non-severely and severely affected patients). <ref type="bibr" target="#b6">7,</ref><ref type="bibr" target="#b9">10,</ref><ref type="bibr" target="#b11">12</ref> Additionally, electrophysiological evaluations of corticospinal tract integrity suggest precisely two recovery-relevant subgroups of transcranial magnetic stimulation positive and negative patients. <ref type="bibr" target="#b35">36</ref> Hence, our resulting primary aim was to explicitly test whether we could find more than one recovery patterneven after addressing confounds affecting the majority of previous recovery studiesand if so, what breakpoint between subgroups explained our recovery data the best. On the other hand, investigating whether our recovery data could be explained still better by assuming more than those two subgroups was beyond the scope of the current work. Future work might aim to combine the mixture model approach, as recently presented in studies by van der Vliet and colleagues, as well as Selles and colleagues, <ref type="bibr" target="#b33">34,</ref><ref type="bibr" target="#b36">37</ref> and our hierarchical linear regression approach, as presented here. In this way, it may become possible to both automatically estimate the optimal number of subgroups <ref type="bibr" target="#b33">34,</ref><ref type="bibr" target="#b36">37</ref> and to interpret recovery patterns with respect to constant and proportional recovery contributions. Another limitation can be seen in the decision to explicitly focus on the FM scale, an impairment-based scale of motor synergies. While the FM scale is a clinically frequently employed and thus impactful scale, it has to be additionally investigated whether results generalize to further measures of motor function, such as the Action Research Arm, Box and Block or Wolf Motor Function tests. Performance in several of these tests may even be combined to more faithfully capture the full range of individual patients' motor abilities and decrease ceiling effects.</p><p>Such a strategy was already shown to be effective in the case of aphasia, <ref type="bibr" target="#b37">38</ref> where some clinical tests appear to be affected by ceiling effects as well. <ref type="bibr" target="#b38">39</ref> Similarly, it may be beneficial to extend the granularity and dynamic range of measures by adopting dynamic staircase methodologies. Given that we considered continuous outcome scores in a linear regression scenario, our results are also not immediately comparable to classification analyses, that have, for example, tested the capacity of non-linear algorithms. <ref type="bibr" target="#b35">36</ref> The move away from linearity assumptions is also important, since, as is evident in scatter plots of FM-initial to FM-end, the data being fit is heteroscedastic. <ref type="bibr" target="#b6">7</ref> Therefore, future studies are warranted to directly contrast linear and non-linear modelling approaches. We chose to model FM-end instead of the more classic Change, FM-end -FM-initial, as our outcome variable. While the intercept and slope coefficients, as estimated in our linear regression framework, cannot directly be interpreted in the framework of proportional recovery, transformation to the Change formula is straight-forward and possible without any loss of information (c.f., supplementary materials). Lastly, while we here optimized the dataset size to increase the generalizability of our findings, the heterogeneity of our patient collectivethat combines eight different studies that featured endpoints between three and six months and thus different time frames to recovermay be considered a limitation of the current study. It may thus be a future aim to conceptualize large-scale recovery studies that harmonize sample characteristics and data acquisition.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conclusion</head><p>We here present a novel Bayesian hierarchical modelling framework for concurrently predicting motor outcome in severely and non-severely affected stroke patients. This approach of including both severely and non-severely affected patients in the same modelling framework can potentially help to decrease the current excess of research conducted only on non-severely affected patients by motivating further similar modelling analyses. <ref type="bibr" target="#b32">33</ref> All in all, we here i) inferred that there really are two distinct recovery patterns for stroke patients with different initial motor impairment severity levels. Thus, the frequent practice of viewing severely and non-severely impaired patients as distinct groups with individual recovery trajectories is supported, even when previous confounds are addressed. We furthermore ii) established out-of-sample motor outcome prediction for unseen ischemic stroke patients for the simplest case of recovery models relying on only one initial FM-score.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Funding</head></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Figure 1 .</head><label>1</label><figDesc>Figure 1. Motor recovery of 489 patients across the entire range of initial impairments. Plots display distributions of initial (x-axis) and end (y-axis) upper limb Fugl-Meyer Scores for all individual studies. While the respective study is highlighted in each plot, all other studies are shown in transparent colors for comparison. Altogether, we included eight studies comprising data on 489 patients in total.</figDesc><graphic coords="9,72.00,316.70,533.05,286.80" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Figure 2 .</head><label>2</label><figDesc>Figure 2. Bayesian hierarchical model specifications. A. Impairment-level-unaware Bayesian model. We here modelled eight pairs of intercept and slope priors, thus one pair each per integrated study. These individual priors were linked through joint hyperpriors. B. Impairment-level-aware Bayesian models. In contrast to the impairment-levelunaware model, we here modelled 2*8=16 pairs of intercept and slope priors, i.e., one pair for each severity group (severe vs. non-severe) for each of the eight different studies. These priors were linked to severity-specific hyperpriors, i.e., one pair of intercepts and slopes for each severity subgroup, which were eventually linked to overall hyperpriors for intercepts and slopes.</figDesc><graphic coords="11,72.00,72.00,490.69,290.90" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Figure 3 .</head><label>3</label><figDesc>Figure 3. Bayesian model comparisons testing various initial Fugl-Meyer scale breakpoints: The model differentiating patients based on an initial Fugl-Meyer score of 10 was chosen as the most suitable model in the majority of cases and was also assigned the highest average model weight across all eight model comparisons.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Figure 4 .</head><label>4</label><figDesc>Figure 4. Motor stroke outcome is best explained by initial-impairment-dependent recovery patterns. A. Impairment-level-unaware model. The interpretation of intercepts and slopes of this model led to the conclusion of a combination of constant and proportional to spared recovery for the entirety of patients. However, this model was consistently outperformed by all impairment-level-aware models, indicating the benefit of assuming two subgroups within the entire patient cohort. B. Impairment-level-aware model employing a breakpoint of FM-initial=10 to differentiate between severely and non-severely affected patients. We here observed two distinct recovery patterns:</figDesc><graphic coords="18,72.00,72.00,459.00,541.00" type="bitmap" /></figure>
+		</body>
+		<back>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data availability</head><p>Data is available from the authors on reasonable request. Jupyter notebook scripts (python 3.7, predominantly pymc3) <ref type="bibr" target="#b30">31</ref> will be made available: <ref type="url" target="https://github.com/AnnaBonkhoff/to_be_added_upon_acceptance">https://github.com/AnnaBonkhoff/to_be_added_upon_acceptance</ref>.</p></div>
+			</div>
+
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conflicts of interest</head><p>None.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0" /><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>D</head><figDesc>.B. was supported by the Brain Canada Foundation, through the Canada Brain Research Fund, with the financial support of Health Canada, National Institutes of Health (NIH R01 AG068563A), the Canadian Institute of Health Research (CIHR 438531), the Healthy Brains Healthy Lives initiative (Canada First Research Excellence fund), Google (Research Award), and by the CIFAR Artificial Intelligence Chairs program (Canada Institute for Advanced Research). A.G.G. was supported by the Swiss National Science Foundation, CRSII5-170985. C.G. is in part funded by the Deutsche Forschungsgemeinschaft (DFG, German Research Foundation) -Project-ID 431549029 -SFB 1451 projects B05 and C05.</figDesc></figure>
+			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">The influence of gender and age on disability following ischemic stroke: the Framingham study</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kelly-Hayes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Beiser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">S</forename><surname>Kase</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Scaramucci</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D'</forename><surname>Agostino</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">B</forename><surname>Wolf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename></persName>
+		</author>
+		<idno type="DOI">10.1016/S1052-3057(03)00042-9</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Stroke and Cerebrovascular Diseases</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="119" to="126" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">To Explain or to Predict?</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Shmueli</surname></persName>
+		</author>
+		<idno type="DOI">10.1214/10-STS330</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Statistical Science</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="289" to="310" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<monogr>
+		<title level="m" type="main">An Introduction to Statistical Learning</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>James</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Witten</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Hastie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Tibshirani</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2013">2013</date>
+			<publisher>Springer</publisher>
+			<biblScope unit="volume">112</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Single subject prediction of brain disorders in neuroimaging: promises and pitfalls</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">R</forename><surname>Arbabshirani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Plis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Sui</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">D</forename><surname>Calhoun</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">145</biblScope>
+			<biblScope unit="page" from="137" to="165" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Prediction, not association, paves the road to precision medicine</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Bzdok</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Varoquaux</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">W</forename><surname>Steyerberg</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">JAMA psychiatry</title>
+		<imprint/>
+	</monogr>
+	<note>Published online 2020</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<monogr>
+		<title level="m" type="main">Inference and Prediction Diverge in Biomedicine. Patterns. Published online October</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Bzdok</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Engemann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Thirion</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.patter.2020.100119</idno>
+		<imprint>
+			<date type="published" when="2020">2020</date>
+			<biblScope unit="page">100119</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Inter-individual Variability in the Capacity for Motor Recovery After Ischemic Stroke</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Prabhakaran</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Zarahn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Riley</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/1545968307305302</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neurorehabilitation and Neural Repair</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="64" to="71" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">How to design clinical rehabilitation trials for the upper paretic limb early post stroke?</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Winters</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">W</forename><surname>Heymans</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">E</forename><surname>Van Wegen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Kwakkel</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trials</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">468</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Biomarkers of stroke recovery: consensus-based core recommendations from the stroke recovery and rehabilitation roundtable</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">A</forename><surname>Boyd</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Hayward</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">S</forename><surname>Ward</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">International Journal of Stroke</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="480" to="493" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Prediction of Motor Recovery Using Initial Impairment and fMRI 48 h Poststroke</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Zarahn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Alon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">L</forename><surname>Ryan</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/cercor/bhr047</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cerebral Cortex</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page" from="2712" to="2721" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Proportional recovery after stroke depends on corticomotor integrity: Proportional Recovery After Stroke</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">D</forename><surname>Byblow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Stinear</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Barber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Petoe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Ackerley</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/ana.24472</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Annals of Neurology</title>
+		<imprint>
+			<biblScope unit="volume">78</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="848" to="859" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Corticospinal tract lesion load: An imaging biomarker for stroke motor outcomes: CST Lesion Load Predicts Stroke Motor Outcomes</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Feng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">Y</forename><surname>Chhatbar</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/ana.24510</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Annals of Neurology</title>
+		<imprint>
+			<biblScope unit="volume">78</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="860" to="870" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Generalizability of the Proportional Recovery Model for the Upper Extremity After an Ischemic Stroke</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Winters</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Eeh</forename><surname>Van Wegen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Daffertshofer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Kwakkel</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/1545968314562115</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neurorehabilitation and Neural Repair</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page" from="614" to="622" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Predicting motor improvement after stroke with clinical assessment and diffusion tensor imaging</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">R</forename><surname>Buch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Rizk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Nicolo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">G</forename><surname>Cohen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Schnider</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">G</forename><surname>Guggisberg</surname></persName>
+		</author>
+		<idno type="DOI">10.1212/WNL.0000000000002675</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neurology</title>
+		<imprint>
+			<biblScope unit="volume">86</biblScope>
+			<biblScope unit="issue">20</biblScope>
+			<biblScope unit="page" from="1924" to="1925" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Longitudinal structural and functional differences between proportional and poor motor recovery after stroke</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">G</forename><surname>Guggisberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Nicolo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">G</forename><surname>Cohen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Schnider</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">R</forename><surname>Buch</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurorehabilitation and neural repair</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page" from="1029" to="1041" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Taking Proportional Out of Stroke Recovery</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Hawe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H</forename><surname>Scott</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">P</forename><surname>Dukelow</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Stroke</title>
+		<imprint>
+			<biblScope unit="volume">50</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="204" to="211" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<monogr>
+		<title level="m" type="main">Recovery after Stroke: Not so Proportional after All?</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Rotshtein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Bowman</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2018">2018</date>
+			<publisher>Oxford University Press</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Bringing proportional recovery into proportion: Bayesian modelling of post-stroke motor impairment</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">K</forename><surname>Bonkhoff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Bzdok</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/brain/awaa146</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Brain. Published online</title>
+		<imprint>
+			<date type="published" when="2020-06-29">June 29. 2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Prediction of motor recovery after stroke: advances in biomarkers</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Stinear</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">The Lancet Neurology</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="826" to="836" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Agreed definitions and a shared vision for new standards in stroke recovery research: The Stroke Recovery and Rehabilitation Roundtable taskforce</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Bernhardt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Hayward</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Kwakkel</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/1747493017711816</idno>
+	</analytic>
+	<monogr>
+		<title level="j">International Journal of Stroke</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="444" to="450" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Restoring brain function after stroke-bridging the gap between animals and humans</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">S</forename><surname>Ward</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature Reviews Neurology</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page">244</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<monogr>
+		<title level="m" type="main">Data Analysis Using Regression and Multilevel/Hierarchical Models</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gelman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Hill</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2006">2006</date>
+			<publisher>Cambridge university press</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Fluoxetine for motor recovery after acute ischaemic stroke (FLAME): a randomised placebo-controlled trial</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Chollet</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Tardy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J-F</forename><surname>Albucher</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S1474-4422(10)70314-8</idno>
+	</analytic>
+	<monogr>
+		<title level="j">The Lancet Neurology</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="123" to="130" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Corticospinal tract injury estimated from acute stroke imaging predicts upper extremity motor recovery after stroke</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Lin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Cloutier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Erler</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Stroke</title>
+		<imprint>
+			<biblScope unit="volume">50</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page" from="3569" to="3577" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Cognitive Demands Influence Upper Extremity Motor Performance During Recovery From Acute Stroke</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Lin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Erler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">B</forename><surname>Snider</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurology</title>
+		<imprint/>
+	</monogr>
+	<note>Published online 2021</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Proportional recovery after stroke depends on corticomotor integrity: Proportional Recovery After Stroke</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">D</forename><surname>Byblow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Stinear</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Barber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Petoe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Ackerley</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/ana.24472</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Annals of Neurology</title>
+		<imprint>
+			<biblScope unit="volume">78</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="848" to="859" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Multilevel (Hierarchical) Modeling: What It Can and Cannot Do</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gelman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Technometrics</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="432" to="435" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Practical Bayesian model evaluation using leave-one-out cross-validation and WAIC</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Vehtari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gelman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Gabry</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Statistics and Computing</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="1413" to="1432" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">I tried a bunch of things: The dangers of unexpected overfitting in classification of brain data</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Hosseini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Powell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Collins</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neubiorev.2020.09.036</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroscience &amp; Biobehavioral Reviews</title>
+		<imprint>
+			<biblScope unit="volume">119</biblScope>
+			<biblScope unit="page" from="456" to="467" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">The No-U-Turn sampler: adaptively setting path lengths in Hamiltonian Monte Carlo</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">D</forename><surname>Hoffman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gelman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Machine Learning Research</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="1593" to="1623" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Probabilistic programming in Python using PyMC3</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Salvatier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">V</forename><surname>Wiecki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Fonnesbeck</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PeerJ Computer Science</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page">55</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Acute ischaemic stroke alters the brain&apos;s preference for distinct dynamic connectivity states</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">K</forename><surname>Bonkhoff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">A</forename><surname>Espinoza</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Gazula</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/brain/awaa101</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Brain. Published online</title>
+		<imprint>
+			<date type="published" when="2020-05-01">May 1, 2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Are we armed with the right data? Pooled individual data review of biomarkers in people with severe upper limb impairment after stroke</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Hayward</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Schmidt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">R</forename><surname>Lohse</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage: Clinical</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page" from="310" to="319" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Predicting upper limb motor impairment recovery after stroke: a mixture model</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Van Der Vliet</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">W</forename><surname>Selles</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E-R</forename><surname>Andrinopoulou</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Annals of Neurology</title>
+		<imprint/>
+	</monogr>
+	<note>Published online 2020</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Inflated Estimates of Proportional Recovery From Stroke: The Dangers of Mathematical Coupling and Compression to Ceiling</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Bowman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Bonkhoff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Grefkes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Stroke</title>
+		<imprint/>
+	</monogr>
+	<note>Published online 2021:STROKEAHA. 120.033031</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">PREP2: A biomarker-based algorithm for predicting upper limb function after stroke</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Stinear</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">D</forename><surname>Byblow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Ackerley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M-C</forename><surname>Smith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">M</forename><surname>Borges</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Barber</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Annals of clinical and translational neurology</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page" from="811" to="820" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Computerised patient-specific prediction of the recovery profile of upper limb capacity within stroke services: the next step</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">W</forename><surname>Selles</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E-R</forename><surname>Andrinopoulou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">H</forename><surname>Nijland</surname></persName>
+		</author>
+		<idno type="DOI">10.1136/jnnp-2020-324637</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurol Neurosurg Psychiatry. Published online</title>
+		<imprint>
+			<biblScope unit="page" from="2020" to="324637" />
+			<date type="published" when="2021-01-21">January 21. 2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">The verbal, non-verbal and structural bases of functional communication abilities in aphasia</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Schumacher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bruehl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Halai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Lambon</forename><surname>Ralph</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename></persName>
+		</author>
+		<idno type="DOI">10.1093/braincomms/fcaa118</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Communications</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page">118</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Time for a quick word? The striking benefits of training speed and accuracy of word retrieval in post-stroke aphasia</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Conroy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Sotiropoulou</forename><surname>Drosopoulou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Humphreys</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">F</forename><surname>Halai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Lambon</forename><surname>Ralph</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename></persName>
+		</author>
+		<idno type="DOI">10.1093/brain/awy087</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">141</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="1815" to="1827" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

@@ -1,0 +1,9 @@
+# ploras
+
+> Research platform exploring individualised prognosis — predicting recovery trajectories from lesion characteristics and early measurements, inspired by the UCL PLORAS project.
+
+- Repository: https://github.com/hieudoanm/ploras
+- Site: https://hieudoanm.github.io/ploras/
+- Inspired by: https://www.ucl.ac.uk/brain-sciences/ploras
+
+> **Status:** early scaffold — product direction under exploration.

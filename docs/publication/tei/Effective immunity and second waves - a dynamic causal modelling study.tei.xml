@@ -1,0 +1,1070 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Effective immunity and second waves: a dynamic causal modelling study</title>
+				<funder>
+					<orgName type="full">Wellcome</orgName>
+				</funder>
+				<funder ref="#_DGAvZQE #_jYsrKa3">
+					<orgName type="full">Australian Research Council</orgName>
+				</funder>
+				<funder ref="#_nP7WwxW">
+					<orgName type="full">Wellcome Trust</orgName>
+				</funder>
+				<funder ref="#_ksTFNfV">
+					<orgName type="full">MRC</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>F1000 Research Ltd</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2020-09-30">30 Sep 2020, 5:204</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="consolidated" source="crossref">
+					<analytic>
+						<author>
+							<persName><forename type="first">Karl</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+							<idno type="ORCID">0000-0001-7984-8909</idno>
+							<affiliation key="aff0">
+								<orgName type="laboratory">The Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Thomas</forename><surname>Parr</surname></persName>
+							<idno type="ORCID">0000-0001-5108-5743</idno>
+							<affiliation key="aff0">
+								<orgName type="laboratory">The Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Peter</forename><surname>Zeidman</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">The Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author role="corresp">
+							<persName><forename type="first">Adeel</forename><surname>Razi</surname></persName>
+							<email>adeel.razi@monash.edu</email>
+							<idno type="ORCID">0000-0002-0779-9439</idno>
+							<affiliation key="aff0">
+								<orgName type="laboratory">The Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Turner Institute for Brain and Mental Health</orgName>
+								<orgName type="institution">Monash University</orgName>
+								<address>
+									<postCode>3800</postCode>
+									<settlement>Clayton</settlement>
+									<region>VIC</region>
+									<country key="AU">Australia</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Guillaume</forename><surname>Flandin</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">The Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Jean</forename><surname>Daunizeau</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="laboratory">UMRS 1127</orgName>
+								<orgName type="institution" key="instit1">Institut du Cerveau et de la Moelle épinière</orgName>
+								<orgName type="institution" key="instit2">INSERM</orgName>
+								<address>
+									<settlement>Paris</settlement>
+									<country key="FR">France</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Oliver</forename><forename type="middle">J</forename><surname>Hulme</surname></persName>
+							<affiliation key="aff3">
+								<orgName type="department">Centre for Functional and Diagnostic Imaging and Research</orgName>
+								<orgName type="laboratory">Danish Research Centre for Magnetic Resonance</orgName>
+								<orgName type="institution">Copenhagen University Hospital</orgName>
+								<address>
+									<settlement>Hvidovre</settlement>
+									<country key="DK">Denmark</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff4">
+								<orgName type="laboratory">London Mathematical Laboratory</orgName>
+								<address>
+									<settlement>Hammersmith London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Alexander</forename><forename type="middle">J</forename><surname>Billig</surname></persName>
+							<idno type="ORCID">0000-0002-4531-8616</idno>
+							<affiliation key="aff5">
+								<orgName type="institution" key="instit1">UCL Ear Institute</orgName>
+								<orgName type="institution" key="instit2">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Vladimir</forename><surname>Litvak</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">The Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Cathy</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">The Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Rosalyn</forename><forename type="middle">J</forename><surname>Moran</surname></persName>
+							<idno type="ORCID">0000-0002-2736-2621</idno>
+							<affiliation key="aff6">
+								<orgName type="department" key="dep1">Centre for Neuroimaging Science</orgName>
+								<orgName type="department" key="dep2">Department of Neuroimaging, IoPPN</orgName>
+								<orgName type="institution">King&apos;s College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Anthony</forename><surname>Costello</surname></persName>
+							<affiliation key="aff7">
+								<orgName type="department">Institute of Child Health</orgName>
+								<orgName type="institution" key="instit1">UCL Institute for Global Health</orgName>
+								<orgName type="institution" key="instit2">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Deenan</forename><surname>Pillay</surname></persName>
+							<affiliation key="aff8">
+								<orgName type="laboratory">UCL Division of Infection and Immunity</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Christian</forename><surname>Lambert</surname></persName>
+							<idno type="ORCID">0000-0001-8281-4611</idno>
+							<affiliation key="aff0">
+								<orgName type="laboratory">The Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Effective immunity and second waves: a dynamic causal modelling study</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Wellcome Open Research</title>
+						<title level="j" type="abbrev">Wellcome Open Res</title>
+						<idno type="eISSN">2398-502X</idno>
+						<imprint>
+							<publisher>F1000 Research Ltd</publisher>
+							<biblScope unit="volume">5</biblScope>
+							<biblScope unit="page">204</biblScope>
+							<date type="published" when="2020-09-30">30 Sep 2020, 5:204</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">179B2FC0377C927EF150E07C4C2D4096</idno>
+					<idno type="DOI">10.12688/wellcomeopenres.16253.1</idno>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-10-16T13:56+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>coronavirus</term>
+					<term>epidemiology</term>
+					<term>compartmental models</term>
+					<term>dynamic causal modelling</term>
+					<term>variational</term>
+					<term>Bayesian</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>This technical report addresses a pressing issue in the trajectory of the coronavirus outbreak; namely, the rate at which effective immunity is lost following the first wave of the pandemic. This is a crucial epidemiological parameter that speaks to both the consequences of relaxing lockdown and the propensity for a second wave of infections. Using a dynamic causal model of reported cases and deaths from multiple countries, we evaluated the evidence models of progressively longer periods of immunity. The results speak to an effective population immunity of about three months that, under the model, defers any second wave for approximately six months in most countries. This may have implications for the window of opportunity for tracking and tracing, as well as for developing vaccination programmes, and other therapeutic interventions.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Amendments from Version 1</head><p>In the revised version we have made following changes.</p><p>1. We have added a new Discussion section (which also absorbed Conclusions in the previous draft). Further description of the generative model <ref type="bibr">(Friston et al., 2020a)</ref> and Bayesian model comparison procedures is provided in this section.</p><p>2. We have included text in the Discussion section to delimit the scope and target of this report and also added study limitations and future work.</p><p>3. We have added mathematical expressions and description of how effective reproduction number is calculated in the Results section.</p><p>Any further responses from the reviewers can be found at the end of the article</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>REVISED</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Background</head><p>Over the past months, an alternative to standard epidemiological modelling has been considered in the form of dynamic causal modelling <ref type="bibr">(Friston et al., 2020a)</ref>. This approach inherits from statistical physics and variational procedures in Bayesian modelling and machine learning <ref type="bibr">(Dauwels, 2007;</ref><ref type="bibr">Feynman, 1972;</ref><ref type="bibr" target="#b18">Friston et al., 2007;</ref><ref type="bibr">MacKay, 1995;</ref><ref type="bibr" target="#b25">MacKay, 2003;</ref><ref type="bibr">Winn &amp; Bishop, 2005)</ref>. The validity of this approach has been partly established in a series of reports looking at the role of population immunity within an outbreak in a single region <ref type="bibr">(Friston et al., 2020a)</ref>, the effect of population fluxes between multiple regions (in the United States of America) <ref type="bibr">(Friston et al., 2020b)</ref> and the genesis of rebounds following lockdown, in relation to a second wave of infections <ref type="bibr">(Friston et al., 2020c)</ref>. In brief, the conclusions of this kind of modelling are: (i) population immunity-inherited from the initial phases of the pandemic-plays a key role in nuancing its subsequent progression (ii) in the context of population exchange between regional outbreaks, social distancing and lockdown strategies based upon the local prevalence of infection reduce morbidity and mortality. Finally (iii), the mechanism that underwrites a second wave depends sensitively on the rate at which population immunity is lost following the first wave. This affords a window of opportunity within which track and trace protocols may delay or defer any second wave until it can be rendered innocuous through vaccination or clinical advances <ref type="bibr" target="#b0">(Aleta et al., 2020;</ref><ref type="bibr">Chinazzi et al., 2020;</ref><ref type="bibr">Hellewell et al., 2020;</ref><ref type="bibr" target="#b6">Keeling et al., 2020;</ref><ref type="bibr">Kissler et al., 2020;</ref><ref type="bibr">Kucharski et al., 2020;</ref><ref type="bibr" target="#b7">Simonsen et al., 2018;</ref><ref type="bibr" target="#b7">Streeck et al., 2020;</ref><ref type="bibr" target="#b13">Wu et al., 2020)</ref>. In this report, we consider a key question: how long is this window-or, equivalently, what is the period of effective immunity inherited at the population level from the first wave <ref type="bibr">(Kissler et al., 2020)</ref>.</p><p>Dynamic causal modelling<ref type="foot" target="#foot_0">foot_0</ref> can be characterised as a generalisation of state-space modelling based upon differential equations. This contrasts with advanced descriptive approaches that fit curves to timeseries data, without any explicit reference to the underlying dynamics: e.g., <ref type="bibr">(Tsallis &amp; Tirnakli, 2020)</ref>. Dynamic causal modelling differs from conventional epidemiological modelling in that it uses mean field approximations and variational procedures to model the evolution of probability densities-in a way that is similar to quantum mechanics and statistical physics <ref type="bibr">(Greenland, 2006)</ref>. This contrasts with epidemiological modelling that uses stochastic realisations of epidemiological dynamics to approximate probability densities with sample densities <ref type="bibr">(Kermack &amp; McKendrick, 1997;</ref><ref type="bibr">Rhodes &amp; Hollingsworth, 2009;</ref><ref type="bibr" target="#b9">Vineis &amp; Kriebel, 2006;</ref><ref type="bibr">White et al., 2007)</ref>. One advantage of variational procedures is that they are orders of magnitude more efficient; enabling model inversion or fitting within minutes (on a laptop) as opposed to hours or days on a supercomputer <ref type="bibr">(Rhodes &amp; Hollingsworth, 2009)</ref>. More importantly, variational procedures provide an efficient way of assessing the quality of one model relative to another, in terms of model evidence (a.k.a., marginal likelihood) <ref type="bibr" target="#b26">(Penny, 2012)</ref>. This enables one to compare different models using Bayesian model comparison (a.k.a. structure learning) and use the best model for nowcasting, forecasting or, indeed, test competing hypotheses about viral transmission.</p><p>We have used this technology to build epidemiological models of how data are generated-in terms of latent causes like the prevalence of infection-that embed conventional epidemiological models (e.g., susceptible, exposed, infected, recovered (SEIR) models) in an extended state space. For example, dynamic causal modelling allows certain probability densities to be factorized. A key example of this is to model a joint distribution over states of infection and clinical manifestation. In other words, instead of assuming that there is a difference between being infected (I) and having recovered (R), one can accommodate the fact that it is possible to express symptoms without being infected: e.g., a secondary bacterial infection following interstitial pneumonia <ref type="bibr" target="#b4">(Huang et al., 2020)</ref>. Conversely, one can be infected without showing symptoms. Crucially, dynamic causal models can be extended to generate any kind of data at hand: for example, the number of positive tests. This requires careful consideration of how positive tests are generated, by modelling latent variables such as the bias towards testing people with or without infection or, indeed, the capacity for testing, which may itself be time-dependent. In short, everything that might matter-in terms of the latent (hidden) causes of the data-can be installed in the model, including social distancing, self-isolation and other processes that underwrite transmission. When all such latent causes are included, model comparison can then be performed to assess whether they are needed to explain the data. Here, we leverage the efficiency of dynamic causal modelling to evaluate the evidence for a series of models that are distinguished by the rate at which effective immunity to SARS-CoV-2 is lost. This provides a probability distribution over the rate of loss that determines when, or if, a second wave will ensue <ref type="bibr">(Friston et al., 2020c;</ref><ref type="bibr">Kissler et al., 2020)</ref>. In what follows, effective population immunity refers to the proportion of people who cannot contract or transmit the virus. This means that the loss of effective immunity can be mediated in several ways. For example, a decline in antibody levels, viral mutation, or a dilution of population immunity due to population fluxes. These are all important mechanistic hypotheses that can, in principle, be addressed using Bayesian model comparison. To do this, it would be necessary to parameterise the model in a way that allowed one to withdraw one or other mechanism and evaluate whether the model evidence increased or decreased. An example of this can be found in <ref type="bibr">(Friston et al., 2020a)</ref>, where the relative contribution of lockdown and population immunity to prevalence and mortality was evaluated. Interestingly, both lockdown and herd immunity were necessary to explain the data: in the sense that removing either mechanism substantially reduced model evidence. Please see <ref type="bibr">(Friston et al., 2020a)</ref> for details.</p><p>Details about the dynamic causal model can be found in the above technical reports <ref type="bibr">(Friston et al., 2020a;</ref><ref type="bibr">Friston et al., 2020b;</ref><ref type="bibr">Friston et al., 2020c)</ref>. Please see Figure <ref type="figure" target="#fig_0">1</ref> and Table <ref type="table" target="#tab_0">1</ref> for a summary of its form and parameters. The model was fitted to new cases and deaths using data available from Johns Hopkins University<ref type="foot" target="#foot_1">foot_1</ref> . The inversion and subsequent model comparison used standard variational (Laplace) procedures <ref type="bibr" target="#b18">(Friston et al., 2007;</ref><ref type="bibr">Marreiros et al., 2009)</ref>, as implemented in academic (open source) software 3 . The particular model used here has a degree This model is formally identical to that described in <ref type="bibr">(Friston et al., 2020c)</ref>. It includes a state (isolation) to model people who are self-isolating because they think they may be infectious (within their home or elsewhere). It also includes another (resistant) state to model individuals who are shielded or have pre-existing immunity, e.g., via cross-reactivity <ref type="bibr" target="#b3">(Grifoni et al., 2020;</ref><ref type="bibr" target="#b7">Ng et al., 2020)</ref> or other protective host factors <ref type="bibr">(Bunyavanich et al., 2020;</ref><ref type="bibr" target="#b13">Zheng et al., 2020)</ref>. This absorbing state also plays the role of the recovered or removed states of SEIR models, namely, once entered, people stay in the state for the duration of the outbreak. One can leave any of the remaining states. For example, one only occupies the deceased state for a day and then moves to healthy (or untested) on the following day. Similarly, one only occupies the state of testing positive or negative for a day, and then moves to the untested state the following day. This ensures that the total population is conserved; e.g., deaths are offset by births into the susceptible state. Furthermore, it enables the occupancy of various states to be interpreted in terms of the rate of daily expression. The blue discs represent the four factors of the model, and the segments of these discs correspond to their states (i.e., compartments). The states within any factor are mutually exclusive, whereas the factors embody the factorial form of the compartmental model. In other words, every individual has to be in one of the states associated with the four factors or attributes. The orange boxes represent the observable outputs that are generated by this dynamic causal model, in this instance, daily reports of positive tests and deaths. The rate of transition between states-or the dwell time within any state-rests upon the model parameters that, in many instances, can be specified with fairly precise prior densities. These are listed in Table <ref type="table" target="#tab_0">1</ref>. Secondary sources <ref type="bibr" target="#b4">(Huang et al., 2020;</ref><ref type="bibr">Kissler et al., 2020;</ref><ref type="bibr">Mizumoto &amp; Chowell, 2020;</ref><ref type="bibr" target="#b6">Russell et al., 2020;</ref><ref type="bibr" target="#b8">Verity et al., 2020;</ref><ref type="bibr" target="#b11">Wang et al., 2020)</ref>. These prior expectations should be read as the effective rates and time constants as they manifest in a real-world setting. For example, a six-day period of contagion is shorter than the period that someone might be infectious (Wölfel et al., 2020)<ref type="foot" target="#foot_2">foot_2</ref> , on the (prior) assumption that they will self-isolate, when they realise they could be contagious. The priors for the non-susceptible and non-contagious proportion of the population are based upon clinical and serological studies reported over the past few weeks; e.g., <ref type="bibr">(Ing et al., 2020;</ref><ref type="bibr">Stringhini et al., 2020)</ref>. Please see the code base for a detailed explanation of the role of these parameters in transition probabilities among states. Although the (scale) parameters are implemented as probabilities or rates, they are estimated as log parameters, denoted by ϑ=In θ.</p><p>of face validity. Formal Bayesian model comparison-with the closest conventional epidemiological models-speak to a higher model evidence <ref type="bibr" target="#b6">(Moran et al., 2020)</ref>, i.e., it provides a more accurate and parsimonious account of the data via optimising a (variational) bound on model evidence. Its predictive validity has been partly established. For example, it predicted death rates would peak on 10 April in the United Kingdom, with an initial relaxation of lockdown on 8 May 2020. In what follows, we use dynamic causal modelling to ask a simple but crucial question: how quickly will immunity to SARS-CoV-2 be lost at a population level?</p><p>Before addressing this question, we reiterate that this paper is a technical report illustrating how questions of this sort can be answered using variational Bayes and dynamic causal modelling. It explicitly does not purport to provide definitive answers. In other words, as the models are improved through Bayesian model comparison-or as more data become available-the inferences and posterior predictions below will change. Although these inferences are described definitively, they are entirely conditional upon the model used in this analysis, and the data available at the time of writing (8 June 2020).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head><p>The dynamic causal model above was fitted (i.e., inverted) using timeseries data from Johns Hopkins University<ref type="foot" target="#foot_3">foot_3</ref> covering reported new cases and deaths from countries showing the highest cumulative number of deaths. The priors over the (25) model parameters can be found in Table <ref type="table" target="#tab_0">1</ref>. Crucially, this model inversion was repeated with different rates at which effective immunity is lost (i.e., the expected period of immunity following infection). These ranged from one month through to 32 months. This range was chosen to cover worst to best case scenarios. The worst-case scenario would correspond to a short-term period of immunity, less than that associated with the betacoronaviruses that cause the common cold: SARS-CoV-2 belongs to the betacoronavirus genus, which includes the SARS, MERS, and two other human coronaviruses, HCoV-OC43 and HCoV-HKU1 that cause the common cold <ref type="bibr">(Kissler et al., 2020;</ref><ref type="bibr" target="#b7">Su et al., 2016)</ref>. Immunity to HCoV-OC43 and HCoV-HKU1 appears to be lost over a few months. However, betacoronaviruses might induce immune responses against each another. For example, SARS can generate neutralizing antibodies against HCoV-OC43 that can endure for years, while HCoV-OC43 infection can generate cross-reactive antibodies against SARS <ref type="bibr">(Chan et al., 2013)</ref>. A period of 32 months corresponds to a level of effective immunity for close to three years, comparable to SARS-CoV-1.</p><p>The dynamic causal model used in this analysis accommodates heterogeneity of susceptibility and transmission at three levels, including a non-contagious proportion of the population that stands in for people who cannot transmit the virus. This inclusion speaks to the increasing appreciation of how heterogeneity in the population can have a fundamental effect on the epidemiological dynamics. This is variously described in terms of overdispersion, super spreaders, and amplification events <ref type="bibr">(Endo et al., 2020;</ref><ref type="bibr" target="#b6">Lloyd-Smith et al., 2005;</ref><ref type="bibr">Paynter, 2016)</ref>. In the current model, such heterogeneity was modelled in terms of three successive bipartitions (see Figure <ref type="figure" target="#fig_1">2</ref>):</p><p>Heterogeneity in exposure: This was implicitly modelled in terms of an effective population size that is a subset of the total (census) population. The effective population is constituted by individuals who are in contact with contagious individuals. The remainder of the population are assumed to be geographically sequestered from a regional outbreak or are shielded from it. For example, if the population of the UK was 68 million, and the effective population was 39 million, then only 57% are considered to participate in the outbreak<ref type="foot" target="#foot_4">foot_4</ref> . Of this effective population, a certain proportion are susceptible to infection:</p><p>Heterogeneity in susceptibility: This was modelled in terms of a portion of the effective population that are not susceptible to infection. For example, they may have pre-existing immunity, e.g., via cross-reactivity <ref type="bibr" target="#b3">(Grifoni et al., 2020;</ref><ref type="bibr" target="#b7">Ng et al., 2020)</ref> or particular host factors <ref type="bibr">(Bunyavanich et al., 2020;</ref><ref type="bibr" target="#b13">Zheng et al., 2020)</ref> such as mucosal immunity <ref type="bibr">(Seo et al., 2020)</ref>. This nonsusceptible proportion is assigned to the state of resistance at the start of the outbreak. Of the susceptible proportion of the effective population, a certain proportion can transmit the virus to others:</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Heterogeneity in transmission:</head><p>We modelled heterogeneity in transmission with a free parameter (with a prior of one half and a prior standard deviation of 1/16). This parameter corresponds to the proportion of susceptible people that cannot transmit the virus, i.e., those who move directly from a state of being exposed to a state of resistance, as opposed to moving from a state of being infectious to subsequent immunity. We associated this with a potentially mild illness-e.g., <ref type="bibr">(Chau et al., 2020)</ref> -that does not entail seroconversion, e.g., recovery in terms of T-cell mediated responses <ref type="bibr" target="#b3">(Grifoni et al., 2020;</ref><ref type="bibr" target="#b13">Zheng et al., 2020)</ref>. Note that this construction conflates transmission with the probability of developing symptoms, in that being infectious means you can transmit the virus but also increases the period during which you could move from a healthy state to a symptomatic state.</p><p>The resistant state therefore plays the role of an immune state for people who never become contagious, either because they are not susceptible to infection or become resistant after a mild illness. This model reconciles the apparent disparity between the relatively high morbidity/mortality rates and the relatively low seroprevalence observed empirically e.g., (Stringhini et al., 2020) 7 . Bayesian model comparison confirmed that there was very strong evidence <ref type="bibr">(Kass &amp; Raftery, 1995)</ref> for all three types of heterogeneity (portrayed as 'immunological dark matter' in the media); namely, an effective population that is a subset of the census population, a susceptible population that is a subset of the effective population and a contagious population that is a subset of the susceptible population (c.f., a super spreaders).</p><p>In this model, only susceptible individuals who become contagious develop antibodies to SARS-CoV-2, typically around 8% of the total population.</p><p>Crucially, we did not impose any prior constraints on the effective population size 8 . In other words, we treated the data from each country as reflecting an outbreak in a population of unknown size that comprised a mixture of susceptible and non-susceptible individuals, where susceptible individuals comprised a mixture contagious and non-contagious individuals. In this way, 7 See also: <ref type="url" target="https://www.gov.uk/government/publications/national-covid-19-surveillance-reports/sero-surveillance-of-covid-19">https://www.gov.uk/government/publications/national-covid-19- surveillance-reports/sero-surveillance-of-covid-19</ref>  8 The susceptible population can be defined operationally as that proportion of the population that will eventually succumb to infection, with consequent immunity or resistance that may or may not be lost over time.</p><p>we were able to model the self-evident dissociation between the total size of a population and the number of people affected in each country.</p><p>We specified a total of 32 models, each differing in their assumption about how long immunity would last, from 1 month to 32 months, in monthly increments. The log evidence for each of these 32 models was pooled over the 10 countries with the highest reported deaths (listed in Table <ref type="table">2</ref>). This evidence accumulation furnishes the marginal likelihood of each period of immunity (i.e., model) that-under uninformative priors over the period of immunity-corresponds to a posterior distribution, having marginalised out conditional uncertainty about all other parameters. Model inversion itself maximises the marginal likelihood that implicitly penalises overfitting, with respect to model complexity <ref type="foot" target="#foot_5">9</ref> . The resulting accuracy of the data fits are shown in Figure <ref type="figure" target="#fig_2">3</ref>, in terms of cumulative death rates and new cases for the countries considered.</p><p>The accompanying distribution over the period of immunity is shown in Figure <ref type="figure" target="#fig_3">4</ref>, suggesting that the expected period of immunity is about three months, with fairly precise 90% Table 2. List of countries and the dates of predicted fatality peaks of first and second waves. Country First wave Second wave US 24-Apr-2020 02-Nov-2020 Brazil 12-Jun-2020 27-Aug-2021 UK 18-Apr-2020 09-Jan-2021 France 16-Apr-2020 28-Sep-2020 Spain 10-Apr-2020 03-Oct-2020 Italy 06-Apr-2020 13-Jan-2021 Mexico 12-Jun-2020 29-Aug-2021 Belgium 19-Apr-2020 26-Oct-2020 Germany 24-Apr-2020 14-Sep-2020 Canada 14-May-2020 14-Feb-2021</p><p>Bayesian credible intervals (less than the one month resolution of the model search). This does not mean that individuals will suddenly lose immunity after three months, rather that the effective population immunity will decline exponentially with a time constant of about three months. The 'effective' immunity refers to the fact that this characterisation of resilience is conditioned upon the model of aggregated or population dynamics. In other words, the effective population is behaving 'as if' its immunity is lost at this rate. There are many mechanisms that could contribute to this loss; for example, population fluxes could slowly increase the proportion of susceptible individuals (e.g., by relaxing lockdown); thereby diluting immunity acquired by the contagious proportion. Other viral and host factors <ref type="bibr">(Beutler et al., 2007;</ref><ref type="bibr" target="#b7">Su et al., 2016)</ref> may clearly play a role (e.g., viral mutation or loss of antibodies)</p><p>The rate at which immunity is lost is important because it constrains the onset of any putative second wave. Figure <ref type="figure" target="#fig_4">5</ref> illustrates this in terms of three scenarios for the effective population in the United Kingdom: first, a worst-case scenario with rapid loss of immunity (over a period of one month), a most likely scenario based upon the posterior expectation from Figure <ref type="figure" target="#fig_3">4</ref> (left panel) and, finally, a best-case scenario with a period of immunity lasting for years (32 months) <ref type="foot" target="#foot_6">10</ref> . We see that a very short period of immunity effectively merges the second wave into the first to produce a protracted time course of fatality rates. In effect, (a quasi) endemic equilibrium is obtained quickly as people lose immunity and become re-infected. With an immune period of three months, a second wave can be anticipated shortly after Christmas, in the New Year. With enduring immunity (here of 32 months) any second wave will be deferred for a year or more.</p><p>Interestingly, cumulative death rates appear to be higher with a three-month period of immunity, relative to a one-month period. This is because the predictions are posterior predictive densities, which are the most likely outcomes under the two periods of immunity. In other words, the best explanation for the data-under a one-month period of immunity-rests upon other model parameters that attenuate fatality rates, relative to a three-month period. Anecdotally, this kind of result suggests that we should be fairly confident about the loss of effective  immunity in a month when the predictions under short (one and three months) and long term (32 months) scenarios diverge. One would be hoping to see death rates fall to negligible levels by October. If they persist at 20 deaths per day, then one might anticipate a second wave in January.</p><p>A common metric of viral spread is the effective reproduction ratio (R t ).</p><p>The effective reproduction rate provides a useful statistic that reflects the exponential growth of the prevalence of infection. There are several ways in which it can be estimated. For our purposes, we can evaluate an instantaneous reproduction rate directly from the time varying prevalence of infection as follows:</p><p>1 exp( ) ( ) ln(2) ln ( )</p><formula xml:id="formula_0">t t con t t t d R K P infected K P infected T τ + = ⋅ = =</formula><p>These expressions show that the reproduction rate reflects the growth of the (logarithm of the) proportion of people infectedand the period of being infectious. This is related to the doubling time T d . Note that the reproduction rate is not a parameter of the model: it is an outcome that is generated by the latent states inferred by inverting (i.e., fitting) the model to empirical timeseries.</p><p>Figure <ref type="figure" target="#fig_5">6</ref> uses the same format as the previous figure to show the effective reproduction ratio for the United Kingdom. The initial fall in the effective reproduction ratio is subtended by lockdown in the first instance, followed by an acquisition of population immunity in the effective population. After reaching a minimum of about 0.7, the effective reproduction ratio slowly increases with loss of population immunity to peak in the late autumn, portending a second wave infections in January. Following this, the reproduction ratio remains largely below one and slowly drifts back to one after a year.</p><p>Figure <ref type="figure" target="#fig_6">7</ref> illustrates the underlying or latent causes of the predicted fatality rates over 18 months for the most likely (three-month) loss of immunity. These are the hidden states that we can infer from the modelling. In this model, the latent states are factorized into various locations, different states of infection, symptom expression and the states that underwrite the generation of test results. Please see figure legend for details. It is evident from these posterior predictions that the UK might expect a second wave in about eight months (around January 2021). This is important because there is a window of opportunity in the next few months during which nonpharmacological interventions-especially, tracking and tracing-will, in principle, be in a position to defer or delay the second wave indefinitely (or until an effective treatment or vaccination programme is in place).</p><p>Please see <ref type="bibr">(Friston et al., 2020c)</ref> for a more detailed treatment. Note that this model includes a latent state of immunity that peaks around 11% and then falls gently as immunity is lost (yellow line in the infection panel). In contrast, the resistant proportion (purple line) slowly accumulates people who recover from a mild illness and are removed from the susceptible proportion of the effective population.</p><p>The predictions above are generated from the parameters of a single country. However, these predictions conceal a large amount of between-country variability due to the non-linear relationship between the model parameters and trajectories of latent causes and states. Figure <ref type="figure" target="#fig_7">8</ref> shows the equivalent predictions of fatality rates for all 10 countries, under the most likely period of immunity (three months). Note that there is considerable variation in the onset of the second wave due to country-specific differences in the underlying epidemiological parameters. Table <ref type="table">2</ref> summarises these differences in terms of the predicted dates of the first and second waves, respectively. For countries like the United Kingdom, this analysis suggests that one can anticipate a second wave in early 2021, which is later than the prediction for Germany, which might experience a second wave in October of this year (2020).</p><p>This variation from country to country reflects differences in their epidemiological parameters. Table <ref type="table">3</ref> summarises a few of these parameters and their variation. The first column lists the proportion of the effective population that are immune at the peak of population immunity. These range from 7 to 17% (4.5% to 5% of the total population), in line with current serological Here, these outcomes are supplemented with the underlying latent causes or expected states in the lower four panels (the first state in each factor has been omitted for clarity: i.e., home, susceptible, healthy, and untested). These latent or expected states generate the observable outcomes in the upper two panels. The solid lines are colour-coded and correspond to the states of the four factors in Figure <ref type="figure" target="#fig_0">1</ref>. For example, under the location factor, the probability of being found at work declines steeply from about 25% to 3% at the onset of the outbreak. At this time, the probability of isolating oneself rises to about 3% during the peak of the pandemic. After about six weeks, the implicit lockdown starts to relax and slowly tails off, with accompanying falls in morbidity (in terms of symptoms) and mortality (in terms of death rate). As population immunity (yellow line in the infection panel) declines, the prevalence of infection accelerates to generate a second wave that peaks at about 50 weeks. Note that the amplitude of the second wave is much smaller than the first. Table 3. List of countries and posterior estimates and population size. The non-contagious proportion is a percentage of the susceptible population, while the non-susceptible proportion is a percentage of the effective population. The numbers in brackets express the effective population as a percentage of the total (census) population. Country Population immunity (percent) First peak deaths (per day) Second peak deaths (per day) Noncontagious (percent) Nonsusceptible (percent) Effective population (millions) Total population (millions) US 15% 2254 244 48% 53% 127 (38%) 331 Brazil 7% 1136 6 54% 61% 138 (65%) 213 UK 11% 988 60 57% 58% 33 (49%) 68 France 17% 964 74 49% 53% 19 (29%) 65 Spain 11% 863 73 54% 66% 33 (70%) 47 Italy 10% 819 44 61% 59% 37 (62%) 60 Mexico 8% 648 5 53% 57% 27 (21%) 129 Belgium 16% 331 20 52% 52% 5 (42%) 12 Germany 15% 266 24 47% 59% 13 (15%) 84 Canada 13% 174 8 60% 47% 4 (11%) 38</p><p>data 11 . The subsequent two columns make the point that the peak fatality rates at the second wave (based upon posterior predictions) are considerably smaller than the corresponding peak fatality rates at the first wave. For most countries, this second peak is in the order of tens of deaths per day, as opposed to hundreds.</p><p>The proportion of the susceptible population who cannot transmit the virus ranges from 47% to 61% (non-contagious column). This reflects heterogeneity in transmission. The corresponding heterogeneity of susceptibility is reflected in the proportion of the effective population that are not susceptible to infection (non-susceptible column). Finally, the difference between the effective and total population size reflects heterogeneity of exposure. In most instances, the effective population constitutes a large proportion of the total population (largest in Brazil, Spain, 11 See also: <ref type="url" target="https://www.gov.uk/government/publications/national-covid-19-surveillance-reports/sero-surveillance-of-covid-19">https://www.gov.uk/government/publications/national-covid-19- surveillance-reports/sero-surveillance-of-covid-19</ref> and Italy), with the exception of Canada, where the effective population is only four out of 38 million.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>As noted in the introduction, this technical report should be read as part of a series demonstrating the application of variational Bayesian inference to quantitative epidemiological modelling. The first, foundational report <ref type="bibr">(Friston et al., 2020d)</ref> established the nature of the model and attending inversion scheme. The second dealt with coupling models of a single region or population to illustrate how exchange between populations can be handled <ref type="bibr">(Friston et al., 2020b)</ref>. The third report <ref type="bibr">(Friston et al., 2020c)</ref> focused on posterior predictions and projections under different scenarios (e.g., testing and tracing). This report illustrates a particular application of Bayesian model comparison (strictly speaking, Bayesian model reduction) known in some fields as structure learning <ref type="bibr">(Friston et al., 2016)</ref>. As such, the estimates and inferences reported here should not be taken as definitive. Rather, we have described the procedures that could be used to furnish these kinds of estimates during the course of the current epidemic or in the future.</p><p>One may ask why we chose to use Bayesian model comparison to form posterior beliefs about a particular parameter of the model, as opposed to simply evaluating its posterior under the Laplace (i.e., Gaussian form) assumption? Our motivation was twofold. First, it shows how one can eschew the Laplace assumption and use Bayesian model reduction to build a non-Gaussian posterior belief over a parameter of interest. For example, the posterior could have been bimodal. This application of Bayesian model comparison shows how it is possible to leverage the computational efficiency of variational Bayes, without committing to a fixed-form posterior over one or a small number of interesting parameters. The second reason-for illustrating Bayesian model comparison in this way-was to show how to accumulate evidence from multiple datasets (here, different countries). This pooling reduces to adding the (logarithms of) evidence for the same model from independent data 12 . Note that a model is defined here in terms of prior beliefs. This means that one can use Bayesian model reduction to score the quality of any prior beliefs empirically. In one sense, this is an example of empirical Bayes <ref type="bibr" target="#b16">(Efron &amp; Morris, 1973;</ref><ref type="bibr">Friston et al., 2016;</ref><ref type="bibr" target="#b24">Kass &amp; Steffey, 1989)</ref>.</p><p>Although our focus is on Bayesian model comparison, it may be useful to rehearse the distinction between the variational approaches used in dynamic causal modelling and the usual approaches found in the epidemiological literature. Perhaps the most important difference is the way that model evidence or marginal likelihood is handled or evaluated. In variational Bayes, this is computed explicitly in terms of an evidence bound afforded by the variational free energy <ref type="bibr">(Beal, 2003;</ref><ref type="bibr" target="#b17">Fox &amp; Roberts, 2011;</ref><ref type="bibr">Winn &amp; Bishop, 2005)</ref>. This uses the entire time series and a computationally efficient scheme afforded by assumptions about the shape and factorisation of an approximate posterior. The alternative would be to eschew any assumptions about the form of the posterior and approximate the marginal likelihood of a model in terms of its crossvalidation accuracy. Technically, the log of model evidence is accuracy minus complexity. In the setting of crossvalidation, one can ignore the complexity term and approximate model evidence with the accuracy with which some new (i.e. test) data are explained <ref type="bibr" target="#b25">(MacKay, 2003)</ref>. On this view, crossvalidation accuracy becomes another approximation to log evidence. Models with a greater evidence are those that, on average, generalise to new data and therefore have the greatest predictive validity. This means that variational approaches evaluate model evidence or marginal likelihood explicitly, while other approaches (e.g. stochastic or sampling approaches) use crossvalidation or predictive validity. Although it is possible to demonstrate the predictive validity of dynamic causal models by withholding test data-see Figure <ref type="figure" target="#fig_2">13</ref> in <ref type="bibr">(Friston et al., 2020d)</ref>-this is not necessary because we already know that model selected has a greater evidence than another model.</p><p>In a similar vein, the conventional epidemiological modelling literature often features sensitivity analyses of the parameters.</p><p>For a sensitivity analysis of the dynamic causal model used above, please see Figure <ref type="figure">9</ref> in <ref type="bibr">(Friston et al., 2020d)</ref>. These kinds of analyses allow one to eyeball which parameters make a difference or, from the point of view of model inversion, which parameters are informed by the data. Although a useful adjunct to dynamic causal modelling, sensitivity analyses of this sort are not necessary to understand the relationship between model parameters and data. This is because the sensitivity (i.e., the derivative of the data with respect to model parameters) is an integral part of the posterior uncertainty under the Laplace assumption: see Equation <ref type="formula">23</ref>in <ref type="bibr" target="#b18">(Friston et al., 2007)</ref>. In other words, the sensitivity is handled implicitly in terms of uncertainty quantification or the posterior credible intervals ascribed to various parameters. In brief, a parameter that has tight credible interval implies that small changes in this parameter produce large changes in data space. The ensuing estimates of posterior uncertainty are, effectively, then used to marginalise out uncertainty about the parameters to furnish the marginal likelihood required for model comparison.</p><p>Note that the posterior maximises model evidence, which is the same as maximising accuracy while minimising complexity. Complexity in variational inference corresponds to the Kullback-Leibler divergence between the prior and posterior <ref type="bibr" target="#b27">(Penny et al., 2004)</ref>. Heuristically, this can be regarded as the degrees of freedom used up to explain the data. Crucially, this means that the data fit or accuracy is only half the story. One has to provide an accurate account of the data as simply as possible. Procedures based upon the Akaike and Bayesian information criteria do not evaluate the complexity explicitly and can be 12 By pooling the evidence over countries in this way, we have allowed for country-specific differences in the parameters shaping their epidemics. However, we then assume that all countries share the same loss of immunity. A consideration of between country variations and conditional dependencies between parameters would require a different approach. Usually, this would be addressed using hierarchical Bayesian models (a.k.a., parametric empirical Bayes). An example of this can be found in the first report examining within and between country differences: see Figure <ref type="figure" target="#fig_5">6</ref> in <ref type="bibr">(Friston et al., 2020d)</ref> .</p><p>dangerously misleading when used for model comparison <ref type="bibr" target="#b15">(Cornish &amp; Littenberg, 2007;</ref><ref type="bibr" target="#b26">Penny, 2012)</ref>. This speaks again to the potential utility of variational procedures in epidemiological modelling.</p><p>There are clearly many limitations to the modelling here. These include modelling each outbreak as a point process and ignoring geospatial aspects and waves of infection <ref type="bibr">(Chinazzi et al., 2020)</ref>. Furthermore, we have assumed idealised dynamics that do not consider interactions with seasonal influenza or any other annual fluctuations <ref type="bibr">(Kissler et al., 2020)</ref>. As with all dynamic causal modelling studies, the conclusions based upon Bayesian model comparison and posterior inferences are limited to the models considered. Additionally, the posterior predictions will change as more data becomes available. Having said this, it is interesting to note, irrespective of the modelling, that there is sufficient information-in the current epidemiological trajectories-to support fairly precise posterior beliefs about how quickly we will lose immunity. In our treatment of heterogeneity, we have not explicitly modelled things like age, ethnicity, population density etc. Instead, we have simply modelled the implicit heterogeneity-at a coarse-grained level-by using a series of bipartitions of the latent states. More refined models could consider stratification by age or ethnicity, with appropriate contact matrices. Whether this fine graining of heterogeneity is justified by the data can be cast as a question of model comparison. If the model is too expressive or complex for the data at hand, including age stratification will reduce model evidence. However, with disaggregated and sufficiently long time series, Bayesian model comparison could, in principle, identify whether the attributes above play an important role. And, if they do, one could assess their quantitative contribution in terms of the posterior parameter estimates.</p><p>Death rates in the United Kingdom over the next few weeks will be telling: if they can be suppressed to zero, then it is possible that the effective (population) immunity will be enduring, and we may elude a second wave. If, on the other hand, fatality rates continue above 20 a day, then according to the model presented here, it is likely we will see a slow increase in the reproduction rate and a second wave after Christmas. Note that the analyses in this report are predicated on a track and trace process whose efficacy is estimated based upon the data to date. As discussed in <ref type="bibr">(Friston et al., 2020c</ref>) and elsewhere, any second wave could be deferred by introducing a more efficacious tracking and tracing protocol, even in the context of a relatively rapid loss of population immunity, such as the three month period estimated here. This deferment rests upon finding a substantial proportion of infected individuals before they can transmit the virus by identifying local outbreaks and clusters. On one view, this takes us out of the arena of ensemble dynamics and epidemiological modelling into the pragmatic considerations of an effective local surveillance and public health response.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Software note</head><p>The annotated (MATLAB/Octave) code is available as part of the free and open source academic software SPM (<ref type="url" target="https://www.fil.ion.ucl.ac.uk/spm">https://www.  fil.ion.ucl.ac.uk/spm</ref>/), released under the terms of the GNU General Public License version 2 or later. The routines are called by a demonstration script that can be invoked by typing DEM_COVID_I at the MATLAB prompt. For this technical report, we used MATLAB R2019b and SPM12 r7872 (archived at <ref type="url" target="https://doi.org/10.6084/m9.figshare.12174006.v5">https://doi.org/10.6084/m9.figshare.12174006.v5</ref>; Friston et al., 2020d). We recommend anyone interested in applying this model should use the latest version of the software available. Details about future developments of the software will be available from <ref type="url" target="https://www.fil.ion.ucl.ac.uk/spm/covid-19/">https://www.fil.ion.ucl.ac.uk/spm/covid-19/</ref>.</p><p>1.</p><p>The study fails to convince the reviewer that a rigorous mathematical/statistical validation has been carried out to understand predictive power of the dynamical causal model.</p><p>2.</p><p>The study also does not present sensitivity of the parameters to understand which parameters are more sensitive to small changes in data.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>3.</head><p>Given that the authors employ the Bayesian approach with detailed datasets, the 25 parameters driving the model should be inferred based on how best the model fits to data. This is not apparent in the study.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>4.</head><p>To really demonstrate the predicting and forecasting power of the methodology, the authors should have taken a subset of the data sets, say, in Figure <ref type="figure" target="#fig_2">3</ref> for example, take data for 20, 40, 60 and 80 days to infer model parameters and use these in the model to demonstrate how accurate they can predict data-points which are known but are in the future. At the moment, predictions are made where it is impossible to compare with data since there is no such data (after say, 100 days). This is a major weakness of the forecasting approach adopted in this work.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>5.</head><p>The authors state that there are many mechanisms that could contribute to the loss immunity and give some examples. However, they are not able to differentiate which ones are key mechanisms. Given the use of Bayesian approach, they should be able to use data to select the best mechanism such the model with such a mechanism best-fits data.</p><p>6.</p><p>In Figure <ref type="figure" target="#fig_4">5</ref>, it is extremely difficult to differentiate between model solutions given that the same color is used throughout.</p><p>7.</p><p>The timescale for loss of immunity is prescribed a priori, the authors really could have exploited the inverse approach associated with Bayes theorem to infer this timescale.</p><p>8.</p><p>It is not clear how the effective reproduction number Rt is computed under this proposed 9. approach.</p><p>It is also not clear if the same graphs are obtained for all the countries included in the study. Does it mean that country-specific characteristics are not important in determining the rate at which immunity is lost? 10.</p><p>Is Rt the same for all countries? 11.</p><p>The comparison between the UK and Germany does not seem to make much sense since Germany has had some of the fewest infections due to COVID. 12.</p><p>In this study, the authors ignore patient specifics, such as age, ethnicity, location, etc. How important are these factors? 13.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Is the rationale for developing the new method (or application) clearly explained? Yes</head><p>Is the description of the method technically sound? Partly Are sufficient details provided to allow replication of the method development and its use by others? Partly If any results are presented, are all the source data underlying the results available to ensure full reproducibility? Partly Are the conclusions about the method and its performance adequately supported by the findings presented in the article? Partly Competing Interests: No competing interests were disclosed.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Reviewer Expertise: Mathematical and Computational Biology, Analysis of epidemiological models, Inverse problems, Bayesian Approach.</head><p>I confirm that I have read this submission and believe that I have an appropriate level of expertise to state that I do not consider it to be of an acceptable scientific standard, for reasons outlined above.</p><p>We would like to thank you for the time and effort you have spent reviewing our manuscript. Below are the replies to the comments. We hope these revisions are what you had in mind.</p><p>The authors present a dynamic causal model to study the quantify the effects and impact of the rate at which effective immunity to COVID-19 is lost. The study follows several works by the authors where some of the details involving the model and the code are described. I found the study lacking key aspects associated with rigorous scientific validation of the model output and its predictions.</p><formula xml:id="formula_1">1.</formula><p>The dynamical causal model is not fully described but that the reader is referred to previous work by the authors. This is a crucial part of this study, instead the model in its full glory should have been included as supplementary material to aid readability of the work.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>2.</head><p>The study fails to convince the reviewer that a rigorous mathematical/statistical validation has been carried out to understand predictive power of the dynamical causal model.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>3.</head><p>The study also does not present sensitivity of the parameters to understand which parameters are more sensitive to small changes in data.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>4.</head><p>Given that the authors employ the Bayesian approach with detailed datasets, the 25 parameters driving the model should be inferred based on how best the model fits to data. This is not apparent in the study.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>5.</head><p>To really demonstrate the predicting and forecasting power of the methodology, the authors should have taken a subset of the data sets, say, in Figure <ref type="figure" target="#fig_2">3</ref> for example, take data for 20, 40, 60 and 80 days to infer model parameters and use these in the model to demonstrate how accurate they can predict data-points which are known but are in the future. At the moment, predictions are made where it is impossible to compare with data since there is no such data (after say, 100 days). This is a major weakness of the forecasting approach adopted in this work.</p><p>Many thanks for these comments and critiques. These are understandable points that we hope to have addressed by delimiting the scope and target of this report. For example, this is not an example of forecasting -it was meant as a worked example of Bayesian model comparison to get at a key model parameter. We have included the following qualifications in the new Discussion section and also updated the Background section in the revised manuscript -but would be happy to revisit or extend this discussion if the reviewer thought appropriate.</p><p>"As noted in the introduction, this technical report should be read as part of a series demonstrating the application of variational Bayesian inference to quantitative epidemiological modelling. The first, foundational report <ref type="bibr">(Friston et al., 2020d)</ref> established the nature of the model and attending inversion scheme. The second dealt with coupling models of a single region or population to illustrate how exchange between populations can be handled <ref type="bibr">(Friston et al., 2020b)</ref>. The third report <ref type="bibr">(Friston et al., 2020c)</ref> focused on posterior predictions and projections under different scenarios (e.g., testing and tracing). This report illustrates a particular application of Bayesian model comparison (strictly speaking, Bayesian model reduction) known in ○ some fields as structure learning <ref type="bibr">(Friston et al., 2016)</ref>. As such, the estimates and inferences reported here should not be taken as definitive. Rather, we have described the procedures that could be used to furnish these kinds of estimates during the course of the current epidemic or in the future." "One may ask why we chose to use Bayesian model comparison to form posterior beliefs about a particular parameter of the model, as opposed to simply evaluating its posterior under the Laplace (i.e., Gaussian form) assumption? Our motivation was twofold. First, it shows how one can eschew the Laplace assumption and use Bayesian model reduction to build a non-Gaussian posterior belief over a parameter of interest. For example, the posterior could have been bimodal. This application of Bayesian model comparison shows how it is possible to leverage the computational efficiency of variational Bayes, without committing to a fixed-form posterior over one or a small number of interesting parameters. The second reason-for illustrating Bayesian model comparison in this way-was to show how to accumulate evidence from multiple datasets (here, different countries). This pooling reduces to adding the (logarithms of) evidence for the same model from independent data. Note that a model is defined here in terms of prior beliefs. This means that one can use Bayesian model reduction to score the quality of any prior beliefs empirically. In one sense, this is an example of empirical Bayes <ref type="bibr" target="#b16">(Efron and Morris, 1973;</ref><ref type="bibr" target="#b24">Kass and Steffey, 1989;</ref><ref type="bibr">Friston et al., 2016)</ref>."</p><p>○ "Although our focus is on Bayesian model comparison, it may be useful to rehearse the distinction between the variational approaches used in dynamic causal modelling and the usual approaches found in the epidemiological literature. Perhaps the most important difference is the way that model evidence or marginal likelihood is handled or evaluated. In variational Bayes, this is computed explicitly in terms of an evidence bound afforded by the variational free energy <ref type="bibr">(Beal, 2003;</ref><ref type="bibr">Winn and Bishop, 2005;</ref><ref type="bibr" target="#b17">Fox and Roberts, 2011)</ref>. This uses the entire time series and a computationally efficient scheme afforded by assumptions about the shape and factorisation of an approximate posterior. The alternative would be to eschew any assumptions about the form of the posterior and approximate the marginal likelihood of a model in terms of its crossvalidation accuracy. Technically, the log of model evidence is accuracy minus complexity. In the setting of crossvalidation, one can ignore the complexity term and approximate model evidence with the accuracy with which some new (i.e. test) data are explained <ref type="bibr" target="#b25">(MacKay, 2003)</ref>. On this view, crossvalidation accuracy becomes another approximation to log evidence. Models with a greater evidence are those that, on average, generalise to new data and therefore have the greatest predictive validity. This means that variational approaches evaluate model evidence or marginal likelihood explicitly, while other approaches (e.g. stochastic or sampling approaches) use crossvalidation or predictive validity. Although it is possible to demonstrate the predictive validity of dynamic causal models by withholding test data-see Figure <ref type="figure" target="#fig_2">13</ref> in <ref type="bibr">(Friston et al., 2020d)</ref>-this is not necessary because we already know that model selected has a greater evidence than another model."</p><p>○ "In a similar vein, the conventional epidemiological modelling literature often features sensitivity analyses of the parameters. For a sensitivity analysis of the dynamic causal model used above, please see Figure <ref type="figure">9</ref> in <ref type="bibr">(Friston et al., 2020d)</ref>. These kinds of analyses allow one to eyeball which parameters make a difference or, from the point of view of model inversion, which parameters are informed by the data.</p><p>Although a useful adjunct to dynamic causal modelling, sensitivity analyses of this sort are not necessary to understand the relationship between model parameters and data. This is because the sensitivity (i.e., the derivative of the data with respect to model parameters) is an integral part of the posterior uncertainty under the Laplace assumption: see Equation <ref type="formula">23</ref>in <ref type="bibr" target="#b18">(Friston et al., 2007)</ref>. In other words, the sensitivity is handled implicitly in terms of uncertainty quantification or the posterior credible intervals ascribed to various parameters. In brief, a parameter that has tight credible interval implies that small changes in this parameter produce large changes in data space. The ensuing estimates of posterior uncertainty are, effectively, then used to marginalise out uncertainty about the parameters to furnish the marginal likelihood required for model comparison." "Note that the posterior maximises model evidence, which is the same as maximising accuracy while minimising complexity. Complexity in variational inference corresponds to the Kullback-Leibler divergence between the prior and posterior <ref type="bibr" target="#b27">(Penny et al., 2004)</ref>. Heuristically, this can be regarded as the degrees of freedom used up to explain the data. Crucially, this means that the data fit or accuracy is only half the story. One has to provide an accurate account of the data as simply as possible. Procedures based upon the Akaike and Bayesian information criteria do not evaluate the complexity explicitly and can be dangerously misleading when used for model comparison <ref type="bibr" target="#b15">(Cornish and Littenberg, 2007;</ref><ref type="bibr" target="#b26">Penny, 2012)</ref>. This speaks again to the potential utility of variational procedures in epidemiological modelling."</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>○</head><p>It was useful to have your perspective on what constitutes a rigorous statistical validation and we hope to have addressed your concerns above. Highlighting what variational (Bayes) procedures bring to the table (including a much simpler and easier way of doing things) is the raison d'être of these reports.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>6.</head><p>The authors state that there are many mechanisms that could contribute to the loss immunity and give some examples. However, they are not able to differentiate which ones are key mechanisms. Given the use of Bayesian approach, they should be able to use data to select the best mechanism such the model with such a mechanism best-fits data. This is a very good point. We have included the following in the Background section to address it:</p><p>"In talking about a loss of effective immunity, we assume that there could be many contributions to this loss. For example, a decline in antibody levels, viral mutation, or a dilution of population immunity due to population fluxes. These are all important mechanistic hypotheses that can, in principle, be addressed using Bayesian model comparison. To do this, it would be necessary to parameterise the model in a way that allowed one to withdraw one or other mechanism and evaluate whether the model evidence increased or decreased. An example of this can be found in <ref type="bibr">(Friston et al., 2020a)</ref>, where the relative contribution of lockdown and population immunity to prevalence and mortality was evaluated. Interestingly, both lockdown and herd immunity were necessary to explain the data: in the sense that removing either mechanism substantially reduced model evidence. Please see <ref type="bibr">(Friston et al., 2020a)</ref> for details." ○ 7.</p><p>In Figure <ref type="figure" target="#fig_4">5</ref>, it is extremely difficult to differentiate between model solutions given that the same color is used throughout.</p><p>Thank you -we have adjusted the colour scheme.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>8.</head><p>The timescale for loss of immunity is prescribed a priori, the authors really could have exploited the inverse approach associated with Bayes theorem to infer this timescale.</p><p>It would certainly have been possible to report the Gaussian posterior following a model inversion under uninformative priors. However, as noted above, this would commit to a Gaussian form for the posterior. Furthermore, this would involve a slightly more complicated approach to assimilating the data from multiple countries (using Bayesian parameter averaging). We could go into this in more detail if you thought it necessary.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>9.</head><p>It is not clear how the effective reproduction number Rt is computed under this proposed approach.</p><p>The effective reproduction number is computed as described in <ref type="bibr">(Friston et al., 2020c)</ref>. We have now included this in the revised manuscript (in the Results section) as follows:</p><p>"The effective reproduction rate provides a useful statistic that reflects the exponential growth of the prevalence of infection. There are several ways in which it can be estimated. For our purposes, we can evaluate an instantaneous reproduction rate directly from the time varying prevalence of infection as follows: (Mathematical typesetting feature is not available in this Editor. Please refer to the Results section in the revised draft.) These expressions show that the reproduction rate reflects the growth of the (logarithm of the) proportion of people infected-and the period of being infectious. This is related to the doubling time T d . Note that the reproduction rate is not a parameter of the model: it is an outcome that is generated by the latent states inferred by inverting (i.e., fitting) the model to empirical timeseries." ○ 10.</p><p>It is also not clear if the same graphs are obtained for all the countries included in the study. Does it mean that country-specific characteristics are not important in determining the rate at which immunity is lost? This is a very good question. We have tried to answer it -as a footnote 1 in the revised draft -with the following: "By pooling the evidence over countries in this way, we have allowed for countryspecific differences in the parameters shaping their epidemics. However, we then assume that all countries share the same loss of immunity. A consideration of between country variations and conditional dependencies between parameters would require a different approach. Usually, this would be addressed using hierarchical Bayesian models (a.k.a., parametric empirical Bayes). An example of this can be found in the first report examining within and between country differences: see Figure <ref type="figure" target="#fig_5">6</ref> in <ref type="bibr">(Friston et al., 2020d)</ref>." ○ 11. Is Rt the same for all countries?</p><p>No. It is evaluated at each point in time on the basis of latent states that are generated from the model parameters (please see above). These parameters were estimated independently for each country. The model evidence under different priors about the immunity parameter is then pooled over countries. This can be regarded as a form of empirical Bayes (please see above).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="12.">The comparison between the UK and Germany does not seem to make much sense since Germany has had some of the fewest infections due to COVID.</head><p>This question reflects prior assumptions about the relationship between the prevalence of infection at the onset of the outbreak and the occurrence of a second wave. It is precisely these prior assumptions that the current modelling allows one to address. The nonlinearity in these models can sometimes confound prior assumptions of the sort.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>13.</head><p>In this study, the authors ignore patient specifics, such as age, ethnicity, location, etc. How important are these factors?</p><p>It is likely that they are very important. Again, questions of this sort can only be answered definitively by including models with the patient specifics in them. We have added the following in the new Discussion section where we discussed limitations and future work:</p><p>"In our treatment of heterogeneity, we have not explicitly modelled things like age, ethnicity, population density etc. Instead, we have simply modelled the implicit heterogeneity-at a coarse-grained level-by using a series of bipartitions of the latent states. More refined models could consider stratification by age or ethnicity, with appropriate contact matrices. Whether this fine graining of heterogeneity is justified by the data can be cast as a question of model comparison. If the model is too expressive or complex for the data at hand, including age stratification will reduce model evidence. However, with disaggregated and sufficiently long time series, Bayesian model comparison could, in principle, identify whether the attributes above play an important role. And, if they do, one could assess their quantitative contribution in terms of the posterior parameter estimates."</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>○</head><p>Obviously, any signal about the decay of immunity must derive from the slope of the decaying phase of the infection wave. There are a variety of ways this could be misleading. While a simple form of heterogeneity is included in the form of sub-populations that are resistant, unable to transmit or effectively isolated, events and antibody data since this paper was submitted have shown, at least in the US which unfortunately dominates mortality data, that there is extreme heterogeneity of the infection on almost every spatial scale, down to the single neighborhood in New York City. These local waves of infection are no longer synchronous, if they ever were, and would be expected to put a "tail" on the first wave that might be hard to distinguish from the decay of immunity. Experience in nursing homes and prisons has shown that it is extremely difficult to have any subgroup that is truly isolated from the epidemic, and those areas again may respond late but still make a major contribution (e.g. ~45% of US mortality). In the absence of age stratification, mortality data from this virus is likely to be highly biased towards groups whose connection to the rest of society may be weaker (and therefore slower) than average.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>2.</head><p>The model uses an internal feedback loop to effectively estimate how social distancing interventions respond to epidemic numbers. This may be applicable in some societies, but the libertarian ethos (and then politicization) in the US has resulting in "re-opening" that is both chaotic in time and heterogeneous geographically. As the authors acknowledge, premature relaxation of mitigations can be conflated with loss of immunity. Experience since the end of the authors' data sets has shown new waves of infection related to relaxation of controls well in advance of the predicted time of the "second wave" estimated using the simple, exponential decay of effective immunity. Indeed, in many areas, the (apparent) number of infections has formed plateaus that are hard to account for by any homogeneous, compartmental model.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>3.</head><p>A naive, technical question for my own understanding about the underlying model structure: From the earlier papers, I gather that the likelihood of outcome variables is computed as a product of independent binomials (approximated by gaussians) over time, i.e. the only uncertainty is from sampling error in determining the individual counts at each time point. Direct stochastic simulation would predict that outcome points would be correlated, e.g. more cases now predicts more deaths after a lag. Granted that this likelihood is supposed to be marginal over the (unknown) distributions of parameters and latent compartments, is that sufficient to justify the independence assumption? The structure of the transition matrix itself would seem to imply temporal correlations.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>4.</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Is the rationale for developing the new method (or application) clearly explained? Yes</head><p>Is the description of the method technically sound? Yes</p><p>Are sufficient details provided to allow replication of the method development and its use by others? Yes</p><p>If any results are presented, are all the source data underlying the results available to</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Figure 1 .</head><label>1</label><figDesc>Figure1. The LIST model. This schematic summarises the LIST (location, infection, symptom, and testing) generative model used for the following analyses. This model is formally identical to that described in(Friston et al., 2020c). It includes a state (isolation) to model people who are self-isolating because they think they may be infectious (within their home or elsewhere). It also includes another (resistant) state to model individuals who are shielded or have pre-existing immunity, e.g., via cross-reactivity<ref type="bibr" target="#b3">(Grifoni et al., 2020;</ref><ref type="bibr" target="#b7">Ng et al., 2020)</ref> or other protective host factors(Bunyavanich et al., 2020;<ref type="bibr" target="#b13">Zheng et al., 2020)</ref>. This absorbing state also plays the role of the recovered or removed states of SEIR models, namely, once entered, people stay in the state for the duration of the outbreak. One can leave any of the remaining states. For example, one only occupies the deceased state for a day and then moves to healthy (or untested) on the following day. Similarly, one only occupies the state of testing positive or negative for a day, and then moves to the untested state the following day. This ensures that the total population is conserved; e.g., deaths are offset by births into the susceptible state. Furthermore, it enables the occupancy of various states to be interpreted in terms of the rate of daily expression. The blue discs represent the four factors of the model, and the segments of these discs correspond to their states (i.e., compartments). The states within any factor are mutually exclusive, whereas the factors embody the factorial form of the compartmental model. In other words, every individual has to be in one of the states associated with the four factors or attributes. The orange boxes represent the observable outputs that are generated by this dynamic causal model, in this instance, daily reports of positive tests and deaths. The rate of transition between states-or the dwell time within any state-rests upon the model parameters that, in many instances, can be specified with fairly precise prior densities. These are listed in Table1.</figDesc><graphic coords="4,169.62,237.53,272.97,343.00" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Figure 2 .</head><label>2</label><figDesc>Figure 2. Heterogeneity of exposure, susceptibility, and transmission. Schematic illustrating the composition of a population in terms of people who are not exposed to contagious contact, not susceptible to contagion, susceptible but not contagious and, finally susceptible and contagious.</figDesc><graphic coords="7,143.22,86.42,325.46,302.53" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Figure 3 .</head><label>3</label><figDesc>Figure 3. Model accuracy. This figure illustrates the accuracy of model inversion by plotting the empirical data for cumulative deaths (left panel) and cumulative new cases (right panel). The empirical data are shown as black dots overlaid on country specific predictions (coloured lines) based upon the latent states summarised in the subsequent figure. The trajectories have been shifted in time such that zero weeks corresponds to the time point at which the prevalence of the infection was estimated to be 0.1%.</figDesc><graphic coords="8,56.40,507.18,498.64,180.00" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Figure 4 .</head><label>4</label><figDesc>Figure 4. Loss of immunity.The left-hand panel reports the posterior distribution over the period of immunity based upon the marginal likelihood of a series of models that assume a particular prior expectation (with a precise prior covariance of 1/512). Here, the log posterior has been plotted on log scale. The form of the posterior over this key parameter reflects the fact that the trajectory of new cases and deaths contains sufficient information to make fairly precise inferences about the rate at which immunity is lost. The right-hand panel shows the same results in terms of a cumulative distribution. The broken lines correspond to 90% Bayesian credible intervals.</figDesc><graphic coords="9,144.48,84.47,322.94,170.49" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>Figure 5 .</head><label>5</label><figDesc>Figure 5. Second waves. This figure reports the expected death rates as a function of time for the effective United Kingdom population. The three trajectories (blue lines) and accompanying 90% Bayesian credible intervals (shaded areas) correspond to posterior predictions with a loss of immunity over 1, 3 and 32 months. These represent the smallest, most likely and longest period of immunity considered in the Bayesian model comparison (summarised in the previous figure). The black dots correspond to empirical data, after smoothing with a four-day Gaussian kernel. The right panel reproduces the data in the left panel (now using different colours for the three trajectories) with a focus on the second wave peaking in January of next year.</figDesc><graphic coords="9,100.03,338.72,413.25,170.07" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><head>Figure 6 .</head><label>6</label><figDesc>Figure 6. Reproduction ratios. This figure uses the same format as the previous figure; here, showing the predictions of the effective reproduction ratio for the United Kingdom. The initial fall in the reproduction rate is subtended by lockdown in the first instance, followed by an acquisition of population immunity in the effective population.</figDesc><graphic coords="10,137.38,448.38,338.62,240.42" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><head>Figure 7 .</head><label>7</label><figDesc>Figure7. Latent causes. This figure reproduces the predictions of the second wave for the United Kingdom in Figure4. Here, these outcomes are supplemented with the underlying latent causes or expected states in the lower four panels (the first state in each factor has been omitted for clarity: i.e., home, susceptible, healthy, and untested). These latent or expected states generate the observable outcomes in the upper two panels. The solid lines are colour-coded and correspond to the states of the four factors in Figure1. For example, under the location factor, the probability of being found at work declines steeply from about 25% to 3% at the onset of the outbreak. At this time, the probability of isolating oneself rises to about 3% during the peak of the pandemic. After about six weeks, the implicit lockdown starts to relax and slowly tails off, with accompanying falls in morbidity (in terms of symptoms) and mortality (in terms of death rate). As population immunity (yellow line in the infection panel) declines, the prevalence of infection accelerates to generate a second wave that peaks at about 50 weeks. Note that the amplitude of the second wave is much smaller than the first.</figDesc><graphic coords="11,131.61,93.92,348.69,530.33" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_7"><head>Figure 8 .</head><label>8</label><figDesc>Figure8. Second waves over countries. This figure illustrates the posterior predictive expectations of daily death rates for the countries considered at the time of writing (8 June 2020).</figDesc><graphic coords="12,208.72,80.78,195.04,204.86" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1 . Parameters of the epidemic (LIST) model and priors, N(η,C).</head><label>1</label><figDesc>NB: prior means are for scale parameters θ = exp(ϑ).</figDesc><table><row><cell>Number</cell><cell cols="9">Parameter</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>Mean</cell><cell>Variance Description</cell></row><row><cell>1</cell><cell cols="2">θ n</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>4</cell><cell>1</cell><cell>Number of initial cases</cell></row><row><cell>2</cell><cell>θ r</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>1/2</cell><cell>1/256</cell><cell>Proportion of non-susceptible cases</cell></row><row><cell>3</cell><cell cols="2">θ N</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>8</cell><cell>1</cell><cell>Effective population size (millions)</cell></row><row><cell>Location</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>4</cell><cell cols="2">θ out</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>1/3</cell><cell>1/256</cell><cell>Probability of going out</cell></row><row><cell>5</cell><cell cols="2">θ sde</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>1/32</cell><cell>1/256</cell><cell>Social distancing threshold</cell></row><row><cell>6</cell><cell cols="2">θ cap</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>16/100000</cell><cell>1/256</cell><cell>CCU capacity threshold (per capita)</cell></row><row><cell>Infection</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>7</cell><cell cols="2">θ res</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>1/2</cell><cell>1/256</cell><cell>Proportion of non-contagious cases</cell></row><row><cell>8</cell><cell cols="2">θ Rin</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>4</cell><cell>1/16</cell><cell>Effective number of contacts: home</cell></row><row><cell>9</cell><cell cols="2">θ Rou</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>48</cell><cell>1/16</cell><cell>Effective number of contacts: work</cell></row><row><cell>10</cell><cell cols="2">θ trn</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>1/3</cell><cell>1/16</cell><cell>Transmission strength</cell></row><row><cell>11</cell><cell cols="4">inf θ =</cell><cell cols="3">exp(</cell><cell cols="4">-</cell><cell>τ</cell><cell cols="2">1 inf</cell><cell>)</cell><cell>τ inf = 4</cell><cell>1/256</cell><cell>Infected period (days)</cell></row><row><cell>12</cell><cell cols="4">con θ =</cell><cell cols="5">exp(</cell><cell cols="3">-</cell><cell cols="2">τ</cell><cell>1 con</cell><cell>)</cell><cell>τ con = 4</cell><cell>1/256</cell><cell>Infectious period (days)</cell></row><row><cell>13</cell><cell cols="5">imm θ =</cell><cell cols="6">exp(</cell><cell cols="2">-</cell><cell>τ</cell><cell>1 imm</cell><cell>)</cell><cell>τ imm = 1:32</cell><cell>1/512</cell><cell>Period of immunity (months)</cell></row><row><cell>Symptoms</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>14</cell><cell>1</cell><cell>-</cell><cell>θ</cell><cell cols="2">dev</cell><cell>=</cell><cell cols="8">exp(</cell><cell>-</cell><cell>τ</cell><cell>1 inc</cell><cell>)</cell><cell>τ inc = 16</cell><cell>1/256</cell><cell>Incubation period (days)</cell></row><row><cell>15</cell><cell cols="2">θ sev</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>1/32</cell><cell>1/256</cell><cell>Probability of ARDS</cell></row><row><cell>16</cell><cell cols="5">sym θ =</cell><cell cols="5">exp(</cell><cell cols="3">-</cell><cell>τ</cell><cell>1 sym</cell><cell>)</cell><cell>τ sym = 8</cell><cell>1/256</cell><cell>Symptomatic period (days)</cell></row><row><cell>17</cell><cell cols="4">rds θ =</cell><cell cols="4">exp(</cell><cell cols="3">-</cell><cell>τ</cell><cell cols="2">1 rds</cell><cell>)</cell><cell>τ rds = 10</cell><cell>1/256</cell><cell>ARDS period (days)</cell></row><row><cell>18</cell><cell cols="2">θ fat</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>1/2</cell><cell>1/256</cell><cell>ARDS fatality rate: CCU</cell></row><row><cell>19</cell><cell cols="2">θ sur</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>1/8</cell><cell>1/256</cell><cell>ARDS fatality rate: home</cell></row><row><cell>Testing</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>20</cell><cell cols="2">θ ttt</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>1/10000</cell><cell>1</cell><cell>Efficacy of tracking and tracing</cell></row><row><cell>21</cell><cell cols="2">θ lat</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>2</cell><cell>1</cell><cell>Latency of sustained testing (months)</cell></row><row><cell>22</cell><cell cols="2">θ sus</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>4/10000</cell><cell>1/256</cell><cell>Sustained testing</cell></row><row><cell>23</cell><cell cols="2">θ bas</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>4/10000</cell><cell>1/256</cell><cell>Baseline testing</cell></row><row><cell>24</cell><cell cols="2">θ tes</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>8</cell><cell>1/16</cell><cell>Selectivity of testing infected people</cell></row><row><cell>25</cell><cell cols="4">del θ =</cell><cell cols="4">exp(</cell><cell cols="3">-</cell><cell>τ</cell><cell cols="2">1 del</cell><cell>)</cell><cell>τ del = 2</cell><cell>1/256</cell><cell>Delay in reporting test results (days)</cell></row></table></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" n="1" xml:id="foot_0"><p>http://www.scholarpedia.org/article/Dynamic_causal_modeling</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" n="2" xml:id="foot_1"><p>https://github.com/CSSEGISandData/COVID-19.</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" n="4" xml:id="foot_2"><p>Shedding of COVID-19 viral RNA from sputum can outlast the end of symptoms. Seroconversion occurs after 6-12 days but is not necessarily followed by a rapid decline of viral load. However, RNA shedding usually lasts longer than the shedding of infectious virus: many viruses produced are defective in some way, but still present RNA. As a rule of thumb 1/100 to 1/1000 virions produced are infective: van Kampen et al., 2020. Shedding of infectious virus in hospitalized patients withcoronavirus disease-2019 (COVID-19): duration and key determinants. medRxiv, 2020.2006.2008.20125310.</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" n="5" xml:id="foot_3"><p>Available from https://github.com/CSSEGISandData/COVID-19. These timeseries were smoothed with a Gaussian kernel to suppress spurious fluctuations at the weekends.</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" n="6" xml:id="foot_4"><p>And of those 57%, some will be more exposed than others, conferring a further degree of heterogeneity, e.g., people working in care homes and hospitals, whose staff show a high seroprevalence: Houlihan et al., 2020. SARS-CoV-2 virus and antibodies in front-line Health Care Workers in an acute hospital in London: preliminary results from a longitudinal study.medRxiv, 2020medRxiv,  .2006medRxiv,  .2008.20120584.  .20120584.   </p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" n="9" xml:id="foot_5"><p>Technically, the Kullback-Leibler divergence between posterior and the prior.</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" n="10" xml:id="foot_6"><p>Note that the best and worst scenarios are not determined by the credible intervals of the posterior distribution, but are the limits of the scenarios considered a priori.</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_7"><p>Wellcome Open Research 2020, 5:204 Last updated: 13 NOV 2024</p></note>
+		</body>
+		<back>
+
+			
+			<div type="acknowledgement">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Acknowledgements</head><p>An earlier version of this article can be found on arXiv (<ref type="url" target="https://arxiv.org/abs/2006.09429">https://  arxiv.org/abs/2006.09429</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>The authors have addressed fully my comments and happy to approve the revised version.</head><p>I would recommend the authors to consider referencing this archived report (entirely as optional by the authors as they see fit) since it also sets similar approaches for data-driven parameter values for models for COVID-19 with forecasting capabilities. Predicting and forecasting the impact of local resurgence and outbreaks of COVID-19: Use of SEIR-D quantitative epidemiological modelling for healthcare demand and capacity (2020) <ref type="bibr" target="#b14">1</ref> .</p><p>The authors present a dynamic causal model to study the quantify the effects and impact of the rate at which effective immunity to COVID-19 is lost. The study follows several works by the authors where some of the details involving the model and the code are described. I found the study lacking key aspects associated with rigorous scientific validation of the model output and its predictions.</p><p>The dynamical causal model is not fully described but that the reader is referred to previous work by the authors. This is a crucial part of this study, instead the model in its full glory should have been included as supplementary material to aid readability of the work.</p></div>
+			</div>
+
+
+			<div type="funding">
+<div><head>Grant information:</head><p>The <rs type="institution">Wellcome Centre for Human Neuroimaging</rs> is supported by core funding from <rs type="funder">Wellcome</rs> [203147]. A.R. is funded by the <rs type="funder">Australian Research Council</rs> (Refs: <rs type="grantNumber">DE170100128</rs> and <rs type="grantNumber">DP200100757</rs>). A.J.B. is supported by a <rs type="funder">Wellcome Trust</rs> grant <rs type="grantNumber">WT091681MA</rs>. CL is supported by an <rs type="funder">MRC</rs> <rs type="grantName">Clinician Scientist award</rs> (<rs type="grantNumber">MR/R006504/1</rs>). The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript.</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_DGAvZQE">
+					<idno type="grant-number">DE170100128</idno>
+				</org>
+				<org type="funding" xml:id="_jYsrKa3">
+					<idno type="grant-number">DP200100757</idno>
+				</org>
+				<org type="funding" xml:id="_nP7WwxW">
+					<idno type="grant-number">WT091681MA</idno>
+				</org>
+				<org type="funding" xml:id="_ksTFNfV">
+					<idno type="grant-number">MR/R006504/1</idno>
+					<orgName type="grant-name">Clinician Scientist award</orgName>
+				</org>
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data availability Source data</head><p>The data used in this technical report are available for academic research purposes from the COVID-19 Data Repository by the Center for Systems Science and Engineering (CSSE) at Johns Hopkins University, hosted on GitHub at <ref type="url" target="https://github.com/CSSEGISandData/COVID-19">https://github.  com/CSSEGISandData/COVID-19</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Software availability</head><p>Software is available from: <ref type="url" target="https://www.fil.ion.ucl.ac.uk/spm/covid-19/">https://www.fil.ion.ucl.ac.uk/spm/  covid-19/</ref>.</p><p>Archived source code at time of publication: <ref type="url" target="https://doi.org/10.6084/m9.figshare.12174006.v5">https://doi.org/  10.6084/m9.figshare.12174006.v5</ref>  (Friston et al., 2020d).</p><p>License: <ref type="url" target="https://www.gnu.org/licenses/old-licenses/gpl-2.0.html">GPL 2.0+</ref>.</p></div>
+			</div>
+
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>No competing interests were disclosed.</p></div>
+			</div>
+
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Competing Interests:</head><p>No competing interests were disclosed.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Competing Interests: No competing interests were disclosed.</head><p>Reviewer Report 15 September 2020 <ref type="url" target="https://doi.org/10.21956/wellcomeopenres.17854.r40238">https://doi.org/10.21956/wellcomeopenres.17854.r40238</ref> </p><p>Competing Interests: No competing interests were disclosed.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Conceptualization, Data Curation, Formal Analysis, Funding Acquisition, Methodology, Software, Validation, Visualization, Writing -Original Draft Preparation; Parr T: Methodology, Writing -Review &amp; Editing; Zeidman P: Methodology, Writing -Review &amp; Editing; Razi A: Methodology, Validation, Writing -Review &amp; Editing; Flandin G: Methodology, Software, Validation, Writing -Review &amp; Editing; Daunizeau J: Methodology, Writing -Review &amp; Editing; Hulme OJ: Methodology, Writing -Review &amp; Editing; Billig AJ: Methodology, Writing -Review &amp; Editing; Litvak V: Methodology, Writing -Review &amp; Editing; Price CJ: Writing -Review &amp; Editing; Moran RJ: Methodology, Writing -Review &amp; Editing; Costello A: Writing -Review &amp; Editing; Pillay D: Writing -Review &amp; Editing; Lambert C: Methodology, Writing -Review &amp; Editing</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Author Response 21 Sep 2020</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Adeel Razi</head><p>Dear Prof. Madzvamuse,</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Reviewer Expertise: Mathematical and Computational Biology, Analysis of epidemiological models, Inverse problems, Bayesian Approach.</head><p>I confirm that I have read this submission and believe that I have an appropriate level of expertise to confirm that it is of an acceptable scientific standard.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Version 1</head><p>Reviewer Report 17 September 2020 <ref type="url" target="https://doi.org/10.21956/wellcomeopenres.17854.r40237">https://doi.org/10.21956/wellcomeopenres.17854.r40237</ref> </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>ensure full reproducibility? Yes</head><p>Are the conclusions about the method and its performance adequately supported by the findings presented in the article? Yes Reviewer Expertise: Stochastic simulation and propagation, usually applied cardiac calcium signaling, but lately to simulation of the ongoing coronavirus pandemic.</p><p>I confirm that I have read this submission and believe that I have an appropriate level of expertise to confirm that it is of an acceptable scientific standard.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Modeling the impact of social distancing, testing, contact tracing and household quarantine on secondwave scenarios of the Covid-19 epidemic. medRxiv</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Aleta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Martin-Corral</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Pastore</surname></persName>
+		</author>
+		<idno type="DOI">10.1101/2020.05.06.20092841</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Genetic analysis of resistance to Reference Source</title>
+		<imprint>
+			<date type="published" when="2003">2020. 2003</date>
+		</imprint>
+		<respStmt>
+			<orgName>University College London</orgName>
+		</respStmt>
+	</monogr>
+	<note type="report_type">PhD Thesis</note>
+	<note>Publisher Full Text Beal MJ: Variational Algorithms for Approximate Bayesian Inference</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<monogr>
+		<title level="m" type="main">Dynamic Causal Modelling of COVID-19. figshare. Software</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Parr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Zeidman</surname></persName>
+		</author>
+		<idno type="DOI">10.6084/m9.figshare.12174006.v5</idno>
+		<ptr target="http://www.doi.org/10.6084/m9.figshare.12174006.v5" />
+		<imprint>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Bayesian model reduction and empirical Bayes for group (DCM) studies</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Litvak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Oswal</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/ije/dyi312</idno>
+	</analytic>
+	<monogr>
+		<title level="m">PubMed Abstract | Publisher Full Text | Free Full Text Greenland S: Bayesian perspectives for epidemiological research: I. Foundations and basic methods</title>
+		<imprint>
+			<publisher>PubMed Abstract | Publisher Full Text</publisher>
+			<date type="published" when="2006">2016. 2006</date>
+			<biblScope unit="volume">128</biblScope>
+			<biblScope unit="page" from="765" to="775" />
+		</imprint>
+	</monogr>
+	<note>NeuroImage</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">SARS-CoV-2 virus and antibodies in frontline Health Care Workers in an acute hospital in London: preliminary results from a longitudinal study</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Grifoni</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Weiskopf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">I</forename><surname>Ramirez</surname></persName>
+		</author>
+		<idno type="DOI">10.1101/2020.06.08.20120584</idno>
+	</analytic>
+	<monogr>
+		<title level="j">PubMed Abstract | Publisher Full Text | Free Full Text Houlihan C</title>
+		<imprint>
+			<biblScope unit="volume">181</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page" from="488" to="e496" />
+			<date type="published" when="2020">2020. 2020</date>
+		</imprint>
+	</monogr>
+	<note>PubMed Abstract | Publisher Full Text | Free Full Text Feasibility of controlling COVID-19 outbreaks by isolation of cases and contacts Cell Lancet Glob Health Targets of T cell responses to SARS-CoV-2 coronavirus in humans with COVID-19 disease and unexposed individuals medRxiv. 2020; 2020.2006.2008.20120584. Publisher Full Text</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">PubMed Abstract | Publisher Full Text | Free Full Text Ing AJ, Cocks C, Green JP: COVID-19: in the footsteps of Ernest Shackleton</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Li</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S0140-6736(20)30183-5</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Lancet</title>
+		<imprint>
+			<biblScope unit="volume">395</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page" from="693" to="694" />
+			<date type="published" when="2020">2020. 10223. 2020</date>
+		</imprint>
+	</monogr>
+	<note>Clinical features of patients infected with 2019 novel coronavirus in Wuhan, China Thorax</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Publisher Full Text Kass RE, Steffey D: Approximate Bayesian inference in conditionally independent hierarchical models (parametric empirical Bayes models)</title>
+		<idno type="DOI">10.1080/01621459.1989.1047882</idno>
+	</analytic>
+	<monogr>
+		<title level="m">PubMed Abstract | Publisher Full Text | Free Full Text Kass RE, Raftery AE: Bayes Factors</title>
+		<imprint>
+			<date type="published" when="1989">1995. 1989</date>
+			<biblScope unit="volume">90</biblScope>
+			<biblScope unit="page" from="717" to="726" />
+		</imprint>
+	</monogr>
+	<note>J Am Stat Assoc Publisher Full Text</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">PubMed Abstract | Publisher Full Text | Free Full Text Kermack WO, McKendrick AG: A contribution to the mathematical theory of epidemics</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Keeling</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">D</forename><surname>Hollingsworth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Tedijanto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Goldstein</surname></persName>
+		</author>
+		<idno type="DOI">10.3201/eid2606.200233</idno>
+	</analytic>
+	<monogr>
+		<title level="m">PubMed Abstract | Publisher Full Text | Free Full Text MacKay DJ: Free energy minimisation algorithm for decoding and Cryptanalysis</title>
+		<meeting><address><addrLine>Cambridge; China</addrLine></address></meeting>
+		<imprint>
+			<publisher>Cambridge University Press</publisher>
+			<date type="published" when="1995">2020. 1997. 2020. 2020. 2005. 1995. 2003. 2009. January-February 2020. 2020</date>
+			<biblScope unit="volume">74</biblScope>
+			<biblScope unit="page" from="1251" to="1256" />
+		</imprint>
+	</monogr>
+	<note>Read JM: Efficacy of Contact Tracing for the Containment of the 2019 Novel Coronavirus (COVID-19 P R Soc Lond A-Conta Publisher Full Text Kissler SM Projecting the transmission dynamics of SARS-CoV-2 through the postpandemic period Science PubMed Abstract | Publisher Full Text | Free Full Text Kucharski AJ Early dynamics of transmission and control of COVID-19: a mathematical modelling study Lancet Infect Dis Superspreading and the effect of individual variation on disease emergence Nature PubMed Abstract | Publisher Full Text | Free Full Text Electron Lett. Publisher Full Text MacKay DJC: Information Theory, Inference and Learning Algorithms J Epidemiol Community Health Population dynamics under the Laplace assumption Neuroimage PubMed Abstract | Publisher Full Text Mizumoto K, Chowell G: Estimating Risk from Death from 2019 Novel Coronavirus Disease Emerg Infect Dis PubMed Abstract | Publisher Full Text | Free Full Text Estimating required &apos;lockdown&apos; cycles before immunity to SARS-CoV-2: model-based analyses of susceptible population sizes in seven European countries, including the UK and Ireland [version 1; peer review: 1 approved with reservations, 1 not approved</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Publisher Full Text Paynter S: Incorporating Transmission Into Causal Models of Infectious Diseases for Improved Understanding of the Effect and Impact of Risk Factors</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Ng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Faulkner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Cornish</surname></persName>
+		</author>
+		<idno type="DOI">10.1101/2020.06.08.20125310</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Seroprevalence of anti-SARS-CoV-2 IgG antibodies in Geneva, Switzerland (SEROCoV-POP): a population-based study</title>
+		<imprint>
+			<publisher>PubMed Abstract | Publisher Full Text | Free Full Text Tsallis C, Tirnakli U</publisher>
+			<date type="published" when="2004">2020. 2020. 2020.2005.2014.095414. 2016. 2012. 2004. 2009. February 2020. 2020. 2020. 2018. 2020. 2020.2005.2004. 20090076. 2020. 10247. 2016. 2020</date>
+			<biblScope unit="volume">183</biblScope>
+			<biblScope unit="page">217</biblScope>
+		</imprint>
+	</monogr>
+	<note type="report_type">PubMed Abstract | Publisher Full Text</note>
+	<note>bioRxiv Am J Epidemiol PubMed Abstract | Publisher Full Text Penny WD: Comparing dynamic causal models using AIC, BIC and free energy Neuroimage PubMed Abstract | Publisher Full Text | Free Full Text Penny WD, Stephan KE, Mechelli A: Comparing dynamic causal models Neuroimage PubMed Abstract | Publisher Full Text Rhodes CJ, Hollingsworth TD: Variational data assimilation with epidemic models J Theor Biol PubMed Abstract | Publisher Full Text Russell TW Estimating the infection and case fatality ratio for coronavirus disease (COVID-19) using age-adjusted data from the outbreak on the Diamond Princess cruise ship Euro surveillance: bulletin Europeen sur les maladies transmissibles Wellcome Open Res Reference Source Seo GY The role of innate lymphoid cells in response to microbes at mucosal surfaces Mucosal Immunol. PubMed Abstract | Publisher Full Text | Free Full Text A review of the 1918 herald pandemic wave: importance for contemporary pandemic response strategies Ann Epidemiol Infection fatality rate of SARS-CoV-2 infection in a German community with a super-spreading event medRxiv Publisher Full Text Stringhini S Pre-existing and de novo humoral immunity to SARS-CoV-2 in humans Lancet PubMed Abstract | Publisher Full Text | Free Full Text Epidemiology Genetic Recombination, and Pathogenesis of Coronaviruses Trends Microbiol : Predicting COVID-19 Peaks Around the World Frontiers in Physics Publisher Full Text van Kampen JJA, van de Vijver DA, Fraaij PL, et al.: Shedding of infectious virus in hospitalized patients with coronavirus disease-2019 (COVID-19): duration and key determinants. medRxiv. 2020; 2020.2006.2008.20125310. Publisher Full Text</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Estimates of the severity of coronavirus disease 2019: a model-based analysis</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Verity</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">C</forename><surname>Okell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Dorigatti</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S1473-3099(20)30243-7</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Lancet Infect Dis</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="669" to="677" />
+			<date type="published" when="2020">2020</date>
+			<publisher>PubMed Abstract | Publisher Full Text | Free Full Text</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Causal models in epidemiology: past inheritance and genetic future</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Vineis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Kriebel</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Environ Health</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page" from="21" to="21" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<monogr>
+		<title/>
+		<idno type="DOI">10.1186/1476-069X-5-21</idno>
+		<imprint>
+			<publisher>PubMed Abstract | Publisher Full Text | Free Full Text</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Clinical Characteristics of 138 Hospitalized Patients With 2019 Novel Coronavirus-Infected Pneumonia in Wuhan</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Hu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Hu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">JAMA</title>
+		<imprint>
+			<biblScope unit="volume">323</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page" from="1061" to="1069" />
+			<date type="published" when="2020">2020</date>
+			<pubPlace>China</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Understanding the transmission dynamics of respiratory syncytial virus using multiple time series and nested models</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">N</forename><surname>Mandl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">G</forename><surname>Gomes</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.mbs.2006.08.018</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Math Biosci</title>
+		<imprint>
+			<biblScope unit="volume">209</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="222" to="239" />
+			<date type="published" when="2007">2007</date>
+			<publisher>PubMed Abstract | Publisher Full Text | Free Full Text</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Nowcasting and forecasting the potential domestic and international spread of the 2019-nCoV outbreak originating in Wuhan, China: a modelling study</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Winn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Cm ;</forename><surname>Bishop</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Wölfel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">M</forename><surname>Corman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Guggemos</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41423-020-0402-2</idno>
+	</analytic>
+	<monogr>
+		<title level="m">PubMed Abstract | Publisher Full Text | Free Full Text</title>
+		<imprint>
+			<date type="published" when="2005">2005. 2020. 2020. 10225. 2020</date>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page" from="533" to="535" />
+		</imprint>
+	</monogr>
+	<note>Variational message passing Nature Reference Source Virological assessment of hospitalized patients with COVID-2019 Lancet PubMed Abstract | Publisher Full Text Functional exhaustion of antiviral lymphocytes in COVID-19 patients J Mach Learn Res PubMed Abstract | Publisher Full Text | Free Full Text References</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<monogr>
+		<title level="m" type="main">Predicting and forecasting the impact of local resurgence and outbreaks of COVID-19: Use of SEIR-D quantitative epidemiological modelling for healthcare demand and capacity. medRxiv</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Campillo-Funollet</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Van Yperen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Allman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bell</surname></persName>
+		</author>
+		<idno type="DOI">10.1101/2020.07.29.20164566</idno>
+		<imprint>
+			<date type="published" when="2003">2020. 2003</date>
+		</imprint>
+		<respStmt>
+			<orgName>University College London</orgName>
+		</respStmt>
+	</monogr>
+	<note type="report_type">PhD Thesis</note>
+	<note>Publisher Full Text References: Beal MJ. Variational Algorithms for Approximate Bayesian Inference</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Tests of Bayesian model selection techniques for gravitational wave astronomy</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">J</forename><surname>Cornish</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">B</forename><surname>Littenberg</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Physical Review D</title>
+		<imprint>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page">76</biblScope>
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Stein&apos;s estimation rule and its competitors -an empirical Bayes approach</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Efron</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Morris</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Am Stats Assoc</title>
+		<imprint>
+			<biblScope unit="volume">68</biblScope>
+			<biblScope unit="page" from="117" to="130" />
+			<date type="published" when="1973">1973</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Dark matter, second waves and epidemiological modelling</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Fox</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Roberts</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>; Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Costello</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Pillay</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Artificial Intelligence Review</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="1" to="11" />
+			<date type="published" when="2011">2011. 20185876</date>
+		</imprint>
+	</monogr>
+	<note>A tutorial on variational Bayes medRxiv 2020a: 2020.09.01</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Variational free energy and the Laplace approximation</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Mattout</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Trujillo-Barreto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ashburner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Penny</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="220" to="234" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Second waves, social distancing, and the spread of COVID-19 across America [version 1; peer review: awaiting peer review</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Parr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Zeidman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Razi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Flandin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Daunizeau</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Wellcome Open Research</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="issue">103</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<monogr>
+		<title level="m" type="main">Testing and tracking in the UK: A dynamic causal modelling study</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Parr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Zeidman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Razi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Flandin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Daunizeau</surname></persName>
+		</author>
+		<imprint/>
+	</monogr>
+	<note>version 1; peer review: awaiting peer review</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title/>
+	</analytic>
+	<monogr>
+		<title level="j">Wellcome Open Research</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="issue">144</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Bayesian model reduction and empirical Bayes for group (DCM) studies</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Litvak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Oswal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Razi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">E</forename><surname>Stephan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Bcm</forename><surname>Van Wijk</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">128</biblScope>
+			<biblScope unit="page" from="413" to="431" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Dynamic causal modelling of COVID-19</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Parr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Zeidman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Razi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Flandin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Daunizeau</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Wellcome Open Research</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="issue">89</biblScope>
+			<biblScope unit="page">89</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Approximate Bayesian inference in conditionally independent hierarchical models (parametric empirical Bayes models)</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Kass</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Steffey</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Am Stat Assoc</title>
+		<imprint>
+			<biblScope unit="volume">407</biblScope>
+			<biblScope unit="page" from="717" to="726" />
+			<date type="published" when="1989">1989</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<monogr>
+		<title level="m" type="main">Information Theory, Inference and Learning Algorithms</title>
+		<author>
+			<persName><forename type="first">Djc</forename><surname>Mackay</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2003">2003</date>
+			<publisher>Cambridge University Press</publisher>
+			<pubPlace>Cambridge</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Comparing dynamic causal models using AIC, BIC and free energy</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">D</forename><surname>Penny</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">59</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="319" to="330" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Comparing dynamic causal models</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">D</forename><surname>Penny</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">E</forename><surname>Stephan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mechelli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="1157" to="1172" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Variational message passing</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Winn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Bishop</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Machine Learning Research</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page" from="661" to="694" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

@@ -1,0 +1,1790 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Generalizing post-stroke prognoses from research data to clinical data</title>
+				<funder ref="#_sZdNA8d #_yYYbX7s #_ZHcTCAx">
+					<orgName type="full">Wellcome</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Chief Radiologist of the Imaging Unit</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Heads of the Physical Medicine and Rehabilitation Unit (Dra. Roxana Hurtado Hofer)</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Chair of the Local Research Ethics Committee</orgName>
+				</funder>
+				<funder ref="#_gnHJFrZ">
+					<orgName type="full">Medical Research Council</orgName>
+				</funder>
+				<funder ref="#_baQTthz #_rGb82QM">
+					<orgName type="full">unknown</orgName>
+				</funder>
+				<funder ref="#_3AESVS3">
+					<orgName type="full">Neurology Unit</orgName>
+				</funder>
+				<funder ref="#_avPm9ka">
+					<orgName type="full">Stroke Association</orgName>
+				</funder>
+				<funder ref="#_qzWAgEq">
+					<orgName type="full">Chilean National Commission for Scientific and Technological Research (CONICYT)</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Dean of the Faculty of Medicine of Universidad de Concepcion</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Elsevier BV</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2019-10-14">14 October 2019</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="consolidated" source="crossref">
+					<analytic>
+						<author>
+							<persName><forename type="first">Robert</forename><surname>Loughnan</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Cognitive Science</orgName>
+								<orgName type="institution">University of California</orgName>
+								<address>
+									<addrLine>San Diego</addrLine>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Diego</forename><forename type="middle">L</forename><surname>Lorca-Puls</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">UCL Queen Square Institute of Neurology</orgName>
+								<address>
+									<addrLine>12 Queen Square</addrLine>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="department" key="dep1">Department of Speech, Language and Hearing Sciences</orgName>
+								<orgName type="department" key="dep2">Faculty of Medicine</orgName>
+								<orgName type="institution">Universidad de Concepcion</orgName>
+								<address>
+									<settlement>Concepcion</settlement>
+									<country key="CL">Chile</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Andrea</forename><surname>Gajardo-Vidal</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">UCL Queen Square Institute of Neurology</orgName>
+								<address>
+									<addrLine>12 Queen Square</addrLine>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="department" key="dep1">Department of Speech, Language and Hearing Sciences</orgName>
+								<orgName type="department" key="dep2">Faculty of Medicine</orgName>
+								<orgName type="institution">Universidad de Concepcion</orgName>
+								<address>
+									<settlement>Concepcion</settlement>
+									<country key="CL">Chile</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="department">Faculty of Health Sciences</orgName>
+								<orgName type="institution">Universidad del Desarrollo</orgName>
+								<address>
+									<settlement>Concepcion</settlement>
+									<country key="CL">Chile</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Valeria</forename><surname>Espejo-Videla</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="department" key="dep1">Department of Speech, Language and Hearing Sciences</orgName>
+								<orgName type="department" key="dep2">Faculty of Medicine</orgName>
+								<orgName type="institution">Universidad de Concepcion</orgName>
+								<address>
+									<settlement>Concepcion</settlement>
+									<country key="CL">Chile</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Céline</forename><forename type="middle">R</forename><surname>Gillebert</surname></persName>
+							<idno type="ORCID">0000-0001-6686-7262</idno>
+							<affiliation key="aff4">
+								<orgName type="department">Department of Experimental Psychology</orgName>
+								<orgName type="institution">University of Oxford</orgName>
+								<address>
+									<settlement>Oxford</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff5">
+								<orgName type="department">Department of Brain and Cognition</orgName>
+								<orgName type="institution">University of Leuven</orgName>
+								<address>
+									<settlement>Leuven</settlement>
+									<country key="BE">Belgium</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Dante</forename><surname>Mantini</surname></persName>
+							<idno type="ORCID">0000-0001-6485-5559</idno>
+							<affiliation key="aff4">
+								<orgName type="department">Department of Experimental Psychology</orgName>
+								<orgName type="institution">University of Oxford</orgName>
+								<address>
+									<settlement>Oxford</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff6">
+								<orgName type="department">Research Center for Movement Control and Neuroplasticity</orgName>
+								<orgName type="institution">University of Leuven</orgName>
+								<address>
+									<settlement>Leuven</settlement>
+									<country key="BE">Belgium</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff7">
+								<orgName type="laboratory">Functional Neuroimaging Laboratory</orgName>
+								<orgName type="institution">IRCCS San Camillo Hospital Foundation</orgName>
+								<address>
+									<settlement>Venice</settlement>
+									<country key="IT">Italy</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Cathy</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">UCL Queen Square Institute of Neurology</orgName>
+								<address>
+									<addrLine>12 Queen Square</addrLine>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author role="corresp">
+							<persName><forename type="first">Thomas</forename><forename type="middle">M H</forename><surname>Hope</surname></persName>
+							<email>t.hope@ucl.ac.uk</email>
+							<idno type="ORCID">0000-0003-0714-8545</idno>
+							<affiliation key="aff1">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">UCL Queen Square Institute of Neurology</orgName>
+								<address>
+									<addrLine>12 Queen Square</addrLine>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Generalizing post-stroke prognoses from research data to clinical data</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">NeuroImage: Clinical</title>
+						<title level="j" type="abbrev">NeuroImage: Clinical</title>
+						<idno type="ISSN">2213-1582</idno>
+						<imprint>
+							<publisher>Elsevier BV</publisher>
+							<biblScope unit="volume">24</biblScope>
+							<biblScope unit="page">102005</biblScope>
+							<date type="published" when="2019-10-14">14 October 2019</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">445879EFCDEB782040284457E6934981</idno>
+					<idno type="DOI">10.1016/j.nicl.2019.102005</idno>
+					<note type="submission">Received 6 April 2019; Received in revised form 10 September 2019; Accepted 14 September 2019</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-10-16T13:56+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>Stroke Aphasia Prognosis Plasticity Lesion growth</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Around a third of stroke survivors suffer from acquired language disorders (aphasia), but current medicine cannot predict whether or when they might recover. Prognostic research in this area increasingly draws on datasets associating structural brain imaging data with outcome scores for ever-larger samples of stroke patients. The aim is to learn brain-behaviour trends from these data, and generalize those trends to predict outcomes for new patients. The practical significance of this work depends on the expected breadth of that generalization. Here, we show that these models can generalize across countries and native languages (from British patients tested in English to Chilean patients tested in Spanish), across neuroimaging technology (from MRI to CT), and from scans collected months or years after stroke for research purposes, to scans collected days or weeks after stroke for clinical purposes.</p><p>Our results suggest one important confound, in attempting to generalize from research data to clinical data, is the delay between scan acquisition and language assessment. This delay is typically small for research data, where scans and assessments are often acquired contemporaneously. But the most natural, clinical application of these predictions will employ acute prognostic factors to predict much longer-term outcomes. We mitigated this confound by projecting the clinical patients' lesions from the time when their scans were acquired, to the time when their language abilities were assessed; with this projection in place, there was strong evidence that prognoses derived from research data generalized equally well to research and clinical data. These results encourage attention to the confounding role that lesion growth may play in other types of lesion-symptom analysis.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.">Introduction</head><p>Around a third of stroke survivors suffer from acquired language disorders <ref type="bibr" target="#b19">(Mozaffarian et al., 2015)</ref>, or aphasia, yet current medicine cannot tell these people whether and when they might recover <ref type="bibr" target="#b40">(Watila and Balarabe, 2015)</ref>. To try to bridge this gap, researchers have begun to build large databases encoding structural brain imaging and demographic data on patients whose language outcomes are known, aiming to generalize trends learned from these data to new patients <ref type="bibr" target="#b6">(Fridriksson et al., 2013;</ref><ref type="bibr" target="#b9">Halai et al., 2018;</ref><ref type="bibr" target="#b18">Mah et al., 2014;</ref><ref type="bibr" target="#b21">Nachev, 2015;</ref><ref type="bibr" target="#b26">Price et al., 2010;</ref><ref type="bibr" target="#b28">Pustina et al., 2017;</ref><ref type="bibr" target="#b34">Seghier et al., 2016;</ref><ref type="bibr" target="#b45">Yourganov et al., 2016)</ref>. One important question for this work, asks what factors are expected to limit the generalization of the learned trends. In what follows, we address three of the most important, potential restrictions on the generalizability of models predicting language outcomes after stroke -and show that all three can be overcome.</p><p>The first potential restriction follows directly from our focus on language. For pragmatic reasons, research data in this field usually refer to native English-speaking stroke patients -because many of these studies are run in English-speaking countries such as the UK, the USA, and Canada. But the wider stroke survivor population is not so restricted. Post-stroke prognostic models typically work by learning associations between the site(s) and extent of lesion damage in the brain, and the language impairments (and recovery trajectories) consequent to that damage. These associations presumably depend on the functional architecture of language networks in the undamaged brain (e.g., <ref type="bibr" target="#b5">Fridriksson et al., 2018)</ref>. If language networks vary substantially across different native languages, as some studies suggest (e.g., <ref type="bibr" target="#b7">Ge et al., 2015;</ref><ref type="bibr" target="#b39">Wang et al., 2015;</ref><ref type="bibr" target="#b42">Wu et al., 2015)</ref>, then prognostic models trained for one native language will not generalize to other languages. However, if brain networks are substantially similar across languages (e.g., <ref type="bibr" target="#b25">Price, 2012;</ref><ref type="bibr" target="#b33">Rueckl et al., 2015)</ref>, we can hope to be able to successfully apply prognostic models learned for language outcomes in one language, to other languages. We address this question by training our models on data from British, native English-speaking patients, and testing those models on data from Chilean, native Spanish-speaking patients.</p><p>The second potential restriction follows from differences in the pragmatic constraints, which govern neuroimaging data collection in research versus clinical environments. Specifically, research-quality brain scans are usually acquired with structural Magnetic Resonance Imaging (MRI), while clinical scans are often acquired with Computed Tomography (CT). MRI is useful for research purposes because it offers high resolution images with multiple contrasts emphasising different tissue properties. Moreover, so long as participants have no metal in their bodies (e.g. implantable medical devices like cardiac pacemakers; metallic shrapnel; or even certain kinds of tattoo; <ref type="bibr" target="#b32">(Ross and Matava, 2011)</ref>, there is no known risk of MRI to the human body. By contrast, CT is rapid, inexpensive and more readily available in many urgent care settings <ref type="bibr" target="#b17">(Lev, 2003)</ref>. CT can also be performed safely in patients with metal in their bodies, and the small risk associated with the radiation dose involved can often be balanced, favourably, against the immediate clinical needs of a patient suffering from acute neurological trauma. If our prognostic models cannot generalize from MRI to CT, we will struggle to exploit them in clinical practice. We address this risk by training our models with structural MRI data, and testing them with brain data acquired from CT.</p><p>Pragmatic differences between research-and clinically-oriented settings also drive the third potential restriction, which may be the most important of all. Research scans are typically acquired in the chronic phase (&gt;6 months) post-stroke, on or around the same day as patients' language skills are assessed. These are 'chronic-chronic' data: i.e. both brain scans and language assessments are performed contemporaneously, in the chronic phase. Yet the most natural, target application for models learned from these data, is 'acute-chronic': i.e. we want to predict long-term language outcomes given scans acquired acutely, within a week or so after stroke onset. There is no guarantee that prognostic models learned from chronic-chronic data will generalize to acute-chronic data <ref type="bibr" target="#b9">(Halai et al., 2018)</ref>. This is because: (a) the evidence suggests that lesion data, derived from structural MRI, are crucial to credible predictions of language outcomes after stroke <ref type="bibr" target="#b24">(Plowman et al., 2012)</ref>; and (b) the same patient's lesions may appear very different in acute versus chronic scans.</p><p>Stroke lesions have been observed to grow over months or years after stroke onset <ref type="bibr" target="#b22">(Naeser et al., 1998;</ref><ref type="bibr" target="#b36">Seghier et al., 2014)</ref>. This growth has attracted relatively little attention, perhaps because it has not been consistently related to recovery: e.g. lesion growth does not appear to preclude effective recovery from aphasia <ref type="bibr" target="#b22">(Naeser et al., 1998;</ref><ref type="bibr" target="#b36">Seghier et al., 2014)</ref>. One explanation for this, is that this growth reflects structure catching up with function: i.e. the progressive atrophy of brain regions whose functional contribution to cognition has already been disrupted by stroke. But whatever the mechanism, this growth means that the same lesion may look different (bigger) when imaged 5 years post-stroke, than it did when imaged 6 months post-stroke. This is a potentially crucial confound when generalising models learned from chronic lesion data, to acute lesion data. Our design addresses this risk directly, by attempting to generalise prognostic models trained from chronic-chronic data collected for research purposes, to the more clinically significant acute-chronic prediction problem.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.">Materials and methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.">British patients -training set</head><p>British patient data were drawn from the PLORAS database ( <ref type="bibr" target="#b34">(Seghier et al., 2016)</ref>, which associates more than a thousand stroke patients with: (a) demographic data; (b) structural MRI; and (c) language task scores from the Comprehensive Aphasia Test (CAT; <ref type="bibr" target="#b37">(Swinburn et al., 2004)</ref>. Inclusion criteria to the PLORAS database comprise of: (i) a demonstrable previous medical history of stroke, (ii) no record of concomitant neurological or psychiatric illness (e.g. dementia or depression), and (iii) being able to provide written informed consent. Patients were excluded if they were non-native speakers of English, had lesions less than 800 mm 3 in volume (as assessed using our Automatic Lesion Identification (ALI) toolbox; <ref type="bibr" target="#b35">(Seghier et al., 2008)</ref>, or had not completed the 'spoken picture description' task of the CAT. The rationale for excluding patients whose lesions included no single, contiguous volume of at least 800 m 3 was two-fold: (1) this is the default threshold provided by the ALI toolbox; and (2) lower thresholds are more likely to identify lesions in tissue that a trained neurologist would classify as 'preserved'.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.">Chilean patients -test set</head><p>The clinical patient group used to validate our model was a sample of Chilean stroke patients who were recruited from the Physical Medicine and Rehabilitation Unit or the Neurology Unit of the Clinical Regional Hospital Dr. Guillermo Grant Benavente of Concepcion, Chile, after obtaining ethical approval. Each patient underwent a head CT, then on a later date their language skills were assessed with a Spanish translation of the CAT. The CAT was translated into Spanish and administered by two trained speech language therapists fluent in both Spanish and English (D.L.L.-P. and A.G.-V.). The inclusion and exclusion criteria were the same as in the training (British) set.</p><p>Four of the Chilean patients were scanned more than once. In 3/4 cases, both scans were acquired within the first months after stroke onset. In the fourth case, the first scan was at 11 months post-stroke, and the last scan was at 30 months post-stroke. In all cases, we chose the later scans, aiming to minimise the scan-assessment delays for the Chilean patients.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3.">Language task</head><p>For the current study, patients were assessed only on the spoken picture description task of the CAT because it provides the means of obtaining a sample of connected speech with a reliable scoring system. In this task, the participant is shown a picture depicting a complex scene and prompted to verbally describe what is happening for 1 min. The speech sample is then rated based on the total number of appropriate information carrying words (i.e. words that convey exact meaning in the appropriate context and are correctly produced) minus the total number of inappropriate information carrying words (i.e. information carrying words that are incorrectly selected and/or produced), plus syntactic variety (on a 0-6 scale), grammatical wellformedness (on a 0-6 scale) and speed of speech production (on a 0-3 scale). There is no maximum or minimum score for this task, which we chose for the following three main reasons: (i) it is comparatively difficult, so patients with a range of impairments are often also impaired on this task; (ii) it is a reasonable proxy for natural language, because it requires patients to interpret a complex scene and report their interpretation in a coherent, free-form manner; and (iii) the scene depicted in this task reflects an everyday scenario encountered in both Chile and the UK, so should not be particularly sensitive to cultural differences between the two patient groups.</p><p>To ensure consistency in the scoring procedures for the British and Chilean patient samples, co-authors D.L.L.-P. and A.G.-V. thoroughly followed the guidelines provided in the manual of the English version of the CAT, in addition to the more specific ones developed by the PLORAS recruitment team, when rating the speech samples from the Chilean stroke patients. Any scoring issues not directly addressed by these guidelines were extensively discussed between D.L.L.-P. and A.G.-V. until consensus was reached. Subsequently, the difficult-to-rate responses were analysed in conjunction with one of the speech and language therapists who scored the British data before a final score was assigned.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.4.">British imaging data</head><p>T1-weighted structural images were collected using four different MRI scanners (Siemens Healthcare, Erlangen, Germany): 388 patients were imaged on a 3 T Trio scanner, 244 on a 1.5 T Sonata scanner, 184 on a 1.5 T Avanto scanner, and 12 on a 3 T Allegra scanner. For the 1.5 T Avanto scanner, a 3D magnetization-prepared rapid acquisition gradient-echo <ref type="bibr" target="#b20">(Mugler and Brookeman, 1990)</ref> sequence was used to acquire 176 sagittal slices with a matrix size of 256 × 224 yielding a final spatial resolution of 1 mm isotropic: repetition time/echo time/ inversion time = 2730/3.57/1000 ms. For the other three scanners, an optimised 3D modified driven equilibrium Fourier transform sequence <ref type="bibr" target="#b2">(Deichmann et al., 2004)</ref> was used to acquire 176 contiguous sagittal slices with an image matrix of 256 × 224 yielding a final resolution of 1 mm 3 : repetition time/echo time/inversion time = 12.24/3.56/ 530 ms and 7.92/2.48/910 ms at 1.5 T and 3 T, respectively. Pre-processing was achieved using Statistical Parametric Mapping software (SPM12), each image was spatially normalized into Montreal Neurological Institute (MNI) and segmented into lesioned and healthy tissue using a unified normalization-segmentation algorithm <ref type="bibr" target="#b0">(Ashburner and Friston, 2000)</ref> adapted for stroke patients <ref type="bibr" target="#b35">(Seghier et al., 2008)</ref>. This resulted in a binary lesion image for each patient registered in MNI space.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.5.">Chilean imaging data</head><p>CT scans were collected at the Clinical Regional Hospital Dr. Guillermo Grant Benavente of Concepcion, Chile, using a multidetector CT scanner (Aquilion 64; Toshiba America Medical Systems, Illinois, USA). The standard imaging protocol of the Imaging Unit involves the acquisition of a CT scan performed in the horizontal plane with the patient in supine position and holding his/her head stable to avoid motion artefacts during scanning. Overall, 200 axial slices were acquired per session and the scanning parameters were as follows: acquisition mode 32 × 0.5, acquisition volume 1 mm × 0.8 mm, 10-s scan time, 0.75-s rotation time, 120 kVp, 280 mA, HP 27 pitch. The whole brain volume was subsequently reprocessed in the operator console resulting in a total of 30 axial slices with a final resolution of 0.4 × 0.4 × 5 mm. For patients who were scanned more than once, we used each patient's latest scan as this was considered to be most representative of the lesion in the chronic phase.</p><p>Each image was normalized to MNI space using the SPM12 clinical toolbox (<ref type="url" target="https://www.nitrc.org">https://www.nitrc.org</ref> /projects/clinicaltbx) and then segmented into binary images of lesioned tissue using in-house software written in MATLAB based on the procedure outlined in <ref type="bibr" target="#b8">Gillebert et al. (2014)</ref>. 72 CT scans of neurologically intact controls that were collected as part of the Birmingham University Cognitive Screen (<ref type="url" target="http://www.bucs.bham.ac.uk">http://www.  bucs.bham.ac.uk</ref>) were used to derive normative values for healthy brain tissue <ref type="bibr" target="#b8">(Gillebert et al., 2014)</ref>. Two semi-automated procedures were performed to improve the accuracy of this method: (a) the removal of false positive artefacts and (b) the expansion of binary image for underestimated lesions. For 10/59 scans, the conversion of binary lesion images from probability maps underestimated the extent of lesions. These were detected when visually inspecting the automatically identified lesions and finding that voxels surrounding the identified lesion still had abnormally low intensity values when compared with analogous healthy voxels in the contralateral hemisphere.</p><p>A local threshold was selected such that the boarder of the identified lesion extended to voxels that appeared to have similar intensity values to those of the healthy contralateral hemisphere. This had the effect of expanding the size of lesions that were previously being underestimated. Both of these semi-automated procedures were performed by the first author (R.L.) blind to the language scores of interest.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.6.">Lesion encoding and prognostic model predictors</head><p>In order to reduce the dimensionality of the imaging data, Principal Component Analysis (PCA) was performed on the lesion images. We simultaneously performed PCA reduction of the binary images (encoding the presence = 1 or absence = 0 of a lesion) for both British and Chilean patients, as such we had to ensure the binary images were of the same resolution. We used SPM's re-slice function on the Chile binary images to match to the voxel size of the British binary images (2 mm x 2 mm x 2 mm). We then concatenated all of the images into a single matrix (patients × voxels). As an effective mask we excluded all voxels with fewer than 10 patients having an identified lesion -both lesion identification algorithms only considered lesioned voxels within a whole brain mask. This resulted in 139,794 voxels. We then performed PCA on this matrix using singular value decomposition in Matlab2017a, without performing rotation of the resulting components. From the results, we selected components that individually explained at least 1% of the variance in the spatial distribution of lesions: this resulted in a total of 12 principal components, explaining a total of 62% of the variance. Along with lesion volume, these 12 components formed 13 lesion predictors. We also used 2 non-lesion predictors: age at stroke and time between stroke and assessment, for a total of 15 predictors for each model.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.7.">Analyses</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.7.1.">Study 1: simple prediction</head><p>In this study, we used the British patient data to train a prognostic model, then used the model to predict the language scores of our separate sample of Chilean patients. Prognostic models were trained with a Gaussian Process regression model with default hyper-parameters, as specified for Matlab 2017a. These include (i) a squared exponential kernel function; (ii) an initial length scale = the mean of the standard deviations of the predictors (= 1, because all predictors were standardised prior to learning); and (iii) setting the signal standard deviation to the standard deviation of the responses divided by the square root of 2. We chose this inducer because it has recently been shown to perform well in this domain <ref type="bibr" target="#b13">(Hope et al., 2018)</ref>, and at least in our experience, procedures that employ more focused hyperparameter optimisation confer at best minor predictive advantages (in this domain) when performed in a properly nested manner.</p><p>To generate predictions within the British patient training set we performed 10-fold cross validation 100 times, taking the average over the 100 repetitions to be each patient's prediction. When generating predictions for the test set (Chilean patients) we used the whole training set to train the models: i.e. modelling the way we hope and expect such models might be employed in practice. We then compared the two groups by contrasting their prediction errors: significant group differences imply that our predictions are inconsistent across the two groups.</p><p>Our experience is that prediction errors are often correlated with empirical task scores in these analyses (e.g. <ref type="bibr" target="#b14">(Hope et al., 2013)</ref>: predictive models tend to over-estimate the lowest empirical scores, and under-estimate the highest empirical scores. This is consistent with the results actually observed for the British patients' predictions (see the Results sub-section 'Study 1′). Since there was also a significant difference between the patient groups' empirical task scores, this raises the possibility that apparent group differences in prediction errors may be explained by that difference in empirical task scores. To account for this, we employed 'empirical task score' as a covariate of no interest in the comparisons. Our Frequentist test for group differences was a t-test on the coefficient of group as a categorical predictor of prediction error in a general linear model, which also included empirical task score as a scalar predictor. And we also employed a Bayesian ANOVA <ref type="bibr" target="#b41">(Wetzels et al., 2012)</ref> to test for group differences, with patient group as a single factor with two levels (British versus Chilean), and the dependent variable defined as the residuals of prediction errors after regressing out empirical task scores. The Matlab script used to run this comparison (which merely implements the procedure described by its authors), is available at: [<ref type="url" target="https://github.com/robloughnan/PostStrokeLanguagePrediction_NeuroimageClinical">https://github.com/robloughnan/  PostStrokeLanguagePrediction_NeuroimageClinical</ref>].</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.7.2.">Lesion growth analysis</head><p>On the basis of our prior work <ref type="bibr" target="#b36">(Seghier et al., 2014)</ref>, we hypothesized that the most significant confound between these two groups might follow from the delay between scan acquisition and language assessment. For most of the British patients, this delay was small (92% &lt; 1 week), whereas it was typically large (all &gt;1 month; 33/ 59 &gt; 6 months) for the Chilean patients. Since it has been shown that lesions appear to grow gradually over years post-stroke <ref type="bibr" target="#b36">(Seghier et al., 2014)</ref>, we decided to control for the confound by modelling that growth directly: using the longitudinal imaging data from the British patients to learn a series of lesion growth functions (1 for each lesion principal component and another for total lesion volume), and using the learned functions to project each Chilean patient's lesion to the date of their language assessment.</p><p>Our training data consisted of 142 English-speaking patients for whom we had repeated longitudinal MRI scans. The growth functions were learned with a linear inducer, with time post-stroke log-transformed to ensure a power relationship between lesion growth and time post-stroke, as previously reported <ref type="bibr" target="#b36">(Seghier et al., 2014)</ref>. Each observation in the training data included all of the 'lesion-predictors' (i.e. 12 principal components plus lesion volume), together with: (a) the time post-stroke at which they were first assessed; and (b) the time post-stroke at which the last scan was acquired for that same patient. The response variable for each model was the lesion variable, acquired at that second time-point, that we wanted the model to predict (i.e. one of the 12 principal components, or lesion volume). We trained a total of 13 separate models, to predict each of the 13 lesion-variables from these training data. Lesion projection involved applying all 13 models to project the lesion-predictors forward/backward to the desired times post-stroke. The Matlab scripts used to implement this procedure are available at [<ref type="url" target="https://github.com/robloughnan/PostStrokeLanguagePrediction_NeuroimageClinical">https://github.com/  robloughnan/PostStrokeLanguagePrediction_NeuroimageClinical</ref>]. Armed with those projected lesions, we could then employ the same group comparison analysis as described previously, hoping to see more consistent prediction errors across the two patient groups.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.7.3.">Validating the lesion growth functions</head><p>Our hypothesis, on observing the apparently consistent (positive)</p><p>bias in our predictions from Study 1, was that the bias followed from group differences in the delays between scan acquisition and language assessment. Specifically, our British patients' scans and assessments were usually conducted contemporaneously (92% within a week), whereas the Chilean patients' language assessments were usually conducted much later than their scans. Models learned from contemporaneous data may be expected to learn contemporaneous lesionsymptom associations: i.e. associations between a given lesion and a specified language score 'now'. By projecting the Chilean patients' lesions to the dates of their language assessments, in Study 2, we hoped to mitigate the group difference, improving the predictions. The success of study 2 begged a further question, of whether we could improve other predictions using the same approach.</p><p>To answer this question, we ran a further study (Study 3), selecting: (a) a training sample of British patients that might maximise any implicit bias in favour of contemporaneous lesion-symptom associations (i.e. with small scan-assessment delays); and (b) a testing sample that might maximally illustrate the effect of that bias (i.e. with large scanassessment delays). We predicted that confounds introduced by scanassessment delays should plateau with longer delays because the rate of growth decreases with increasing time post-stroke <ref type="bibr" target="#b36">(Seghier et al., 2014)</ref>. In turn, this implies that the impact of lesion-projection, used to minimise those confounds, should be more subtle in more chronic samples (i.e. the British patients) than in more acute samples (i.e. the Chilean patients). Our subsample selection, in Study 3, aimed to account for this more subtle signal. Our subsample selection, in Study 3, aimed to maximise this more subtle signal. In both Studies 2 and 3, we employed a one-tailed Wilcoxon Signed Rank test on absolute prediction errors for pre-versus post-lesion growth predictions (smaller absolute errors imply better predictions).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.">Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.1.">Patient samples</head><p>Our training set included 828 British stroke patients (251 women; age at stroke onset median (interquartile range or IQR) = 57.2 (18.2) years; months between stroke and behavioural assessment median (IQR) = 34.1 (57.2); days between scan and behavioural assessment median (5-95 percentile range) = 0 (5), and our test set included 59 Chilean stroke patients (26 women; age at stroke onset median (IQR) = 58.2 (15.2) years; months between stroke and behavioural assessment median (IQR) = 8 (14.8); days between scan and behavioural assessment median (5-95 percentile range) = 217 (968.4)). 346 British patients were assessed as suffering from significant, aphasic impairment in the language task: i.e. their scores would put them in the bottom 5% relative to a distribution of scores in the same task, from controls <ref type="bibr" target="#b37">(Swinburn et al., 2004)</ref>. Using the same impairment threshold, 46 Chilean patients would be assessed as impaired; however, this judgment can only properly be made by reference to a Chilean control The Chilean patients' scores were significantly lower than the British patients' scores (independent sample t-test: t (885) = 6.64, p &lt; .001) because the British sample included patients who did not have language impairments at test. distribution of scores. Work to acquire these scores is ongoing.</p><p>Lesion frequency images for each patient group are displayed in Fig. <ref type="figure" target="#fig_0">1A</ref> and B respectively. The median (IQR) lesion volume for the Chilean patients was 4541 (8242) voxels, and for the British patients was 5267 (12,567) voxels. Notably, we had longitudinal scan and assessment data for 142/828 British patients (months from stroke to first visit was median (IQR) = 34.9 (54.0); months between visits was median (IQR) = 19.7 (35.5)). Only these patients' first scans contribute to the lesion frequency images in Fig. <ref type="figure" target="#fig_0">1B</ref>. Fig. <ref type="figure" target="#fig_0">1C</ref> displays the empirical task (spoken picture description) scores for both patient groups.</p><p>Since our main interest here was in model generalization rather than group comparisons, we did not attempt to match these patient groups in a case-controlled manner. Nevertheless, two potentially important differences, between the patient groups, were observed. First, the Chilean patients had lower scores, as a group, than the British patients (see Fig. <ref type="figure" target="#fig_0">1</ref>). Second, as expected, most of the British patients' scans were acquired contemporaneously with their language assessments (92% &lt;1 week), whereas the delay between scan and assessment was longer (all &gt;1 month; 33/59 &gt;6 months) for the Chilean patients.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2.">Study 1: simple prediction</head><p>Predicted task scores were calculated for the British patients via 100 times 10-fold cross-validation. For the Chilean patients, these predictions were made by a single model, trained on the whole of the British patient dataset. Predictions for both groups are displayed in Fig. <ref type="figure" target="#fig_1">2</ref>. Correlations between predicted and empirical task scores were strong in both groups (British: r = 0.71, p &lt; .001 Chilean: r = 0.68, p &lt; .001), and not significantly different across the groups (Fisher r-to-z transform; z = 0.42, p = .67). As expected (see the Methods), prediction errors for the British patients were correlated with empirical task scores (r = 0.71, p &lt; .001), with lower empirical scores tending to be overestimated, and higher empirical scores tending to be under-estimated. Consistent with this, the predictions for the Chilean patients, whose empirical scores tended to be lower, are also generally positively biased (i.e. higher than the empirical task scores). Nevertheless, the group difference in prediction errors was significant even when differences in empirical task scores were taken into account: (general linear model with prediction error as the dependent variable: empirical score: t (844) = 30.1, p &lt; .001; patient group: t(884) = -4.21, p &lt; .001).</p><p>In other words, while our prognostic model distinguishes better outcomes from worse outcomes equally well across the two patient groups, there is nevertheless evidence of inconsistency in the predictions made across those groups. We can quantify this in Bayesian terms with a Bayesian ANOVA <ref type="bibr" target="#b41">(Wetzels et al., 2012)</ref>, with patient group as a single factor with two levels (British or Chilean), and the residuals of the prediction errors after regressing out empirical task score, as the dependent variable. The result indicates that there is modest evidence in favour of inconsistency across the patient groups: Bayes Factor = 4.9, so nearly five times as much evidence for inconsistency as for consistency.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.3.">Study 2: prediction accounting for scan-assessment delays</head><p>As mentioned previously, our two patient groups are significantly different in terms of the delays patients experienced between scan acquisition and language assessment: the test set is acute-chronic, whereas the training set is chronic-chronic. One potentially confounding difference between these two scenarios, follows from evidence that lesions tend to grow gradually over time post-stroke <ref type="bibr" target="#b36">(Seghier et al., 2014)</ref>. Larger lesions are typically associated with worse language outcomes <ref type="bibr" target="#b24">(Plowman et al., 2012)</ref>, and we would expect the same lesion to appear larger, in the chronic phase post-stroke, than it did in the acute phase. When generalizing lesion-deficit associations learned from chronic scans to acute scans, we therefore run the risk of making overoptimistic predictions.</p><p>To mitigate this confound, we learned 'lesion growth' functions from the longitudinal neuroimaging data available for 142/828 of the British patients. Separate functions were learned for each of the (12) principal components that were employed to encode patients' lesions in Study 1, and also for lesion volume, for a total of 13 models (see the Methods for more details). In internal cross-validation, all but one of these functions yielded correlations between predicted and empirical responses (principal components and lesion volume variables) &gt;0.9; the exception was the model for component 5, where the correlation coefficient was 0.71. In each case, the standard deviations of the prediction error distributions was &lt;10% of the range of the response variable. In other words, there were consistent signals to find in the British patients' longitudinal neuroimaging data. In line with prior reports (from an overlapping sample; <ref type="bibr" target="#b36">(Seghier et al., 2014)</ref>, the median rate of growth in lesion volume was ∼4.5 cm 3 (∼7.5%) per year, though growth also slowed with increasing time post-stroke: the correlation between log(time post-stroke at first scan) and subsequent growth rate = -0.38, p &lt; .001.</p><p>Having learned these functions, we used them to project the Chilean patients' lesions forward to the times post-stroke at which their speech skills were assessed. Next, we used the same prognostic model as employed in Study 1 to predict the Chilean patients' task scores (again). The correlation coefficient between empirical and predicted scores, after lesion growth, was 0.63 (p &lt; .001). Fig. <ref type="figure" target="#fig_2">3A</ref> shows how the predictions differed before and after lesion projection. Most patients' predictions move closer to the diagonal line representing zero prediction error, and this represents a significant improvement in prediction accuracy (i.e. reduction in prediction error): one tailed Wilcoxon Signed Rank test on absolute prediction errors with vs without lesion growing (Z = 4.62, p &lt; .001). Moreover, the lesion projection also extinguishes the group difference identified in Study 1: i.e. 'patient group' is no longer significantly related to speech score prediction errors, once 'empirical task score' is taken into account (empirical score: t (884) = 30.6, p &lt; .001; patient group: t(884) = 0.91, p = .36). Using the same Bayesian ANOVA as employed in Study 1, the resulting Bayes Factor = 0.0017: i.e. the evidence for consistency is nearly 600 times (1/ 0.0017 = 596) stronger than for inconsistency here.</p><p>As a further check on those lesion-growth models, we considered what the effect might have been of growing the Chilean patients' lesions either less or more than was actually required to traverse their empirical delays between scan acquisition and language assessment. Considering lesion growth over a range from 10% to 1000% of those empirical delays, we repeated all of the analyses just described: i.e. growing the patients' lesions by the specified amount; using the prognostic model from Study 1 to make new predictions; regressing empirical task score out of the prediction errors, and using our Bayesian ANOVA <ref type="bibr" target="#b41">(Wetzels et al., 2012)</ref> to measure any residual group effects. The results are displayed in Fig. <ref type="figure" target="#fig_2">3B</ref>: the amount of lesion growth required to traverse the empirical delays between scan and behavioural assessment (x-axis = 1) is close to the optimum amount of growth required to maximise consistency across the patient groups (i.e. to minimise log Bayes Factor for the comparison). In other words, our lesion growth models exhibit an encouraging degree of specificity: they make the patient groups consistent only when used to 'grow' the Chilean patients' lesions to roughly the right extent.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.4.">Study 3: external validation of the lesion growth models</head><p>Study 2 demonstrates that we can improve the Chilean patients' predictions, significantly, by projecting their lesions to the dates of their language assessments. As further confirmation that the lesion projection models apply generally, rather than specifically to this particular patient sample, we asked whether we could use the same lesion-growth functions to improve our predictions for those British patients whose delays between scan acquisition and language assessment were also unusually long.</p><p>We ran this analysis by partitioning the British patients based on their own delays between scan acquisition and language assessment: distinguishing a training sample, whose delays were all less than a week (759 patients), from a test sample, whose delays were more than a year (17 patients). We then ran the same analyses as in Studies 1 and 2: i.e. training a model with the 759 patients; predicting spoken picture description scores for the test sample of 17 patients; projecting the 17 patients' lesions to the dates of their language assessments; and making new predictions for the same 17 patients. Critically, in this case we are projecting lesions identified automatically from MRI, rather than lesions identified semi-automatically from CT (as described in the Methods), as in Study 2. We are also projecting most of the British patients' lesions backwards in time post-stroke, rather than forwards, as in Study 2.</p><p>Nevertheless, the lesion projection process still significantly improves our predictions: Wilcoxon Signed Rank Test on the absolute prediction errors; z = 1.75, p = .03; see Fig. <ref type="figure" target="#fig_3">4</ref>. This is evidence that our lesion growth models may apply generally, rather than specifically to the Chilean patient sample who first motivated their use.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.">Discussion</head><p>We began by asking whether prognostic models trained with stroke patient data could generalize to patients from another country (UK vs. Chile), with a different native language (English vs. Spanish), who were scanned at different times post-stroke (mainly chronic for British patients, and mainly acute for the Chilean patients), with different neuroimaging technology (MRI vs. CT), collected for different purposes (research vs. clinical). Perhaps surprisingly, given all of these differences between the two groups, our results suggest that models trained on one group can indeed generalize to the other.</p><p>Even before we modelled lesion growth, our prognostic models were distinguishing better from worse language outcomes approximately equally well in both datasets; correlations between predicted and The effect of less or more lesion growth (than empirically required), on the consistency of the prediction errors across the groups. More negative log Bayes Factors indicate stronger support for consistency; this support is moderately strong below the dotted line, and very strong below the dashed line <ref type="bibr" target="#b16">(Jeffreys, 1961)</ref>. empirical task scores: r = 0.71 and r = 0.68 for the British and Chilean patients, respectively. This suggests that the language networks recruited by (neurologically intact) English and Spanish speakers are substantially similar.</p><p>Nevertheless, there was moderate evidence against consistency across the two datasets in those predictions (Bayes Factor = 4.9). Our hypothesis was that this occurred due to differences in the delay between scan acquisition and language assessments across the two groups, and our results support that hypothesis. Using longitudinal neuroimaging data from the British patients, we learned a set of 'lesion growth functions', and used them to project the Chilean patients' lesions forward to the dates of their language assessments. Having grown the lesions, there is 'very strong' <ref type="bibr" target="#b16">(Jeffreys, 1961)</ref> evidence for consistency (Bayes Factor ∼600) in the predictions made across the two patient groups -even though only the British patient sample was used to train the prognostic model.</p><p>Our lesion growth models are still a work in progress; we are not claiming to have found the best or right way to model this change. Nevertheless, our results do suggest both that the change is worth capturing, and that our models do capture it to some extent. First, the models appeared to predict lesion growth relatively well within the longitudinal neuroimaging dataset that we used to train them; this implies that there is a systematic signal here to be found. Second -our main result -we could use those lesion growth models to demonstrate consistency between the predictions for our British and Chilean patients' language task scores. Crucially, the lesion growth models were also at least somewhat specific: the amount of growth required to traverse the Chilean patients' empirical delays between scan and assessment is close to the amount of growth which maximised consistency across the groups (see Fig. <ref type="figure" target="#fig_2">3B</ref>). And finally, we could use the same growth models to significantly improve our prognoses for those British patients whose own delays between scan and language assessment were unusually long (Fig. <ref type="figure" target="#fig_3">4</ref>). This suggests that our lesion growth models might be capturing a real, generally applicable feature of lesionsymptom data.</p><p>Past reports of gradual lesion growth, over time post-stroke, have emphasised that stroke survivors' behavioural skills often improve regardless of that growth <ref type="bibr" target="#b22">(Naeser et al., 1998;</ref><ref type="bibr" target="#b36">Seghier et al., 2014)</ref>. Growing lesions do not imply worsening behavioural skills, which suggests that recovery can recruit neural tissue far from the periphery of the original lesion cavity, for example in the preserved right hemisphere after left hemisphere stroke <ref type="bibr" target="#b4">(Forkel et al., 2014;</ref><ref type="bibr" target="#b12">Hope et al., 2017;</ref><ref type="bibr" target="#b43">Xing et al., 2015)</ref>. To the extent that this is true, it begs the question of why our lesion growth models result in improved predictions. We suggest that this is because lesion growth is implicitly captured by the prognostic models that we learned from the British patients, because most of those patients' scans and language assessments were conducted contemporaneously (92% within 1 week), and because time post-stroke is a consistent feature of our models <ref type="bibr">(Hope et al., 2015a</ref><ref type="bibr" target="#b13">(Hope et al., , 2018</ref><ref type="bibr" target="#b14">(Hope et al., , 2013))</ref>.</p><p>Quite what drives these changes, remains an open question, to which there may be more than one answer. We have learned lesion growth functions from MRI scans taken years after stroke onset and applied them, apparently successfully, to CT scans taken hours or days after stroke. This suggests that we are not just capturing some longitudinal artefact of any particular neuroimaging technology. However while our growth functions are continuous, this need not imply that there is a single, continuous neurophysiological process which drives the modelled change. Two of the best studied mechanisms of lesion change -the necrosis of initially preserved but still hypoperfused neural tissue, and the replacement of that necrotic tissue by a fluid-filled cavity ('cavitation') -may well be important in the acute phase <ref type="bibr" target="#b30">(Rekik et al., 2012)</ref>, but probably cannot explain change over years. In perhaps the first systematic study of this longer term change, Naeser and colleagues <ref type="bibr" target="#b22">(Naeser et al., 1998)</ref> asserted that the mechanisms that drive it 'are not understood', but speculated that it may be caused by: (a) Wallerian degeneration (along white matter tracts connected to damaged tissue); (b) chronic hypoperfusion of the tissue adjacent to the lesion, leading to gradual neural atrophy; and/or (c) 'other small vessel involvement', the notion that chronic hypoperfusion may occlude other small vessels, spreading its effect beyond perilesional tissue. As far as we know, no more definite answers to this question have since been proposed.</p><p>Another open question follows from the practice, which is nearly ubiquitous in lesion-behavior mapping, of reporting analyses of groups of patients who are very variable in time post-stroke <ref type="bibr" target="#b1">(Butler et al., 2014;</ref><ref type="bibr" target="#b3">Del Gaizo et al., 2017;</ref><ref type="bibr" target="#b4">Forkel et al., 2014;</ref><ref type="bibr" target="#b5">Fridriksson et al., 2018;</ref><ref type="bibr" target="#b23">Pani et al., 2016;</ref><ref type="bibr" target="#b28">Pustina et al., 2017;</ref><ref type="bibr" target="#b38">Tak and Jang, 2014;</ref><ref type="bibr" target="#b44">Xing et al., 2016;</ref><ref type="bibr" target="#b45">Yourganov et al., 2016;</ref><ref type="bibr" target="#b46">Zhang et al., 2014)</ref>. Our results suggest that lesion change over time post-stroke may confound lesion-similarity analyses, which are implicit in most (mass univariate and multivariate) lesion-behavior mapping methods. Indeed, when considered together with emerging evidence that real behavioural change in aphasia also continues over years after stroke onset <ref type="bibr" target="#b10">(Holland et al., 2017;</ref><ref type="bibr" target="#b12">Hope et al., 2017)</ref>, the implication is that lesion-behavior mapping studies of aphasia after stroke may better be interpreted as snapshots of a dynamic system, rather than as incrementally more accurate approximations to some fixed ground truth <ref type="bibr" target="#b3">(Del Gaizo et al., 2017;</ref><ref type="bibr" target="#b5">Fridriksson et al., 2018;</ref><ref type="bibr" target="#b27">Pustina et al., 2018;</ref><ref type="bibr" target="#b45">Yourganov et al., 2016)</ref>. Quite how dynamic these systems really are, and as a consequence how significant are any confounds that this change may introduce, remains to be seen; these questions can best be answered with longitudinal studies.</p><p>One caveat to these results is that, despite their apparent specificity, our lesion growth models might exert only an accidental effect: i.e. rectifying a predictive bias that actually emerges for a different reason. For example, the Chilean and British patients' lesions were segmented from different imaging modalities (CT vs. MRI), with different methods; we took deliberate care to ensure that the Chilean patients' lesions were not under-estimated (as described in the Methods), but we cannot completely rule out the potential for residual bias. Similarly, the Chilean patients' language skills naturally could not be assessed in exactly the same way as the British patients' skills, because the two groups spoke different native languages. Again, we devoted significant effort to mitigating this confound, as described in the Methods: i.e. focusing on a task involving stimuli that are common in both the UK and Chile, and using two clinically trained, native Spanish speaking (and fluent English speaking) speech and language therapists to implement the scoring. But despite our best efforts, it is still conceivable that our language assessments were simply more difficult, for the Chilean patients, than they were for the British patients. Notably, the Chilean patients were referred to us by the staff who were delivering ongoing treatment to them, which in itself will likely bias the sample towards those with significant, enduring impairments (i.e. which still need treatment).</p><p>Our analyses suggest that differences in prediction errors across the two groups are not simply a function of group-differences in aphasic symptom severity at test time. This is because: (a) we control for those differences, explicitly, in our analyses; and (b) our lesion growth functions appear to explain those residual differences well (Study 2), and also to improve the predictions we make in independent data (Study 3). It remains to be seen whether they will perform as expected in further validation studies. One test of that broader performance, would be to repeat the experiments reported here for scores in a wider variety of language tasks, emphasising different language skills; this work is ongoing.</p><p>Similarly, the results presented here do not guarantee that our models will generalize across every language. For example, it seems reasonable to expect that cross-language variability in functional anatomy might be less significant for Spanish versus English, than for Chinese versus English. Notably, that latter comparison drives most reports of language-specific functional architecture in the brain (e.g., <ref type="bibr" target="#b7">Ge et al., 2015;</ref><ref type="bibr" target="#b39">Wang et al., 2015;</ref><ref type="bibr" target="#b42">Wu et al., 2015)</ref>. In the same vein, it is possible that our models are not sensitive to these differences because they encode lesion location information in a relatively coarse way, as principal components. This kind of coarse encoding has been shown to be approximately as effective as more detailed encodings in lesiondeficit models <ref type="bibr" target="#b29">(Ramsey et al., 2017)</ref>, but there are also reports that much higher resolution encodings can be beneficial <ref type="bibr" target="#b31">(Rondina et al., 2016)</ref>. If the latter is true, then enhanced, single-language prognostic performance might depend on increased sensitivity to subtle differences in premorbid language networks, which may in turn reduce cross-language generalization.</p><p>More broadly, we cannot really know how widely these prognostic models will generalize, unless and until we test them more widely: i.e. with more and larger independent datasets, capturing more of the true variability of the stroke survivor population as a whole. First, our training and testing results were based on, and thereby limited to, patients whose lesions were larger than 800 mm 3 . This has been our default criterion in many past studies <ref type="bibr">(Hope et al., 2015a</ref><ref type="bibr" target="#b12">(Hope et al., , 2017</ref><ref type="bibr" target="#b13">(Hope et al., , 2018</ref><ref type="bibr" target="#b14">(Hope et al., , 2013</ref><ref type="bibr">(Hope et al., , 2015b))</ref>, and the same applies to Chilean patients. Nevertheless, setting a minimum lesion volume threshold of 800 mm 3 resulted in the exclusion of approximately 7% of the patients (147) in the PLORAS database, from which the British patients were drawn for this study. Of note, 27 of these patients exhibited at least some language impairment at test time, which indicates the exclusion does leave some examples of aphasic performance unexplained. In addition, the requirement to provide written informed consent, in our study as in almost all others, will tend to impose a selection bias on research samples, because older and/or more severely impaired patients are less likely to grant it (or be able to grant it). Quite how to best to circumvent or minimise this barrier to clinical investigation in this domain, remains an open question.</p><p>Our questions, in this work, were: (a) whether models learned from research 'chronic-chronic' data could be applied to clinical <ref type="bibr">'acutechronic' data; and (b)</ref> if not, why not? These questions are important because most research studies in this area are expressly motivated by the claim that their results are, or might be, clinically relevant. Having identified an apparently systematic bias in the predictions made, for clinical data, by models trained with research data, we sought to explain that bias as a function of lesion growth over time post-stroke. That we can, apparently, mitigate the bias by modelling lesion growth, is evidence that the bias is driven by lesion growth. But while the correction appears effective, and might well be improved over time, a correctable bias is still a bias. We are not suggesting that training with research scans, via lesion projection, will or should supplant training clinically applicable models with clinical acute scans. Nevertheless, we hope that our results will encourage further study of whether and how lesion growth might confound lesion-symptom analyses, and the development of better models of how, why, and what lesion growth occurs over years after stroke.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Fig. 1 .</head><label>1</label><figDesc>Fig. 1. Lesion overlap maps and histograms of spoken picture description scores. Lesion overlap maps for (A) British and (B) Chilean datasets are shown in axial slices (numbers above indicate z co-ordinates in MNI space; the left side of each slice is the left side of the brain). The colour scale represent the number of patients with overlapping lesions at each given voxel. (C) Histogram of Spoken Picture Description task scores for British and Chilean datasets.The Chilean patients' scores were significantly lower than the British patients' scores (independent sample t-test: t (885) = 6.64, p &lt; .001) because the British sample included patients who did not have language impairments at test.</figDesc><graphic coords="4,37.59,593.13,360.00,144.45" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Fig. 2 .</head><label>2</label><figDesc>Fig. 2. Basic prediction results. Empirical vs. Predicted scores for the British (A) and Chilean (B) datasets; in each case, perfect predictions would lie on the black diagonal lines. It can be seen that most of the points for the Chilean dataset lie above the black line indicating the model is predicting patients to perform better than they actually do. Mean (standard deviation) prediction errors: British = 0.02 (13.44); Chilean = 14 (11.93).</figDesc><graphic coords="5,37.59,558.26,313.20,180.00" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Fig. 3 .</head><label>3</label><figDesc>Fig. 3. The effects of lesion projection. (A) Predictions of task scores for Chilean patients before (black dots) and after (grey crosses) growing lesions to the same day as the behavioural assessment. Solid black line indicates line of perfect predictions. The mean (standard deviation) prediction error after growth was 7.87(12.53). (B)The effect of less or more lesion growth (than empirically required), on the consistency of the prediction errors across the groups. More negative log Bayes Factors indicate stronger support for consistency; this support is moderately strong below the dotted line, and very strong below the dashed line<ref type="bibr" target="#b16">(Jeffreys, 1961)</ref>.</figDesc><graphic coords="6,37.59,56.63,324.00,152.40" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Fig. 4 .</head><label>4</label><figDesc>Fig.4. British patient absolute prediction error, after growth vs. before growth: Prediction errors are compared for British imaging data, with and without projection (i.e. before and after lesion growth) to be contemporaneous with their language scores. Any point which lies on the solid black line represents a patient whose predictions did not change with projection, points below the black line indicate patients whose predictions were more accurate after lesions were projected, through time, to be contemporaneous.</figDesc><graphic coords="6,350.53,509.58,163.20,161.55" type="bitmap" /></figure>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgments</head><p>For the <rs type="institution">British</rs> component of the project, we thank <rs type="person">Tom Schofield</rs>, <rs type="person">Jenny Crinion</rs>, <rs type="person">Sue Ramsden</rs> and <rs type="person">Andre Selmer</rs> for setting up the patient database; <rs type="person">Louise Lim</rs>, <rs type="person">Rachel Bruce</rs> and <rs type="person">Zula Haigh</rs> for setting up the language testing procedures; and the PLORAS recruitment team for their help collecting the data.</p><p>For the Chilean component of the project, we thank the <rs type="funder">Heads of the Physical Medicine and Rehabilitation Unit (Dra. Roxana Hurtado Hofer)</rs>, <rs type="funder">Neurology Unit</rs> (<rs type="person">Dr. Patricio Soto Jara</rs>), and <rs type="person">Imaging Unit</rs> (<rs type="person">Dr. Martin Einersen Artigues</rs>) of the <rs type="grantName">Clinical Regional Hospital Dr. Guillermo Grant Benavente of Concepcion</rs>; the <rs type="funder">Chair of the Local Research Ethics Committee</rs> (<rs type="person">Dra. Maria Antonia Bidegain Santolalla</rs>); the <rs type="funder">Dean of the Faculty of Medicine of Universidad de Concepcion</rs> (<rs type="person">Dr. Raul Gonzalez Ramos</rs>); the <rs type="funder">Chief Radiologist of the Imaging Unit</rs> (<rs type="person">Mr. Pablo Bustos Contreras</rs>) who provided the neuroimaging data; and the <rs type="institution">Chief Nurse of the Physical Medicine and Rehabilitation Unit (Ms. Nicolle Luna Escalona)</rs> who oversaw the recruitment process.</p><p>We also thank the <rs type="institution">Birmingham University Cognitive Screen</rs> recruitment team for their help with the CT data collection in neurologically intact patients.</p><p>Last but not least, we would like to thank the stroke survivors (and their relatives) who participated in the study.</p></div>
+			</div>
+			<div type="funding">
+<div><p>Funding: This study was supported by the <rs type="funder">Medical Research Council</rs> (<rs type="grantNumber">MR/M023672/1</rs>), <rs type="funder">Wellcome</rs> (<rs type="grantNumber">091593/Z/10/Z</rs>, <rs type="grantNumber">205103/Z/16/Z</rs> and <rs type="grantNumber">101253/A/13/Z</rs>), and the <rs type="funder">Stroke Association</rs> (<rs type="grantNumber">TSA PDF 2017/02</rs>; <rs type="grantNumber">TSA 2014/02</rs>). Co-authors D.L.L.-P. (<rs type="grantNumber">CONICYT BECAS-CHILE 72140131</rs>) and A.G.-V. (<rs type="grantNumber">CONICYT BECAS-CHILE 73101009</rs>) were funded by the <rs type="funder">Chilean National Commission for Scientific and Technological Research (CONICYT)</rs> through its scholarship scheme for graduate studies abroad. The funders had no participation in the design and results of this study.</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_3AESVS3">
+					<orgName type="grant-name">Clinical Regional Hospital Dr. Guillermo Grant Benavente of Concepcion</orgName>
+				</org>
+				<org type="funding" xml:id="_gnHJFrZ">
+					<idno type="grant-number">MR/M023672/1</idno>
+				</org>
+				<org type="funding" xml:id="_sZdNA8d">
+					<idno type="grant-number">091593/Z/10/Z</idno>
+				</org>
+				<org type="funding" xml:id="_yYYbX7s">
+					<idno type="grant-number">205103/Z/16/Z</idno>
+				</org>
+				<org type="funding" xml:id="_ZHcTCAx">
+					<idno type="grant-number">101253/A/13/Z</idno>
+				</org>
+				<org type="funding" xml:id="_avPm9ka">
+					<idno type="grant-number">TSA PDF 2017/02</idno>
+				</org>
+				<org type="funding" xml:id="_baQTthz">
+					<idno type="grant-number">TSA 2014/02</idno>
+				</org>
+				<org type="funding" xml:id="_rGb82QM">
+					<idno type="grant-number">CONICYT BECAS-CHILE 72140131</idno>
+				</org>
+				<org type="funding" xml:id="_qzWAgEq">
+					<idno type="grant-number">CONICYT BECAS-CHILE 73101009</idno>
+				</org>
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data analysis code</head><p>Scripts used in this analysis are available at: <ref type="url" target="https://github.com/robloughnan/PostStrokeLanguagePrediction_NeuroimageClinical">https://github.com/  robloughnan/PostStrokeLanguagePrediction_NeuroimageClinical</ref> Data and materials availability: Analysis code are available on request from T.M.H.H.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Author contributions: All authors conceived the study. C.J.P. acquired the funding to collect both datasets, and to ensure anonymized access to them. D.L.L.-P., A.G.-V. and V.E.-V. set up the Chilean component of the project. T.M.H.H. and R.L. designed the statistical analysis methods, and R.L. implemented those methods. T.M.H.H., R.L. and C.J.P. interpreted the data. T.M.H.H. and R.L. led the writing of the manuscript, though all authors contributed to this.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Supplementary materials</head><p>Supplementary material associated with this article can be found, in the online version, at <ref type="url" target="https://doi.org/10.1016/j.nicl.2019.102005">doi:10.1016/j.nicl.2019.102005</ref>.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Voxel-based morphometry-the methods</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ashburner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="805" to="821" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Capturing multidimensionality in stroke aphasia: mapping principal behavioural components to neural structures</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Butler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Lambon Ralph</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Woollams</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">137</biblScope>
+			<biblScope unit="page" from="3248" to="3266" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Optimisation of the 3D MDEFT sequence for anatomical brain imaging: technical implications at 1.5 and 3 T</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Deichmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Schwarzbauer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Turner</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page" from="757" to="767" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<monogr>
+		<title level="m" type="main">Mapping language networks using the structural and dynamic brain connectomes</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Del Gaizo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Fridriksson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Yourganov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">E</forename><surname>Hillis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Hickok</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Misic</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Rorden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Bonilha</surname></persName>
+		</author>
+		<idno>ENEURO.0204-0217.2017</idno>
+		<imprint>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Anatomical predictors of aphasia recovery: a tractography study of bilateral perisylvian language networks</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Forkel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Thiebaut De Schotten</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Dell'acqua</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Kalra</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">G M</forename><surname>Murphy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">C R</forename><surname>Williams</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Catani</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">137</biblScope>
+			<biblScope unit="page" from="2027" to="2039" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Anatomy of aphasia revisited</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Fridriksson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D.-B</forename><surname>Den Ouden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">E</forename><surname>Hillis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Hickok</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Rorden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Basilakos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Yourganov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Bonilha</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Damage to the anterior arcuate fasciculus predicts non-fluent speech production in aphasia</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Fridriksson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Guo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Fillmore</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Holland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Rorden</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">136</biblScope>
+			<biblScope unit="page" from="3451" to="3460" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Cross-language differences in the brain network subserving intelligible speech</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ge</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Peng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Lyu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhuo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Niu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">H</forename><surname>Tan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Gao</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl. Acad. Sci. U S A</title>
+		<imprint>
+			<biblScope unit="volume">112</biblScope>
+			<biblScope unit="page" from="2972" to="2977" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Automated delineation of stroke lesions using brain CT images</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">R</forename><surname>Gillebert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">W</forename><surname>Humphreys</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Mantini</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page" from="540" to="548" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Predicting the pattern and severity of chronic post-stroke language deficits from functionally-partitioned structural lesions</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Halai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Woollams</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Lambon Ralph</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage Clin</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="1" to="13" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Long-term recovery in stroke accompanied by aphasia: a reconsideration</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Holland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Fromm</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Forbes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Macwhinney</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Aphasiology</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="152" to="165" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Comparing language outcomes in monolingual and bilingual stroke patients</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Parker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Grogan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Crinion</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Rae</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Ruffle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Green</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">138</biblScope>
+			<biblScope unit="page" from="1070" to="1083" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Right hemisphere structural adaptation and changing language skills years after left hemisphere stroke</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M H</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Prejawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Bruce</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Haigh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Lim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ramsden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Oberhuber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Ludersdorfer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Crinion</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Predicting language outcomes after stroke: is structural disconnection a useful predictor?</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M H</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="22" to="29" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Predicting outcome and recovery after stroke with lesions extracted from MRI images</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M H</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page" from="424" to="433" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Distinguishing the effect of lesion load from tract disconnection in the arcuate and uncinate fasciculi</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M H</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Prejawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<monogr>
+		<title level="m" type="main">Theory of Probability</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Jeffreys</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1961">1961</date>
+			<publisher>Oxford University Press</publisher>
+			<pubPlace>Oxford, UK.</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">CT versus MR for acute stroke imaging: is the &quot;obvious&quot; choice necessarily the correct one?</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">H</forename><surname>Lev</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Am. J. Neuroradiol</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="1930" to="1931" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Human brain lesion-deficit inference remapped</title>
+		<author>
+			<persName><forename type="first">Y.-H</forename><surname>Mah</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Husain</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Rees</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Nachev</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">137</biblScope>
+			<biblScope unit="page" from="2522" to="2531" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+	<note>Pt 9</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">D</forename><surname>Mozaffarian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>Benjamin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">S</forename><surname>Go</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">K</forename><surname>Arnett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Blaha</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Cushman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>De Ferranti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Despres</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">J</forename><surname>Fullerton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">J</forename><surname>Howard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">D</forename><surname>Huffman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Judd</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">M</forename><surname>Kissela</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">T</forename><surname>Lackland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Lichtman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">D</forename><surname>Lisabeth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">H</forename><surname>Mackey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">B</forename><surname>Matchar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">K</forename><surname>Mcguire</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">R</forename><surname>Mohler 3rd</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">S</forename><surname>Moy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Muntner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Mussolino</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Nasir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">W</forename><surname>Neumar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Nichol</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Palaniappan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">K</forename><surname>Pandey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Reeves</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Rodriguez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">D</forename><surname>Sorlie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Stein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Towfighi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">N</forename><surname>Turan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">S</forename><surname>Virani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">Z</forename><surname>Willey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Woo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">W</forename><surname>Yeh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">B</forename><surname>Turner</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">American Heart Association. Circulation</title>
+		<imprint>
+			<biblScope unit="volume">131</biblScope>
+			<biblScope unit="page" from="29" to="322" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+	<note>Heart disease and stroke statistics-2015 update: a report from the</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Three-dimensional magnetization-prepared rapid gradient-echo imaging (3D MP RAGE)</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Mugler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Brookeman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Magn. Reson. Med</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="152" to="157" />
+			<date type="published" when="1990">1990</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">The first step in modern lesion-deficit analysis</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Nachev</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">138</biblScope>
+			<biblScope unit="page" from="354" to="e354" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Visible changes in lesion borders on CT scan after five years poststroke, and long-term recovery in aphasia</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Naeser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">L</forename><surname>Palumbo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">N</forename><surname>Prete</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">M</forename><surname>Fitzpatrick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mimura</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Samaraweera</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Albert</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Lang</title>
+		<imprint>
+			<biblScope unit="volume">62</biblScope>
+			<biblScope unit="page" from="1" to="28" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<monogr>
+		<title level="m" type="main">Right hemisphere structures predict poststroke speech fluency</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Pani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Zheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Norton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Schlaug</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2016">2016</date>
+			<publisher>Neurology</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Post-stroke aphasia prognosis: a review of patient-related and stroke-related factors</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Plowman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Hentz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Ellis</surname><genName>Jr</genName></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Eval. Clin. Pract</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="page" from="689" to="694" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">A review and synthesis of the first 20 years of PET and fMRI studies of heard speech, spoken language and reading</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">62</biblScope>
+			<biblScope unit="page" from="816" to="847" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Predicting language outcome and recovery after stroke: the PLORAS system</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Rev. Neurol</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page" from="202" to="210" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Improved accuracy of lesion to symptom mapping with multivariate sparse canonical correlations</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Pustina</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Avants</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><forename type="middle">K</forename><surname>Faseyitan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Medaglia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">B</forename><surname>Coslett</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychologia</title>
+		<imprint>
+			<biblScope unit="volume">115</biblScope>
+			<biblScope unit="page" from="154" to="166" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Enhanced estimations of post-stroke aphasia severity using stacked multimodal predictions</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Pustina</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">B</forename><surname>Coslett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Ungar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><forename type="middle">K</forename><surname>Faseyitan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Medaglia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Avants</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">F</forename><surname>Schwartz</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hum. Brain Mapp</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="page" from="5603" to="5615" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Behavioural clusters and predictors of performance during recovery from stroke</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">E</forename><surname>Ramsey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Siegel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">E</forename><surname>Lang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Strube</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">L</forename><surname>Shulman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Corbetta</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Hum. Behav</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page">38</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Medical image analysis methods in MR/CT-imaged acute-subacute ischemic stroke lesion: segmentation, prediction and insights into dynamic evolution simulation models. A critical appraisal</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Rekik</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Allassonnière</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">K</forename><surname>Carpenter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Wardlaw</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage: Clin</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page" from="164" to="178" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Decoding post-stroke motor function from structural brain imaging</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Rondina</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Filippone</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Girolami</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">S</forename><surname>Ward</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage Clin</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="372" to="380" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Tattoo-induced skin &quot;burn&quot; during magnetic resonance imaging in a professional football player: a case report</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Ross</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Matava</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sports Health</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page" from="431" to="434" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Universal brain signature of proficient reading: evidence from four contrasting languages</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">G</forename><surname>Rueckl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">M</forename><surname>Paz-Alonso</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Molfese</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W.-J</forename><surname>Kuo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Bick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Frost</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Hancock</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">H</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">E</forename><surname>Mencl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Duñabeitia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J.-R</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Oliver</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Zevin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Hoeft</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Carreiras</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><forename type="middle">J L</forename><surname>Tzeng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">R</forename><surname>Pugh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Frost</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl. Acad. Sci. U S A</title>
+		<imprint>
+			<biblScope unit="volume">112</biblScope>
+			<biblScope unit="page" from="15510" to="15515" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">The PLORAS database: a data repository for predicting language outcome and recovery after stroke</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Patel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Prejawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ramsden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Selmer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Lim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Browne</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Rae</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Haigh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Ezekiel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M H</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">124</biblScope>
+			<biblScope unit="page" from="1208" to="1212" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+	<note>Part B</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Lesion identification using unified segmentation-normalisation models and fuzzy clustering</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ramlackhansingh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Crinion</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="page" from="1253" to="1266" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Gradual lesion expansion and brain shrinkage years after stroke</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ramsden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Lim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Stroke</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="page" from="877" to="879" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<monogr>
+		<title/>
+		<author>
+			<persName><forename type="first">K</forename><surname>Swinburn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Porter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Howard</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2004">2004</date>
+			<publisher>Comprehensive Aphasia Test. Psychology Press</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Relation between aphasia and arcuate fasciculus in chronic stroke patients</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">J</forename><surname>Tak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H</forename><surname>Jang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">BMC Neurol</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page">46</biblScope>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Language differences in the brain network for reading in naturalistic story reading and lexical decision</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">E</forename><surname>Mencl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Shu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Zevin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS ONE</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page">124388</biblScope>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Factors predicting post-stroke aphasia recovery</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Watila</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Balarabe</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurol. Sci</title>
+		<imprint>
+			<biblScope unit="volume">352</biblScope>
+			<biblScope unit="page" from="12" to="18" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">A default bayesian hypothesis test for ANOVA designs</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Wetzels</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">P P P</forename><surname>Grasman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E.-J</forename><surname>Wagenmakers</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Am. Stat</title>
+		<imprint>
+			<biblScope unit="volume">66</biblScope>
+			<biblScope unit="page" from="104" to="111" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Direct evidence from intraoperative electrocortical stimulation indicates shared and distinct speech production center between Chinese and English languages</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Lu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Yao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Zhuang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Qiu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Guo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Hu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Mao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Zhou</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hum. Brain Mapp</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page" from="4972" to="4985" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Right hemisphere grey matter structure and language outcomes in chronic left hemisphere stroke</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Xing</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">H</forename><surname>Lacey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Skipper-Kallal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Jiang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Harris-Love</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zeng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">E</forename><surname>Turkeltaub</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">Right hemisphere grey matter structure and language outcomes in chronic left hemisphere stroke</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Xing</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">H</forename><surname>Lacey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Skipper-Kallal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Jiang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Harris-Love</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zeng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">E</forename><surname>Turkeltaub</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">139</biblScope>
+			<biblScope unit="page" from="227" to="241" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Multivariate connectome-based symptom mapping in post-stroke patients: networks supporting language and speech</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Yourganov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Fridriksson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Rorden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Gleichgerrcht</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Bonilha</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page" from="6668" to="6679" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Multivariate lesion-symptom mapping using support vector regression</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">Y</forename><surname>Kimberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">B</forename><surname>Coslett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">F</forename><surname>Schwartz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Wang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hum. Brain Mapp</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="page" from="5861" to="5876" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

@@ -1,0 +1,1205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">The PLORAS Database: A data repository for Predicting Language Outcome and Recovery After Stroke</title>
+				<funder>
+					<orgName type="full">Wellcome Trust</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Elsevier BV</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2015-04-14">14 April 2015</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="consolidated" source="crossref">
+					<analytic>
+						<author>
+							<persName><forename type="first">Mohamed</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Wellcome Trust Centre for Neuroimaging</orgName>
+								<orgName type="department" key="dep2">Institute of Neurology</orgName>
+								<orgName type="institution">UCL</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Elnas</forename><surname>Patel</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Wellcome Trust Centre for Neuroimaging</orgName>
+								<orgName type="department" key="dep2">Institute of Neurology</orgName>
+								<orgName type="institution">UCL</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Susan</forename><surname>Prejawa</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Wellcome Trust Centre for Neuroimaging</orgName>
+								<orgName type="department" key="dep2">Institute of Neurology</orgName>
+								<orgName type="institution">UCL</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Sue</forename><surname>Ramsden</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Wellcome Trust Centre for Neuroimaging</orgName>
+								<orgName type="department" key="dep2">Institute of Neurology</orgName>
+								<orgName type="institution">UCL</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Andre</forename><surname>Selmer</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Wellcome Trust Centre for Neuroimaging</orgName>
+								<orgName type="department" key="dep2">Institute of Neurology</orgName>
+								<orgName type="institution">UCL</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Louise</forename><surname>Lim</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Wellcome Trust Centre for Neuroimaging</orgName>
+								<orgName type="department" key="dep2">Institute of Neurology</orgName>
+								<orgName type="institution">UCL</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Rachel</forename><surname>Browne</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Wellcome Trust Centre for Neuroimaging</orgName>
+								<orgName type="department" key="dep2">Institute of Neurology</orgName>
+								<orgName type="institution">UCL</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Johanna</forename><surname>Rae</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Wellcome Trust Centre for Neuroimaging</orgName>
+								<orgName type="department" key="dep2">Institute of Neurology</orgName>
+								<orgName type="institution">UCL</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Zula</forename><surname>Haigh</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Wellcome Trust Centre for Neuroimaging</orgName>
+								<orgName type="department" key="dep2">Institute of Neurology</orgName>
+								<orgName type="institution">UCL</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Deborah</forename><surname>Ezekiel</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Wellcome Trust Centre for Neuroimaging</orgName>
+								<orgName type="department" key="dep2">Institute of Neurology</orgName>
+								<orgName type="institution">UCL</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">Wellcome Trust Centre for Neuroimaging</orgName>
+								<orgName type="department" key="dep2">Institute of Neurology</orgName>
+								<orgName type="institution">UCL</orgName>
+								<address>
+									<addrLine>12 Queen Square</addrLine>
+									<postCode>WC1N 3BG</postCode>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Thomas</forename><forename type="middle">M H</forename><surname>Hope</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Wellcome Trust Centre for Neuroimaging</orgName>
+								<orgName type="department" key="dep2">Institute of Neurology</orgName>
+								<orgName type="institution">UCL</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Alex</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Wellcome Trust Centre for Neuroimaging</orgName>
+								<orgName type="department" key="dep2">Institute of Neurology</orgName>
+								<orgName type="institution">UCL</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author role="corresp">
+							<persName><forename type="first">Cathy</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+							<email>c.j.price@ucl.ac.uk</email>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Wellcome Trust Centre for Neuroimaging</orgName>
+								<orgName type="department" key="dep2">Institute of Neurology</orgName>
+								<orgName type="institution">UCL</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">The PLORAS Database: A data repository for Predicting Language Outcome and Recovery After Stroke</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">NeuroImage</title>
+						<title level="j" type="abbrev">NeuroImage</title>
+						<idno type="ISSN">1053-8119</idno>
+						<imprint>
+							<publisher>Elsevier BV</publisher>
+							<biblScope unit="volume">124</biblScope>
+							<biblScope unit="page" from="1208" to="1212"/>
+							<date type="published" when="2015-04-14">14 April 2015</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">29F7A6AAEA48BA74E1269C6F3764DEE2</idno>
+					<idno type="DOI">10.1016/j.neuroimage.2015.03.083</idno>
+					<note type="submission">Accepted 29 March 2015</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-10-16T13:21+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>The PLORAS Database is a relational repository of anatomical and functional imaging data that has primarily been acquired from stroke survivors, along with standardized scores on a wide range of sensory, motor and cognitive abilities, demographic details and medical history. As of January 2015, we have data from 750 patients with an expected accrual rate of 200 patients per year. Expansion will accelerate as we extend our collaborations. The main aim of the database is to Predict Language Outcome and Recovery After Stroke (PLORAS) on the basis of a single structural (anatomical) brain scan that indexes the stereotactic location and extent of brain damage. Predictions are made for individual patients by indicating how other patients with the most similar brain damage, cognitive abilities and demographic details recovered their language skills over time. Predictions are validated by longitudinal follow-ups of patients who initially presented with speech and language difficulties. The PLORAS Database can also be used to predict recovery of other cognitive abilities on the basis of anatomical brain scans. The functional imaging data can be used to understand the neural mechanisms that support recovery from brain damage; and all the data can be used to understand the main sources of inter-subject variability in structure-function mappings in the human brain. Data will be made available for sharing, subject to: funding, ethical approval and patient consent.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Introduction</head><p>Our aim is to Predict Language Outcome and Recovery After Stroke (PLORAS; <ref type="bibr">Price et al., 2010b)</ref> on the basis of a single structural (anatomical) brain scan that pinpoints the location and extent of brain damage (see [<ref type="url" target="http://www.ucl.ac.uk/ploras">http://www.ucl.ac.uk/ploras</ref>]). The major challenge in this endeavor is the well-known problem of inter-patient variability in how a stroke damages the brain and, more critically, how the same lesion (i.e. site of brain damage) can have inconsistent effects on cognitive abilities (including speech) in different patients. In order to provide reliable predictions for a new patient with aphasia (i.e. speech difficulties), we aim to (i) find out how other aphasic patients with very similar lesions recovered over time; (ii) quantify the variance in the language abilities of these lesion-matched patients; and (iii) identify the main sources of this variance. We should then be able to give a new patient with aphasia an indication of the most likely time course of recovery, with an estimate of certainty in this prediction based on how many selected patients the prediction is made on and the consistency of recovery from aphasia in these patients. This approach is similar to that used when generating a prognosis for patients with cancer; doctors usually rely upon statistics based on data from large groups of cancer patients whose situations are most similar to that of the patient.</p><p>The PLORAS Database is a repository of information about the speech and language abilities of hundreds of stroke patients who may or may not have suffered from aphasia (currently N 750, though this number is growing all the time). It started in 2008 <ref type="bibr">(Price et al., 2010b)</ref> and has attracted long term funding in the UK from the Wellcome Trust since 2007, the Stroke Association since 2014 and the Medical Research Council since 2015. At a minimum, the data available for each patient includes: (i) a structural brain scan, (ii) the results of a cognitive and speech and language assessment (from the Comprehensive Aphasia Test (CAT); <ref type="bibr" target="#b24">Swinburn et al., 2004)</ref>, (iii) demographic information (age, gender, handedness, time post-stroke, etc.), and (iv) information about their stroke and other co-morbidities. The structural brain images are used to index the degree of damage or preservation at each voxel in the brain <ref type="bibr" target="#b20">(Seghier et al., 2008)</ref>. By integrating this information with knowledge of the patients' speech, language and cognitive abilities over time, we plan to generate a clinical tool that will provide datadriven predictions of language outcome and recovery after stroke <ref type="bibr" target="#b2">(Hope et al., 2013</ref><ref type="bibr" target="#b4">(Hope et al., , 2015))</ref>, see Fig. <ref type="figure">1</ref>. This multivariate data-driven approach aligns with other current trends in this era of big data and data mining <ref type="bibr" target="#b0">(Amari et al., 2002;</ref><ref type="bibr" target="#b1">Gee et al., 2010;</ref><ref type="bibr" target="#b9">Marcus et al., 2007;</ref><ref type="bibr" target="#b11">Mueller et al., 2005;</ref><ref type="bibr">Van Horn and</ref><ref type="bibr">Toga, 2009, 2014)</ref>.</p><p>One of the unique strengths of the PLORAS Database is that all patients are assessed in exactly the same way, and contribute scores for each subtest of the CAT, irrespective of whether or not they have a diagnosed aphasia deficit, their lesion site, time post-stroke or other demographic information. This provides a more detailed and standardized set of data to that collected in the clinical setting where testing is typically tailored to the patient's deficit. Our plan is to link all types of data (demographic, behavioral and imaging) in a format that is easy to store, maintain, interrogate, search, extract, transfer, process and share. Users can access full details about how data were collected, transformed and analyzed. Heterogeneous data from different sites and contributors can be added along with longitudinal studies of the same patient to complement the cross sectional studies. Having large data samples provides the opportunity to understand, characterize and model inter-subject variability in brain function <ref type="bibr" target="#b10">(Miller and Van Horn, 2007)</ref>, which will help us to better understand inter-patient variability in recovery.</p><p>In the last five years, we have used the PLORAS Database to: (i) search for the optimal (necessary) combination of lesions that impairs a given ability <ref type="bibr">(Price et al., 2010a</ref>); (ii) learn complex multivariate lesion-symptom associations in a data-driven way <ref type="bibr" target="#b2">(Hope et al., 2013)</ref>; (iii) test the predictive power of identified compensatory pathways for a given language skill <ref type="bibr" target="#b23">(Seghier et al., 2014)</ref>; and (iv) test whether critical lesion sites vary with other non-lesion factors (e.g. age, gender and language skills <ref type="bibr" target="#b4">(Hope et al., 2015)</ref>). The PLORAS methodology and database is also applicable for predicting deficits other than aphasia; for instance, to study the neural underpinnings of other functions that are captured by the CAT (e.g. sensory processing and memory) and how these functions break down and recover in stroke patients.</p><p>Last but not least, we also collect functional magnetic resonance imaging (fMRI) data from a subset of patients who have good language abilities despite relatively large left or right hemisphere strokes. The fMRI data allow us to identify which of the preserved brain regions are functioning normally or abnormally and how speech and language abilities can be recovered after stroke. This may help to refine predictions in the future but is primarily collected for a scientific explanation of how the predictions are working, and of how individual patients recover lost language skills.</p><p>In a previous paper <ref type="bibr">(Price et al., 2010b)</ref>, we set out the conceptual foundations that motivated the PLORAS Database. The current paper describes the relational structure of the database, the types of images that are available, quality control and general procedures. It also provides concrete numbers of the types of patients that are included and information about how to contribute and access the database.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>What is the PLORAS Database designed to do?</head><p>In 2008, the PLORAS Database (Fig. <ref type="figure">1</ref>) was set up to look at intersubject variability in (i) lesion-deficit mappings and (ii) functional localisation and integration in healthy and brain damaged patients. We also need large populations of patient data to test our hypothesis that more than one neural system can support the same cognitive task <ref type="bibr" target="#b14">(Price and Friston, 2002;</ref><ref type="bibr">Seghier et al., 2012;</ref><ref type="bibr" target="#b23">Seghier et al., 2014)</ref>. This approach involves a combination of functional imaging and multiple lesion-deficit analyses (i.e. multivariate analyses) that systematically Fig. <ref type="figure">1</ref>. A schematic illustration of the PLORAS system. Currently we have 750 patients who vary with respect to age (range: 19-99 years), gender, handedness, language skills (87% of all patients are native English speakers), time post-stroke (from a few weeks to 40 years after stroke), lesion location and size (lesion size: from b1 cm 3 to N400 cm 3 , lesion side: 59% of patients have lesions in the left hemisphere, 22% in the right hemisphere, 18% in both hemispheres), and language deficits. The bespoke relational database links demographic, behavioral and imaging data in a single data repository. An automated lesion identification technique transforms the brain scan of each patient to a high-resolution stereotactic 3D-lesion image <ref type="bibr" target="#b20">(Seghier et al., 2008)</ref>. Based on the learnt structure-function-recovery rules from all patients in the PLORAS Database, the inference engine generates a probabilistic recovery curve for the new patient <ref type="bibr" target="#b2">(Hope et al., 2013)</ref>. The curve is a probability distribution through time, with the mean prediction in black, and borders at 2 standard deviations from the mean (i.e. 95% confidence). The white star illustrates the real speech score of the new patient measured at a given time point after stroke.</p><p>investigate how the effect of damage to one brain region (e.g. Region-X) depends on the presence or absence of damage to other brain regions (e.g. Region-Y) that might compensate for the loss of Region-X <ref type="bibr" target="#b14">(Price and Friston, 2002)</ref>. For example, if a deficit is only incurred after combined damage to X&amp;Y but not X-only or Y-only, then we hypothesize that (i) the task can be supported by X when Y is damaged, (ii) by Y when X is damaged, and (iii) recovery capacity is poor when both X&amp;Y are damaged.</p><p>More recently, the large datasets we have accrued have also allowed us to use data-driven machine learning approaches to make individualized prognoses about language outcome and recovery after stroke (cf. <ref type="bibr" target="#b2">Hope et al., 2013</ref><ref type="bibr" target="#b4">Hope et al., , 2015))</ref>. The results show that once the main sources of inter-subject variability are understood and modeled, we are able to find very consistent lesion-deficit mappings. We believe that this approach will ultimately help individual patients and their carers make important life decisions (e.g. return to work; type of rehabilitation and required support systems).</p><p>In order to support the studies described above, the PLORAS Database has been designed to: provide a single repository for all types of data; with maximum accessibility for future users. For example, the PLORAS Database has a sophisticated and flexible query tool that can select any combination of data (or metadata) from a large number of parameters for the same patient.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>PLORAS data</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Subjects</head><p>Stroke survivors, irrespective of lesion site or size or time poststroke. In January 2015, 750 patients had contributed to the PLORAS Database, and this is expected to grow at a rate of 200 patients per year with funding currently available until 2018 and recruitment procedures in place with multiple sites across the UK, coordinated by the NIHR Clinical Research Network [<ref type="url" target="http://www.crn.nihr.ac.uk/">http://www.crn.nihr.ac.uk/</ref>]. Neurologically normal imaging data from approximately 510 healthy adults are also available for establishing inter-subject variability in brain structure and function. Participants give their consent to how their data can be used, stored and managed. Subject to the provisions of these consents, pseudo-anonymized data can be made available to external researchers (see below).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Other information</head><p>Age, gender, handedness, time since stroke, languages spoken, mother tongue, country of birth, language proficiency prior to stroke, any reading difficulties (dyslexia) prior to stroke, education and occupation. We also record whether the patient had any other mental health disorders or loss of hearing and vision.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Structural imaging data</head><p>High-resolution structural MRI scans are available for all subjects, acquired from several different 1.5T and 3T scanners at UCL (London) using 3D whole brain T1-weighted sequences. Our choice to limit the essential imaging data to a T1-weighted structural MRI scan is motivated by our desire to produce a quick and easy method for lesion identification and prognoses that can be based on clinically acquired brain scans with minimal data analysis. Additional information could indeed be gained from Diffusion Tensor Imaging (DTI), Perfusion Weighted Imaging (PWI) or resting-state data. We are not currently collecting such data because (1) this type of imaging data is not routinely collected in the clinical setting, and (2) the data we are collecting are already providing a very rich source of information that is yielding extremely reliable and informative results. As of 2015, we will be accepting structural MRI or CT scans from other research centers and hospitals.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Functional MRI data, paradigm 1</head><p>Data have been collected from 90 stroke survivors and 194 neurologically normal subjects, scanned in the same 1.5T Siemens scanner, while engaged in 8 different tasks:</p><p>(1) semantic associations on pictures of objects;</p><p>(2) semantic associations on written object names;</p><p>(3) naming objects aloud; (4) reading written object names aloud; Data collection is now complete and has already contributed to multiple publications (c.f. <ref type="bibr" target="#b6">Hu et al., 2010;</ref><ref type="bibr" target="#b7">Josse et al., 2009;</ref><ref type="bibr" target="#b21">Seghier et al., 2010;</ref><ref type="bibr">Seghier and</ref><ref type="bibr">Price, 2011, 2012)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Functional MRI data, paradigm 2</head><p>Data collection is on-going. In January 2015, we had scanned 51 stroke patients and 96 neurologically normal subjects engaged in 13 different tasks:</p><p>(1) production of simple declarative sentences to describe two interacting objects with 2 nouns and a verb (e.g. "the goat is eating the hat"); (2) object naming from pictures of 2 objects (e.g. "goat and hat");</p><p>(3) production of one verb (e.g. eating); ( <ref type="formula">4</ref>) semantic decisions on pictures of two objects; (5) semantic decisions on heard object names; (6) object naming (one object per picture); (7) reading object names; (8) reading meaningless pseudowords; (9) naming the color of meaningless object shapes; (10) hearing environmental sounds and naming their (animal and object) source; (11) repeating heard object names; (12) repeating heard pseudowords; (13) hearing a male or female voice humming and naming the gender.</p><p>This paradigm is designed to tease apart different types of semantic and syntactic processing <ref type="bibr">(Sanjuán et al., in press</ref>) as well as visual, auditory, and different types of phonological processing, articulatory planning, articulation and auditory processing of the spoken response <ref type="bibr" target="#b3">(Hope et al., 2014;</ref><ref type="bibr" target="#b12">Parker Jones et al., 2014)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Image processing</head><p>Structural and functional images are stored in their raw format, and after segmentation, normalization and/or smoothing following standard pre-processing in SPM [<ref type="url" target="http://www.fil.ion.ucl.ac.uk/spm/">http://www.fil.ion.ucl.ac.uk/spm/</ref>]. We also convert all patient structural scans into fuzzy and binary images that index the degree of anatomical abnormality at each voxel <ref type="bibr" target="#b20">(Seghier et al., 2008)</ref>, thus providing a 3D representation of the lesion site in a standard stereotactic space. Functional images are also available in the form of whole brain "contrast images" (i.e. statistical maps) which index the difference in BOLD signal between conditions.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Format</head><p>All imaging data types have been converted into ANALYZE or NIFTI-1 formats that are compatible with almost all MRI analysis packages.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Behavioral data</head><p>Standardized scores from the Comprehensive Aphasia Test <ref type="bibr">(CAT, Swinburn et al., 2004)</ref> are available for all patients. Scores for different subtests indicate how well patients can comprehend and produce spoken and written words, as well as a range of other sensory, motor, cognitive and memory functions. Together the scores provide a detailed indication of how patients have been affected by their stroke <ref type="bibr" target="#b5">(Howard et al., 2010)</ref>. For any patients who have abnormally low scores, we aim to repeat the testing in order to monitor recovery.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Sources</head><p>We do not currently acquire or provide any data over the web.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Quality control</head><p>The PLORAS Team consists of the Chief Investigator (Professor Cathy Price), the Recruitment, Data Management, Research, Systems and other support Teams through whom quality is maintained.</p><p>Behavioral data are collected, scored and standardized by a dedicated team of speech pathologists who also enter the demographic information onto the database.</p><p>Imaging data are collected using optimized acquisition protocols that provide high image quality in terms of MR contrast and resolution. The acquisition protocols are constantly assessed, quantitatively and qualitatively, for image quality by our Physics and Methods Teams. The quality of the raw images collected in-house is checked by our radiographers prior to being transferred to the Research Team. The quality of imaging data collected off-site is checked by the Research Team who also conducts and checks the results of all image pre-processing, with particular attention to the spatial normalization and lesion identification routines. All raw and processed images are uploaded to the database by a member of the Data Management Team.</p><p>The PLORAS dedicated Data Manager ensures that all data types are effectively and securely uploaded to the database, anonymized, stored, backed up, archived, encrypted and shared with the highest standards of confidentiality and minimum risk (see details at [<ref type="url" target="http://www.ucl.ac.uk/informationsecurity/policy">http://www.ucl.  ac.uk/informationsecurity/policy</ref>]). Our department's expert IT team handles system security and data back-up. All procedures for collecting and analyzing data are reported in published articles.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Accessing the data</head><p>Direct Access to the data is password protected and limited to relevant members of the PLORAS Research Team and local collaborators. The level of access is adjusted according to the role of the individual concerned. The Data Manager allocates appropriate levels of data access to different users in line with user needs and Data Protection Legislation.</p><p>For example, all private information (e.g. name, address and sensitive medical records) are non-disclosive to analysts and are encrypted.</p><p>Data sharing with external users is currently limited. However, the data are highly relevant for external researchers who want to (i) cross-validate (or replicate) lesion-symptom mappings in large independent samples, (ii) test the predictive power of current neurological models, or (iii) implement robust spatial warping or tissue segmentation techniques. External users agree to inform the Chief Investigator of any publication that used PLORAS data.</p><p>Requests for data from external sources must be addressed to the Chief Investigator (Professor Cathy Price) and are approved subject to (i) evidence of study specific peer reviewed funding, (ii) ethics, (iii) any constraints imposed by the relevant participant consents and (iv) funding and manpower availability. We share pseudo-anonymized imaging data, behavioral scores, demographic details and some medical history, as required by the investigators of the approved study. We do not share personal identifiable information with external researchers.</p><p>The Chief Investigator will also advise on the level of collaboration that might be required from the PLORAS Research Team. For example, given the complex nature of some of the data (e.g. functional imaging data relating to a particular paradigm), advice from the PLORAS Team in terms of analytical methods is likely to be required if the data are to be used effectively by external researchers. External users should not share data with third parties or provide PLORAS data for commercial or marketing purposes. All such intentions or requirements should be emailed to the Chief Investigator.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Procedures for approved data sharing</head><p>The external researcher completes a requisition form, providing exact details of the data needed, the format, the type and any inclusion or exclusion criteria.</p><p>The Data Manager:</p><p>(1) assesses the request and confirms availability;</p><p>(2) extracts relevant data in the required format subject to patient consent, see below; </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>How to contribute to PLORAS</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Inclusion criteria</head><p>At a minimum, each new patient entry needs to include a CT or MRI anatomical brain scan (for lesion identification), the results from at least some standardised language tests (e.g. name pictures, match speech to pictures) and a range of demographic details and acknowledgment of any co-morbidities and sensory processing loss.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Ethical approval</head><p>We require evidence that all procedures for patient recruitment, MRI scanning, and behavioral assessments have been ethically approved. Once received, data from external sources will get the same quality of treatment as our in-house data in terms of confidentiality and data protection.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data sharing agreement</head><p>This was established to acquire further stroke patient data from multiple NHS sites across the UK. This complies with all relevant standards of Information Governance required by the NHS.</p><p>Guidelines on how to contribute to PLORAS will be advertised in our website [<ref type="url" target="http://www.ucl.ac.uk/ploras">http://www.ucl.ac.uk/ploras</ref>].</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Long term plans</head><p>Our long-term goal is to develop a tool that can be used by clinicians to predict language outcome and recovery after brain damage. The more patients we have on the database, the more confident we can be in the accuracy of our predictions. Likewise, longitudinal data is essential for testing the time course of recovery for individual patients. To accommodate our database growth, data storage requirements, ease of use and efficiency are continuously evaluated, updated and maintained. We also have plans to implement standardization procedures for metadata sharing <ref type="bibr" target="#b8">(Keator et al., 2012;</ref><ref type="bibr" target="#b13">Poline et al., 2012)</ref>, which will allow us to collaborate with other initiatives with similar aims. Ultimately, multicenter, multinational approaches will accelerate data mining of large samples and facilitate data-led clinical translation of neuroimaging results in stroke <ref type="bibr" target="#b1">(Gee et al., 2010)</ref>.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><figDesc>(5) perceptual decisions on pictures of meaningless object shapes; (6) perceptual decisions on meaningless Greek letter strings; (7) saying "1,2,3" aloud to the meaningless object shapes; (8) saying "1,2,3" to the meaningless Greek letter strings.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><figDesc>(3) ensures pseudo-anonymization for confidentiality of all personal and sensitive information, and annotation of all datatypes, with consistent personal identification codes; (4) transfers data to a temporary secure area; (5) informs the client on the means of accessing the data; (6) helps the client in the event of any access difficulties; (7) deletes data after confirmation of safe receipt; (8) keeps a record of what information has been provided. Formatting of behavioral and demographic data can be provided in CSV, DOC, XLS or XML. Structural and functional imaging data are provided in ANALYZE or NIFTI-1 formats that are compatible with almost all MRI analysis packages.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><graphic coords="2,131.98,53.18,340.17,286.53" type="bitmap" /></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p>M.L. Seghier et al. / NeuroImage 124 (2016) 1208-1212</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgments</head><p>The PLORAS Database has been funded by the <rs type="funder">Wellcome Trust</rs> since 2007 and the Stroke Association since 2014. Many people other than the authors of this paper have acquired data in previous years including <rs type="person">Jenny Crinion</rs>, <rs type="person">Alice Grogan</rs>, <rs type="person">Thomas Schofield</rs>, <rs type="person">Katharine Bowers</rs>, <rs type="person">Erin Carrol</rs>, <rs type="person">Nicola Wilson</rs>, <rs type="person">Caroline Ellis</rs>, <rs type="person">Julie Stewart</rs>, <rs type="person">Sharon Adjei</rs>, <rs type="person">Rebecca Lee</rs>, <rs type="person">Anna Isherwood</rs>, <rs type="person">Matthew Lawrence</rs>, <rs type="person">Karine Gazarian</rs>, <rs type="person">Louise Ruffle</rs>, <rs type="person">Clare Shakeshaft</rs>, and <rs type="person">Laura Stewart. All</rs> requests regarding data contribution or sharing should be addressed to the corresponding author. Details about the PLORAS Team members can be found in our website [<ref type="url" target="http://www.ucl.ac.uk/ploras">http://www.ucl.ac.uk/ploras</ref>].</p></div>
+			</div>
+			<listOrg type="funding">
+			</listOrg>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Neuroinformatics: the integration of shared databases and tools towards integrative neuroscience</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Amari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Beltrame</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">G</forename><surname>Bjaalie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Dalkara</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>De Schutter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">F</forename><surname>Egan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">H</forename><surname>Goddard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Gonzalez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Grillner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Herz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">P</forename><surname>Hoffmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Jaaskelainen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H</forename><surname>Koslow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">Y</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Matthiessen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">L</forename><surname>Miller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">M</forename><surname>Da Silva</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Novak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Ravindranath</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Ritz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Ruotsalainen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Sebestra</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Subramaniam</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Tang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">W</forename><surname>Toga</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Usui</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Van Pelt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Verschure</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Willshaw</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Wrobel</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Integr. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page" from="117" to="128" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Data warehousing methods and processing infrastructure for brain recovery research</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Gee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kenny</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">L</forename><surname>Small</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Pacurar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">C</forename><surname>Strother</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Arch. Ital. Biol</title>
+		<imprint>
+			<biblScope unit="volume">148</biblScope>
+			<biblScope unit="page" from="207" to="217" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Predicting outcome and recovery after stroke with lesions extracted from MRI images</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M H</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage Clin</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page" from="424" to="433" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Dissecting the functional anatomy of auditory word repetition</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Prejawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Parker Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Oberhuber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Green</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Hum. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page">246</biblScope>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Comparing language outcomes in monolingual and bilingual stroke patients</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M H</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Parker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Grogan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Crinion</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Rae</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Ruffle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Green</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">138</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="1070" to="1083" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Putting the CAT out: what the Comprehensive Aphasia Test has to offer</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Howard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Swinburn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Porter</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Aphasiology</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="56" to="74" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Developmental dyslexia in Chinese and English populations: dissociating the effect of dyslexia from language differences</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Hu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">L</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">B</forename><surname>Geng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Shakeshaft</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Twomey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Green</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">M</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">133</biblScope>
+			<biblScope unit="page" from="1694" to="1706" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Predicting language lateralization from gray matter</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Josse</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Kherif</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Flandin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page" from="13516" to="13523" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Towards structured sharing of raw and derived neuroimaging data across existing resources</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">B</forename><surname>Keator</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Helmer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Steffener</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Turner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">G</forename><surname>Van Erp</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Gadde</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Ashish</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">A</forename><surname>Burns</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">N</forename><surname>Nichols</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage</title>
+		<imprint>
+			<biblScope unit="volume">82</biblScope>
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Open Access Series of Imaging Studies (OASIS): cross-sectional MRI data in young, middle aged, nondemented, and demented older adults</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">S</forename><surname>Marcus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">H</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Parker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">G</forename><surname>Csernansky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Morris</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Buckner</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Cogn. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="1498" to="1507" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Individual variability in brain activations associated with episodic retrieval: a role for large-scale databases</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">B</forename><surname>Miller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Van Horn</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Int. J. Psychophysiol</title>
+		<imprint>
+			<biblScope unit="volume">63</biblScope>
+			<biblScope unit="page" from="205" to="213" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Ways toward an early diagnosis in Alzheimer&apos;s disease: the Alzheimer&apos;s Disease Neuroimaging Initiative (ADNI)</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">G</forename><surname>Mueller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">W</forename><surname>Weiner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">J</forename><surname>Thal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename><surname>Petersen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">R</forename><surname>Jack</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Jagust</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">Q</forename><surname>Trojanowski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">W</forename><surname>Toga</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Beckett</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Alzheimers Dement</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page" from="55" to="66" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Sensory-to-motor integration during auditory repetition: a combined fMRI and lesion study</title>
+		<author>
+			<persName><forename type="first">Parker</forename><surname>Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Prejawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M</forename><surname>Oberhuber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Green</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Price</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Hum. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page">24</biblScope>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Data sharing in neuroimaging research</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">B</forename><surname>Poline</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Breeze</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ghosh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Gorgolewski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">O</forename><surname>Halchenko</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Hanke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Haselgrove</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">G</forename><surname>Helmer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">B</forename><surname>Keator</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">S</forename><surname>Marcus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Poldrack</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Schwartz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ashburner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">N</forename><surname>Kennedy</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Neuroinform</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page">9</biblScope>
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Degeneracy and cognitive anatomy</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Cogn. Sci</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page" from="416" to="421" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Predicting language outcome and recovery after stroke: the PLORAS system</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Rev. Neurol</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page" from="202" to="210" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Lesion sites that predict the ability to gesture how an object is used</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">T</forename><surname>Crinion</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">M</forename><surname>Richardson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M</forename><surname>Schofield</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Prejawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ramsden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Gazarian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Lawrence</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Ambridge</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Andric</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">L</forename><surname>Small</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Arch. Ital. Biol</title>
+		<imprint>
+			<biblScope unit="volume">148</biblScope>
+			<biblScope unit="page" from="243" to="258" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Dissociating the semantic function of two neighbouring subregion in the left lateral anterior temporal lobe</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Sanjuán</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M H</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Parker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Prejawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Oberhuber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Guerin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Green</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychologia</title>
+		<imprint>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+	<note>in press</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Explaining left lateralization for words in the ventral occipitotemporal cortex</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="14745" to="14753" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Functional heterogeneity within the default network during semantic processing and speech production</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Psychol</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page">281</biblScope>
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Lesion identification using unified segmentation-normalisation models and fuzzy clustering</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ramlackhansingh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Crinion</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="page" from="1253" to="1266" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Functional subdivisions in the left angular gyrus where the semantic system meets and diverges from the default network</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Fagan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="16809" to="16817" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Reading without the left ventral occipitotemporal cortex</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">H</forename><surname>Neufeld</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Zeidman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mechelli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Nagendran</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Riddoch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">W</forename><surname>Humphreys</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychologia</title>
+		<imprint>
+			<biblScope unit="volume">50</biblScope>
+			<biblScope unit="page" from="3621" to="3635" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">The importance of premotor cortex for supporting speech production after left capsular-putaminal damage</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Bagdasaryan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Jung</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="page" from="14338" to="14348" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<monogr>
+		<title/>
+		<author>
+			<persName><forename type="first">K</forename><surname>Swinburn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Porter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Howard</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2004">2004</date>
+			<publisher>Comprehensive Aphasia Test. Psychology Press</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Is it time to re-prioritize neuroimaging databases and digital repositories?</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Van Horn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">W</forename><surname>Toga</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage</title>
+		<imprint>
+			<biblScope unit="volume">47</biblScope>
+			<biblScope unit="page" from="1720" to="1734" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Human neuroimaging as a &quot;Big Data&quot; science</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Van Horn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">W</forename><surname>Toga</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Imaging Behav</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page" from="323" to="331" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

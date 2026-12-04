@@ -1,0 +1,1821 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Communicating simply, but not too simply: Reporting of participants and speech and language interventions for aphasia after stroke</title>
+				<funder>
+					<orgName type="full">Scottish Government Health and Social Care Directorates</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">National Institute for Health Research</orgName>
+					<orgName type="abbreviated">NIHR</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Tavistock Trust for Aphasia</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">NMAHP Research Unit</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Chief Scientist Office</orgName>
+				</funder>
+				<funder ref="#_ZbFG4GK">
+					<orgName type="full">Health Services and Delivery Research Programme</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Informa UK Limited</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2020-07-19">19 Jul 2020.</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="consolidated" source="crossref">
+					<analytic>
+						<author role="corresp">
+							<persName><forename type="first">Marian</forename><forename type="middle">C</forename><surname>Brady</surname></persName>
+							<email>m.brady@gcu.ac.uk</email>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Myzoon</forename><surname>Ali</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Kathryn</forename><surname>Vandenberg</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Linda</forename><forename type="middle">J</forename><surname>Williams</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Louise</forename><forename type="middle">R</forename><surname>Williams</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Masahiro</forename><surname>Abo</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Frank</forename><surname>Becker</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Audrey</forename><surname>Bowen</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Caitlin</forename><surname>Brandenburg</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Caterina</forename><surname>Breitenstein</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Stefanie</forename><surname>Bruehl</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">David</forename><forename type="middle">A</forename><surname>Copland</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Tamara</forename><forename type="middle">B</forename><surname>Cranfill</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Marie</forename><surname>Di Pietro-Bachmann</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Pamela</forename><surname>Enderby</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Joanne</forename><surname>Fillingham</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Federica</forename><forename type="middle">Lucia</forename><surname>Galli</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Marialuisa</forename><surname>Gandolfi</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Bertrand</forename><surname>Glize</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Erin</forename><surname>Godecke</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Neil</forename><surname>Hawkins</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Katerina</forename><surname>Hilari</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Jacqueline</forename><surname>Hinckley</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Simon</forename><surname>Horton</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">David</forename><surname>Howard</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Petra</forename><surname>Jaecks</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Elizabeth</forename><surname>Jefferies</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Luis</forename><surname>Mt</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Maria</forename><surname>Kambanaros</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Eun</forename><forename type="middle">Kyoung</forename><surname>Kang</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Eman</forename><forename type="middle">M</forename><surname>Khedr</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Pak-Hin</forename><surname>Kong</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Tarja</forename><surname>Kukkonen</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Marina</forename><surname>Laganaro</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Matthew</forename><forename type="middle">A</forename><surname>Lambon-Ralph</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ann</forename><forename type="middle">Charlotte</forename><surname>Laska</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Eatrice</forename><surname>Leemann</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Alexander</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Roxele</forename><forename type="middle">R</forename><surname>Lima</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Antje</forename><surname>Lorenz</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Brian</forename><surname>Macwhinney</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Rebecca</forename><forename type="middle">Shisler</forename><surname>Marshall</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Flavia</forename><surname>Mattioli</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ilknur</forename><surname>Mavis</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Marcus</forename><surname>Meinzer</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Reza</forename><surname>Nilipour</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Enrique</forename><surname>No</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Nam-Jong</forename><surname>Paik</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Rebecca</forename><surname>Palmer</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ilias</forename><surname>Papathanasiou</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Brigida</forename><forename type="middle">F</forename><surname>Patricio</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Isabel</forename><forename type="middle">Pavão</forename><surname>Martins</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Cathy</forename><surname>Price</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Tatjana</forename><forename type="middle">Prizl</forename><surname>Jakovac</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Elizabeth</forename><surname>Rochon</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Miranda</forename><forename type="middle">L</forename><surname>Rose</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Charlotte</forename><surname>Rosso</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ilona</forename><surname>Rubi- Fessen</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Marina</forename><forename type="middle">B</forename><surname>Ruiter</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Claerwen</forename><surname>Snell</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Benjamin</forename><surname>Stahl</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Jerzy</forename><forename type="middle">P</forename><surname>Szaflarski</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Shirley</forename><forename type="middle">A</forename><surname>Thomas</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Mieke</forename><surname>Van De Sandt-Koenderman</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ineke</forename><surname>Van Der Meulen</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Evy</forename><surname>Visch-Brink</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Linda</forename><surname>Worrall</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Heather</forename><surname>Harris</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Nursing Midwifery and Allied Health Professions Unit</orgName>
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Communicating simply, but not too simply: Reporting of participants and speech and language interventions for aphasia after stroke</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">International Journal of Speech-Language Pathology</title>
+						<title level="j" type="abbrev">International Journal of Speech-Language Pathology</title>
+						<idno type="ISSN">1754-9507</idno>
+						<idno type="eISSN">1754-9515</idno>
+						<imprint>
+							<publisher>Informa UK Limited</publisher>
+							<biblScope unit="volume">22</biblScope>
+							<biblScope unit="issue">3</biblScope>
+							<biblScope unit="page" from="302" to="312"/>
+							<date type="published" when="2020-07-19">19 Jul 2020.</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">BE0609ED233B126B6CD7A82D2ECCA41B</idno>
+					<idno type="DOI">10.1080/17549507.2020.1762000</idno>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-10-16T13:56+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>stroke</term>
+					<term>aphasia</term>
+					<term>speech and language therapy</term>
+					<term>complex interventions</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Purpose: Speech and language pathology (SLP) for aphasia is a complex intervention delivered to a heterogeneous population within diverse settings. Simplistic descriptions of participants and interventions in research hinder replication, interpretation of results, guideline and research developments through secondary data analyses. This study aimed to describe the availability of participant and intervention descriptors in existing aphasia research datasets. Method: We systematically identified aphasia research datasets containing !10 participants with information on time since stroke and language ability. We extracted participant and SLP intervention descriptions and considered the availability of data compared to historical and current reporting standards. We developed an extension to the Template for Intervention Description and Replication checklist to support meaningful classification and synthesis of the SLP interventions to support secondary data analysis. Result: Of 11, 314 identified records we screened 1131 full texts and received 75 dataset contributions. We extracted data from 99 additional public domain datasets. Participant age (97.1%) and sex (90.8%) were commonly available. Prior stroke (25.8%), living context (12.1%) and socio-economic status (2.3%) were rarely available. Therapy impairment target, frequency and duration were most commonly available but predominately described at group level. Home practice (46.3%) and tailoring (functional relevance 46.3%) were inconsistently available. Conclusion: Gaps in the availability of participant and intervention details were significant, hampering clinical implementation of evidence into practice and development of our field of research. Improvements in the quality and consistency of participant and intervention data reported in aphasia research are required to maximise clinical implementation, replication in research and the generation of insights from secondary data analysis.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Introduction</head><p>Speech and language pathology (SLP) for aphasia is a complex, multifaceted intervention delivered to a highly heterogeneous population across a range of possible clinical settings <ref type="bibr">(Medical Research Council, 2008)</ref>. Stroke survivors with aphasia present with individual language, social and cognitive case histories and unique stroke and aphasia profiles which impact on their therapy goals, rehabilitation, activities and participation in life after stroke <ref type="bibr" target="#b10">(Brookshire, 1983;</ref><ref type="bibr" target="#b12">Douiri et al., 2017;</ref><ref type="bibr" target="#b24">Roberts, Code, &amp; McNeil, 2003)</ref>. Therapists differ in their level of experience (from those that are newly qualified to those with many years of experience) and post-qualification training (some participating in specialist conferences or training while others may not have that opportunity). Implementation of evidence-based SLP may be adapted to the local clinical culture, context or resources <ref type="bibr" target="#b22">(Palmer, Witts, &amp; Chater, 2018)</ref>. For example, therapy assistants, family members or other trained volunteers may also be engaged to deliver rehabilitation programmes.</p><p>Clinically, therapists tailor interventions to the individual, reflecting the patient's goals, functional needs, remaining language skills and pattern of impairments. Availability of services in the context of increasing fiscal constraints on rehabilitation provision is also a consideration. The frequency (speechlanguage therapy days per week), intensity (hours per week), overall duration of input (total weeks) and dosage of therapy regimen (total hours) need to be adapted to patients' preferences, tolerance, mental capacity and support by significant others (for example, regarding transport or home practice) (Figure <ref type="figure" target="#fig_0">1</ref>). Strong theoretical reasons and early empirical evidence suggest that some of the factors listed above may impact on stroke rehabilitation and recovery <ref type="bibr" target="#b9">(Brady, Kelly, Godwin, Enderby, &amp; Campbell, 2016;</ref><ref type="bibr" target="#b29">Van Peppen et al., 2004</ref>) yet reporting of these features in the research context appears arbitrary.</p><p>Increasingly, aphasia healthcare professionals and researchers are working towards greater consistency in their terminology, co-ordination of effort and research transparency <ref type="bibr" target="#b10">(Brookshire, 1983;</ref><ref type="bibr" target="#b24">Roberts et al., 2003;</ref><ref type="bibr" target="#b31">Wallace et al., 2018;</ref><ref type="bibr" target="#b32">Worrall et al., 2016)</ref>. Clinically, intervention descriptions need to be transparent and provide sufficient detail (rationale, processes, materials, regimen, tailoring and importance of adherence) to inform patients, family members and healthcare professionals about SLP <ref type="bibr" target="#b7">(Brady, Clark, Dickson, Paton, &amp; Barbour, 2011;</ref><ref type="bibr" target="#b14">Frost, Levati, McClurg, Brady, &amp; Williams, 2017;</ref><ref type="bibr" target="#b16">Hilton, Leenhouts, Webster, &amp; Morris, 2014</ref>; Intercollegiate Stroke Working Party, 2016; Lawton, Sage, Haddock, Conroy, &amp; Serrant, 2018) (Figure <ref type="figure" target="#fig_0">1</ref>). This level of understanding is essential if we are to support treatment fidelity (e.g. <ref type="bibr" target="#b19">Lawton et al., 2018;</ref><ref type="bibr" target="#b1">Ball, de Riesthal, &amp; Steele, 2018;</ref><ref type="bibr" target="#b26">Roulstone, 2015)</ref>. The agreed aphasia research core outcome set ensures that future research will consider the effectiveness of interventions in relation to the outcomes considered important to people with aphasia, their families and healthcare professionals. Shared core outcomes also support greater co-ordination across aphasia research activities and will facilitate future secondary data analysis efforts <ref type="bibr" target="#b10">(Brookshire, 1983;</ref><ref type="bibr" target="#b24">Roberts et al., 2003;</ref><ref type="bibr" target="#b31">Wallace et al., 2018;</ref><ref type="bibr" target="#b32">Worrall et al., 2016)</ref>.</p><p>Interpretation of SLP research evidence, clinical implementation and secondary data analysis however is hampered by the limited transparency relating to the participant and intervention descriptions <ref type="bibr" target="#b26">(Roulstone, 2015;</ref><ref type="bibr" target="#b9">Brady et al., 2016)</ref>. Where descriptions are poor, replication and clinical implementation of these interventions becomes a challenge. Greater transparency facilitates replication in research, generalisation to clinical settings, and continued development of the field of science <ref type="bibr" target="#b15">(Glasziou et al., 2014;</ref><ref type="bibr" target="#b15">Julious et al., 2014;</ref><ref type="bibr" target="#b2">Bernhardt et al., 2016;</ref><ref type="bibr" target="#b8">Brady et al., 2018;</ref><ref type="bibr" target="#b13">Downing et al., 2016;</ref><ref type="bibr" target="#b18">Jørgensen et al., 2000)</ref>. Better reporting of participants and interventions supports timely, cost effective, secondary data analyses which can lead to new insights into the effectiveness of therapy or the identification of previously hidden biases <ref type="bibr" target="#b20">(Lee, Alexander, Hammill, Pasquali, &amp; Peterson, 2001;</ref><ref type="bibr" target="#b13">Downing et al., 2016)</ref>. Guidelines have been developed to improve the quality of research design and complex intervention reporting <ref type="bibr" target="#b27">(Stewart et al., 2015)</ref>. The adoption of these guidelines in aphasia research will in turn reduce future aphasia research waste <ref type="bibr" target="#b11">(Chalmers &amp; Glasziou, 2009)</ref>.</p><p>People with aphasia are a highly heterogeneous population, known to experience barriers to research participation <ref type="bibr" target="#b3">(Boden-Albala et al., 2015)</ref>. Thus, every effort should be made to gain new insights through the re-use of existing research data though secondary data meta-analysis. Inconsistent participant description however impedes the generalisability of findings, prevents clinicians' consideration of whether research participants reflect their own caseload and precludes secondary data analysis from combined datasets. Robust subgroup analysis on a highly heterogeneous group requires a very large sample size with sufficient information on individual participant profiles <ref type="bibr" target="#b0">(Altman et al., 2001)</ref>.</p><p>Over the last three decades, there have been calls for greater consistency in participant descriptions in aphasia research <ref type="bibr" target="#b5">(Brady et al., 2014;</ref><ref type="bibr" target="#b10">Brookshire, 1983;</ref><ref type="bibr">Hallowell, 2008;</ref><ref type="bibr" target="#b24">Roberts et al., 2003)</ref>. Since 1983 audits of published papers have highlighted participant description inconsistencies across aphasia research reports <ref type="bibr" target="#b10">(Brookshire, 1983)</ref>. A later audit of aphasia articles published from 2001 to 2002, found that only half reported 9 of 43 variables considered: age (92%), sex (91%), lesion location (83%), time since onset (83%), aphasia severity (82%), aetiology (80%), type of aphasia (78%), handedness (60%) and education (55%) <ref type="bibr" target="#b24">(Roberts et al., 2003)</ref>. A more recent review reported that two thirds of SLP for aphasia randomised controlled trials (RCTs) had inadequate between-group participant comparison data at baseline <ref type="bibr" target="#b9">(Brady et al., 2016)</ref>.</p><p>Recent methodological developments have provided SLP research with much needed infrastructural and terminology support to describe (and evaluate) SLP interventions for aphasia <ref type="bibr">(Hoffmann et al., 2014</ref><ref type="bibr">, Medical Research Council, 2008)</ref>. More than 23 different approaches to SLP for aphasia after stroke have been evaluated in the context of a RCTs <ref type="bibr" target="#b9">(Brady et al., 2016)</ref>. Many more have been examined within alternative research designs. Overly simplistic or incomplete descriptions of participants and interventions in aphasia research also negatively impact on international treatment guidelines. We considered to what extent participants and interventions were described in the aphasia rehabilitation recommendations from the Australian and the UK national stroke clinical guidelines (Table <ref type="table">I</ref>) <ref type="bibr" target="#b25">(Rohde, Worrall, &amp; Le Dorze, 2013</ref><ref type="bibr">, Intercollegiate Stroke Working Party, 2016)</ref>. In contrast with the recommendations made relating to rehabilitation for arm function after stroke (Table <ref type="table">I</ref>) <ref type="bibr" target="#b25">(Rohde et al., 2013</ref><ref type="bibr">, Intercollegiate Stroke Working Party, 2016)</ref>, the recommendations relating to aphasia rehabilitation lacked specific intervention details (such as intensity, timing and dosage) and target population information (such as severity and age). The paucity of intervention and target population details may be symptomatic of the inadequate description of participants and interventions in aphasia research to date.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Aim</head><p>In this article, we describe what participant and intervention descriptors were available following data extraction from aphasia datasets, systematically gathered and synthesised in the RELEASE research archive.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Method</head><p>We systematically identified pre-existing aphasia datasets with individual participant data (IPD) using a prespecified protocol (PROSPERO CRD42018110947), reported in-depth elsewhere <ref type="bibr" target="#b6">(Brady et al., 2020)</ref>. Briefly, following a systematic review of the literature using a range of electronic databases, we identified and invited the contribution of all datasets which included IPD on at least 10 people with aphasia following stroke, detailing the aphasia severity (measured by functional language use, overall aphasia severity, expressive language, auditory comprehension, reading comprehension or writing) and time since stroke. Most study designs with suitable ethical permissions were eligible for inclusion. We did not include qualitative or aggregated group data. All identified records were screened for eligibility. Abstracts and full texts were independently reviewed by two reviewers. Disagreements were resolved by a third. Research teams that contributed their data to the RELEASE database were invited to participate in the collaboration. In addition, relevant IPD available in the public domain was extracted and included. For all included datasets, we extracted information on the participants and (where applicable) SLP interventions using relevant reporting checklists <ref type="bibr">(Hoffmann et al., 2014)</ref> (Table <ref type="table">II</ref>). We extracted information on each dataset from published and unpublished reports, further supplemented with information gathered through direct communication with the primary researchers.</p><p>We extended the original Template for Intervention Description and Replication (TIDieR) checklist for our data extraction purposes <ref type="bibr">(Hoffmann et al., 2014)</ref>. The TIDieR checklist encourages detailed narrative descriptions of interventions' rationale, theory or therapy goals (relating to the "WHY" checklist item) and the materials and procedures used (relating to the "WHAT" checklist item).</p><p>Table I. Overview of therapy recommendations Ã for aphasia (a) and arm function (b) from two exemplar national stroke clinical guidelines (Intercollegiate Stroke Working (ISW) Party, 2016; Stroke Foundation, 2017). Intervention Regimen Population Guideline (a) Aphasia Recommendations Low or high-tech aids --UK and AUS Train person þ family --UK and AUS Goal setting for therapy --AUS Tailored --AUS Language and communication practice As tolerated Within first 4 months after stroke UK Assistant, family member, volunteer guided by SLP --U K Computer practice -&gt;Four months after stroke UK Impairment based or functional treatment -&gt;Four months after stroke UK -As early as tolerated -AUS Direct language therapy Intensive (at least 45 min) 5 days per week First month after stroke AUS (b) Arm function recommendations Constraint-induced movement therapy Intensive for a minimum of 2 h per day for 2 weeks plus restraint for at least 6 h a day (AUS) Active wrist and finger extension UK &amp; AUS Mental practice with motor training Adjunct to therapy (UK) Mild-moderate weakness of arm; (if cognitively able (UK) UK &amp; AUS Practice functional activities, repetitive movements that are task specific Every opportunity; high intensity Bilateral or unilateral UK Repetitive, task specific training -Some voluntary movement of hand and arm AUS Mechanically assisted (e.g. robotics) Only as adjunct to conventional therapy in a trial (UK) (Mild-severe weakness) (AUS) UK &amp; AUS Virtual reality Minimum 15 h dosage Mild-moderate arm impairment; Best within 6 months of stroke AUS Interactive games Minimum 15 h dosage Mild-moderate arm impairment; Best within 6 months of stroke AUS Electrical stimulation with motor training -Mild-severe; hand or arm weakness AUS Electrical stimulation Only as adjunct to conventional therapy in a trial -U K Mirror therapy As adjunct to usual therapy Mild-moderate weakness; complex regional pain syndrome or neglect AUS Ã Recommendations relating to screening for aphasia, the importance of delivering therapy to people with aphasia, assessment or reassessment, and information provision activities were excluded from this table which focuses specifically on therapy interventions. Table II. Participant and speech and language pathology intervention data extraction items. Participants Demographics Age, sex, handedness, ethnicity, cognition, educational background, previous occupation; participant inclusion and exclusion criteria, languages spoken Stroke</p><p>Time since stroke a , stroke severity (at baseline), stroke type (ischemic or haemorrhagic), hemisphere of stroke, prior stroke, mental health (depression, anxiety), cognition prior to stroke, cognition following stroke, dementia, preexisting neurological diagnosis, visual impairment, hearing impairment, co-existing health concerns (e.g. hypertension), apraxia, dysarthria Environmental details</p><p>Living context prior to stroke, living context following stroke, social support (marital status), socio-economic status Speech and language pathology (based on the TIDieR checklist) Why Rationale, theory, therapy goal What was delivered Materials, procedures, supporting activities Who provided</p><p>Expertise, training, research specific training, SLP or not How was therapy provided Face-to-face, telephone, computer-based; telerehabilitation; 1-to-1, group therapy Where Therapy context How much</p><p>Regimen, frequency (number of days each week); duration (total length of therapy intervention); intensity (hours of therapy per week); dosage (total number of therapy hours) Tailoring</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>By difficulty; by functional relevance Modifications To primary study protocol Adherence</head><p>To clinical based intervention To home practice tasks (if prescribed)</p><p>a Inclusion criteria.</p><p>Detailed information on these items is essential to replication and clinical implementation of an intervention <ref type="bibr">(Hoffmann et al., 2014)</ref>. For our purposes however, the disparate narrative descriptions of SLP interventions extracted from study reports were not conducive to data synthesis, omitted specific classification of the SLP approach which in turn, hindered meaningful secondary data analysis. Where details were available, an experienced speech and language pathologist grouped similar approaches and assigned interventions to one or more category labels based on (a) the role in the study design (social support attention control, SLP, conventional therapy), (b) theoretical approach underpinning the intervention and (c) language impairment targeted. Preliminary categorisations were shared with the RELEASE collaborators (n ¼ 68) (comprising contributing aphasia trialists and investigators) for review, comment and agreement via email. A videoconference supported further discussion to resolve any discrepancies in categorisation. During this discussion, two additional theoretical approaches were added; verbal therapy and multimodal therapy <ref type="bibr" target="#b23">(Pierce, O'Halloran, Togher, &amp; Rose, 2019)</ref>. Thus, a total of nine theoretical categories and seven language impairment target categories were agreed upon. These were not mutually exclusive but reflected different ways of describing highly complex interventions <ref type="bibr">(Brady et al., 2019)</ref>. Where intervention descriptions were incomplete, classifications were difficult or only partially possible. Some interventions for example, were only categorised by their language impairment target but not the theoretical approach.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Result</head><p>Our systematic search of the literature generated 11 314 records of which we screened 2341 relevant abstracts and 1131 full texts. We invited contributions from 698 potentially eligible datasets and received 75 electronic dataset contributions (3940 IPD) and extracted IPD from an additional 99 public domain datasets (1988 IPD). Thus, our database included 174 datasets (91 referring to an SLP intervention; 45 RCTs) representing 5928 people with aphasia following stroke. Where details were available, data collection took place from 1973 to 2016 or was published between 1973 and 2017.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Participants</head><p>Participant inclusion and exclusion criteria were available for two-thirds of the 174 datasets (115; 66%). Selection criteria described pre-existing neurological damage (85; 48.9%); cognitive impairment (100; 57.5%); depression (62; 35.6%); significant hearing impairment (82; 47.1%); visual impairment (35; 20.1%); dysarthria (19; 10.9%) and apraxia of speech (34; 19.5%).</p><p>Our RELEASE inclusion criteria specified IPD on time since stroke and aphasia severity (or language impairment). Most datasets had details of participants' age (97.1%) and sex (90.8%) but other participant descriptors were less frequently described (for example, living context (21/174 datasets, 12.1%; 701 IPD)). Socio-economic status was available for 175 IPD (4/174 datasets, 2.3%) but additional (nonaggregatable) data were also available such as occupation or occupational status prior to or following stroke (1626 IPD) (Table <ref type="table">III</ref>).</p><p>We lacked handedness information for a third of participants (2049 IPD, 34.6%) (Table <ref type="table">III</ref>). Information on the index stroke and co-existing health issues were limited. Whether the index stroke was a first or subsequent stroke (45/174 datasets; 25.8%) and stroke severity at baseline (measured using National Institute of Health Stroke Scale [8/ 174 datasets; 4.6%], modified Rankin Scale <ref type="bibr" target="#b4">(Bonita &amp; Beaglehole, 1988)</ref> [6/174 datasets; 3.4%] or Barthel Index <ref type="bibr" target="#b30">(Wade &amp; Collin, 1988)</ref> [5/174 datasets; 2.9%]) was seldom available.</p><p>Participants' mono-or multilingualism (and the languages spoken) was rarely available (12/174; 6.9%; 526 IPD) though the language of data collection highlighted a predominance of English-language datasets (3162/5928; 53.3%). The remainder of data was collected across 22 other languages with German (420 IPD), the next most frequent data collection language. Participants' living context during the intervention period (and thus a reflection of their social support and functional practice opportunities) was only available for 701 participants (21/174 datasets; 12.1%) though the context of SLP was available for most (65/67; 97%).</p><p>Information on participants' age was slightly more available than previously reported (up from 91-92% to 97%; Table <ref type="table">IV</ref>). Other potentially important data items highlighted in previous audits <ref type="bibr" target="#b10">(Brookshire, 1983</ref><ref type="bibr" target="#b24">, Roberts et al., 2003)</ref> were also unavailable in the datasets; handedness (63.8%), multilingualism (6.9%), occupation (17%), vision (20%), hearing (52%), stroke severity (4.6%), and prior stroke (25.9%) (Table <ref type="table">IV</ref>). Other rarely available information that we extracted was socio-economic status (2.3%) and ethnicity (13.8).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Interventions</head><p>Approximately half of the RELEASE datasets referred to an SLP intervention (91/174, 52.3%; 2746 IPD; 46.3%). Only 67 (2330 IPD) sought to evaluate the benefit of SLP by capturing language data both prior to and following the intervention. We considered the completeness of those 67 SLP intervention descriptions (Table <ref type="table">V</ref>). Eight SLP intervention studies (11.9%, 529 IPD, 22.7%) described therapy only in very general terms (e.g. "conventional therapy"). More detailed categorisation was not possible. Using our extended TIDieR framework, we were able to categorise 45 of the 67 interventions by their theoretical approach (67% of the datasets; 838/ 2330 IPD, 35.9%) and 41 by their impairment target. One intervention could target more than one aspect of language recovery and so categories were not mutually exclusive. Spoken language impairment was most commonly targeted (41 interventions, of which 30 interventions targeted naming). Few intervention descriptions mentioned targeting reading and writing recovery (Table <ref type="table">V</ref>).</p><p>Other therapy descriptors were also extracted (where available) including therapy provider, mode of delivery, context, therapy regimen and tailoring (Table <ref type="table">V</ref>). Information on the therapy frequency, duration, intensity and dosage information was available for most interventions at group level (Table <ref type="table">V</ref>).</p><p>Table III. Participant descriptors in datasets. Variable IPD available (%) IPD n ¼ 5928 (%) Datasets n ¼ 174 (%) Sex Female 2143 (38.6) 5550 (93.6) 158 (90.8) Male 3407 (61.4) Handedness Right 3719 (95.9) 3879 (65.4) 111 (63.8) Left 133 (3.4) Ambidextrous 27 (0.7) Ethnicity Asian 248 (16.8) 1475 (24.9) 24 (13.8) Black 67 (4.5) Hispanic/Latino 9 (0.6) Mixed 2 (0.1) Other 33 (2.2) White 1116 (75.7) Living context Alone 146 (20.8) 701 (11.8) 21 (12.1) Formal care environment 70 (10.0) Living with others 473 (67.5) Mixed 12 (1.7) Stroke Ischaemic 2795 (81.8) 3416 (57.6) 97 (55.7) Intracerebral haemorrhage 547 (16.0) Subarachnoid haemorrhage 31 (0.9) Mixed 42 (1.2) Aneurysm 1 (0.03) Hemisphere Left 3965 (96) 4130 (69.7) 130 (74.7) Right 81 (2.0) Bilateral 84 (2.0) Prior stroke Yes 110 (8.6) 1274 (21.5) 45 (25.9) No 1164 (91.4) Socioeconomic status (excl. postcode, occupation, education, deprivation index) 175 (3.0) 175 (3.0) 4 (2.3) Visual impairment Corrected 312 (20.9) 1494 (25.2) 35 (20.1) No impairment a 1122 (75.1) Impairment present (unspecified) a 60 (4.0) Cognitive impairment No impairment a 3347 (84.8) 3945 (66.5) 100 (57.5) Impairment present (unspecified) a 7 (0.2) Assessment score reported 591 (15.0) Dysarthria No dysarthria a 634 (67.7) 937 (15.8) 19 (10.9) No or mild dysarthria a 178 (19.0) Dysarthria present (unspecified) a 125 (13.3) Apraxia No apraxia a 606 (59.9) 1011 (17.1) 34 (19.5) Apraxia present (unspecified) a 375 (37.1) Assessment score available 30 (3.0) Depression Present a 352 (17.0) 2075 (35.0) 62 (35.6) Absent a 1723 (83.0) Median [IQR] IPD n ¼ 5928 (%) Datasets n ¼ 174 (%) Age (years) 63 [53-72] 5785 (97.6) 169; 97.1 Education 12 [10, 16] 3125 (52.7) 84 (48.3) Stroke severity National Institute of Health Stroke Scale (NIHSS) 11 [5-17] 716 (12.1) 8 (4.6) Modified Rankin Scale (mRS) 4 [3-4] 489 (8.2) 6 (3.4) Barthel Index (BI) 442 (7.5) 5 (2.9) 0-20 scale 16 [9-20] 0-100 scale 60 [15-95] IPD: individual participant data; IQR: interquartile range. a Via categorical description.</p><p>Tailoring of SLP to the individuals' level of language difficulty was described by 42 of the datasets investigating interventions (62.7%; 1145 IPD). A third of datasets (22 datasets; 649 IPD) described tailoring SLP for functional relevance but few mentioned the prescription of home practice tasks or referred to measures of adherence, elements closely linked to the dosage of an intervention.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Methodological details</head><p>Modifications to the therapy protocol were rarely described. Methodological details such as the date of study entry (79/174; 45.4%), a full account of participant dropouts (a third of datasets described dropouts) and the use of blinded outcome assessors are important markers of research methodological quality (unreported for 92/174; 52.9%). Similarly, randomisation details including adequate sequence generation (28/45 RCTs; 62.2%) and concealment of allocation (21/45 RCTs; 46.7%) were available for some of the RCTs.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>Inadequate descriptions of participants in aphasia research has continued over an extended period of time <ref type="bibr" target="#b10">(Brookshire, 1983;</ref><ref type="bibr" target="#b24">Roberts et al., 2003;</ref><ref type="bibr" target="#b5">Brady et al., 2014)</ref>. In our more detailed approach to data retrieval, we extracted data from both published papers, unpublished sources of information and directly from the primary researchers. We also found gaps in participant information availability. Despite access to IPD datasets, descriptions of SLP interventions were rarely available at IPD level. Most were only available at group level and often lacked information on an intervention's theoretical approach or tailoring of materials for functional relevance to the participants. Few datasets described methodological details such as study withdrawals. Study withdrawals amongst a stroke survivor population are not uncommon. Aphasia researchers should be encouraged to report whether there were study withdrawals (with reasons) because of the valuable insights this may generate into the feasibility and acceptability of an intervention. Despite the advances made across aphasia research in recent times, key participant, intervention and methodological details are lost to the research process. We adopted a systematic approach to the identification of IPD datasets with no exclusions by date, language or publication status. Only those IPD datasets meeting our inclusion criteria, contributed by the primary research team or available in the public domain were included <ref type="bibr">(Brady et al., 2019)</ref>. Our RELEASE inclusion criteria which specified aphasia following stroke and IPD on time since stroke and language impairment may have excluded datasets with particularly poor participant and intervention descriptions, which failed to report these and other</p><p>Table IV. Descriptions of aphasia research participants; comparison of data availability. Participant descriptor Brookshire 1983 (n ¼ 52) % Roberts et al. (2003) (n ¼ 100) % RELEASE 2019 (n ¼ 174) % Age 91 92 97 Sex 48 91 91 Handedness 23 60 64 Education 35 55 48 SES --2 Ethnicity --14 Native Language 15 (of English)</p><p>data items. Other datasets also exist that were not contributed to our database; those that were still in use by the primary researchers, researchers that we failed to establish contact with, datasets that were of poorer quality and those that that the primary researchers declined or were unable to share. The increasing availability of checklists support high quality reporting of complex interventions such as SLP for aphasia, methodological factors which reduce the risk of bias and other research design features <ref type="bibr">(EQUATOR Network, 2014)</ref>. For our database, we extended the TIDieR checklist to categorise therapy interventions by (i) impairment target and (ii) theoretical approach to support a comprehensive, transparent description of interventions for aphasia, meaningful data synthesis, meta-analysis and ultimately implementation in clinical settings. We propose, in the context of SLP interventions for aphasia, the continued use of this extension to the TIDieR checklist <ref type="bibr">(Hoffmann et al., 2014)</ref>. In our study, the classification of SLP for aphasia using these categories was feasible and supported our data extraction and secondary data analysis.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Research implications</head><p>Detailed description of participants and interventions in aphasia research supports clinical implementation and secondary analysis insights. Despite previous calls to improve the quality of aphasia research reports, we found that many participants and SLP intervention details were unavailable, even when attempts were made to retrieve that information directly from the primary research teams. We acknowledge the importance of balancing the burden of data collection on participants and researchers and the need to gather a core dataset or meet reporting standards. However, in order to maximise the benefits of our research efforts and funding, to improve clinical practice and our field of science through a reduction of research waste, we need to gather and share information about our participants and SLP interventions. Steps should be taken now to reduce further loss of data.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Clinical implications</head><p>In our specialist field of research, amongst a heterogeneous population who experience barriers to research</p><p>Table V. Descriptions of speech and language pathology interventions for aphasia after stroke (RELEASE dataset) using an extended TIDieR framework. Description of intervention IPD n ¼ 2330 (%) Datasets n ¼ 67 (%) SLP by theoretical approach a,b Semantic 34 (1.5) 2 (1.5) Phonological 124 (5.3) 9 (13.4) Semantic and phonological 260 (11.2) 15 (22.4) Functional and pragmatic 246 (10.6) 8 (11.9) Constraint Induced aphasia therapy 113 (4.8) 7 (10.4) Melodic intonation therapy 61 (2.6) 4 (6.0) Conversational partner training 55 (2.4) 2 Verbal therapy 887 (38.1) 43 Multimodal therapy 308 (13.2) 13 SLP by language impairment target a,b Spoken language; of which naming (or word-finding) and other spoken language 734 (31.5) 41 489 (21.0) 30 245 (10.5) 11 Auditory comprehension 68 (2.9) 4 Auditory comprehension and spoken language 651 (27.9) 24 Reading 10 (0.4) 1 Writing 0 0 Who provided SLP b Professional 1871 (80.3) 62 (92.5) Non-professional 274 (11.8) 7 (10.4) How was SLP provided (mode of delivery) b Face-to-face 1957 (84.0) 60 (89.6) Computer 315 (13.5) 15 (22.4) Telephone 15 (0.6) 1 (1.5) Constraint induced aphasia therapy 113 (4.8) 7 (10.4) Self-managed 106 (4.5) 4 (6.0) One-to-one 1613 (69.2) 47 (70.1) Group 148 (6.4) 8 (11.9) Mixed 207 (8.9) 9 (13.4) Where was SLP provided b Clinic, hospital or rehabilitation setting 1866 (80.1) 48 (71.6) Home 575 (24.7) 17 (23.4) When and how much SLP b Frequency (days per week) 2057 (88.3) 66 (98.5) Duration (weeks) 1960 (84.1) 64 (95.5) Intensity (hours per week) 1882 (80.8) 60 (89.6) Dosage (total hours) 1978 (84.9) 62 (92.5) Home practice 1306 (56.1) 31 (46.3) Tailoring b By difficulty 1393 (59.8) 42 (62.7) By functional relevance 873 (37.5) 31 (46.3) n: total; IPD: individual participant data. a Extended categories to TIDieR checklist; b Categories are not mutually exclusive. One intervention may appear more than once in this category. participation and complex individually tailored interventions, it is vital that we maximise the use of any research data gathered. Reuse of existing datasets can support important secondary data analysis and novel exploration of new research questions while minimising research waste. Better participant description will inform therapists more clearly about the generalisability of the research findings to their clinical population and candidacy for new intervention approaches. Better reporting of interventions will provide therapists with sufficient information to ensure that effective interventions within the research context might be delivered as intended in the clinical setting thus achieving maximal gains for people with aphasia.</p><p>Additional challenges are likely to remain in ensuring the implementation of effective therapy across "realworld" clinical settings, but these are beyond the scope of this particular manuscript. We acknowledge that, in the context of a primary research study, some participant and intervention descriptors may be less centrally relevant to the interpretation of that study's findings. Other descriptors are only recently being recognised as potentially relevant factors in recovery (e.g. socioeconomic status). Multidisciplinary consensus is required on a core dataset for participant and intervention reporting in aphasia research which is consistently adopted in future aphasia research activities. We plan to take this forward within the Collaboration of Aphasia Trialists (<ref type="url" target="http://www.aphasiatrials.org">www.aphasiatrials.org</ref>). Consistent, high quality reporting will enhance the transparency of research evidence, support clinical replication and inform clinical guidelines which will in turn, benefit people with aphasia, their families and the healthcare professionals that work with them.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conclusions</head><p>Current descriptions of participants and SLP interventions for aphasia after stroke are incomplete, restricting the reach of research findings, transparency, implementation and secondary data analysis. Our proposed extension to TIDieR categories will support more transparent description of SLP interventions in research reports.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Figure 1 .</head><label>1</label><figDesc>Figure 1. Complexity of speech and language interventions for aphasia after stroke.</figDesc><graphic coords="4,70.19,427.35,456.10,340.27" type="bitmap" /></figure>
+		</body>
+		<back>
+
+			<div type="funding">
+<div><head>Funding</head><p>This project was funded by the <rs type="funder">National Institute for Health Research (NIHR)</rs>, <rs type="funder">Health Services and Delivery Research Programme</rs> (<rs type="grantNumber">HS&amp;DR-14/04/22</rs>) and the <rs type="funder">Tavistock Trust for Aphasia</rs> and will be published in full in the Health Services and Delivery Research Journal. Further information is available at <ref type="url" target="https://www.journalslibrary.nihr.ac.uk/programmes/">https://www.journalslibrary.nihr.ac.uk/programmes/</ref> hsdr/140422/#/. MCB and the <rs type="funder">NMAHP Research Unit</rs> is funded by the <rs type="funder">Chief Scientist Office</rs>, <rs type="funder">Scottish Government Health and Social Care Directorates</rs>.</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_ZbFG4GK">
+					<idno type="grant-number">HS&amp;DR-14/04/22</idno>
+				</org>
+			</listOrg>
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conflict of interest:</head><p>Marian Brady reports grants from Chief Scientist Office (CSO), Scottish Government Health and Social Care Directorates, grants from EU Cooperation in Science and Technology (COST) funded Collaboration of Aphasia Scientists (IS1208 <ref type="url" target="www.aphasiatrials.org">www.aphasiatrials.org</ref>), and grants from The Tavistock Trust for Aphasia during the conduct of the study, and is a member of the Royal College of Speech and Language Therapists. Audrey Bowen reports that data from her research is included within the analyses in the RELEASE report. Her post at the University of Manchester is partly funded by research grants and personal awards from NIHR and Stroke Association. Caterina Breitenstein reports grants from the German Federal Ministry of Education and Research (BMBF) during the conduct of the study. Erin Godecke reports Western Australian State Health Research Advisory Council (SHRAC) Research Translation Project Grants RSD-02720; 2008/2009 during the conduct of the study. Neil Hawkins reports grants from National Institute for Health Research during the conduct of the study. Katerina Hilari reports grants from The Stroke Association, grants from European Social Fund and Greek National Strategic Reference Framework, and grants from The Tavistock Trust for Aphasia outside the submitted work.</p><p>Petra Jaecks reports a PhD grant from Weidm€ uller Stiftung.</p><p>Brian MacWhinney reports grants from National Institutes of Health.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Author Contributions</head><p>MB: Conceived, designed and led the grant application and study, assessed the risk of bias, drafted and finalised the final report; MA1, AB, EG, KH, JH, SH, DH, TK, ACL, BMacW, RP, CP, SAT, EVB, LW: Co-applicants and contributors to the grant application; FB, MG, LMTJ, MLR, IvdM: Named collaborator on grant application; MB, KVB, LRW: Screened records, abstracts and full titles, extracted data, checked data extraction and risk of bias; KVB, LRW: Retrieved papers; MA2, FB, AB, CB1, CB2, SB, DAC, TBC, MdiP-B, PE, JF, FLG, MG, BG, EG, KH, JH, SH, PJ, EJ, LMTJ, MK, EYK, EMK, AP-HK, TK, ML, MALP, ACL, BL, APL, RRL, AL, BMacW, RSM, FM, IM, MM, RN, EN, N-JP, RP, IP, BFP, IPM, CP, TPJ, ER, MLR, CR, IR-F, MBR, CS, BS, JPS, SAT, MvdS-K, IvdM, EV-B, LW, HHW: Contributed IPD primary data; LJW: Led and conducted the statistical analysis; MA1: Contributed to the statistical analysis, SH: Co-ordinated and facilitated patient and public involvement in the study; NH: Advised on the statistical analyses. All authors were involved in interpretation of the results, reviewing and approving of the final report.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>41 -Presence of bi/multilingualism -19 7 Occupation -36 17 IQ 3 1 (Pre-morbid) 58 (Cognitive impairment) Social integration -10 12 (Living context) Personality -5 -Depression 3 (Mood/alertness) 4 36 Medical status -Diabetes 1 Diabetes 5 Hypertension 5 Hypertension 6 Vision 4 (Hemianopia) 17 20 2 (Acuity) Hearing 19 30 52 Type of stroke -22 56 Lesion location 53 (Hemisphere) 83 75 (Hemisphere) 13 (Within hemisphere) Stroke severity --5 b Hemiplegia 10 (Hemiparesis) -Aetiology 49 80 100 a Prior stroke -24 26 Aphasia severity 64 82 100 a Time since onset 60 83 100 a Type of aphasia 54 78 -Dysarthria -14 11 Apraxia of speech -28 20 Prior treatment -24 -Recruitment location 28 30 100 -: did not extract this data; SES: socio-economic status. a Inclusion criteria therefore 100% of this dataset; b Based on National Institute of Health Stroke Scale.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Disclaimer</head><p>This report presents independent research commissioned by the National Institute for Health Research (NIHR). The views and opinions expressed in this publication are those of the authors and do not necessarily reflect those of the NHS, the NIHR, MRC, CCF, NETSCC, the HS&amp;DR programme, the Department of Health, the Tavistock Trust for Aphasia, the Chief Scientist Office or the Scottish Government Health and Social Care Directorates.</p><p>Rebecca Marshall reports grants from National Institute of Deafness and Other Communication Disorders, NIH, USA during the conduct of the study.</p><p>Rebecca Palmer reports grants from NIHR senior clinical academic lectureship, grants from NIHR HTA, and grants from Tavistock Trust for Aphasia outside the submitted work.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Ilias Papathanasiou reports funding from European Social Fund and Greek National Strategic Reference Framework.</head><p>Jerzy Szaflarski reports personal fees from SK Life Sciences, personal fees from LivaNova Inc, personal fees from Lundbeck, personal fees from NeuroPace Inc, personal fees from Upsher-Smith Laboratories, Inc, grants and personal fees from SAGE Pharmaceuticals, grants and personal fees from UCB Pharma, grants from Biogen, grants from Eisai Inc, and other from GW Pharmaceuticals, outside the submitted work.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Shirley Thomas reports research grants from NIHR and The Stroke Association outside the submitted work.</head><p>Ineke van der Meulen reports grants from Stichting Rotterdams Kinderrevalidatiefonds Adriaanstichting, other from Stichting Afasie Nederland, other from Stichting Coolsingel, and other from Bohn Stafleu van Loghum during the conduct of the study.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Linda Worrall reports a grant from the National Health and Medical Research Council of Australia.</head><p>All other authors have declared no competing interests</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Supplementary material</head><p>Supplemental data for this article can be accessed at <ref type="url" target="http://dx.doi.org/10.1080/17549507.2020.1762000">http://dx.doi.org/10.1080/17549507.2020.1762000</ref> </p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">The revised CONSORT statement for reporting randomized trials: explanation and elaboration</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">G</forename><surname>Altman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">F</forename><surname>Schulz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Moher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Egger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Davidoff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Elbourne</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Lang</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Group</surname></persName>
+		</author>
+		<idno type="DOI">10.7326/0003-4819-134-8-200104170-00012</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Annals of Internal Medicine</title>
+		<imprint>
+			<biblScope unit="volume">134</biblScope>
+			<biblScope unit="page" from="663" to="694" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Exploring treatment fidelity in persons with aphasia autonomously practicing with computerized therapy materials</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">L</forename><surname>Ball</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>De Riesthal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">D</forename><surname>Steele</surname></persName>
+		</author>
+		<idno type="DOI">10.1044/2017_AJSLP-16-0204</idno>
+	</analytic>
+	<monogr>
+		<title level="j">American Journal of Speech Language Pathology</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="454" to="463" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Moving rehabilitation research forward: Developing consensus statements for rehabilitation and recovery research</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Bernhardt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Borschmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Boyd</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Thomas Carmichael</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Corbett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">C</forename><surname>Cramer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Ward</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/1747493016643851</idno>
+	</analytic>
+	<monogr>
+		<title level="j">International Journal of Stroke</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="454" to="458" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Examining barriers and practices to recruitment and retention in stroke clinical trials</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Boden-Albala</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Carman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Southwick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">S</forename><surname>Parikh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Roberts</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Waddy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Edwards</surname></persName>
+		</author>
+		<idno type="DOI">10.1161/STROKEAHA.114.008564</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Stroke</title>
+		<imprint>
+			<biblScope unit="volume">46</biblScope>
+			<biblScope unit="page" from="2232" to="2237" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Modification of Rankin Scale: Recovery of motor function after stroke</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Bonita</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Beaglehole</surname></persName>
+		</author>
+		<idno type="DOI">10.1161/01.STR.19.12.1497</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Stroke</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="1497" to="1500" />
+			<date type="published" when="1988">1988</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Time for a step change? Improving the efficiency, relevance, reliability, validity and transparency of aphasia rehabilitation research through core outcome measures, a common data set and improved reporting criteria</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Brady</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Fyndanis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kambanaros</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">K</forename><surname>Grohmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">C</forename><surname>Laska</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Varlokosta</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/02687038.2014.930261</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Aphasiology</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="page" from="1385" to="1392" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">RELEASE: a protocol for a systematic review based, individual participant data, meta-and network meta-analysis, of complex speech-language therapy interventions for stroke-related aphasia</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Brady</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Vandenberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">J</forename><surname>Williams</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">R</forename><surname>Williams</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Abo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">H</forename><surname>Wright</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/02687038.2019.1643003</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Aphasiology</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="page" from="137" to="157" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Dysarthria following stroke: the patient&apos;s perspective on management and rehabilitation</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Brady</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Clark</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Dickson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Paton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">S</forename><surname>Barbour</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/0269215511405079</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Clinical Rehabilitation</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="page" from="935" to="952" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Attention control comparisons with SLT for people with aphasia following stroke: methodological concerns raised following a systematic review</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Brady</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Godwin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Kelly</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Enderby</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Elders</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Campbell</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/0269215518780487</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Clinical Rehabilitation</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="1383" to="1395" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Speech and language therapy for aphasia following stroke</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Brady</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Kelly</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Godwin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Enderby</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Campbell</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/14651858.CD000425.pub4</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cochrane Database of Systematic Reviews</title>
+		<imprint>
+			<biblScope unit="issue">6</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">Art.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Subject description and generality of results in experiments with aphasic adults</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">H</forename><surname>Brookshire</surname></persName>
+		</author>
+		<idno type="DOI">10.1044/jshd.4804.342</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Speech and Hearing Disorders</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="page" from="342" to="346" />
+			<date type="published" when="1983">1983</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Avoidable waste in the production and reporting of research evidence</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Chalmers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Glasziou</surname></persName>
+		</author>
+		<idno type="DOI">10.1097/AOG.0b013e3181c3020d</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Obstetrics &amp; Gynecology</title>
+		<imprint>
+			<biblScope unit="volume">114</biblScope>
+			<biblScope unit="page" from="1341" to="1345" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Patient-specific prediction of functional recovery after stroke</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Douiri</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Grace</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S.-J</forename><surname>Sarker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Tilling</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Mckevitt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">D A</forename><surname>Wolfe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">G</forename><surname>Rudd</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/1747493017706241</idno>
+	</analytic>
+	<monogr>
+		<title level="j">International Journal of Stroke</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="539" to="548" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">S</forename><surname>Downing</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">D</forename><surname>Shah</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Neiman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Aminawung</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">M</forename><surname>Krumholz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Ross</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/s13063-016-1322-4</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Participation of the elderly, women, and minorities in pivotal trials supporting 2011-2013 U.S. Food and Drug Administration approvals</title>
+		<imprint>
+			<date type="published" when="2016">2016</date>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page">199</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">What adherence measures should be used in trials of home-based rehabilitation interventions? A systematic review of the validity, reliability, and acceptability of measures</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Frost</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Levati</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Mcclurg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Brady</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Williams</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.apmr.2016.08.482</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Archives of Physical Medicine and Rehabilitation</title>
+		<imprint>
+			<biblScope unit="volume">98</biblScope>
+			<biblScope unit="page" from="1241" to="1256" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Strategic design of protocols to evaluate vision in research on aphasia and related disorders</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Glasziou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">G</forename><surname>Altman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Bossuyt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Boutron</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Clarke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Julious</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Wager</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/02687030701429113</idno>
+		<idno>doi:10.1080/02687030701429113</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Aphasiology</title>
+		<imprint>
+			<biblScope unit="volume">383</biblScope>
+			<biblScope unit="page" from="600" to="617" />
+			<date type="published" when="2008">2014. 2008</date>
+			<pubPlace>Hallowell, B</pubPlace>
+		</imprint>
+	</monogr>
+	<note>Reducing waste from incomplete or unusable reports of biomedical research The Lancet</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Information, support and training needs of relatives of people with aphasia: Evidence from the literature</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Hilton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Leenhouts</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Webster</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Morris</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/02687038.2014.906562</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Aphasiology</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="page" from="797" to="822" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<monogr>
+		<title level="m" type="main">National Clinical Guidelines for Stroke</title>
+		<ptr target="https://www.strokeaudit.org/Guideline/Full-Guideline.aspx" />
+		<imprint>
+			<date type="published" when="2016">2016</date>
+			<publisher>Intercollegiate Stroke Working Party</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Who benefits from treatment and rehabilitation in a stroke Unit? A community-based study</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">S</forename><surname>Jørgensen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">P</forename><surname>Kammersgaard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Houth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Nakayama</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">O</forename><surname>Raaschou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Larsen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">S</forename><surname>Olsen</surname></persName>
+		</author>
+		<idno type="DOI">10.1161/01.STR.31.2.434</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Stroke</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="434" to="439" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Speech and language therapists&apos; perspectives of therapeutic alliance construction and maintenance in aphasia rehabilitation post-stroke</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Lawton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Sage</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Haddock</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Conroy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Serrant</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/1460-6984.12368</idno>
+	</analytic>
+	<monogr>
+		<title level="j">International Journal of Language &amp; Communication Disorders</title>
+		<imprint>
+			<biblScope unit="volume">53</biblScope>
+			<biblScope unit="page" from="550" to="563" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Representation of Elderly Persons and Women in Published Randomized Trials of Acute Coronary Syndromes</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">Y</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">P</forename><surname>Alexander</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">G</forename><surname>Hammill</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">K</forename><surname>Pasquali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">D</forename><surname>Peterson</surname></persName>
+		</author>
+		<idno type="DOI">10.1001/jama.286.6.708</idno>
+	</analytic>
+	<monogr>
+		<title level="j">JAMA</title>
+		<imprint>
+			<biblScope unit="volume">286</biblScope>
+			<biblScope unit="page" from="708" to="713" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Developing and evaluating complex interventions: new guidance</title>
+		<ptr target="https://mrc.ukri.org/documents/pdf/complex-interventions-guidance" />
+	</analytic>
+	<monogr>
+		<title level="j">The New England Journal of Medicine</title>
+		<imprint>
+			<biblScope unit="volume">333</biblScope>
+			<biblScope unit="page" from="1581" to="1587" />
+			<date type="published" when="1995">2008. 1995</date>
+		</imprint>
+		<respStmt>
+			<orgName>The National Institute of Neurological Disorders and Stroke rt-PA Stroke Study Group</orgName>
+		</respStmt>
+	</monogr>
+	<note>Tissue plasminogen activator for acute ischemic stroke Medical Research Council</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">What speech and language therapy do community dwelling stroke survivors with aphasia receive in the UK?</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Palmer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Witts</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Chater</surname></persName>
+		</author>
+		<idno type="DOI">10.1371/journal.pone.0200096</idno>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS One</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page">200096</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">What is meant by &quot;Multimodal Therapy&quot; for aphasia?</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Pierce</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>O'halloran</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Togher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Rose</surname></persName>
+		</author>
+		<idno type="DOI">10.1044/2018_AJSLP-18-0157</idno>
+	</analytic>
+	<monogr>
+		<title level="j">American Journal of Speech-Language Pathology</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="page" from="706" to="716" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Describing participants in aphasia research: Part 1. Audit of current practice</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Roberts</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Code</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mcneil</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/02687030344000328</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Aphasiology</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="911" to="932" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Systematic review of the quality of clinical guidelines for aphasia in stroke management</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Rohde</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Worrall</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Le Dorze</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/jep.12023</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Evaluation in Clinical Practice</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="994" to="1003" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Exploring the relationship between client perspectives, clinical expertise and research evidence</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Roulstone</surname></persName>
+		</author>
+		<idno type="DOI">10.3109/17549507.2015.1016112</idno>
+	</analytic>
+	<monogr>
+		<title level="j">International Journal of Speech-Language Pathology</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="211" to="221" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Preferred reporting items for systematic review and meta-analyses of individual participant data: The PRISMA-IPD statement</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">A</forename><surname>Stewart</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Clarke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Rovers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">D</forename><surname>Riley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Simmonds</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Stewart</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Tierney</surname></persName>
+		</author>
+		<idno type="DOI">10.1001/jama.2015.3656</idno>
+	</analytic>
+	<monogr>
+		<title level="j">JAMA</title>
+		<imprint>
+			<biblScope unit="volume">313</biblScope>
+			<biblScope unit="page" from="1657" to="1665" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Clinical Guidelines for Stroke Management</title>
+	</analytic>
+	<monogr>
+		<title level="m">Stroke Foundation</title>
+		<meeting><address><addrLine>Melbourne Australia</addrLine></address></meeting>
+		<imprint>
+			<date type="published" when="2017">2017/2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">The impact of physical therapy on functional outcomes after stroke: what&apos;s the evidence?</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">P</forename><surname>Van Peppen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Kwakkel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Wood-Dauphinee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">J</forename><surname>Hendriks</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Van Der Wees</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Dekker</surname></persName>
+		</author>
+		<idno type="DOI">10.1191/0269215504cr843oa</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Clinical Rehabilitation</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="page" from="833" to="862" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<monogr>
+		<title level="m" type="main">The Barthel ADL Index: a standard measure of physical disability?</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">T</forename><surname>Wade</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Collin</surname></persName>
+		</author>
+		<idno type="DOI">10.3109/09638288809164105</idno>
+		<imprint>
+			<date type="published" when="1988">1988</date>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page" from="64" to="67" />
+		</imprint>
+	</monogr>
+	<note>International Disabilities Studies</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">A core outcome set for aphasia treatment research: The ROMA consensus statement</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Wallace</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Worrall</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Rose</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Le Dorze</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Breitenstein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Hilari</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/1747493018806200</idno>
+		<ptr target="http://doi.org/10.1177/1747493018806200" />
+	</analytic>
+	<monogr>
+		<title level="j">International Journal of Stroke</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="180" to="185" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Let&apos;s call it &quot;aphasia&quot;: Rationales for eliminating the term &quot;dysphasia</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Worrall</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Simmons-Mackie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Wallace</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Rose</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Brady</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P H</forename><surname>Kong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Hallowell</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/1747493016654487</idno>
+	</analytic>
+	<monogr>
+		<title level="j">International Journal of Stroke</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="848" to="851" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

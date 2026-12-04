@@ -1,0 +1,9 @@
+/* TEAM */
+  Developer: Hieu Doan
+  Site: ploras.hieudoan.dev
+
+/* THANKS */
+  Inspired by UCL PLORAS — https://www.ucl.ac.uk/brain-sciences/ploras
+
+/* SITE */
+  Last update: 2026-10-27

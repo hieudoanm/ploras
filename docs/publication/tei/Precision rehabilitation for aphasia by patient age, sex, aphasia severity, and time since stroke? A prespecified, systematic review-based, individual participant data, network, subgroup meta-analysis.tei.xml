@@ -1,0 +1,1772 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Precision rehabilitation for aphasia by patient age, sex, aphasia severity, and time since stroke? A prespecified, systematic review-based, individual participant data, network, subgroup meta-analysis</title>
+				<funder ref="#_5st8q2z">
+					<orgName type="full">National Institute for Health Research Health Services and Delivery Research</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Tavistock Trust for Aphasia</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>SAGE Publications</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2022-05-18">2022-05-18</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="consolidated" source="crossref">
+					<analytic>
+						<author role="corresp">
+							<persName><forename type="first">Marian</forename><forename type="middle">C</forename><surname>Brady</surname></persName>
+							<email>m.brady@gcu.ac.uk</email>
+							<idno type="ORCID">0000-0002-4589-7021</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Myzoon</forename><surname>Ali</surname></persName>
+							<idno type="ORCID">0000-0001-5899-2485</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Kathryn</forename><surname>Vandenberg</surname></persName>
+							<idno type="ORCID">0000-0001-5035-9650</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Linda</forename><forename type="middle">J</forename><surname>Williams</surname></persName>
+							<idno type="ORCID">0000-0002-6317-1718</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Louise</forename><forename type="middle">R</forename><surname>Williams</surname></persName>
+							<idno type="ORCID">0000-0003-2430-1142</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Masahiro</forename><surname>Abo</surname></persName>
+							<idno type="ORCID">0000-0001-6701-4974</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Frank</forename><surname>Becker</surname></persName>
+							<idno type="ORCID">0000-0002-0857-0628</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Audrey</forename><surname>Bowen</surname></persName>
+							<idno type="ORCID">0000-0003-4075-1215</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Caitlin</forename><surname>Brandenburg</surname></persName>
+							<idno type="ORCID">0000-0002-6992-7790</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Caterina</forename><surname>Breitenstein</surname></persName>
+							<idno type="ORCID">0000-0002-6408-873X</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Stefanie</forename><surname>Bruehl</surname></persName>
+							<idno type="ORCID">0000-0003-4826-1990</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">David</forename><forename type="middle">A</forename><surname>Copland</surname></persName>
+							<idno type="ORCID">0000-0002-2257-4270</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Tamara</forename><forename type="middle">B</forename><surname>Cranfill</surname></persName>
+							<idno type="ORCID">0000-0001-7608-6443</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Marie</forename><forename type="middle">Di</forename><surname>Pietro-Bachmann</surname></persName>
+							<idno type="ORCID">0000-0001-8027-2337</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Pamela</forename><surname>Enderby</surname></persName>
+							<idno type="ORCID">0000-0002-4371-9053</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Joanne</forename><surname>Fillingham</surname></persName>
+							<idno type="ORCID">0000-0002-0363-8021</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Federica</forename><surname>Lucia Galli</surname></persName>
+							<idno type="ORCID">0000-0001-9244-9179</idno>
+						</author>
+						<author>
+							<persName><forename type="first">Marialuisa</forename><surname>Gandolfi</surname></persName>
+							<idno type="ORCID">0000-0002-0877-4807</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Bertrand</forename><surname>Glize</surname></persName>
+							<idno type="ORCID">0000-0001-9618-2088</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Erin</forename><surname>Godecke</surname></persName>
+							<idno type="ORCID">0000-0002-7210-1295</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Neil</forename><surname>Hawkins</surname></persName>
+							<idno type="ORCID">0000-0003-3199-221X</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Katerina</forename><surname>Hilari</surname></persName>
+							<idno type="ORCID">0000-0003-2091-4849</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Jacqueline</forename><surname>Hinckley</surname></persName>
+							<idno type="ORCID">0000-0002-4052-1420</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Simon</forename><surname>Horton</surname></persName>
+							<idno type="ORCID">0000-0002-2133-1410</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">David</forename><surname>Howard</surname></persName>
+							<idno type="ORCID">0000-0001-9141-5751</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Petra</forename><surname>Jaecks</surname></persName>
+							<idno type="ORCID">0000-0002-5878-1327</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Elizabeth</forename><surname>Jefferies</surname></persName>
+							<idno type="ORCID">0000-0002-3826-4330</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Luis</forename><forename type="middle">Mt</forename><surname>Jesus</surname></persName>
+							<idno type="ORCID">0000-0002-8534-3218</idno>
+						</author>
+						<author>
+							<persName><forename type="first">Maria</forename><surname>Kambanaros</surname></persName>
+							<idno type="ORCID">0000-0002-5857-9460</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Eun</forename><surname>Kyoung Kang</surname></persName>
+							<idno type="ORCID">0000-0001-5315-1361</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Eman</forename><forename type="middle">M</forename><surname>Khedr</surname></persName>
+							<idno type="ORCID">0000-0001-5679-9833</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Anthony</forename><surname>Pak-Hin Kong</surname></persName>
+							<idno type="ORCID">0000-0002-6211-0358</idno>
+						</author>
+						<author>
+							<persName><forename type="first">Tarja</forename><surname>Kukkonen</surname></persName>
+							<idno type="ORCID">0000-0002-8189-0337</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Marina</forename><surname>Laganaro</surname></persName>
+							<idno type="ORCID">0000-0002-4054-0939</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Matthew</forename><forename type="middle">A</forename><surname>Lambon Ralph</surname></persName>
+							<idno type="ORCID">0000-0001-5907-2488</idno>
+						</author>
+						<author>
+							<persName><forename type="first">Ann</forename><surname>Charlotte Laska</surname></persName>
+							<idno type="ORCID">0000-0002-7330-940X</idno>
+						</author>
+						<author>
+							<persName><forename type="first">Béatrice</forename><surname>Leemann</surname></persName>
+							<idno type="ORCID">0000-0003-2226-6777</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Alexander</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+							<idno type="ORCID">0000-0002-0831-3541</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Roxele</forename><forename type="middle">R</forename><surname>Lima</surname></persName>
+							<idno type="ORCID">0000-0002-9914-4789</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Antje</forename><surname>Lorenz</surname></persName>
+							<idno type="ORCID">0000-0002-0200-1977</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Brian</forename><surname>Macwhinney</surname></persName>
+							<idno type="ORCID">0000-0002-4988-1342</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Rebecca</forename><surname>Shisler Marshall</surname></persName>
+							<idno type="ORCID">0000-0001-9313-5454</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Flavia</forename><surname>Mattioli</surname></persName>
+							<idno type="ORCID">0000-0002-4912-5520</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">İlknur</forename><surname>Maviş</surname></persName>
+							<idno type="ORCID">0000-0003-3924-1138</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Marcus</forename><surname>Meinzer</surname></persName>
+							<idno type="ORCID">0000-0003-1370-3947</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Reza</forename><surname>Nilipour</surname></persName>
+							<idno type="ORCID">0000-0003-4180-7989</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Enrique</forename><surname>Noé</surname></persName>
+							<idno type="ORCID">0000-0002-2547-8727</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Nam-Jong</forename><surname>Paik</surname></persName>
+							<idno type="ORCID">0000-0002-5193-8678</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Rebecca</forename><surname>Palmer</surname></persName>
+							<idno type="ORCID">0000-0002-2335-7104</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ilias</forename><surname>Papathanasiou</surname></persName>
+							<idno type="ORCID">0000-0003-0999-696X</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Brigida</forename><surname>Patricio</surname></persName>
+							<idno type="ORCID">0000-0002-2619-470X</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Isabel</forename><surname>Pavão Martins</surname></persName>
+							<idno type="ORCID">0000-0002-9611-7400</idno>
+						</author>
+						<author>
+							<persName><forename type="first">Cathy</forename><surname>Price</surname></persName>
+							<idno type="ORCID">0000-0003-0111-9364</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Tatjana</forename><surname>Prizl Jakovac</surname></persName>
+							<idno type="ORCID">0000-0002-5018-9556</idno>
+						</author>
+						<author>
+							<persName><forename type="first">Elizabeth</forename><surname>Rochon</surname></persName>
+							<idno type="ORCID">0000-0001-5521-0513</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Miranda</forename><forename type="middle">L</forename><surname>Rose</surname></persName>
+							<idno type="ORCID">0000-0002-8892-0965</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Charlotte</forename><surname>Rosso</surname></persName>
+							<idno type="ORCID">0000-0001-7236-1508</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ilona</forename><surname>Rubi-Fessen</surname></persName>
+							<idno type="ORCID">0000-0002-9775-3812</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Marina</forename><forename type="middle">B</forename><surname>Ruiter</surname></persName>
+							<idno type="ORCID">0000-0001-6147-5235</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Claerwen</forename><surname>Snell</surname></persName>
+							<idno type="ORCID">0000-0001-8606-7801</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Benjamin</forename><surname>Stahl</surname></persName>
+							<idno type="ORCID">0000-0003-3957-1495</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Jerzy</forename><forename type="middle">P</forename><surname>Szaflarski</surname></persName>
+							<idno type="ORCID">0000-0002-5936-6627</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Shirley</forename><forename type="middle">A</forename><surname>Thomas</surname></persName>
+							<idno type="ORCID">0000-0003-0704-9387</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Mieke</forename><surname>Van De Sandt-Koenderman</surname></persName>
+							<idno type="ORCID">0000-0002-8104-6937</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ineke</forename><surname>Van Der Meulen</surname></persName>
+							<idno type="ORCID">0000-0002-6156-3873</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Evy</forename><surname>Visch-Brink</surname></persName>
+							<idno type="ORCID">0000-0001-7833-0112</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Linda</forename><surname>Worrall</surname></persName>
+							<idno type="ORCID">0000-0002-3283-7038</idno>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">NMAHP Research Unit</orgName>
+								<orgName type="institution" key="instit2">Glasgow Caledonian University</orgName>
+								<address>
+									<addrLine>Cowcaddens Road</addrLine>
+									<postCode>G4 0BA</postCode>
+									<settlement>Glasgow</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Heather</forename><surname>Harris Wright</surname></persName>
+							<idno type="ORCID">0000-0001-6922-6364</idno>
+						</author>
+						<title level="a" type="main">Precision rehabilitation for aphasia by patient age, sex, aphasia severity, and time since stroke? A prespecified, systematic review-based, individual participant data, network, subgroup meta-analysis</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">International Journal of Stroke</title>
+						<title level="j" type="abbrev">International Journal of Stroke</title>
+						<idno type="ISSN">1747-4930</idno>
+						<idno type="eISSN">1747-4949</idno>
+						<imprint>
+							<publisher>SAGE Publications</publisher>
+							<biblScope unit="volume">17</biblScope>
+							<biblScope unit="issue">10</biblScope>
+							<biblScope unit="page" from="1067" to="1077"/>
+							<date type="published" when="2022-05-18" />
+						</imprint>
+					</monogr>
+					<idno type="MD5">1540CDC76F4BCB3C660F3142E4C08DAC</idno>
+					<idno type="DOI">10.1177/17474930221097477</idno>
+					<note type="submission">Received: 29 October 2021; accepted: 1 March 2022</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-10-16T13:20+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>Stroke</term>
+					<term>aphasia</term>
+					<term>rehabilitation</term>
+					<term>speech and language therapy</term>
+					<term>individual participant data</term>
+					<term>network meta-analysis</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Background: Stroke rehabilitation interventions are routinely personalized to address individuals' needs, goals, and challenges based on evidence from aggregated randomized controlled trials (RCT) data and meta-syntheses. Individual participant data (IPD) meta-analyses may better inform the development of precision rehabilitation approaches, quantifying treatment responses while adjusting for confounders and reducing ecological bias.</p><p>Aim: We explored associations between speech and language therapy (SLT) interventions frequency (days/week), intensity (h/week), and dosage (total SLT-hours) and language outcomes for different age, sex, aphasia severity, and chronicity subgroups by undertaking prespecified subgroup network meta-analyses of the RELEASE database.</p><p>Methods: MEDLINE, EMBASE, and trial registrations were systematically searched (inception-Sept2015) for RCTs, including ⩾ 10 IPD on stroke-related aphasia. We extracted demographic, stroke, aphasia, SLT, and risk of bias data. Overall-language ability, auditory comprehension, and functional communication outcomes were standardized. A onestage, random effects, network meta-analysis approach filtered IPD into a single optimal model, examining SLT regimen and language recovery from baseline to first post-intervention follow-up, adjusting for covariates identified a-priori. Data were dichotomized by age (⩽/&gt; 65 years), aphasia severity (mild-moderate/ moderate-severe based on language outcomes' median value), chronicity (⩽/&gt; 3 months), and sex subgroups. We reported estimates of means and 95% confidence intervals. Where relative variance was high (&gt; 50%), results were reported for completeness.</p><p>Results: 959 IPD (25 RCTs) were analyzed. For working-age participants, greatest language gains from baseline occurred alongside moderate to high-intensity SLT (functional communication 3-to-4 h/week; overall-language and comprehension &gt; 9 h/week); older participants' greatest gains occurred alongside low-intensity SLT (⩽ 2 h/week) except for auditory comprehension (&gt; 9 h/week). For both age-groups, SLT-frequency and dosage associated with best language gains were similar. Participants ⩽ 3 months post-onset demonstrated greatest overall-language gains for SLT at low intensity/ moderate dosage (⩽ 2 SLT-h/week; 20-to-50 h); for those &gt; 3 months, post-stroke greatest gains were associated with moderate-intensity/high-dosage SLT (3-4 SLT-h/week; ⩾ 50 hours). For moderate-severe participants, 4 SLT-days/week conferred the greatest language gains across outcomes, with auditory comprehension gains only observed for ⩾ 4 SLTdays/week; mild-moderate participants' greatest functional communication gains were associated with similar frequency (⩾ 4 SLT-days/week) and greatest overall-language gains with higher frequency SLT (⩾ 6 days/weekly). Males' greatest gains were associated with SLT of moderate (functional communication; 3-to-4 h/weekly) or high intensity (overalllanguage and auditory comprehension; (&gt; 9 h/weekly) compared to females for whom the greatest gains were associated with lower-intensity SLT (&lt; 2 SLT-h/weekly). Consistencies across subgroups were also evident; greatest overalllanguage gains were associated with 20-to-50 SLT-h in total; auditory comprehension gains were generally observed when SLT &gt; 9 h over ⩾ 4 days/week.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Introduction</head><p>Personalized health care is a central tenet of stroke rehabilitation; therapists routinely tailor interventions to patients' individual goals, preferences, the optimal difficulty level, the local environment, risks, their health, and cognitive status and limitations. <ref type="bibr" target="#b0">1</ref> Precision medicine refers to datadriven decision making based on patient subpopulations and responsiveness to specific interventions. <ref type="bibr" target="#b1">2</ref> Data-driven "precision" rehabilitation intervention decisions, with gains in acceptability, clinical, and cost effectiveness, require exploration of subgroups' responsiveness to interventions based on, for example, clinical demographics, stroke severity, and time post-onset. <ref type="bibr" target="#b2">3</ref> </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Effectiveness of rehabilitation interventions</head><p>Examining the effectiveness of complex rehabilitation interventions is challenging. <ref type="bibr" target="#b3">4</ref> Aphasia interventions, for example, vary by regime (frequency, intensity, duration, and dosage), provider, delivery model, and therapeutic approach. Therapists' clinical decision making is typically informed by findings from high-quality, group-level comparisons within randomized controlled trials (RCTs) and estimates of the average effect based on meta-synthesis of aggregate group data, which in turn inform clinical guidelines. <ref type="bibr">5,</ref><ref type="bibr" target="#b5">6</ref> Highlevel aphasia rehabilitation evidence has, to date, been primarily based on aggregate data from high-quality RCTs and meta-synthesis, <ref type="bibr">5,</ref><ref type="bibr" target="#b6">7</ref> thus limiting the degree to which it might inform precision rehabilitation decisions. <ref type="bibr" target="#b7">8</ref> </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Aggregate data limitations</head><p>Aggregate data based on relatively large samples and adequate statistical power provide crucial evidence of the effectiveness of rehabilitation interventions across recruited populations. The ability of an isolated trial to determine subgroups' differential treatment response, however, is limited. <ref type="bibr" target="#b7">8,</ref><ref type="bibr" target="#b8">9</ref> Limitations to aggregate data meta-syntheses include the risk of outcome reporting bias, <ref type="bibr" target="#b9">10</ref> restricted inclusion of language data, and the need to synthesize various clinical language assessments into a standardized mean difference <ref type="bibr" target="#b10">11,</ref><ref type="bibr">12</ref> , making clinical interpretation and application of emerging evidence a challenge. <ref type="bibr" target="#b8">9,</ref><ref type="bibr" target="#b12">13</ref> In addition, meta-syntheses of aggregate data risk masking the responsiveness of different subgroups to specific interventions, known as ecological bias. <ref type="bibr" target="#b13">14</ref> Aphasia meta-syntheses have presented findings of interest (and concern); for example, one metaanalysis highlighted the benefits of intensive SLT early post-onset though these findings were confounded by higher participant dropouts (n = 35/114) compared to lower-intensity SLT participants (n = 17/102; p = 0.01). <ref type="bibr">5</ref> In contrast, among the RCTs which recruited participants years postonset, neither dropouts nor significant language gains were evident. <ref type="bibr">5</ref> Further examination of the potential benefits, risks, and evident variability in tolerance and responsiveness to the different SLT regimens may be worthwhile but could not be advanced until individual participants' data (IPD) on demographics were available.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Individual participant data meta-analyses</head><p>Where strong theoretical reasons and clinical plausibility suggest differential responses to an intervention (e.g., aphasia rehabilitation), large IPD meta-analysis is the gold standard. <ref type="bibr" target="#b13">14</ref> Our earlier IPD meta-analysis found that trial participants' greatest overall and auditory comprehension language gains were associated with &gt; 20-50 h SLT dosage, delivered 2-to-4 h each week, and between 3 and 5 + days. Greatest auditory comprehension gains were associated with 9 + SLT-h weekly over 4-to-5 days. <ref type="bibr" target="#b14">15</ref> Meta-analyses using IPD also support the exploration of differential treatment response across participants, <ref type="bibr" target="#b7">8,</ref><ref type="bibr" target="#b15">16</ref> reducing the risk of ecological bias, facilitating the inclusion of previously unreported dropouts, outcome measurement, and follow-up data while increasing statistical power. <ref type="bibr" target="#b8">9,</ref><ref type="bibr" target="#b9">10,</ref><ref type="bibr" target="#b16">17</ref> In a highly heterogeneous population such as people with aphasia, investigations of subgroups' (based on age, aphasia severity, chronicity, or sex) treatment responsiveness might be explored with greater statistical power and adjustments for confounders than at trial level. <ref type="bibr" target="#b8">9,</ref><ref type="bibr" target="#b13">14,</ref><ref type="bibr" target="#b17">18</ref> Information on differential responsiveness of clinically relevant subgroups may International Journal of Stroke, 17 (10)   inform the development of precision aphasia rehabilitation approaches and future RCT-based treatment evaluations</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Aims</head><p>Following a large IPD network meta-analysis, <ref type="bibr" target="#b14">15</ref> our prespecified subgroup analysis aimed to explore language change from baseline to first post-intervention follow-up (measuring overall-language, auditory comprehension, and functional communication) for various levels of rehabilitation, intensity, dosage in aphasia subgroups, varying by participants' age, sex, aphasia chronicity and severity at baseline.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Methods</head><p>Approval was granted for this database study (UK IRAS registration ID 179505; Glasgow Caledonian University Health and Life Sciences Ethical Committee HLS/ NCH/15/09).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Search strategy and selection criteria</head><p>We created the international RELEASE IPD database of aphasia research to support several planned analyses, <ref type="bibr" target="#b14">15,</ref><ref type="bibr" target="#b18">19,</ref><ref type="bibr" target="#b19">20</ref> systematically identifying and reviewing published and unpublished datasets with ⩾ 10 IPD on aphasia, language outcome, and time since stroke (reported in full elsewhere). <ref type="bibr" target="#b14">15,</ref><ref type="bibr" target="#b18">19,</ref><ref type="bibr" target="#b20">21</ref> Briefly, several electronic databases, including MEDLINE and EMBASE, were searched (inception-September 2015 for eligible datasets). Anticipating lengthy data cleaning and analysis procedures, we also searched trial registrations for eligible trials completing beyond the electronic search date. <ref type="bibr" target="#b14">15,</ref><ref type="bibr" target="#b20">21</ref> Non-English datasets were translated. Language data derived from stroke or screening measures were excluded. Non-randomized trials, case series, and clinical registries were included in the database and supported previous analyses <ref type="bibr" target="#b19">20</ref> but were excluded from this subgroup analysis.</p><p>Full text reports were reviewed independently by two reviewers; a third resolved disagreements. Potentially eligible datasets were invited to contribute IPD. One reminder was sent to non-respondents, followed by attempts to contact co-authors. We confirmed dataset eligibility with respondents prior to contribution. A protocol guided data searching, identification, extraction, and analyses (PROSPERO CRD42018110947). <ref type="bibr" target="#b20">21</ref> Included datasets reported relevant ethical and gatekeeper approvals.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data extraction and preparation</head><p>For this prespecified subgroup analysis, we extracted data on demography (including sex, age, and language used), stroke (time post-onset, hemisphere, and aphasia severity), SLT intervention, and language outcome (overall-language ability, auditory comprehension, and functional communication). Language recovery was defined as the change in absolute language score from baseline to first post-intervention follow-up. We checked and collated language domain measurements, as agreed a priori by the RELEASE collaborators. Whenever possible, baseline and subsequent timepoint data extraction was confirmed and additional unreported data sought from the primary researchers. <ref type="bibr" target="#b20">21</ref> For each outcome, the most frequently used measure by dataset was identified as the anchor measure. All remaining measures of that outcome (minority measures) were transformed to match the anchor measure's range and format, thus retaining the clinical relevance of the anchor measures' change score. <ref type="bibr" target="#b18">19</ref> Anchor measures comprised the Western aphasia battery-aphasia quotient (WAB-AQ) <ref type="bibr" target="#b21">22</ref> for overall-language ability; the Aachen Aphasia test-token test (AAT-TT) scored positively for auditory comprehension; <ref type="bibr" target="#b22">23</ref> and the Aachen Aphasia test-spontaneous speech communication (AAT-SSC) rating domain score for functional communication. <ref type="bibr" target="#b22">23</ref> SLT interventions targeting language recovery were categorized by regimen (frequency, intensity, and dosage; Supplemental Material A). All data were checked by an independent researcher and, where possible, with available documentation and primary researchers. We recorded unavailable data as "unreported." Aphasia with a non-stroke etiology, unreported time post-onset, and duplicate IPD were excluded. In the absence of SLT intervention records at IPD level, we applied group-level SLT descriptions to the IPD accordingly. Final data formatting decisions were made through collaborator discussion. Categorical data formats (e.g., 5-to-6 weeks) were recorded as means (5.5 weeks). Language co-interventions (e.g., pharmacological) were documented and IPD were included up to the point of any crossover.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>IPD network meta-analysis</head><p>Drawing only RCT IPD from the wider RELEASE database (21), we conducted a network meta-analysis of SLT interventions delivered by language outcomes (15). Where traditional meta-analyses consider pair-wise trial comparisons (e.g., treatment 1 vs 2), network meta-analysis considers three or more interventions simultaneously by making direct (treatment 1 vs 2; treatment 2 vs 3) and indirect comparisons (treatment 1 vs 3), thus yielding more precise estimates than paired direct/indirect estimates and making it possible to compare the effectiveness of interventions. We used datasets as random effects and demographics and interventions as fixed effects. Data analysis for this article used SAS™ software (9.4 using PROCMIXED). Using a statistical inferencing approach, we sought to highlight important research questions, considerations for future trial design, and clinical implementation. Language recovery was defined as the mean of the absolute change from baseline to the first follow-up on the transformed standardized measure. Effect sizes were estimated and reported (95% CI). Our minimum sample size for each analysis was 20 IPD (2 RCTs).</p><p>We included prespecified potential confounders in the base model (age, sex, aphasia severity, and time post-onset) and simultaneously examined the impact of IPD and language variables on the intervention effect. Our one-stage network meta-analysis examined IPD and SLT intervention regimen variations by age, time since onset, aphasia severity at baseline and sex subgroups, and associated estimates of mean language gains from baseline (Supplemental Material A). Continuous regimen variables were grouped for comparison (e.g., 3 vs 4 SLT-days/week). We dichotomized IPD based on key demographic and clinical data; males and females, median age (working age ⩽ 65 years and older &gt; 65 years; rehabilitation timing after aphasia onset (early ⩽ 3 months and late &gt; 3 months); moderatesevere and mild-moderate groups based on the overall median language modality score.</p><p>We considered clustering by dataset distinguishing IPD from dataset-based interactions. <ref type="bibr" target="#b14">15,</ref><ref type="bibr" target="#b20">21</ref> Where &gt; 20% of a dataset variable was missing, we excluded it from that network analysis. Patterns of loss were checked; we compared missing data to demographic and other variables using the t-test or Mann-Whitney U test. In the absence of evidence of influence, we studied the data missing at random. We excluded any data not missing at random. For risk of bias and heterogeneity checking, see Supplemental Material B.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head><p>Filtering by available demographic, language, intervention data, and time points, 959 IPD (25 RCTs; Supplemental Material C to F) informed a prespecified IPD subgroup network meta-analysis of therapy regimen and language outcomes: overall-language ability (WAB-AQ 482 IPD; 11 RCTs); functional communication (AAT-SSC 533 IPD; 14 RCTs); and auditory comprehension (AAT-TT 550 IPD; 16 RCTs). Participants experienced predominantly left hemisphere (683 IPD; 97.7%); ischemic first strokes (685 IPD; 88.9%) with English predominant across languages represented (255 IPD; 26.6%; Supplemental Material G). We examined within study clustering; the findings were nonsignificant or caused a model failure (the G-matrix was not positive definite). <ref type="bibr" target="#b19">20,</ref><ref type="bibr" target="#b20">21</ref> Network geometries were stable. <ref type="bibr" target="#b14">15</ref> Overall, the greatest language gains from baseline to the first follow-up occurred among working-age, female, moderatesevere aphasia severity subgroups, and those within 3 months of stroke onset (Table <ref type="table" target="#tab_0">1</ref>; Supplemental Material H to K).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Age and language rehabilitation</head><p>Frequency. Working-age participants' greatest overall-language gains occurred for 5 SLT-days/week (similar gains observed for 3-to-6 + days/week) and for older participants' ⩾ 6 SLT-days/week (10 IPD; followed by 4 SLT-days/week; 28 IPD). Auditory comprehension gains were absent when SLT &lt; 4 days/week. The greatest gains for both age-groups were observed at 4 SLT-days/week, the only significant gain for older participants; working-aged participants made similar gains at 5 days/week. Working-age participants' greatest functional communication gains occurred for ⩾ 5 SLT-days/ week and were observed for older participants for 4 SLTdays/week (with similar gains at 5 SLT-days/week; Table <ref type="table" target="#tab_0">1</ref>; Supplemental Material H(a) to (c)).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Intensity.</head><p>Working-age participants made their greatest overall-language and auditory comprehension gains alongside &gt; 9 SLT-h/week. Older participants' greatest overalllanguage gains occurred for &lt; 2 SLT-h/week (similar for 3-4 SLT-h/week) while their only comprehension gain occurred when SLT &gt; 9 h/week. Functional communication gains were greatest for working-age participants' when SLT 3-4 h/week and ⩽ 2 h/week for the older (Table <ref type="table" target="#tab_0">1</ref>; Supplemental Material H(d) to (f)).</p><p>Dosage. Both age-groups' greatest overall-language gains occurred alongside 20-to-50 SLT-h (few IPD; see Table <ref type="table" target="#tab_0">1</ref>) while other gains, based on greater IPD, were similar across dosages. Working-age participants' auditory comprehension gains were greatest for 20-50 SLT-h (with similar gains for 14-20 h); older participants' significant gains were only observed for &gt; 20 SLT-h. Older participants made greatest functional communication gains alongside 20-50 SLT-h; for working-age participants gains observed for 14-to-20 SLT-h were based on 6 IPD, followed by &gt; 50 SLT-h (87 IPD) (Table <ref type="table" target="#tab_0">1</ref>; Supplemental Material H(g) to (i)).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Early versus late rehabilitation</head><p>Frequency. The greatest overall-language gains were observed for three participants that received early SLT 3 days/week, but the greatest gains for most early-rehabilitation participants (150 IPD) were noted for 5 SLT-days/ week. Significant auditory comprehension gains were not observed, but functional communication gains were greatest for early 4 SLT-days/week. Participants that received SLT &gt; 3 months post-aphasia onset in a trial context made greatest overall-language and auditory comprehension gains for 5 SLT-days/week. No significant functional communication gains from baseline were observed in this late-rehabilitation group (Table <ref type="table" target="#tab_0">1</ref>; Supplemental Material I(a) to (c)).</p><p>Intensity. The early-SLT group's greatest overall-language gains occurred for up to 2 SLT-h/week with similar gains observed for 3-to-4 and &gt; 9 SLT-h/week. Overall-language gains for late-rehabilitation participants were less pronounced, with the greatest of these associated with SLT 3-to-4 h/week, with similar gains when SLT &gt; 9 h/week. Auditory comprehension gains were only observed when 15.1 [8.2, 22.1] IPD 107 (6) &gt; 9 (&lt; 2) 17.0 [10.0, 24.0] IPD 78 (3) 20-to-50 (&gt; 50) 23.4 [13.5, 33.3] IPD 15(3) &gt; 65 years ⩾ 5 (4) 17.2 [3.9, 30.5] IPD 10 (2) up to 2 (3-to-4) 16.9 [3.8, 30.0] IPD 37 (3) 20-to-50 (14-to-20) 15.95 [5.1, 26.8] IPD 16(4) SLT ⩽ 3 months 5 (⩾ 4) 27.7 [3.6, 51.9] IPD 3 (1) up to 2 (3-to-4 and &gt; 9) 24.3 [13.4, 35.2] IPD 62 (2) 20-to-50 27.5 [18.3, 36.7] IPD 27(3) SLT &gt; 3 months 5 (⩾ 4) 6.32 [1.6, 11.1] IPD 44 (1) 3-to-4 (&gt; 9) 6.3 [2.2, 10.3] IPD 25 (2) ⩾ 50 10.1 [4.2, 16.0] IPD 15 (1) Severe-moderate aphasia 4 (2-to &gt; 5) 18.3 [8.0, 28.5] IPD 38 (5) 3-to-4 (up to 2 and &gt; 9) 20.0 [10.4, 28.8] IPD 48 (3) 20-to-50 (5-to-50) 23.5 [13.5, 33.5] IPD 23 (3) Mild-moderate aphasia &gt; 5 (2-to &gt; 5) 9.9 [4.4, 15.3] IPD 16 (2) &gt; 9 (up to 2 and &gt; 3) 8.0 [3.4, 12.6] IPD 48 (3) 20-to-50 (5-to-50) 8.7 [2.0, 15.5] IPD 8 (2) Female 5 (2-to &gt; 5) 24.2 [7.7, 40.7] IPD 5 (2) up to 2 (2 to &gt; 9) 18.5 [7.5, 29.6] IPD 37 (3) 20-to-50 24.4 [12.2, 36.5] IPD 13 (2) Male ⩾ 5 (⩾ 4) 13.6 [4.3, 22.9] IPD 21 (2) &gt; 9 (up to 2 and 3-to-4) 15.1 [7.9, 22.3] IPD 61 (3) 20-to-50 (2-to-20) 15.6 [6.2, 25.0] IPD 18 (4) Auditory comprehension: AAT-TT 0-50 points ⩽ 65 years 4 (5) 6.8 [2.3, 11.2] IPD 64 (5) &gt; 9 9.0 [5.4, 12.6] IPD 108 (4) 20-to-50 6.1 [1.8, 10.4] IPD 59(6) &gt; 65 years 4 8.5 [2.0, 14.9] IPD 50 (3) &gt; 9 5.3 [0.7, 10.0] IPD 33(6) 20-to-50 5.8 [1.3, 10.2] IPD 34(7) SLT ⩽ 3 months NS NS &gt; 9 9.3 [2.1, 16.5] IPD 20 (2) NS NS SLT &gt; 3 months 5 (4) 3.7 [1.4, 6.0] IPD 89 (5) &gt; 9 4.6 [2.4, 6.8] IPD 121 (4) ⩾ 50 (&gt; 14-to-50) 4.2 [1.7, 6.7] IPD 76 (3) Severe-moderate aphasia 4 8.5 [3.7, 13.3] IPD 80 (5) &gt; 9 (up to 2) 9.1 [2.6, 15.6] IPD 9 (2) ⩾ 50 (&gt; 14-to-20) 8.9 [4.5, 13.3] IPD 142 (6) Mild-moderate Aphasia NS NS NS NS NS NS (Continued) International Journal of Stroke, 17(10) Subgroup Frequency* days weekly Points [95% CI] IPD (RCTs) Intensity* hours weekly Points [95% CI] IPD (RCTs) Dosage* total SLT-hours Points [95% CI] IPD (RCTs) Female 4 (5) 8.1 [2.7, 13.6] IPD 52 (5) up to 2 (3-to-4 and &gt; 9) 7.9 [1.8, 14.0] IPD 10 (2) ⩾ 50 (20-to-50) 7.0 [2.9, 11.2] IPD 77 (6) Male 5 (4) 5.1 [1.4, 8.7] IPD 99 (8) &gt; 9 (3-to-4) 7.6 [3.8, 11.5] IPD 91 (6) 20-to-50 6.5 [1.8, 11.2] IPD 56 (7) Functional communication: AAT-SSC, score 0-5 points ⩽ 65 years ⩾ 5 1.2 [0.3, 2.1] IPD 3 (2) 3-to-4 0.9 [0.5, 1.2] IPD 74 (5) 14-to-20 (⩾ 50) 1.1 [0.5, 1.8] IPD 6 (3) &gt; 65 years 4 (5) 0.8 [0.2, 1.4] IPD 54 (3) up to 2 1.0 [0.4, 1.6] IPD 41 (4) 20-to-50 (&gt; 5-to-14) 0.86 [0.4, 1.4] IPD 31(9) SLT ⩽ 3 months 4 1.6 [ 0.6, 2.5] IPD 80 (1) up to 3 1.3 [0.6, 1.9] IPD 57 (2) 20-to-50 1.2 [0.7, 1.8] IPD 31 (3) SLT &gt; 3 months NS NS NS NS NS NS Severe-moderate aphasia 4 1.0 [0.5, 1.5] IPD 55 (2) &lt; 2-to-3 1.0 [0.3, 1.6] IPD 42 (3) ⩾ 50 (14-to-20) 1.1 [0.4, 1.8] IPD 9 (3) Mild-moderate aphasia &gt; 5 (⩾ 4) 0.7 [0.4, 1.0] IPD 55 (8) &gt; 9 (&lt; 2 and &gt; 4) 0.63 [0.26, 1.0] IPD 27 (4) &gt; 14-to-20 (⩾ 50) 0.7 [0.2, 1.2] IPD 8 (3) Female 4 (3) 1.0 [0.2, 1.8] IPD 49(3) up to 2 1.2 [0.5, 1.8] IPD 39(4) &gt; 14-to-20 (5-to-⩾ 50) 1.6 [0.6, 2.6] IPD 4 (2) Male &gt; 5 0.8 [0.1, 1.5] IPD 6(3) 3-to-4 (&gt; 9) 0.7 [0.4, 0.9] IPD 97(5) ⩾ 50 (20-to-50) 0.7 [0.5, 0.9] IPD 93 (6) Key: MD mean difference. Underline text &gt; 50% relative covariance reported for completeness. Bold refers to greatest gain associations. Italics refer to clinically similar gains. Table 1. (Continued) International Journal of Stroke, 17(10) SLT &gt; 9 h/week regardless of the timing of the intervention. No functional communication gains were observed for the late-SLT group; the early-SLT group's gains were greatest for 2-3 SLT-h/week (Table 1; Supplemental Material I(d) to ( <ref type="formula">f</ref>)).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Dosage.</head><p>The early-SLT group achieved their greatest overall-language and functional communication gains for 20-50 SLT-h; auditory comprehension gains were not observed at any dosage. The late-SLT group's only significant overall-language gain from baseline occurred for &gt; 50 SLT-h; gains in auditory comprehension were significant for &gt; 14 SLT-h with the greatest of these for &gt; 50 SLT-h. The late-SLT group made no significant functional communication gains from baseline at any dosage (Table <ref type="table" target="#tab_0">1</ref>; Supplemental Material I(g) to (i)).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Aphasia severity and language rehabilitation</head><p>Frequency. When SLT was 4 days/week, participants with moderate-severe aphasia experienced the greatest overalllanguage, auditory comprehension, and functional communication gains. Comprehension gains were only observed for ⩾ 4 SLT-days/week. In contrast, the mild-moderate group's greatest gains occurred for ⩾ 6 SLT-days/week (overall language) and functional communication from ⩾ 4 SLT-days/week. Relative variance for auditory comprehension analysis was high (&gt; 50%) (Table <ref type="table" target="#tab_0">1</ref>; Supplemental Material J(a) to (c)).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Intensity.</head><p>The moderate-severe group made significant gains on overall language at all intensities, with greatest gains for 3-to-4 SLT-h/week. Their greatest auditory comprehension gains were observed for &lt; 2 SLT-h/week but based on few participants, while similar gains were observed for &gt; 9 SLT-h/week but informed by more IPD. When SLT was &gt; 9 h/week, the mild-moderate group made their greatest overall-language gains (similar gains &lt; 2 and &gt; 3 SLT-h/week). They made significant functional communication gains across intensities. Relative variance of the auditory comprehension analysis for this group was &gt; 50% (Table <ref type="table" target="#tab_0">1</ref>; Supplemental Material J(d) to ( <ref type="formula">f</ref>)).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Dosage.</head><p>The moderate-severe group made greatest overall-language gains for 20-to-50 SLT-h with similar gains for 5-50 + SLT-h. Greatest gains were observed for the mild-moderate group for &gt; 20 h. The relative variance was &gt; 50% for the mild-moderate group's auditory comprehension analysis; no gains were observed. The moderate-severe group's greatest comprehension and functional communication gains occurred for ⩾ 50 SLT-h. The mildmoderate group made significant functional communication gains at all dosages (the greatest observed for &gt; 14-20 SLT-h but based on 8 IPD). (Table <ref type="table" target="#tab_0">1</ref>; Supplemental Material J(g) to (i)).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Sex and language rehabilitation</head><p>Frequency. Females' greatest overall-language gains occurred for 3 SLT-days/week (5 IPD) followed by 5 SLT-days/week; similar gains observed across frequencies. Males' greatest overall-language gains were for ⩾ 6 SLT-days/week (similar gains for 4-to-5 SLT-days/week) while greatest functional communication gains occurred for ⩾ 5 SLT-day/week. Females' functional communication gains were greatest for 4 SLT-days/week with similar gains observed for 3 SLT-days/ week. Both female and male groups' greatest and only comprehension gains occurred for 4-to-5 SLT-days/week. No auditory comprehension gains were observed when SLT &lt; 4 or 6 days/week (Table <ref type="table" target="#tab_0">1</ref>; Supplemental Material K(a) to (c)).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Intensity.</head><p>Females' greatest overall-language and functional communication gains occurred for &lt; 2 SLT-h/week as did their greatest auditory comprehension gains (the latter based on few IPD). The next greatest comprehension gains were observed for ⩾ 9 SLT-h/weekly. Similar overall-language gains also occurred at 2 to &gt; 9 SLT-h/week.</p><p>Males' greatest overall-language and comprehension gains occurred for &gt; 9 SLT-h/week, but greatest functional communication gains occurred for 3-4 SLT-h/week. Similar gains were observed for &gt; 9 SLT-h/week for overall language, auditory comprehension. Comprehension gains among male participants were absent when SLT ⩽ 3 h/week (Table <ref type="table" target="#tab_0">1</ref>; Supplemental Material K(d) to ( <ref type="formula">f</ref>)). Dosage. Females and males' greatest overall-language gains occurred alongside 20-to-50 SLT-h (males made similar gains for &gt; 50 SLT-h). For males' greatest comprehension, gains were also observed for 20-to-50 SLT-h, whereas females' comprehension gains were greatest for &gt; 50 SLT-h. Comprehension gains were absent for both groups for &lt; 20 SLT-h. Females' greatest functional communication gains occurred for &gt; 14-20 SLT-h (based on few IPD; gains observed at all dosages &gt; 5 SLT-h). Males' functional communication was greatest alongside ⩾ 50 SLT-h with clinically similar gains observed for &gt; 20-50 SLT-h (Table <ref type="table" target="#tab_0">1</ref>; Supplemental Material K(g) to (i)).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>Our IPD network meta-analysis of 959 individual datasets (25 RCTs) explored patterns of interaction between SLTfrequency, intensity, and dosage and aphasia language outcomes by age, sex, aphasia chronicity and severity subgroups. Some subgroup consistencies were evident; greatest overall-language gains were associated with 20-50 SLT-h; comprehension gains were only evident &gt; 9 SLT-h over ⩾ 4 SLT-days/week. <ref type="bibr" target="#b14">15</ref> Most subgroups demonstrated gains from baseline to first post-intervention follow-up across outcomes, consistent with previous pairwise, aggregate data, and meta-analyses. <ref type="bibr">5,</ref><ref type="bibr" target="#b6">7</ref> Our findings also suggest International Journal of Stroke, 17 (10)   that differential aphasia rehabilitation responses may exist for some subgroups. Older participants' overall-language gains were greatest when associated with lower-intensity SLT than working-age participants' gains (⩽ 2 vs &gt; 9 SLT-h/week); optimal frequency and dosage were similar across groups. Generally, early-intervention participants' greatest overall-language gains occurred for up to 2 SLT-h/ week for 20-to-50 h; when SLT &gt; 3 months post-onset greatest gains occurred for 3-to-4 SLT-h/week for ⩾ 50 h. Moderate-severe participants made significant overalllanguage gains across intensities (greatest for 3-4 SLT-h/ weekly); functional communication gains were greatest for &lt; 3 SLT-h/week. In contrast, mild-moderate participants' gains were associated with higher-intensity SLT (&gt; 9 h/week). Males' greatest language gains were associated with high-frequency and -intensity SLT (⩾ 5 SLTdays/week; &gt; 9 h/week), while females' greatest language gains were associated with SLT-frequency and intensity of 4-to-5 SLT-days/week; &lt; 2 h/weekly.</p><p>Previous aggregate meta-analyses suggested optimal SLT intensities were ⩾ 2 SLT-h/week <ref type="bibr" target="#b23">24</ref> or in the region of 9 SLT-h/week <ref type="bibr" target="#b6">7</ref> , while dosage of &gt; 90 SLT-h was likely to confer language benefit but &lt; 44 SLT-h may not. <ref type="bibr" target="#b23">24</ref> Our analysis refines these estimates, highlighting variations by language outcome and subgroups.</p><p>Subgroup meta-analyses carry intrinsic strengths and limitations. <ref type="bibr" target="#b24">25,</ref><ref type="bibr" target="#b25">26</ref> The high number of diverse IPD (including public domain datasets, languages, clinical, and regional contexts) sought to maximize data inclusion, ensure sufficient data overlap, and support generalization of findings. Our inclusion of trials completed beyond our search-end date ensured the dataset's currency. Trial registration is a requirement met by high-quality trials, but an unregistered trial may have been missed from this search strategy. Strong rationale, early empirical evidence, and plausible clinical perceptions of differential responsiveness to SLT supported our multiple, planned, and subgroup network meta-analyses. Included RCTs had a low risk of bias (Supplemental Material N), and of the 25 included RCTs, only ten participants did not have the data points necessary to contribute to our planned analysis. Our meta-synthesis preserved clinically relevant measurements, supporting clinical interpretation.</p><p>We acknowledge that spontaneous recovery may also impact on treatment gains observed, with median overalllanguage gains higher for the early-rehabilitation subgroup than the late-rehabilitation group. In addition, patients in the acute stroke stage may have reduced capacity to engage in SLT or RCT activities. <ref type="bibr" target="#b5">6</ref> The extent of such impacts remains to be determined. Our exploratory IPD meta-analysis reflects highly selected participants, interventions, language outcomes, and the availability of sufficiently detailed records within included RCTs. Where limited data were available, there remain uncertainties in our findings. Language gains observed reflect the change from RCT baseline to the first follow-up only. Pre-randomization SLT and language change data were unavailable. Concurrent impairment or comorbidities were rarely reported. Other demographic data were inconsistently available. <ref type="bibr" target="#b18">19</ref> Our analysis controlled for time post-stroke and aphasia severity, though other threats to the validity of the effect estimation may exist, including participants' tolerance to highly intensive SLT early post-stroke. Our statistical inferencing, hypothesis generating approach carries a risk of false negative and positive findings. Replication of these findings through confirmatory clinical trials is required.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Clinical implications</head><p>Greatest overall-language and auditory comprehension gains across subgroups were associated with higher dosage levels &gt; 20-50 SLT-h or above) than current clinical provision reported for 4-16 h. <ref type="bibr" target="#b26">[27]</ref><ref type="bibr" target="#b27">[28]</ref><ref type="bibr" target="#b28">[29]</ref><ref type="bibr" target="#b29">[30]</ref> Higher dosage rehabilitation within existing resources may be challenging, requiring alternative delivery models to achieve the requisite dose, such as telerehabilitation, self-management, trained family members, prescribed home-practice tasks, and group therapy. Our findings also highlighted frequency-intensitydosage ranges below which language gains from baseline were not observed. Some plausible, clinically relevant subgroups may benefit from precision rehabilitation approaches based on age, aphasia severity, chronicity, and sex.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Research implications</head><p>High-quality targeted SLT RCTs should be conducted to evaluate the acceptability, clinical, and cost effectiveness of precision aphasia rehabilitation approaches. Participants should be selected by age-group, time since stroke, and severity or stratifying intervention by subgroup. Despite no language restrictions, our predominantly English-speaking participant data highlighted an underrepresentation of non-English aphasia research. Minimal SLT-frequencyintensity-dosage levels should be applied to intervention development and evaluation, in addition to stratification by age, time post-stroke, and severity. Continued collaborative approaches including research data sharing will support the reduction of research waste and further insights into precision stroke rehabilitation, including SLT for aphasia.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conclusion</head><p>Exploratory IPD meta-analysis based on aphasia RCT IPD demonstrated that most subgroups with aphasia made significant overall-language ability, auditory comprehension, and functional communication gains from baseline and suggested that some subgroups may achieve their greatest language gains in the context of specific SLT-frequency, intensity, and dosage regimens. Where differences arose, older, moderate-severely impaired, and female subgroups' greatest gains were associated with lower-intensity SLT.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1 .</head><label>1</label><figDesc>Subgroup analysis; greatest significant gains [95% CI] from baseline by SLT regimen, language outcome, and IPD (RCTs).</figDesc><table><row><cell>Points [95% CI]</cell><cell>IPD (RCTs)</cell><cell></cell><cell></cell></row><row><cell>Dosage*</cell><cell>total SLT-hours</cell><cell></cell><cell></cell></row><row><cell>Points [95% CI]</cell><cell>IPD (RCTs)</cell><cell></cell><cell></cell></row><row><cell>Intensity*</cell><cell>hours weekly</cell><cell></cell><cell></cell></row><row><cell>Points [95% CI]</cell><cell>IPD (RCTs)</cell><cell></cell><cell></cell></row><row><cell>Frequency*</cell><cell>Subgroup days weekly</cell><cell>Overall-language ability: WAB-AQ 0-100 points</cell><cell>⩽ 65 years 5 (⩾ 3-to-5)</cell></row></table></figure>
+		</body>
+		<back>
+
+			
+			<div type="acknowledgement">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Acknowledgements</head><p>Detailed in Supplemental material.</p></div>
+			</div>
+
+
+			<div type="funding">
+<div><head>Funding</head><p>The author disclosed receipt of the following financial support for the research, authorship, and/or publication of this article: This research was funded by the <rs type="funder">National Institute for Health Research Health Services and Delivery Research</rs> (<rs type="grantNumber">14/04/22</rs>; Grantholders MB, MA, AB, EG, KH, JH, SH, DH, TK, <rs type="affiliation">ACL, BMacW, RP, CP, SAT, EVB, LW</rs>) and the <rs type="funder">Tavistock Trust for Aphasia</rs> (Grantholder MB) and was undertaken within the <rs type="institution">Tavistock Trust for Aphasia funded Collaboration of Aphasia Trialists</rs>.</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_5st8q2z">
+					<idno type="grant-number">14/04/22</idno>
+				</org>
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>International Journal of Stroke, 17(10)</head><p>Working-aged, mild-moderate aphasia, and male subgroups' greatest language gains were associated with high-frequency/ intensity SLT.</p></div>
+			</div>
+
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Declaration of conflicting interests</head><p>Detailed in Supplemental material.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Authorship</head><p>The RELEASE Collaborators (listed in the Appendix 1).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Protocol registration</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>PROSPERO CRD42018110947.</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Supplemental material</head><p>Supplemental material for this article is available online.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Appendix 1</head><p>The RELEASE collaboration Marian C Brady 1 , Myzoon Ali 1 , Kathryn VandenBerg 1 , Linda J Williams 2 , Louise R Williams 1 , Masahiro Abo 3 , Frank Becker 4 , Audrey Bowen 5 , Caitlin Brandenburg 6 , Caterina Breitenstein 7 , Stefanie Bruehl <ref type="bibr">5,</ref><ref type="bibr" target="#b7">8</ref> , David A Copland 6 ,</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Developing a personalised self-management system for post stroke rehabilitation; utilising a user-centred design methodology</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Mawson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Nasr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Parker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Zheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Davies</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Mountain</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Disabil Rehabil Assist Technol</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page" from="521" to="528" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Annual review of statistics and its application</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">R</forename><surname>Kosorok</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">B</forename><surname>Laber</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Precis Med</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page" from="263" to="286" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Inpatient rehabilitation specifically designed for geriatric patients: systematic review and meta-analysis of randomised controlled trials</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bachmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Finger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Huss</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Egger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">E</forename><surname>Stuck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Clough-Gorr</forename><surname>Km</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">BMJ</title>
+		<imprint>
+			<biblScope unit="volume">340</biblScope>
+			<date type="published" when="1718">2010. 1718</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">A stroke recovery trial development framework: consensus-based core recommendations from the second stroke recovery and rehabilitation roundtable</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Bernhardt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Hayward</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Dancause</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurorehabil Neural Repair</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="959" to="969" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Speech and language therapy for aphasia following stroke</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Brady</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Kelly</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Godwin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Enderby</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Campbell</surname></persName>
+		</author>
+		<idno>CD000425</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cochrane Database Syst Rev</title>
+		<imprint>
+			<date type="published" when="2016">2016. 2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<monogr>
+		<ptr target="https://www.strokeaudit.org/SupportFiles/Documents/Guidelines/2016" />
+		<title level="m">Royal College of Physicians. National clinical guidelines for stroke</title>
+		<imprint>
+			<date type="published" when="2016-04">2016. April 2022</date>
+			<biblScope unit="volume">12</biblScope>
+		</imprint>
+	</monogr>
+	<note type="report_type">National-Clinical-Guideline-for-Stroke-5t</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Intensity of aphasia therapy, impact on recovery</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">K</forename><surname>Bhogal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Teasell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Speechley</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Stroke</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="page" from="987" to="993" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Individual participant data meta-analysis to examine interactions between treatment effect and participant-level covariates: statistical recommendations for conduct and planning</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">D</forename><surname>Riley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Tpa</forename><surname>Debray</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Fisher</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Stat Med</title>
+		<imprint>
+			<biblScope unit="volume">39</biblScope>
+			<biblScope unit="page" from="2115" to="2137" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Meta-analysis of individual participant data: rationale, conduct, and reporting</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">D</forename><surname>Riley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">C</forename><surname>Lambert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Abo-Zaid G</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">BMJ</title>
+		<imprint>
+			<biblScope unit="volume">340</biblScope>
+			<biblScope unit="page">221</biblScope>
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">The impact of outcome reporting bias in randomised controlled trials on a cohort of systematic reviews</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Kirkham</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">M</forename><surname>Dwan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">G</forename><surname>Altman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Gamble</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Dodd</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Smyth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">R</forename><surname>Williamson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">BMJ</title>
+		<imprint>
+			<biblScope unit="volume">340</biblScope>
+			<biblScope unit="page">365</biblScope>
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Individual participant data (IPD) meta-analyses of randomised controlled trials: guidance on their use</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Tierney</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Vale</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Riley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">T</forename><surname>Smith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Stewart</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Clarke</forename><forename type="middle">M</forename><surname>Rovers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS Med</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page">1001855</biblScope>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<monogr>
+		<author>
+			<persName><forename type="first">Cochrane</forename><surname>Training</surname></persName>
+		</author>
+		<ptr target="https://training.cochrane.org/handbook" />
+		<title level="m">Cochrane handbook for systematic reviews of interventions</title>
+		<imprint>
+			<date type="published" when="2020-04">2020. April 2022</date>
+			<biblScope unit="volume">12</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">GetReal in network meta-analysis: a review of the methodology</title>
+		<author>
+			<persName><forename type="first">O</forename><surname>Efthimiou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Tpa</forename><surname>Debray</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Van Valkenhoef</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Res Synth Methods</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="236" to="263" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Meta-analysis: beyond the grand mean?</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">D</forename><surname>Smith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Egger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">N</forename><surname>Phillips</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">BMJ</title>
+		<imprint>
+			<biblScope unit="volume">315</biblScope>
+			<biblScope unit="page" from="1610" to="1614" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">REhabilitation and recovery of peopLE with Aphasia after StrokE (RELEASE) Collaborators. Dosage, intensity, and frequency of language therapy for aphasia: a systematic reviewbased, individual participant data network meta-analysis</title>
+	</analytic>
+	<monogr>
+		<title level="j">Stroke</title>
+		<imprint>
+			<biblScope unit="volume">53</biblScope>
+			<biblScope unit="page" from="956" to="967" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Statistical approaches to identify subgroups in meta-analysis of individual participant data: a simulation study</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Belias</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Rovers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">B</forename><surname>Reitsma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Tpa</forename><surname>Debray</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Inthout</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">BMC Med Res Methodol</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page">183</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">An overview of methods for network meta-analysis using individual participant data: when do benefits arise?</title>
+		<author>
+			<persName><forename type="first">Tpa</forename><surname>Debray</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Schuit</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Efthimiou</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Stat Methods Med Res</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="1351" to="1364" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">How individual participant data meta-analyses have influenced trial design, conduct, and analysis</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Tierney</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Pignon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Gueffyier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Clarke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Askie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">L</forename><surname>Vale</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S;</forename><surname>Burdett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Meta-Analysis Methods</forename><surname>Cochrane</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Group</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Clin Epidemiol</title>
+		<imprint>
+			<biblScope unit="volume">68</biblScope>
+			<biblScope unit="page" from="1325" to="1335" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Utilising a systematic review-based approach to create a database of individual participant data for meta-and network meta-analyses: the RELEASE database of aphasia after stroke</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">R</forename><surname>Williams</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Vandenberg</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Aphasiology</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page" from="513" to="533" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">REhabilitation and recovery of peopLE with Aphasia after StrokE (RELEASE) Collaborators. Predictors of poststroke aphasia recovery</title>
+	</analytic>
+	<monogr>
+		<title level="j">Stroke</title>
+		<imprint>
+			<biblScope unit="volume">52</biblScope>
+			<biblScope unit="page" from="1778" to="1787" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">RELEASE: a protocol for a systematic review based, individual participant data, meta-and network meta-analysis, of complex speechlanguage therapy interventions for stroke-related aphasia</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Brady</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Vandenberg</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Aphasiology</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="page" from="137" to="157" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<monogr>
+		<title level="m" type="main">The Western aphasia battery. 1st ed</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kertesz</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1982">1982</date>
+			<publisher>The Psychological Corporation</publisher>
+			<pubPlace>San Antonio, TX</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<monogr>
+		<title level="m" type="main">Aachener apahsie test: verlag fur psychologie. 2nd ed. Florence: Organizzazioni Speciali Firenze</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Huber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Poeck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Weniger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Willmess</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">A meta-analysis of clinical outcomes in the treatment of aphasia</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">R</forename><surname>Robey</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Speech Lang Hear Res</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="page" from="172" to="187" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Thursday&apos;s child has far to go&apos;-interpreting subgroups and the STAMPEDE trial</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">R</forename><surname>Spears</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">D</forename><surname>James</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">R</forename><surname>Sydes</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Ann Oncol</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="page" from="2327" to="2330" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Statistics in medicine-reporting of subgroup analyses in clinical trials</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">W</forename><surname>Lagakos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Ware</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Hunter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Drazen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">N Engl J Med</title>
+		<imprint>
+			<biblScope unit="volume">357</biblScope>
+			<biblScope unit="page" from="2189" to="2194" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<monogr>
+		<title level="m" type="main">The Very Early Rehabilitation in Speech (VERSE) after stroke trial: an international 3-arm clinical trial to determine the effectiveness of early, intensive, prescribed, direct aphasia therapy. Front Hum Neurosci</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Godecke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Armstrong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Rai</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/conf.fnhum.2018.228.00034</idno>
+		<imprint>
+			<date type="published" when="2019-01">January 2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Delivering for aphasia</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Code</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Petheram</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Int J Speech Lang Pathol</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page" from="3" to="10" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Speech-language pathology services for people with aphasia: a survey of current practice in Australia</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Verna</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Davidson</forename><forename type="middle">B</forename><surname>Rose</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">A</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Int J Speech Lang Pathol</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="191" to="205" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">What speech and language therapy do community dwelling stroke survivors with aphasia receive in the UK?</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Palmer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Witts</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Chater</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS ONE</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page">200096</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<monogr>
+		<title/>
+		<author>
+			<persName><surname>Mahsc</surname></persName>
+		</author>
+		<imprint>
+			<pubPlace>University of Manchester, UK</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title/>
+	</analytic>
+	<monogr>
+		<title level="j">NHS Improvement</title>
+		<imprint/>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<monogr>
+		<title/>
+		<author>
+			<persName><forename type="first">Neurorhb-Hospitales</forename><surname>Vithas</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Spain</surname></persName>
+		</author>
+		<imprint/>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<monogr>
+		<title level="m" type="main">Republic of Korea</title>
+		<imprint/>
+		<respStmt>
+			<orgName>Seoul National University College of Medicine</orgName>
+		</respStmt>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<monogr>
+		<title level="m" type="main">University of Alabama at Birmingham, USA 56</title>
+		<imprint>
+			<biblScope unit="volume">55</biblScope>
+			<pubPlace>Germany; Nottingham, UK</pubPlace>
+		</imprint>
+		<respStmt>
+			<orgName>Charité Universitätsmedizin Berlin ; University of</orgName>
+		</respStmt>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

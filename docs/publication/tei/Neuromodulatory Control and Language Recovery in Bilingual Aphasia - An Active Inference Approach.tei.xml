@@ -1,0 +1,1554 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Neuromodulatory Control and Language Recovery in Bilingual Aphasia: An Active Inference Approach</title>
+				<funder>
+					<orgName type="full">Middlesex Hospital School General Charitable Trust</orgName>
+				</funder>
+				<funder ref="#_M9DrGSF #_S9pAtVh">
+					<orgName type="full">Medical Research Council</orgName>
+				</funder>
+				<funder ref="#_BRDETgG #_5QPv3J3">
+					<orgName type="full">Wellcome Trust</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>MDPI AG</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2020-10-21">21 October 2020</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="consolidated" source="crossref">
+					<analytic>
+						<author>
+							<persName><forename type="first">Noor</forename><surname>Sajid</surname></persName>
+							<email>noor.sajid.18@ucl.ac.uk</email>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<addrLine>12 Queen Square</addrLine>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country>UK;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Karl</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+							<email>k.friston@ucl.ac.uk</email>
+							<idno type="ORCID">0000-0001-7984-8909</idno>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<addrLine>12 Queen Square</addrLine>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country>UK;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Justyna</forename><forename type="middle">O</forename><surname>Ekert</surname></persName>
+							<email>justyna.ekert.14@ucl.ac.uk</email>
+							<idno type="ORCID">0000-0002-4202-5746</idno>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<addrLine>12 Queen Square</addrLine>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country>UK;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Cathy</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+							<email>c.j.price@ucl.ac.uk</email>
+							<idno type="ORCID">0000-0002-4202-5746</idno>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<addrLine>12 Queen Square</addrLine>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country>UK;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">David</forename><forename type="middle">W</forename><surname>Green</surname></persName>
+							<email>d.w.green@ucl.ac.uk</email>
+							<idno type="ORCID">0000-0001-7152-1485</idno>
+							<affiliation key="aff1">
+								<orgName type="department">Experimental Psychology</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<addrLine>Gower Street</addrLine>
+									<postCode>WC1E 6BT</postCode>
+									<settlement>London</settlement>
+									<country>UK;</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Neuromodulatory Control and Language Recovery in Bilingual Aphasia: An Active Inference Approach</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Behavioral Sciences</title>
+						<title level="j" type="abbrev">Behavioral Sciences</title>
+						<idno type="eISSN">2076-328X</idno>
+						<imprint>
+							<publisher>MDPI AG</publisher>
+							<biblScope unit="volume">10</biblScope>
+							<biblScope unit="issue">10</biblScope>
+							<biblScope unit="page">161</biblScope>
+							<date type="published" when="2020-10-21">21 October 2020</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">CC8FF6F8A93014A263A0A0071F6F9DEA</idno>
+					<idno type="DOI">10.3390/bs10100161</idno>
+					<note type="submission">Received: 20 September 2020; Accepted: 19 October 2020;</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-10-16T14:49+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>bilingual aphasia</term>
+					<term>active inference</term>
+					<term>generative models</term>
+					<term>simulation</term>
+					<term>in-silico lesions</term>
+					<term>neuromodulatory control</term>
+					<term>language recovery patterns</term>
+					<term>alternate antagonism</term>
+					<term>paradoxical translation</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Understanding the aetiology of the diverse recovery patterns in bilingual aphasia is a theoretical challenge with implications for treatment. Loss of control over intact language networks provides a parsimonious starting point that can be tested using in-silico lesions. We simulated a complex recovery pattern (alternate antagonism and paradoxical translation) to test the hypothesis-from an established hierarchical control model-that loss of control was mediated by constraints on neuromodulatory resources. We used active (Bayesian) inference to simulate a selective loss of sensory precision; i.e., confidence in the causes of sensations. This in-silico lesion altered the precision of beliefs about task relevant states, including appropriate actions, and reproduced exactly the recovery pattern of interest. As sensory precision has been linked to acetylcholine release, these simulations endorse the conjecture that loss of neuromodulatory control can explain this atypical recovery pattern. We discuss the relevance of this finding for other recovery patterns.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.">Introduction</head><p>Lesions induced by stroke or by head injury in speakers of more than one language elicit a variety of recovery patterns, e.g., <ref type="bibr" target="#b0">[1,</ref><ref type="bibr" target="#b1">2]</ref>. We lack effective accounts of these patterns, yet an understanding of their mechanistic basis is theoretically and practically important. Theoretically, recovery patterns require an understanding of their neurocomputational bases in order to explain the variety. Practically, such approaches may inform and enhance personalised treatments <ref type="bibr" target="#b2">[3]</ref>. In our view, fundamental to reaching an adequate account is recognising that brain-damaged individuals are agents who are trying to make sense of their world and act as effectively as they can towards that goal. We first describe some key patterns of recovery. We then provide a non-technical description of our approach to understanding these patterns, based upon computational neuropsychology and active inference <ref type="bibr" target="#b3">[4]</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.1.">Recovery Patterns and Control</head><p>Neuropsychological case reports of language recovery in bilingual speakers document instances best characterised as indicative of intact language networks with impaired control. For instance, S.J., a Friulian-Italian speaker, had intact clausal processing in both languages but in conversation was unable to avoid switching inappropriately into Friulian, for example, when speaking to an Italian-only speaker <ref type="bibr" target="#b4">[5]</ref>. Problems controlling relatively intact networks also offers a parsimonious way to account for selective recovery in which one language, but not the other, is recovered-and for instances where one language recovers but the other becomes progressively impaired (for review, <ref type="bibr" target="#b5">[6]</ref>). Indeed, effective connectivity studies corroborate such a claim <ref type="bibr" target="#b6">[7]</ref>. Language control regions-see <ref type="bibr" target="#b7">[8]</ref> for a review-engaged during picture naming revealed increased effective connectivity with the language network post-treatment for the treated language and decreased connectivity for the untreated language. Such alterations in connectivity are thought to mediate shifts in performance. Problems of language control are also relevant to understanding parallel language recovery. In parallel recovery, post-stroke performance is in line with pre-morbid self-ratings of proficiency in each language. With this pattern of recovery, patients have difficulty in controlling verbal interference (e.g., as indexed by conflict in a verbal Stroop task) especially in their non-native language <ref type="bibr" target="#b8">[9]</ref>.</p><p>Consistent with this separation of language networks and their control-but particularly challenging from an explanatory point of view-are case reports of individuals with a pattern of alternate antagonism and paradoxical translation. Paradis et al. <ref type="bibr" target="#b9">[10]</ref> reported two such cases. We briefly describe one here. A.D., a 48-year-old nun fluent in French and Arabic, suffered a left temporoparietal contusion after a moped accident in Morocco. After an initial period of complete aphasia, followed by a period of speaking a few words of Arabic, she was flown to a hospital in France and evinced the recovery patterns at issue. Alternate antagonism refers to the fact that on one day A.D. used first language (L1) spontaneously (and clinically named pictures in that language) but was unable to use the other language (L2). On the following day, the reverse pattern obtained with use of L2 but not of L1. This pattern of alternate antagonism was accompanied by good comprehension in both languages and the ability to repeat words normally in L1 and in L2. In addition, her recovery showed paradoxical translation, as she could not translate into the language used for naming but could translate into the language that she could not use. Evidently such a pattern of recovery precludes destruction or isolation of language networks. In terms of classical neuropsychology <ref type="bibr" target="#b10">[11]</ref>, A.D. exhibits a "double-dissociation" between naming and translating.</p><p>Green [12] offered a narrative account of her itinerant pattern of recovery. A hierarchical control structure (elaborated subsequently in <ref type="bibr" target="#b12">[13]</ref>) specified how particular tasks such as naming or translating were performed and the resources (putatively, neuromodulators) required to exercise such control. Naming a picture in one language entails suppressing a response from the other language network, i.e., external suppression of the non-target network. By contrast, translating into a language entails suppressing the repetition of the word to be translated, i.e., internal suppression of that network. Constraints on the resources recruited by a particular task lead to a loss of control: by way of illustration, insufficient resources for external suppression of an L2 network would block naming of a picture in L1. However, with sufficient resources to suppress repetition of an L2 word to be translated (internal suppression of the L2 network) translation into L1 is possible. In this formulation, the use of a resource for a particular task (e.g., the external suppression of network outputs; or the internal suppression of repetition within a network) depletes the resource for that task. The trajectory of recovery then reflects the task-specific depletion and regeneration of resources that suppress or select networks in a given task context (i.e., maintain task set and appropriate language processing). We pick up this central notion when simulating naming and translation in silico.</p><p>To simulate the recovery patterns of alternate antagonism and paradoxical translation, we introduce in-silico lesions to a synthetic subject engaged in active inference, described in detail in Section 2. We use three tasks that evince the recovery patterns above: picture naming (i.e., seeing a picture and naming it), word repetition (i.e., hearing a word and repeating it back in the same language) and translating a heard word (i.e., repeating it back in the other language). In this setting, the in-silico lesions disrupt the ability to select appropriate actions to complete each task (e.g., to name a picture in L1).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.2.">Active Inference, Generative Models and Bayes-Optimality</head><p>Active inference provides a first principles, Bayesian, account of how agents actively engage with a given environment <ref type="bibr" target="#b13">[14]</ref><ref type="bibr" target="#b14">[15]</ref><ref type="bibr" target="#b15">[16]</ref>. Central to this approach is the notion of a generative model. Such a model is an abstraction and embodies an agent's hypotheses about the state of the sensed world. The objective of active inference is to calibrate the generative model so that it best explains the agent's sensory observations, thereby minimising surprise (as scored with variational free energy) and reducing their uncertainty about the environment (as scored by expected surprise or free energy in the future).</p><p>This Bayesian approach is formally distinct from previous computational approaches to aphasia <ref type="bibr" target="#b2">[3,</ref><ref type="bibr" target="#b16">[17]</ref><ref type="bibr" target="#b17">[18]</ref><ref type="bibr" target="#b18">[19]</ref><ref type="bibr" target="#b19">[20]</ref>. For example, in <ref type="bibr" target="#b2">[3]</ref>-in an extension of the DISLEX model <ref type="bibr" target="#b20">[21]</ref>-self-organising maps were used to account for treatment effects. This kind of modelling usually requires a training phase to make appropriate predictions. In contrast, our approach provides a complementary perspective. No 'training' procedure is necessary; instead, outcomes are simulated based on learnt, or pre-specified, prior beliefs based on the generative model architecture. In other words, we focus on language processing as a form of inference, as opposed to learning. This can be very useful for understanding behavioural deficits arising from neurological damage <ref type="bibr" target="#b3">[4,</ref><ref type="bibr" target="#b21">22,</ref><ref type="bibr" target="#b22">23]</ref>.</p><p>Under active inference, we are concerned with what agents must believe to render their behaviour optimal, instead of why it appears pathological. This allows us to characterise patients with brain damage as operating under ideal Bayesian assumptions but with a poor (i.e., lesioned) generative model <ref type="bibr" target="#b3">[4,</ref><ref type="bibr" target="#b22">23]</ref>. In other words, one can characterise abnormal behaviour as (Bayes) optimal inference under abnormal prior beliefs inherent in a patient's generative model. Technically, we simulate language processing as Bayesian belief updating using (simulated) neuronal dynamics that perform a gradient descent to minimise variational free energy, which implicitly maximises model evidence, i.e., the evidence for the patient's generative model of the world. This is sometimes referred to as self-evidencing <ref type="bibr" target="#b23">[24]</ref>. We reserve description of technical details for Section 2 (Methods).</p><p>The in-silico lesions used in this work are motivated by the neuromodulatory control account described above. These lesions alter the confidence (or precision) in prior beliefs about the causes of sensory observations. These changes in precision can be linked to (a loss of) neuromodulatory control, and to acetylcholine in particular <ref type="bibr" target="#b24">[25]</ref><ref type="bibr" target="#b25">[26]</ref><ref type="bibr" target="#b26">[27]</ref>. In the next Section 2 (Methods), we provide a detailed introduction to active inference, our generative model and the simulation procedure involved. In the section that follows, Section 3 (Results), we present these simulations of alternate antagonism with paradoxical translation. The simulations provide proof of principle that aberrant precision control (i.e., neuromodulation) can explain this recovery pattern and, crucially, emerge naturally from a Bayes-optimal response to brain damage. These simulations can therefore be read as a proof of principle that loss of neuromodulatory control can underwrite observed patterns of recovery. Section 4 (Discussion) discusses the findings, the neuromodulatory interpretation, and the wider implications of the active inference approach.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.">Methods</head><p>Our simulations were carried out using an active (Bayesian) inference model of three tasks: picture naming, word repetition and translation. In this section, we first provide a concise overview of active inference and then present the generative model used for the simulations. Please see Table <ref type="table">1</ref> for a glossary of the terms used.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.">Active Inference</head><p>Active inference brings together perception and action under a formal, first principles, Bayesian framework <ref type="bibr" target="#b13">[14]</ref><ref type="bibr" target="#b14">[15]</ref><ref type="bibr" target="#b15">[16]</ref>. It postulates that all sentient creatures minimise free energy (F) <ref type="bibr" target="#b27">[28]</ref> or maximise model evidence <ref type="bibr" target="#b28">[29,</ref><ref type="bibr" target="#b29">30]</ref>. Here, free energy is simply the complexity cost incurred in forming accurate posterior beliefs about causes of sensation:</p><formula xml:id="formula_0">F = D KL [Q(s)||P(s)] complexity -E Q(s) [log P(o|s) accuracy ]<label>(1)</label></formula><p>Under active inference, sentient creatures not only have capacity to infer the state of the world but can also influence the future (i.e., make the environment less surprising) by taking actions. These actions are selected from trajectories of all plausible actions (i.e., policies, π), by minimising their expected free energy (G) <ref type="bibr" target="#b30">[31,</ref><ref type="bibr" target="#b31">32]</ref> in accordance with the principle of least action.</p><p>Table 1. Generic terms used in active inference (definitions).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Term Description</head><p>Probability distribution, P(.)</p><p>The probability of a random variable taking a particular value.</p><p>Variational distribution, Q(.) An approximate posterior distribution (i.e., Bayesian belief) over the causes of outcomes, given those outcomes. Hidden states, s ∈ S Latent or hidden states of the world generating outcomes. Outcomes, o ∈ O Outcomes or (sensory) observations. Action, u ∈ U A (control) state that can influence states of the world. Policy,π ∈ Sequence of actions. Generative model, P(o, s)</p><p>A joint probability distribution over hidden states and outcomes.</p><p>Free energy, F An information theory measure that bounds the surprise when sampling and outcome, given a generative model.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Complexity, D KL [Q(s)||P(s)]</head><p>A measure of how much the posterior beliefs have to move away from prior beliefs to provide an accurate account of sensory data.</p><p>Accuracy, E Q(s) [log P(o|s)] The expected log likelihood of the sensory outcomes, given some posterior beliefs about the causes of those data.</p><p>Expected free energy, G Free energy expected under future outcomes-an uncertainty measure, associated with a particular policy.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>KL-Divergence, D KL [.||.]</head><p>A measure of how one probability distribution differs from a second, reference probability distribution. Temporal horizon, τ ∈ T Number of timesteps in a sequence of actions, i.e., policy depth.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Posterior</head><p>Beliefs about their causes of outcomes after they are observed. The products of belief updating.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Prior</head><p>Beliefs about the causes of outcomes before they are observed. A likelihood and prior beliefs constitute the generative model. Likelihood, P(o τ |s τ , η)</p><p>Probabilistic mapping between states and outcomes. Transitions, P(s t |s t-1 , π)</p><p>Probabilistic transitions from one state to another over time. Expectation, E[.]</p><p>The average of a random variable. Precision, ω</p><p>Confidence or inverse uncertainty. Sufficient statistics Quantities which are sufficient to parameterise a probability distribution.</p><p>Gradient Descent An optimisation scheme used to minimise a particular function by iteratively moving in the direction of steepest descent.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Softmax function, σ</head><p>A function that converts a set of real values into probabilities that sum to 1.</p><p>The expected free energy can be derived from the free energy by taking an expectation under predicted outcomes in the future P(o τ |s τ ):</p><formula xml:id="formula_1">G(π) = E Q [log(Q(s τ |π)) -log(P(s τ )] Risk -E Q [log(P(o τ |s τ ))] Ambiguity (<label>2</label></formula><formula xml:id="formula_2">)</formula><p>where <ref type="formula" target="#formula_0">1</ref>) and ( <ref type="formula" target="#formula_1">2</ref>), it can be seen that expected complexity corresponds to risk (the difference between predicted and preferred futures), while ambiguity is the expected inaccuracy.</p><formula xml:id="formula_3">Q = P(o τ |s τ )Q(s τ |π) and Q(o τ |s τ , π) = P(o τ |s τ ) From Equations (</formula><p>From this free energy formulation, we can optimise expectations about hidden states, policies and precision through inference and optimise the model parameters through learning. This involves the (variational) message passing of sufficient statistics of posterior beliefs among neuronal populations. Here, the sufficient statistics are just the expected probability of being in a particular state or pursuing a particular policy (i.e., sequence of actions). Variational message passing can be formulated as a gradient descent on variational free energy, using a mean-field approximation <ref type="bibr" target="#b32">[33,</ref><ref type="bibr" target="#b33">34]</ref>. This has been shown to provide a plausible account of neuronal dynamics <ref type="bibr" target="#b13">[14,</ref><ref type="bibr" target="#b34">35,</ref><ref type="bibr" target="#b35">36]</ref>.</p><p>The process theory underwriting active inference is based on a partially observable Markov decision process (POMDP). This can be defined as a generative model which, in its simplest form, has discrete outcomes that are caused by discrete hidden states, and is described extensively in previous work <ref type="bibr" target="#b13">[14,</ref><ref type="bibr" target="#b36">37]</ref>. A generative model can be decomposed as:</p><formula xml:id="formula_4">P(o, s, π, η) = P(π|η)P(η) T t=1 P(o τ |s τ , η)P(s τ |s τ-1 , π, η)<label>(3)</label></formula><p>where η are model parameters, over outcomes, states and policies. In this generative model, outcomes (i.e., sensory observations) depend upon hidden states and hidden states depend upon policies. Outcomes and hidden states are generated by two sets of categorical probability distributions parametrised by A and B π . The first distribution is the likelihood, A, which maps hidden states to outcomes. The second is associated with the probabilistic transitions, B π , among the hidden states, under policy π.</p><p>Outcomes are generated by selecting appropriate policies using a softmax function of their expected free energies. Therefore, policies are more probable, a priori, if they minimise the expected free energy, which depends upon prior preferences about outcomes. From this, sequences of hidden states are generated using state transitions specified by the selected policy. These hidden states generate outcomes. The hidden states can also influence the expected free energy. Here, model parameters are equipped with a prior (categorical) distribution.</p><p>This model specification may sound rather technical and complicated; however, it is the simplest and most generic kind of generative model for deeply structured state transitions of the sort required to generate behaviours such as speech. The form of this generative model can be considered the 'structure' in structure-function relationships. This structure is thought to underwrite functional brain architectures that realise active inference; e.g., <ref type="bibr" target="#b37">[38]</ref>. This perspective allows us to associate in-silico lesions with anatomical lesions. When formulating model inversion in terms of neuronal message passing, the likelihood A mapping takes the form of extrinsic connections (i.e., between different neuronal populations encoding posterior expectations) while the transition B mapping takes the form of intrinsic connections (i.e., connectivity within neuronal populations encoding posterior expectations over time) <ref type="bibr" target="#b34">[35]</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.">Generative Model of Picture Naming, Word Repetition and Translation</head><p>Our aim was to illustrate how alternate antagonism with paradoxical translation could be mediated by a loss of sensory precision, and an implicit loss of neuromodulatory control. For this purpose, we modelled three language tasks using a minimal generative model: (1) picture naming, where the subject is presented with a visual stimulus and must verbally identify it <ref type="bibr" target="#b38">[39]</ref>, (2) word repetition, where the subject repeats a heard word in the same language <ref type="bibr" target="#b19">[20,</ref><ref type="bibr" target="#b39">40,</ref><ref type="bibr" target="#b40">41,</ref><ref type="bibr" target="#b40">41,</ref><ref type="bibr" target="#b41">42]</ref> and (3) word translation, where the subject repeats a heard word in another language <ref type="bibr" target="#b42">[43]</ref>. These tasks are apt, since they allow us to simulate behaviours open to bilingual speakers: single language use (picture naming and word repetition) and use of both languages (word translation) behaviour and more specifically, target the type of instrument used in clinical assessments. Here, the model probability distributions that underwrite Bayesian belief updating are based on an empirical understanding of how subjects respond during these three different language tasks. In other words, we assume that real subjects adopt formally similar generative models.</p><p>The generative model has one level with five (latent or hidden) state factors: context, target language, heard language, concept and epoch, along with five outcome modalities: task, language, audition, visual and feedback (Figure <ref type="figure" target="#fig_0">1</ref>). The context factor has states that correspond to the three different tasks: naming pictures, repeating and translating words. The heard language has states corresponding to the heard language: L1 and L2. The target language factor's states covered what language the reply should be in: L1 and L2. The concept factor has 12 states, corresponding to the concept in play: man, girl, baby, ring, scarf, hat, cat, dog, parrot, leaflet, book, and newspaper-regardless of language. The epoch factor covers stages of the trial: listening to or seeing the stimulus (i.e., epoch 1), responding to the stimulus (i.e., epoch 2) and receiving performance evaluation (i.e., epoch 2). In terms of outcome modalities, the task outcome reports what the current task is: picture naming, word translation or repetition. The language outcome reports the current (spoken or heard) language: L1 or L2. The audition outcome reports the current (spoken or heard) word. We exemplified with English and French words (but words of other languages could have been used with no implications for the simulation): man, homme, girl, fille, baby, l'enfant, ring, bague, scarf, écharpe, hat, chapeau, cat, chatte, dog, chienne, parrot, perroquet, leaflet, brochure, book, livre, newspaper, la feuille or N/A. The visual outcome reports the picture shown: man, girl, baby, ring, scarf, hat, cat, dog, parrot, leaflet, book, newspaper or N/A. The evaluation outcome represents the positive or negative response received (only provided at the second epoch). In Figure <ref type="figure" target="#fig_0">1</ref>, the lines represent plausible connections (and their absence reflects implausible connections), with the arrow denoting direction. For example, the line mapping hidden state epoch '1' to outcome modality feedback 'N/A' suggests that 'N/A' is only plausible at epoch '1', but not '2'. Similarly, the line for hidden state concept girl to itself reflects that level girl can only transition to itself and no other concept, throughout the trial. There are five outcome modalities: task, language, audition, visual and feedback, and five (hidden) state factors with the following levels (i.e., possible alternative states). Context (3 levels) indexes the current task (naming, repetition, translation). The heard language factor (2 levels) lists the languages the experimenter can use to test the participant (L1 or L2). The target language factor (2 levels) lists the languages the participant can respond in (L1 or L2). The concept factor (12 levels) lists the concepts that the experimenter can ask the participant to name, repeat or translate. The epoch (2 levels) indexes the phase of the trial (stimulus presentation, response and feedback). The lines from states to outcomes represent the likelihood mapping and the lines mapping states within a factor represent allowable state transitions. To avoid visual clutter, we have highlighted likelihoods and transition probabilities that are conserved over state factors and outcome modalities. For example, in the audition likelihood mapping for translation, the target language and concept (man) to audition (homme) is shown for epoch 1, but similar mappings apply when mapping between girl and fille, etc. One (out of two) example transition probability is highlighted (in darker brown shade) for the target language, i.e., the transition is always to L1, regardless of previous target language. This transition represents the choice to speak in L1. Similar mappings are applied when choosing to speak in L2, regardless of the previous state.</p><p>The likelihood, A, is represented by the lines connecting states to outcomes in Figure <ref type="figure" target="#fig_0">1</ref> and each outcome modality is associated with its own likelihood. The task likelihood depends on the context factor; if I believe that I need to name a picture then the task is picture naming. Likewise, if I believe that I need to repeat (translate) words, then the task is word repetition (translation). The language likelihood depends on the epoch, target and heard language factor: if I believe it is epoch 1 and I am listening to the task instructions, and the target language is L1 (L2), then I can hear L1 (L2)-irrespective of what the target language is. Conversely, if I believe it is epoch 2 and the heard language is L1 (L2), then I am speaking L1 (L2), irrespective of what the heard language is. The audition likelihood depends on either the heard language and concept (epoch 1) or the input target language and concept (epoch 2) factors. That is, the generated audition outcomes are determined by the current epoch, e.g., during epoch 1, the audition likelihood maps the heard language (L1) and concept (man) to auditory input (homme). The visual likelihood is defined as a one-to-one mapping between the concept and visual input if I believe I am at epoch 1 of the trial and mapped to N/A for epoch 2. The feedback likelihood depends on all the hidden states. Positive evaluation is given at epoch 2: if I am naming, repeating or translating the previously presented (auditory or visual) stimuli correctly. For example, if I am repeating homme, after hearing homme during a word repetition task, I will get positive feedback. The likelihood is defined as mapping to (i) neutral feedback-regardless of target and heard language-if the epoch is 1, (ii) positive feedback, if the heard and target language match at epoch 2 for a picture naming or word repetition task, (iii) positive feedback, if the heard and target language do not match at epoch 2 for a word translation task, and (iv) negative otherwise.</p><p>The transition matrices, B, are represented by lines modelling transitions among states within each factor in Figure <ref type="figure" target="#fig_0">1</ref>. The transition matrix for context, heard language and concept factor is an identity matrix. This means they stay the same across all epochs. For the target language factor, there are two possible transitions. These involve transitions to a specific language where the language depends upon which action is selected. An example transition would be that when I choose to speak in L1, regardless of previous language (L1 or L2), I transition to L1 (highlighted in Figure <ref type="figure" target="#fig_0">1</ref> with brown transition lines). Accordingly, target language is the control state that allows the model to take actions that impact the environment. For the epoch factor, the transitions are from 1 to 2, with 2 being an absorbing state (i.e., the final epoch is of the second epoch type).</p><p>The model was allowed to choose from a set of 2 different one-step policies (sequences of actions); both are a different permutation of how (controlled) state transitions might play out. The prior beliefs about the initial states were initialised to 1 for all repeated and target word levels, epoch 1 for the epoch factor and zero otherwise. The model had no capacity to learn between each simulation. Additionally, certain aspects of this generative model and the optimisation process (i.e., variational message passing scheme) can be mapped onto the functional anatomy in the brain, e.g., states (circles in Figure <ref type="figure" target="#fig_0">1</ref>) can be associated with neuronal populations and functions (lines in Figure <ref type="figure" target="#fig_0">1</ref>) can be associated with neuronal connections along which messages (e.g., action potentials) are passed <ref type="bibr" target="#b13">[14]</ref>. Consequently, we can formulate hypothesis-driven assignment of states and outcomes to particular neuronal populations in particular cortical and subcortical structures or, indeed, within the cortical lamina of canonical microcircuits. Please see Friston et al. <ref type="bibr" target="#b13">[14]</ref> for further details and references.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3.">In-Silico Lesions</head><p>To simulate alternate antagonism and paradoxical translation, we introduced in-silico lesions to the model of picture naming, word repetition and translation described above (Figure <ref type="figure" target="#fig_0">1</ref>). This involved perturbing precision over the generative model parameter A-resulting in structural (i.e., synaptic) changes that affect the optimisation procedure (i.e., belief updating). Here, the parameter A maps outcomes given their causes, and in doing so couples adjacent (cortical) levels of the generative model. These structural assumptions mean that A can be associated with extrinsic (between region) connectivity and lesions to these connections reproduce disconnections similar to those seen by destruction of white matter tracts and/or any pathology associated with projection neurons, including axonal (white matter) lesions.</p><p>The in-silico lesions are introduced by shifting the precision, ω, control over A. Precisiona hyperparameter of the model-is the inverse uncertainty over parameter A and influences the confidence in beliefs. For intuition, we plot two (hypothetical) probability distributions: a precise distribution which has confident beliefs centred around the true value, and an imprecise distribution which implies flatter beliefs about the true value (Figure <ref type="figure" target="#fig_1">2</ref>). In terms of A, precise beliefs entail the model being confident that a particular stimulus (outcome) was generated by a particular language (cause). Conversely, imprecise distributions imply ambiguous association between causes and outcomes, and observations do little to resolve this uncertainty (i.e., increased prediction errors). Thus, A precision corresponds to the confidence with which causes can be inferred from observations. For our simulations, perturbing precision control was implemented using discrete updates to the precision hyperparameter, ω, over A until saturation. This mimics precision control-regulated by higher levels of the model hierarchy-where belief updates influence parameter uncertainty. Neurobiologically, changes in the precision of beliefs about outcomes given states of the world (A) is altered by acetylcholine <ref type="bibr" target="#b24">[25]</ref><ref type="bibr" target="#b25">[26]</ref><ref type="bibr" target="#b26">[27]</ref>. As a neurotransmitter, acetylcholine controls sensory activities that depend on selective attention <ref type="bibr" target="#b43">[44,</ref><ref type="bibr" target="#b44">45]</ref>, and arguably enable bilingual speakers to select the appropriate language (see Section 4 Discussion).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.4.">Paradigm Procedure</head><p>Both our model simulations-lesioned and control-were exposed to the same paradigm procedure each day (Figure <ref type="figure" target="#fig_2">3</ref>). This included six consecutive experimental blocks in the following order: picture naming in L1, word repetition in L1, word translation from L1 to L2, picture naming in L2, word repetition in L2 and word translation from L2 to L1. Each block consisted of 5 items chosen from the corpus of 12 concepts: man, girl, baby, ring, scarf, hat, cat, dog, parrot, leaflet, book, and newspaper. </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.">Results</head><p>In this section, we describe the simulation of alternate antagonism and paradoxical translation recovery patterns in bilingual aphasia based on the patient cases reported in <ref type="bibr" target="#b9">[10]</ref> and summarised in Table <ref type="table" target="#tab_0">2</ref>. Word repetition was intact throughout and is not detailed in Table <ref type="table" target="#tab_0">2</ref>. </p><formula xml:id="formula_5">L1 &gt; L2 +1 Day L2 &gt; L1 +2 Day L1 &gt; L2 L2 → L1 Bad; L1 → L2 Good +3 Day L2 &gt; L1 L2 → L1 Excellent; L1 → L2 Poor +4 Day L1 = good +11 Day L2 &gt; L1 L2 → L1 Very poor; L1 → L2 Very poor +24 Day L2 ≥ L1 L2 → L1 Poor; L1 → L2 Poor +25 Day L2 ≥ L1 L2 → L1 Poor; L1 → L2 Good Second Patient 1st Week L1 &gt; L2 2nd Week L2 &gt; L1 3rd Week L2 ≥ L1 L2 → L1 Excellent; L1 → L2 Very poor 4th Week L2 = L1 L2 → L1 Excellent; L1 → L2 Excellent</formula><p>We simulated these recovery patterns using an active inference under a generative model of the three tasks: picture naming, word repetition and translating a heard word (Section 2). We distinguish between the heard language, target language, context (i.e., the task) and the stimulus (i.e., word or picture) and introduce in-silico lesions by altering the precision of the mapping to sensory outcomes from these latent causes that the agent has to infer. This is also known as sensory precision; namely, the precision of the likelihood mapping between (latent) causes and (sensory) consequences. Perturbing the precision of this mapping (parameter A in the model) led to a quantitative disconnection between the words heard by the synthetic subject and posterior beliefs about their possible causes. This partial disconnection decreased the posterior confidence over the causes of what the subject heard and consequently rendered belief updating less precise. The locus of this in-silico lesion was motivated by the fact that bilinguals must be able to select the target language and adjust their own speech with respect to it. We comment further on this point in the Discussion (Section 4).</p><p>Simulation of the recovery pattern was accomplished with discrete changes in sensory precision ω; i.e., 0.1, 0.25, 0.5, 1, that alternated between the heard language affected. These changes limit the subject's ability to select the appropriate language. Over time, these failures of inference resolveas precision increased-to rebalance control over processing in both languages. Figure <ref type="figure" target="#fig_3">4</ref> shows the behavioural characterisation of the simulation of the recovery pattern of the first patient (A.D.) <ref type="bibr" target="#b9">[10]</ref>. Similar precision updates, at a slower timescale, would reproduce the recovery pattern for the second patient (Table <ref type="table" target="#tab_0">2</ref>).</p><p>The responses of a lesioned subject <ref type="bibr" target="#b45">[46]</ref>-and a control (no lesion) subject (#1)-were simulated for 9 days with 30 trials each day (based on random initialisation seeds). See Section 2.4 for exact details of the simulation set-up. By using the same initialisation seeds we test for specific counterfactuals, i.e., had it not been for the lesion, the control and this subject would have performed in exactly the same way. The bar charts report the number of correct responses, for each task, across the 9 simulated days for two simulated subjects. Here, #1 is a control subject (dark and light blue bars) and #2 is a lesioned subject (green and yellow bars). The language (L1/L2) in the legend denotes the speaker language e.g., for #1-L1 the subject was asked to repeat the word in L1 but translate the word from L1 to L2. Similarly, for #2-L2 the object had to be named in L2 but translated from L2 to L1 during the translation task. The x-axis is the simulated day number and the y-axis denotes the number of correct responses. The maximum number of correct responses, for each task per day, is 5. Day 3 and 4, in the grey box, is highlighted, the pattern of alternate antagonism and paradoxical translation in subject #2, e.g., when L2 is accessible (yellow bars; day 3), the subject is unable to name pictures and translate from L1 but can repeat in both L2 and L1. However, day 4 shows an alternate recovery profile: L1 is accessible (green bars), the subject is unable to name pictures and translate from L2 but can repeat in both L2 and L1.</p><p>As shown in Figure <ref type="figure" target="#fig_3">4</ref>, the control subject had 100% correct responses for each task, for both languages. Conversely, the lesioned subject demonstrates a fluctuating recovery pattern after the in-silico lesion, with the available language for naming alternating for consecutive periods, until it stabilises. In short, the performance differences, over the 9 simulated days, are caused by the fluctuating changes in (sensory) precision during the belief updating process. Specifically, when precision is perturbed, it compromises the ability to infer the precise cause of observed outcomes and appropriately propagate this information to the future in order to plan a response. This is because at each trial, the subject has beliefs about both the heard language and the target language. However, when the precision is reduced, this introduces uncertainty about plausible causes of outcomes and accordingly affects the agent's ability to update beliefs and plan her actions appropriately.</p><p>To make this concrete, the impaired belief updating is shown in Figure <ref type="figure" target="#fig_4">5</ref>. Here, when the lesioned subject <ref type="bibr" target="#b45">[46]</ref> has impaired access to L1 during a picture naming task-due to a decline in precision-she is unable to correctly infer the target language at epoch 1 and ends up replying incorrectly (in L2) (Figure <ref type="figure" target="#fig_4">5A</ref>). Similarly, during a translation task from L1 to L2 (Figure <ref type="figure" target="#fig_4">5D</ref>), the subject is unable to infer that L2 is the target language and also replies incorrectly at epoch 2 in L1. In contrast, the target language, during word repetition in L1 (Figure <ref type="figure" target="#fig_4">5B</ref>) and word translation from L2 to L2 (Figure <ref type="figure" target="#fig_4">5C</ref>), reveals itself almost immediately and these prospective beliefs are propagated into the future, with correct responses at epoch 2.  <ref type="figure">(A-D</ref>) reports belief updating, over two epochs of a single trial, for the two subjects: #1-control and #2-lesioned. These are shown for the target language and heard language factors when completing different tasks during the simulated day 3, when the model had access to L2. These tasks are picture naming in L1 (A), word repetition in L1 (B), word translation from L2 to L1 (C) and word translation from L1 to L2 (D). For each figure, the top row comprises an image showing the stage of the trial and the bottom two rows display the belief updates for heard and target language. The columns represent the two epochs for the two models. The first column represents the posterior expectations about each of the associated states at different epochs (current, future) at epoch 1, for subjects #1 and #2. Similarly, the second column represents the posterior expectations about each of the states at different epochs at epoch 2. For example, for the target language factor, in both panels there are 2 states, and a total of 2 × 2 (states times epochs) posterior expectations. Similarly, for the heard language factor there are two levels, and total of 2 × 2 expectations. Note that white represents an expected probability of zero, black of one, and grey indicates gradations between these extremes. For example, the first column, top row in A corresponds to expectations about the heard language in terms of two alternatives for the first epoch. The second column, top row reports the equivalent expectations for the second epoch. This means that at the beginning of the trial the second column reports beliefs about the future; namely, the next epoch. However, later in time, these beliefs refer to the past, i.e., beliefs currently held about the first epoch as seen in the second column. This aspect of (deep temporal) inference is effectively an implementation of working memory that enables our model to remember what it has heard-and accumulate evidence for the target language that is subsequently articulated; i.e., mediating a working memory for planning short-term responses. Note that most beliefs persist through time. For example, the heard language reveals itself almost immediately and this prospective belief is propagated into the future.</p><p>The data presented above were simulated using a generic optimisation scheme implemented using standard functions. These are available under the SPM academic software: <ref type="url" target="http://www.fil.ion.ucl.ac.uk/spm/">www.fil.ion.ucl.ac.uk/spm/</ref>. Specifically, the code (and simulated data) necessary to reproduce the simulations and figures can be found here: <ref type="url" target="http://www.github.com/ucbtns/aapt">www.github.com/ucbtns/aapt</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.">Discussion</head><p>Bilingual patients reveal a variety of patterns of language recovery. Our goal was to explore the putative neurocomputational basis of one complex pattern (alternate antagonism with paradoxical translation) with the hope of identifying the factors that might elicit other patterns of recovery. We build on a symbolic hierarchical control model <ref type="bibr">[12,</ref><ref type="bibr" target="#b12">13]</ref> that distinguishes processing in language networks from the control and selection of these networks. Experimental research suggests that complexity of the control process is predictive of behavioural and ERP data (e.g., <ref type="bibr" target="#b46">[47]</ref>) and that complexity can inform treatment <ref type="bibr" target="#b47">[48]</ref>. Loss of control, specifically, constraints on neuromodulatory resources, is proposed to mediate recovery patterns. The simulations of belief updating reported in this paper provide formal support for this conjecture-because we were able to reproduce the behavioural phenomenology with a single manipulation; namely, the precision of the mapping between (unobserved) states of the world and (observed) sensory input. In the active inference literature, this precision is thought to depend on the neuromodulator acetylcholine.</p><p>The tenet of our approach is that behaviour has to be understood from the perspective of agents acting in their worlds. This tenet is embodied in the active inference (Bayesian) approach to understanding behavioural deficits following on neurological damage. Central to the approach is the notion that action in the world is underwritten by the agent's model of how the world generates her sensations. The objective-in active inference-is to adjust the generative model, so it provides the best explanation of sensory observations, thereby minimising surprise and reducing uncertainty about the present and future states of the world.</p><p>To simulate the recovery pattern we lesioned an in-silico active inference agent and probed her responses to three key tasks: picture naming (i.e., seeing a picture and naming it), word repetition (i.e., hearing a word and repeating it back in the same language) and translating a heard a word (i.e., repeating it back in the other language). Our in-silico lesion reduced the model's ability to select an appropriate action (e.g., to name a picture in L1). It did so by altering confidence, that is, precision, in prior beliefs about the causes of a sensory observation such as hearing a word in L1. Before this sensory precision stabilised, the synthetic subject exhibited a pattern of alternate antagonism, combined with paradoxical translation with repetition remaining essentially intact. Our simulations accordingly provide a proof in principle that aberrant precision control can explain a complex pattern of recovery seen in neuropsychology. The simulation is agnostic with respect to details of neural implementation. However, in line with <ref type="bibr">[12]</ref> that loss of neuromodulatory control may mediate the recovery pattern, changes in precision control have been associated with a specific neuromodulator, acetylcholine, on several lines of evidence <ref type="bibr" target="#b26">[27]</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.1.">Neuromodulation and Precision</head><p>Neuromodulators exert widespread influence on neural networks in the brain. Recent research <ref type="bibr" target="#b48">[49]</ref> establishes a direct connection between precision and acetylcholine (ACh) release. ACh enhances sensory precision (e.g., by boosting bottom-up auditory signals) enabling the brain to respond optimally. Enhancing sensory precision is likely to be important in the auditory world of bilingual speakers, as bilinguals must be able to select the relevant target language and adjust their speech accordingly. Research provides evidence of an adaptive response to demands faced by bilingual speakers in their environments. Fundamental pitch (F0) provides a cue for identifying language. This pitch is encoded in the auditory brainstem, whose responses to changes in fundamental pitch are significantly enhanced in bilingual compared to monolingual speakers <ref type="bibr" target="#b49">[50,</ref><ref type="bibr" target="#b50">51]</ref>. In the present context, we note that the brain stem is also a source of ACh release (from the nucleus basalis of Meynert). Corroborating its role in attentional control, bilingual speakers show enhanced performance on tests of sustained attention, with performance correlating strongly with brainstem responses in a multi-talker context <ref type="bibr" target="#b49">[50,</ref><ref type="bibr" target="#b50">51]</ref>. This coupling of auditory responses and attentional control suggests that use of more than one language modifies top-down influences on sensory processes, perhaps via Hebbian learning <ref type="bibr" target="#b51">[52]</ref>. This motivates the pharmacological study of recovery patterns with a view to determining the role of ACh in recovery patterns and precision control, as per <ref type="bibr" target="#b48">[49]</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.2.">Generalisation and Limitations</head><p>The findings we report concern just one pattern of recovery-alternate antagonism and paradoxical translation (Table <ref type="table" target="#tab_0">2</ref>). However, changes in precision may explain other patterns of recovery. Gradual changes in precision may mediate the parallel recovery of both languages where issues of control also arise <ref type="bibr" target="#b8">[9]</ref>. Non-parallel recovery patterns (e.g., <ref type="bibr" target="#b52">[53,</ref><ref type="bibr" target="#b53">54]</ref>) such as selective recovery and antagonistic recovery may reflect impaired precision control associated with a single language.</p><p>Our simulations involved explicit manipulation of precision-mimicking fluctuating precision control-regulated by some higher levels of the model hierarchy. We acknowledge that a more dynamical account is possible in a more expressive generative model. For this, we could go in one of two ways-either include continuous lower level parameters, responsible for speech production including the fundamental pitch (F0), <ref type="bibr" target="#b54">[55]</ref> or discrete parameters at the higher level <ref type="bibr" target="#b32">[33]</ref> in the model hierarchy. Precision could have also been introduced as a continuous parameter within the current generative model but this would have entailed a slightly more involved belief updating scheme <ref type="bibr" target="#b13">[14]</ref>-not part of the (well-established) SPM software.</p><p>Changes in precision are sufficient to account for a complex pattern of recovery but our simulation does not establish that they are necessary. Other manipulations within the generative model may be equally successful in explaining similar recovery patterns. For example, one could manipulate priors over target language state transitions. That is, how do an agent's posterior beliefs about the current target language shape their beliefs about the future. Such manipulations would directly affect language control and might be associated with noradrenaline release, cf. <ref type="bibr" target="#b26">[27]</ref>.</p><p>Regardless of the outcomes of further research, the simulations we report establish the importance of understanding how language networks are controlled in order to understand recovery patterns in bilingual speakers. Furthermore, they may be relevant to language recovery in speakers of a single language, where network control is increasingly acknowledged as crucial for understanding language recovery <ref type="bibr" target="#b55">[56]</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.">Conclusions</head><p>Our active (Bayesian) inference approach offers a different (complementary) perspective to other computational approaches, which is particularly useful for understanding behavioural deficits arising from neurological damage. This approach defines computational pathologies, underwritten by abnormal prior beliefs, that are a Bayes-optimal response to damage. We demonstrated this by lesioning an in-silico active inference generative model and established that variations in confidence in prior beliefs (precision) about the causes of a sensory observations (such as hearing a word) were sufficient to explain the recovery pattern of alternate antagonism and paradoxical translation. Neurobiologically, changes in precision have been linked to the neuromodulator acetylcholine. As such, our data support the notion that constraints on a neuromodulatory resource mediate a loss of language control, whereas stabilising that resource yields normal performance.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Figure 1 .</head><label>1</label><figDesc>Figure 1. (generative model) Graphical representation of the picture naming, word repetition and translation tasks.There are five outcome modalities: task, language, audition, visual and feedback, and five (hidden) state factors with the following levels (i.e., possible alternative states). Context (3 levels) indexes the current task (naming, repetition, translation). The heard language factor (2 levels) lists the languages the experimenter can use to test the participant (L1 or L2). The target language factor (2 levels) lists the languages the participant can respond in (L1 or L2). The concept factor (12 levels) lists the concepts that the experimenter can ask the participant to name, repeat or translate. The epoch (2 levels) indexes the phase of the trial (stimulus presentation, response and feedback). The lines from states to outcomes represent the likelihood mapping and the lines mapping states within a factor represent allowable state transitions. To avoid visual clutter, we have highlighted likelihoods and transition probabilities that are conserved over state factors and outcome modalities. For example, in the audition likelihood mapping for translation, the target language and concept (man) to audition (homme) is shown for epoch 1, but similar mappings apply when mapping between girl and fille, etc. One (out of two) example transition probability is highlighted (in darker brown shade) for the target language, i.e., the transition is always to L1, regardless of previous target language. This transition represents the choice to speak in L1. Similar mappings are applied when choosing to speak in L2, regardless of the previous state.</figDesc><graphic coords="6,88.13,273.13,419.02,211.75" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Figure 2 .</head><label>2</label><figDesc>Figure 2. (precision) The figure plots two hypothetical probability distributions-one precise (narrow) and the other imprecise (flat).</figDesc><graphic coords="8,179.02,178.56,237.24,169.92" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Figure 3 .</head><label>3</label><figDesc>Figure 3. (paradigm set-up) Schematic illustration of the task sequence the model was exposed to during each simulated day.</figDesc><graphic coords="8,120.19,593.15,354.90,142.38" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Figure 4 .</head><label>4</label><figDesc>Figure 4. (simulated behavioural performance)The bar charts report the number of correct responses, for each task, across the 9 simulated days for two simulated subjects. Here, #1 is a control subject (dark and light blue bars) and #2 is a lesioned subject (green and yellow bars). The language (L1/L2) in the legend denotes the speaker language e.g., for #1-L1 the subject was asked to repeat the word in L1 but translate the word from L1 to L2. Similarly, for #2-L2 the object had to be named in L2 but translated from L2 to L1 during the translation task. The x-axis is the simulated day number and the y-axis denotes the number of correct responses. The maximum number of correct responses, for each task per day, is 5. Day 3 and 4, in the grey box, is highlighted, the pattern of alternate antagonism and paradoxical translation in subject #2, e.g., when L2 is accessible (yellow bars; day 3), the subject is unable to name pictures and translate from L1 but can repeat in both L2 and L1. However, day 4 shows an alternate recovery profile: L1 is accessible (green bars), the subject is unable to name pictures and translate from L2 but can repeat in both L2 and L1.</figDesc><graphic coords="10,125.94,87.89,343.39,382.37" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>Figure 5 .</head><label>5</label><figDesc>Figure 5. (belief updates) Each figure(A-D) reports belief updating, over two epochs of a single trial, for the two subjects: #1-control and #2-lesioned. These are shown for the target language and heard language factors when completing different tasks during the simulated day 3, when the model had access to L2. These tasks are picture naming in L1 (A), word repetition in L1 (B), word translation from L2 to L1 (C) and word translation from L1 to L2 (D). For each figure, the top row comprises an image showing the stage of the trial and the bottom two rows display the belief updates for heard and target language. The columns represent the two epochs for the two models. The first column represents the posterior expectations about each of the associated states at different epochs (current, future) at epoch 1, for subjects #1 and #2. Similarly, the second column represents the posterior expectations about each of the states at different epochs at epoch 2. For example, for the target language factor, in both panels there are 2 states, and a total of 2 × 2 (states times epochs) posterior expectations. Similarly, for the heard language factor there are two levels, and total of 2 × 2 expectations. Note that white represents an expected probability of zero, black of one, and grey indicates gradations between these extremes. For example, the first column, top row in A corresponds to expectations about the heard language in terms of two alternatives for the first epoch. The second column, top row reports the equivalent expectations for the second epoch. This means that at the beginning of the trial the second column reports beliefs about the future; namely, the next epoch. However, later in time, these beliefs refer to the past, i.e., beliefs currently held about the first epoch as seen in the second column. This aspect of (deep temporal) inference is effectively an implementation of working memory that enables our model to remember what it has heard-and accumulate evidence for the target language that is subsequently articulated; i.e., mediating a working memory for planning short-term responses. Note that most beliefs persist through time. For example, the heard language reveals itself almost immediately and this prospective belief is propagated into the future.</figDesc><graphic coords="11,122.00,208.18,351.29,263.57" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 2 .</head><label>2</label><figDesc>(Alternate antagonism and Paradoxical translation) The alternate antagonism and paradoxical translation recovery patterns seen in two bilingual aphasic subjects; adapted from<ref type="bibr" target="#b9">[10]</ref>.</figDesc><table><row><cell></cell><cell>Language (Naming, etc.)</cell><cell>Translation</cell></row><row><cell>First Patient (A.D.)</cell><cell></cell></row><row><cell>1st Period</cell><cell>Total aphasia</cell></row><row><cell>2nd Period</cell><cell></cell></row></table></figure>
+		</body>
+		<back>
+
+			<div type="funding">
+<div><p>Funding: This work was funded by <rs type="funder">Medical Research Council</rs> (<rs type="grantNumber">MR/S502522/1</rs>, N.S.; <rs type="grantNumber">MR/M023672/1</rs>, C.J.P.), <rs type="funder">Wellcome Trust</rs> (Ref: <rs type="grantNumber">203147/Z/16/Z</rs> and <rs type="grantNumber">205103/Z/16/Z</rs>, C.J.P. and K.J.F.) and <rs type="funder">Middlesex Hospital School General Charitable Trust</rs> (J.O.E.).</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_M9DrGSF">
+					<idno type="grant-number">MR/S502522/1</idno>
+				</org>
+				<org type="funding" xml:id="_S9pAtVh">
+					<idno type="grant-number">MR/M023672/1</idno>
+				</org>
+				<org type="funding" xml:id="_BRDETgG">
+					<idno type="grant-number">203147/Z/16/Z</idno>
+				</org>
+				<org type="funding" xml:id="_5QPv3J3">
+					<idno type="grant-number">205103/Z/16/Z</idno>
+				</org>
+			</listOrg>
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conflicts of Interest:</head><p>The authors declare no conflict of interest.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Author Contributions: Conceptualization, N.S. and D.W.G.; methodology, N.S., K.J.F. and D.W.G.; simulations, N.S. ran the simulations using SPM code written by K.J.F.; formal analysis, N.S.; writing-original draft preparation, N.S. and D.W.G.; writing-review and editing, J.O.E., C.J.P. and K.J.F.; visualization, N.S. All authors have read and agreed to the published version of the manuscript.</p></div>
+			</div>
+
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Bilingual and polyglot aphasia</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Paradis</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Handbook of Neuropsychology</title>
+		<editor>
+			<persName><forename type="first">F</forename><surname>Boller</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">J</forename><surname>Grafman</surname></persName>
+		</editor>
+		<meeting><address><addrLine>The Netherlands</addrLine></address></meeting>
+		<imprint>
+			<publisher>Amsterdam</publisher>
+			<date type="published" when="1989">1989</date>
+			<biblScope unit="page" from="117" to="140" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<monogr>
+		<title level="m" type="main">The Bilingual Brain: Neuropsychological and Neurolinguistics Aspects of Bilingualism</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Albert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">K</forename><surname>Obler</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1978">1978</date>
+			<publisher>Academic Press</publisher>
+			<pubPlace>New York, NY, USA; London, UK</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">A computational account of bilingual aphasia rehabilitation</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kiran</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Grasemann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Sandberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Miikkulainen</surname></persName>
+		</author>
+		<idno type="DOI">10.1017/S1366728912000533</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Bilingualism (Camb. Engl.)</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">T</forename><surname>Parr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Rees</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/fnhum.2018.00061</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Computational Neuropsychology and Bayesian Inference. Front. Hum. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page">61</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Pathological switching between languages after frontal lesions in a bilingual patient</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Fabbro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Skrap</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Aglioti</surname></persName>
+		</author>
+		<idno type="DOI">10.1136/jnnp.68.5.650</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurol. Neurosurg. Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">68</biblScope>
+			<biblScope unit="page" from="650" to="652" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Bilingual aphasia: Adapted language networks and their control</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Green</surname></persName>
+		</author>
+		<idno type="DOI">10.1017/S0267190508080057</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Annu. Rev. Appl. Linguist</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="page" from="25" to="48" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Bilingual aphasia and language control: A follow-up fMRI and intrinsic connectivity study</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Abutalebi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Della Rosa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Tettamanti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Green</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">F</forename><surname>Cappa</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.bandl.2009.03.003</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Lang</title>
+		<imprint>
+			<biblScope unit="volume">109</biblScope>
+			<biblScope unit="page" from="141" to="156" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Neural basis of bilingual language control</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Calabria</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Costa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Green</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Abutalebi</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/nyas.13879</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Ann. N. Y. Acad. Sci</title>
+		<imprint>
+			<biblScope unit="volume">1426</biblScope>
+			<biblScope unit="page" from="221" to="235" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Language control and parallel recovery of language in individuals with aphasia</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Green</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Grogan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Crinion</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Ali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Sutton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/02687030902958316</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Aphasiology</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="188" to="209" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Alternate antagonism with paradoxical translation behavior in two bilingual aphasic patients</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Paradis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M.-C</forename><surname>Goldblum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Abidi</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/0093-934X(82)90046-3</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Lang</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="55" to="69" />
+			<date type="published" when="1982">1982</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Case study approach in neuropsychological research</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Shallice</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Clin. Exp. Neuropsychol</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page" from="183" to="211" />
+			<date type="published" when="1979">1979</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Control, activation, and resource: A framework and a model for the control of speech in bilinguals</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Green</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/0093-934X(86)90016-7</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Lang</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="210" to="223" />
+			<date type="published" when="1986">1986</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Mental control of the bilingual lexico-semantic system</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Green</surname></persName>
+		</author>
+		<idno type="DOI">10.1017/S1366728998000133</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Biling. Lang. Cogn</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page" from="67" to="81" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Active Inference: A Process Theory</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Fitzgerald</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Rigoli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Schwartenbeck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Pezzulo</surname></persName>
+		</author>
+		<idno type="DOI">10.1162/NECO_a_00912</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neural Comput</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page" from="1" to="49" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<monogr>
+		<author>
+			<persName><forename type="first">N</forename><surname>Sajid</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Ball</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<idno type="arXiv">arXiv:1909.10863</idno>
+		<title level="m">Active inference: Demystified and compared</title>
+		<imprint>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">A free energy principle for a particular physics</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Friston</surname></persName>
+		</author>
+		<idno type="arXiv">arXiv:1906.10184</idno>
+	</analytic>
+	<monogr>
+		<title level="j">arXiv</title>
+		<imprint>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<monogr>
+		<title level="m" type="main">Impairment and rehabilitation in bilingual aphasia: A SOM-based model</title>
+		<author>
+			<persName><forename type="first">U</forename><surname>Grasemann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Sandberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kiran</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Miikkulainen</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2011">2011</date>
+			<publisher>Springer</publisher>
+			<biblScope unit="page" from="207" to="217" />
+			<pubPlace>Berlin/Heidelberg, Germany</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">The DIVA model: A neural theory of speech acquisition and production</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Tourville</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">H</forename><surname>Guenther</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/01690960903498424</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Lang. Cogn. Process</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="952" to="981" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Bridging computational approaches to speech production: The semantic-lexicalauditory-motor model (SLAM)</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">M</forename><surname>Walker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Hickok</surname></persName>
+		</author>
+		<idno type="DOI">10.3758/s13423-015-0903-7</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Psychon. Bull. Rev</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="339" to="352" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Lichtheim 2: Synthesizing aphasia and the neural basis of language in a neurocomputational model of the dual dorsal-ventral language pathways</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Ueno</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Saito</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">T</forename><surname>Rogers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Lambon-Ralph</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuron.2011.09.013</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">72</biblScope>
+			<biblScope unit="page" from="385" to="396" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<monogr>
+		<author>
+			<persName><forename type="first">R</forename><surname>Miikkulainen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Elman</surname></persName>
+		</author>
+		<title level="m">Subsymbolic Natural Language Processing: An Integrated Model of Scripts, Lexicon, and Memory</title>
+		<meeting><address><addrLine>Cambridge, MA, USA</addrLine></address></meeting>
+		<imprint>
+			<publisher>MIT Press</publisher>
+			<date type="published" when="1993">1993</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Optimal inference with suboptimal models: Addiction and active Bayesian inference</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Schwartenbeck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">H</forename><surname>Fitzgerald</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Mathys</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Dolan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Wurst</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kronbichler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Friston</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.mehy.2014.12.007</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Med. Hypotheses</title>
+		<imprint>
+			<biblScope unit="volume">84</biblScope>
+			<biblScope unit="page" from="109" to="117" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<monogr>
+		<title level="m" type="main">Computational Phenotyping in Psychiatry: A Worked Example</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Schwartenbeck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Friston</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/ENEURO.0049-16.2016</idno>
+		<imprint>
+			<date type="published" when="2016">2016</date>
+			<biblScope unit="volume">3</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<monogr>
+		<title level="m" type="main">The Self-Evidencing Brain</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Hohwy</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/nous.12062</idno>
+		<imprint>
+			<date type="published" when="2016">2016</date>
+			<biblScope unit="volume">50</biblScope>
+			<biblScope unit="page" from="259" to="285" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Uncertainty, neuromodulation, and attention</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">Y</forename><surname>Angela</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Dayan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">46</biblScope>
+			<biblScope unit="page" from="681" to="692" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Acetylcholine in cortical inference</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">Y</forename><surname>Angela</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Dayan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neural Netw</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="719" to="730" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Uncertainty, epistemics and active inference</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Parr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<idno type="DOI">10.1098/rsif.2017.0376</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. R. Soc. Interface</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">The free-energy principle: A rough guide to the brain?</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.tics.2009.04.005</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Cogn. Sci</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page" from="293" to="301" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">The Helmholtz machine</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Dayan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">E</forename><surname>Hinton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Neal</surname></persName>
+		</author>
+		<idno type="DOI">10.1162/neco.1995.7.5.889</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neural Comput</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="889" to="904" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Variational inference: A review for statisticians</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Blei</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kucukelbir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Mcauliffe</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/01621459.2017.1285773</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Am. Stat. Assoc</title>
+		<imprint>
+			<biblScope unit="volume">112</biblScope>
+			<biblScope unit="page" from="859" to="877" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<monogr>
+		<title level="m" type="main">Generalised free energy and active inference: Can the future cause the past?</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Parr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<idno type="DOI">10.1101/304782</idno>
+		<imprint>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<monogr>
+		<title level="m" type="main">Active inference on discrete state-spaces: A synthesis</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Da Costa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Parr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Sajid</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Veselic</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Neacsu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Friston</surname></persName>
+		</author>
+		<idno type="arXiv">arXiv:2001.07203</idno>
+		<imprint>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Deep temporal models and active inference</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Rosch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Parr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Price</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Bowman</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neubiorev.2017.04.009</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neurosci. Biobehav. Rev</title>
+		<imprint>
+			<biblScope unit="volume">77</biblScope>
+			<biblScope unit="page" from="388" to="402" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Neuronal message passing using Mean-field, Bethe, and Marginal approximations</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Parr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Markovic</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Kiebel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41598-018-38246-3</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Rep</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<date type="published" when="1889">2019. 1889</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Prefrontal computation as active inference</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Parr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">V</forename><surname>Rikhye</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Halassa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/cercor/bhz118</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cereb. Cortex</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="682" to="695" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">A Factor Graph Description of Deep Temporal Active Inference</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>De Vries</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/fncom.2017.00095</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Comput. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="1" to="16" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">The graphical brain: Belief propagation and active inference</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Parr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>De Vries</surname></persName>
+		</author>
+		<idno type="DOI">10.1162/NETN_a_00018</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Netw. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page" from="381" to="414" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">The Functional Anatomy of Time: What and When in the Brain</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Buzsaki</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.tics.2016.05.001</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Cogn. Sci</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="500" to="511" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Where, when and why brain activation differs for bilinguals and monolinguals during picture naming and reading aloud</title>
+		<author>
+			<persName><forename type="first">Parker</forename><surname>Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Ō</forename><surname>Green</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Grogan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Pliatsikas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Filippopolitis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Ali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">L</forename><surname>Ramsden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Gazarian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Prejawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename></persName>
+		</author>
+		<idno type="DOI">10.1093/cercor/bhr161</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cereb. Cortex</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="892" to="902" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">The anatomo-functional connectivity of word repetition: Insights provided by awake brain tumor surgery</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Moritz-Gasser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Duffau</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/fnhum.2013.00405</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Hum. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page">405</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">How damaged brains repeat words: A computational approach</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Nozari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">S</forename><surname>Dell</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.bandl.2013.07.005</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Lang</title>
+		<imprint>
+			<biblScope unit="volume">126</biblScope>
+			<biblScope unit="page" from="327" to="337" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Dissecting the functional anatomy of auditory word repetition</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M H</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Prejawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Ō</forename><surname>Parker Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Oberhuber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Green</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/fnhum.2014.00246</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Hum. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page">246</biblScope>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">A functional imaging study of translation and language switching</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Green</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Von Studnitz</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/brain/122.12.2221</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Brain J. Neurol</title>
+		<imprint>
+			<biblScope unit="volume">122</biblScope>
+			<biblScope unit="page" from="2221" to="2235" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Cognitive functions of cortical acetylcholine: Toward a unifying hypothesis</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Sarter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Bruno</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S0165-0173(96)00009-4</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Res. Rev</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="28" to="46" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">Unraveling the attentional functions of cortical cholinergic inputs: Interactions between signal-driven and cognitive modulation of signal detection</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Sarter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Hasselmo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Bruno</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Givens</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.brainresrev.2004.08.006</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Res. Rev</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="page" from="98" to="111" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Two decades of statistical language modeling: Where do we go from here?</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Rosenfeld</surname></persName>
+		</author>
+		<idno type="DOI">10.1109/5.880083</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Proc. IEEE 2000</title>
+		<meeting>IEEE 2000</meeting>
+		<imprint>
+			<biblScope unit="volume">88</biblScope>
+			<biblScope unit="page" from="1270" to="1278" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Language conflict in translation: An ERP study of translation production</title>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">K</forename><surname>Christoffels</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Ganushchak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Koester</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/20445911.2013.821127</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Cogn. Psychol</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="page" from="646" to="664" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<analytic>
+		<title level="a" type="main">Model-driven intervention in bilingual aphasia: Evidence from a case of pathological language mixing</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">I</forename><surname>Ansaldo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">G</forename><surname>Saidi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ruiz</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/02687030902958423</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Aphasiology</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="309" to="324" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<analytic>
+		<title level="a" type="main">Free energy, precision and learning: The role of cholinergic neuromodulation</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Moran</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Campo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Symmonds</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">E</forename><surname>Stephan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Dolan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.4255-12.2013</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="8227" to="8236" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<analytic>
+		<title level="a" type="main">Subcortical encoding of sound is enhanced in bilinguals and relates to executive function advantages</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Krizman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Marian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Shook</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Skoe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Kraus</surname></persName>
+		</author>
+		<idno type="DOI">10.1073/pnas.1201575109</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl. Acad. Sci</title>
+		<imprint>
+			<biblScope unit="volume">109</biblScope>
+			<biblScope unit="page" from="7877" to="7881" />
+			<date type="published" when="2012">2012</date>
+			<pubPlace>USA</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b50">
+	<analytic>
+		<title level="a" type="main">Bilingualism increases neural response consistency and attentional control: Evidence for sensory and cognitive coupling</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Krizman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Skoe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Marian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Kraus</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.bandl.2013.11.006</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Lang</title>
+		<imprint>
+			<biblScope unit="volume">128</biblScope>
+			<biblScope unit="page" from="34" to="40" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b51">
+	<monogr>
+		<title level="m" type="main">The Organization of Behavior: A Neuropsychological Theory</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">O</forename><surname>Hebb</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1949">1949</date>
+			<publisher>Chapman &amp; Hall: London, UK</publisher>
+			<pubPlace>Hoboken, NJ, USA</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b52">
+	<analytic>
+		<title level="a" type="main">The recovery processes of two English-Japanese bilingual aphasics</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">S</forename><surname>Watamori</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Sasanuma</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/0093-934X(78)90052-4</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Lang</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page" from="127" to="140" />
+			<date type="published" when="1978">1978</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b53">
+	<analytic>
+		<title level="a" type="main">Nonparallel recovery in bilingual aphasia: Effects of language choice, language proficiency, and treatment</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Gil</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Goral</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/13670069040080020501</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Int. J. Biling</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page" from="191" to="219" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b54">
+	<analytic>
+		<title level="a" type="main">Active listening</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Sajid</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Quiroga-Martinez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Parr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Holmes</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.heares.2020.107998</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Hear. Res</title>
+		<imprint>
+			<date type="published" when="2020">2020. 107998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b55">
+	<analytic>
+		<title level="a" type="main">Cognitive control and its impact on recovery from aphasic stroke</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">L</forename><surname>Brownsett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Warren</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Geranmayeh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Woodhead</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Leech</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Wise</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/brain/awt289</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Brain J. Neurol</title>
+		<imprint>
+			<biblScope unit="volume">137</biblScope>
+			<biblScope unit="page" from="242" to="254" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

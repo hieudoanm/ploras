@@ -1,0 +1,1564 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Paradoxical lesions, plasticity and active inference</title>
+				<funder ref="#_V3RrGbk #_uXC6Dsp">
+					<orgName type="full">Medical Research Council</orgName>
+				</funder>
+				<funder ref="#_XGg5CST #_JpXEjZZ">
+					<orgName type="full">Wellcome Trust</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Oxford University Press (OUP)</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2020-11-16">November 16, 2020</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="consolidated" source="crossref">
+					<analytic>
+						<author role="corresp">
+							<persName><forename type="first">Noor</forename><surname>Sajid</surname></persName>
+							<email>noor.sajid.18@ucl.ac.uk</email>
+							<idno type="ORCID">0000-0001-5108-5743</idno>
+							<affiliation key="aff1">
+								<orgName type="institution" key="instit1">UCL Queen Square Institute of Neurology</orgName>
+								<orgName type="institution" key="instit2">Wellcome Centre for Human Neuroimaging</orgName>
+								<address>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Thomas</forename><surname>Parr</surname></persName>
+							<idno type="ORCID">0000-0001-5108-5743</idno>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Andrea</forename><surname>Gajardo-Vidal</surname></persName>
+							<idno type="ORCID">0000-0003-3946-0795</idno>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Cathy</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Karl</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Paradoxical lesions, plasticity and active inference</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Brain Communications</title>
+						<idno type="eISSN">2632-1297</idno>
+						<imprint>
+							<publisher>Oxford University Press (OUP)</publisher>
+							<biblScope unit="volume">2</biblScope>
+							<biblScope unit="issue">2</biblScope>
+							<date type="published" when="2020-11-16">November 16, 2020</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">9532DAD3F69B290962D7BEB12AF6D305</idno>
+					<idno type="DOI">10.1093/braincomms/fcaa164</idno>
+					<note type="submission">Received June 29, 2020. Revised September 7, 2020. Accepted September 9, 2020.</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-10-16T14:49+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>paradoxical lesions</term>
+					<term>structure-function relationship</term>
+					<term>plasticity</term>
+					<term>learning</term>
+					<term>active inference</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Paradoxical lesions are secondary brain lesions that ameliorate functional deficits caused by the initial insult. This effect has been explained in several ways; particularly by the reduction of functional inhibition, or by increases in the excitatory-to-inhibitory synaptic balance within perilesional tissue. In this article, we simulate how and when a modification of the excitatory-inhibitory balance triggers the reversal of a functional deficit caused by a primary lesion. For this, we introduce in-silico lesions to an active inference model of auditory word repetition. The first in-silico lesion simulated damage to the extrinsic (between regions) connectivity causing a functional deficit that did not fully resolve over 100 trials of a word repetition task. The second lesion was implemented in the intrinsic (within region) connectivity, compromising the model's ability to rebalance excitatory-inhibitory connections during learning. We found that when the second lesion was mild, there was an increase in experience-dependent plasticity that enhanced performance relative to a single lesion. This paradoxical lesion effect disappeared when the second lesion was more severe because plasticity-related changes were disproportionately amplified in the intrinsic connectivity, relative to lesioned extrinsic connections. Finally, this framework was used to predict the physiological correlates of paradoxical lesions. This formal approach provides new insights into the computational and neurophysiological mechanisms that allow some patients to recover after large or multiple lesions.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Introduction</head><p>Functional recovery after brain damage is a complex process; influenced by how the initial insult disrupts connectivity amongst intact regions <ref type="bibr" target="#b32">(Nudo, 2006</ref><ref type="bibr" target="#b33">(Nudo, , 2013))</ref>. Generally, an additional lesion-to a dysfunctional brain-further complicates recovery and can confound functional deficits. However, in some rare instances, an additional (paradoxical) lesion may reverse a cognitive deficit <ref type="bibr" target="#b20">(Kapur, 1996;</ref><ref type="bibr" target="#b21">Kapur et al., 2013)</ref>. In this paper, we simulate how a paradoxical lesion can facilitate neuroplasticity and help to restore a previously lost function.</p><p>Paradoxical lesions were first demonstrated in cats <ref type="bibr" target="#b51">(Sprague and Meikle, 1965;</ref><ref type="bibr">Sprague, 1966a, b)</ref>. These seminal studies showed that visual attentional deficitscaused by an initial cortical lesion-were reversed by a secondary lesion in the superior colliculus. These paradoxical effects have been replicated independent of lesion order <ref type="bibr" target="#b47">(Sherman, 1974)</ref> and, lesion location in cats <ref type="bibr" target="#b38">(Lomber and Payne, 1996;</ref><ref type="bibr" target="#b38">Payne et al., 1996;</ref><ref type="bibr" target="#b41">Rushmore et al., 2006)</ref>, or rats <ref type="bibr" target="#b23">(Kirvel et al., 1974;</ref><ref type="bibr" target="#b7">Corwin and Vargo, 1993)</ref>. Conversely, examples of paradoxical lesions in humans, although rare, have also been reported <ref type="bibr" target="#b40">(Po ¨ppel and Richards, 1974;</ref><ref type="bibr" target="#b56">Vuilleumier et al., 1996;</ref><ref type="bibr" target="#b6">Constantino and Louis, 2003;</ref><ref type="bibr" target="#b57">Weddell, 2004;</ref><ref type="bibr" target="#b27">Mathews et al., 2008;</ref><ref type="bibr" target="#b18">Jha and Brown, 2011)</ref>. For example <ref type="bibr" target="#b56">(Vuilleumier et al., 1996)</ref> revealed that a secondary lesion in the left frontal eye field region reversed leftsided visual neglect caused by right parietal damage.</p><p>Two potential explanations of paradoxical lesions have previously been considered <ref type="bibr" target="#b20">(Kapur, 1996;</ref><ref type="bibr" target="#b56">Vuilleumier et al., 1996;</ref><ref type="bibr" target="#b58">Zeiler et al., 2016;</ref><ref type="bibr" target="#b53">Toba et al., 2020;</ref><ref type="bibr" target="#b55">Valero-Cabre ´et al., 2020)</ref>. The first is the reduction of functional inhibition (i.e. disinhibition) that might occur if the second lesion damaged inhibitory connections. The other is a restoration of normal interactions between preserved regions that results when the second lesion triggers a critical period of experience-dependent plasticity in perilesional tissue that affects excitatory-to-inhibitory balance, i.e. postsynaptic excitability or cortical gain <ref type="bibr" target="#b13">(Geisler and Albrecht, 1992;</ref><ref type="bibr" target="#b0">Abbott et al., 1997;</ref><ref type="bibr" target="#b39">Pi et al., 2013;</ref><ref type="bibr" target="#b19">Kanai et al., 2015;</ref><ref type="bibr" target="#b28">Mongillo et al., 2018)</ref>. There is great interest in these neuroplastic changes because they are reminiscent of the critical period in brain development <ref type="bibr" target="#b44">(Schneider et al., 2019)</ref> and offer a potential target for interventions to promote and facilitate recovery after brain damage <ref type="bibr" target="#b52">(Starkstein and Robinson, 1997)</ref>. Multiple factors may alter excitatory-inhibitory balance in perilesional tissue and enable repair <ref type="bibr" target="#b2">(Bansal et al., 2019)</ref> including changes in the uptake of neurotransmitters such as glutamate and serotonin and the release of growth factors that promote axonal sprouting in the first 2 or 3 weeks after damage.</p><p>To better understand the underlying causal mechanisms, Hilgetag and colleagues <ref type="bibr" target="#b15">(Hilgetag et al., 1999;</ref><ref type="bibr" target="#b14">Hilgetag, 2000)</ref> simulated in-silico lesions that reversed deficit in a system of coupled ordinary differential equations, with linear connections. Their results showed that functional recovery can result from a re-organization of neuronal connectivity between competing brain regions. We build upon this work to demonstrate how heightened plasticity, due to the modification of the excitatory-inhibitory balance, triggers the reversal of a functional deficit caused by a previous lesion.</p><p>For this purpose, we introduce in-silico lesions to computational models that produce, and allow for reversal of, a functional deficit using a word repetition task (i.e. hear a word and repeat it back). Our model (and accompanying simulations) should be considered a vehicle to illustrate mechanisms underlying paradoxical lesionsrather than an explanation of how paradoxical lesions have been demonstrated empirically. We modelled the word repetition task using active inference <ref type="bibr">(Friston et al., 2017a, b)</ref>. Central to this theory are prior beliefs, about their environment, that patients would have to hold to render their behaviour appropriate (i.e. Bayes optimal) when maximizing model evidence or minimizing free energy. In other words, we move from asking why behaviour appears pathological (i.e. suboptimal) and instead ask 'what would we have to believe for this behaviour to appear optimal?' This allows us to characterize patients with brain damage as operating under ideal Bayesian assumptions but with a poor (i.e. lesioned) model of their sensory milieu <ref type="bibr" target="#b46">(Schwartenbeck and Friston, 2016;</ref><ref type="bibr">Parr et al., 2018)</ref>. Conveniently, active inference also provides a principled way of modelling and measuring (plastic) changes in the synaptic connectivity <ref type="bibr">(Friston et al., 2017a)</ref>.</p><p>Our model (and accompanying simulations) should be considered a vehicle to illustrate the mechanisms that may underlie empirically demonstrated paradoxical lesions-and to motivate future studies of whether and how these mechanisms disclose pathways to recovery after neurological damage. For example, we have shown (computationally) how a secondary lesion to the excitatory-to-inhibitory balance in perilesional tissue could trigger a critical period of experience-dependent plasticity. Understanding the neurobiological nature of these mechanisms could lead to novel ways to facilitate the recovery process.</p><p>In what follows, we present simulations of paradoxical lesions, with accompanying physiological predictions from the same model, and conclude with a brief discussion of the implications of this kind of in silico neuropsychology. In brief, we will see that the simulations endorse the hypotheses <ref type="bibr" target="#b20">(Kapur, 1996;</ref><ref type="bibr" target="#b56">Vuilleumier et al., 1996;</ref><ref type="bibr" target="#b15">Hilgetag et al., 1999;</ref><ref type="bibr" target="#b14">Hilgetag, 2000;</ref><ref type="bibr" target="#b58">Zeiler et al., 2016;</ref><ref type="bibr" target="#b2">Bansal et al., 2019;</ref><ref type="bibr" target="#b55">Valero-Cabre ´et al., 2020)</ref> concerning synaptic disinhibition and plasticity as key mechanisms that underwrite paradoxical lesions. In this sense, the following simulations provide proof of principle that these mechanisms can explain the phenomenology of paradoxical lesions and, furthermore, these mechanisms emerge naturally from a Bayes-optimal response to brain injury.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Materials and methods</head><p>Our aim was to illustrate how secondary lesions to intrinsic connections (within the cortical grey matter) could reverse the functional deficits caused by the initial insult to extrinsic connections (between cortical hierarchies). For this purpose, we used a word repetition task in which the subject repeats a heard word on each trial <ref type="bibr" target="#b54">(Ueno et al., 2011;</ref><ref type="bibr" target="#b29">Moritz-Gasser and Duffau, 2013;</ref><ref type="bibr" target="#b31">Nozari and Dell, 2013;</ref><ref type="bibr">Hope et al., 2014)</ref>. If the subject repeats the word correctly, they are given a positive evaluation (and negative otherwise). The word repetition task was stimulated using a (Markov decision process) generative model of discrete outcomes <ref type="bibr">(Friston et al., 2017a;</ref><ref type="bibr" target="#b42">Sajid et al., 2019;</ref><ref type="bibr" target="#b8">Da Costa et al., 2020)</ref>, previously introduced in <ref type="bibr" target="#b43">(Sajid et al., 2020)</ref>. The model considers a left-lateralized neuronal circuitry involved in word repetition, but this can be extended-via additional state factors or hierarchies-to include the right hemisphere. For the interested reader, the <ref type="url" target="https://academic.oup.com/braincommsarticle-lookup/doi/10.1093/braincomms/fcaa164#supplementary-data">Supplementary ma- terial</ref> provides a detailed description of the generative model (S.1, S.4), accompanying belief updates (S.2) and the learning process (S.3). The generative model-on which these update equations are based-is very general. It can be applied in most settings, where outcomes and their causes can be expressed in terms of distinct (i.e. discrete) states. In addition, the probability distributions that instantiate belief updating were based on an empirical understanding of how subjects respond in a word repetition paradigm. Specifically, belief updating is based on a generative model of how stimuli are produced during an experiment. We assume that real subjects adopt similar generative models when performing this task.</p><p>We employ a standard message passing scheme and requisite computational neuroanatomy-defined by the generative model-based on nodes (e.g. neuronal populations) and edges (e.g. neuronal connections) along which messages (e.g. action potentials) are passed <ref type="bibr">(Friston et al., 2017a;</ref><ref type="bibr">Parr and Friston, 2018)</ref>. There are certain aspects of this message passing that can be mapped onto the functional anatomy in the brain e.g. components involved in policy selection <ref type="bibr" target="#b9">(Friston et al., 2014</ref><ref type="bibr">(Friston et al., , 2017a) )</ref> or hypothesis-driven assignment of states and outcomes to particular neuronal populations in particular cortical and subcortical structures or, indeed, within the cortical lamina of canonical microcircuits. See <ref type="bibr">Friston et al. (2017b)</ref> for further details and references.</p><p>We introduced in-silico lesions to the generative model by systematically removing two types of connections that encode different kinds of model parameters: A and B.</p><p>These structural (i.e. synaptic) changes have consequences for how the belief-updating unfolds. Here, the parameter matrix A-mapping outcomes given their causes-couples adjacent levels of a deep or hierarchical model and can be associated with extrinsic (between region) connectivity. The matrix A parameterizes the likelihood, i.e. given the observations about the current verbal cue presented, what is the most likely target word. These structural assumptions mean that we can regard lesions to the A matrix as reproducing the kind of disconnections that follow from destruction of white matter tracts; in the sense of Geschwind <ref type="bibr" target="#b5">(Catani and Ffytche, 2005)</ref>. However, the relationship between a functional and a structural disconnection may be more nuanced. Lesions of extrinsic connections could refer to any pathology of projection neurons, including both axonal (white matter) lesions and or synaptopathy; e.g. <ref type="bibr" target="#b30">Moser and Starr (2016)</ref>. Conversely, the parameter matrix B can be regarded as the intrinsic (within region) connectivity because the transitions are local to a given cortical hierarchy. The matrix B parameterizes prior beliefs about state transitions, e.g. given the recent past, what word do I expect to repeat in the present before observing myself repeat it.</p><p>A crucial hyperparameter in simulating in-silico lesions is precision,x-which scores confidence in beliefs. Here, precision is the inverse uncertainty over the probabilities in A (sensory precision-x A ) and B (state precision-x B ). For example, if A is extremely precise (x A ¼ 1) then the model can be confident that a particular verbal cue (outcome) will be generated reliably by the appropriate target word (cause). In contrast, an extremely imprecise distribution (x A ¼ 0:5) implies an ambiguous relationship between causes and outcomes-and observations do little to resolve uncertainty about their causes. Thus, precision over A corresponds to the confidence with which the model can infer a cause from observations and precision over B corresponds to confidence with which the model can predict the present from the past (i.e. infer state transitions).</p><p>In what follows, plasticity or experience-dependent learning was implemented by accumulating evidence (i.e. pseudo-counts) under the assumption that the parameters of the likelihood and prior transition matrices parameterized a multinomial probability distribution over outcomes and states (S.3). Here, a pseudo-count is an amount added to the number of observed state-outcome or state transition pairs to update the expected probability. This is like remembering the number of times an event has taken place to infer the probability of its recurrence. This follows standard schemes in active inference in which parameters are updated to minimize variational free energy (or maximize and evidence lower bound). Neurobiologically, this corresponds to associative plasticity of a Hebbian sort-see <ref type="bibr" target="#b10">Friston et al. (2016)</ref> for details.</p><p>Plasticity (re-learning) was quantified using Kullback-Leibler (KL)-divergence from the prior to the posterior i.e. a measurement of how the (posterior) probability distribution is different from the (prior) reference probability distribution. Technically, the KL-divergence is between the Dirichlet distributions of our model parameters: the prior is the distribution at the first trial and the posterior is the distribution after each trial following the accumulation of evidence in the form of Dirichlet parameters; c.f., pseudo-counts. These differential learning updates assume that the quality of the observed data (e.g. feedback received by the model) is consistent across precision changes in model parameters, but differences arise due to changes in prior beliefs over model parameters. Intuitively, one should expect precise priors to reveal low KL-divergence, i.e. negligible changes from prior to the posterior distribution, because the cause of the data was predicted confidently-and there is little to learn from the observations. Conversely, imprecise priors are expected to evince greater experience-dependent plasticity and a higher KL-divergence (i.e. changes from prior to the posterior) because the cause of the data was not confidently established prior to the observations and there is therefore more to learn from the observations.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Control model</head><p>To measure the effect of primary and secondary lesions, we simulated a control model without any lesion. This control model was simulated across 100 trials, for 50 different configurations of the task (based on random initialization seeds). This model had (on average) 95% correct responses, after 100 trials. Figure <ref type="figure" target="#fig_0">1</ref> shows the performance trajectory-as measured by proportion of correct responses (blue line). Here, the appearance of performance degradation is reflective of (on average) 5 incorrect responses across the 100 trials and is an attribute of imprecise action selection (i.e. 4). The precision of action selection is a model hyperparameter that determines how confidently actions are selected during the course of the trial <ref type="bibr" target="#b45">(Schwartenbeck et al., 2015)</ref> and is kept consistent across the remaining simulations.</p><p>We also measured the changes in plasticity-using the KL-divergence-for model parameters of interest (Figs 2 and 3-blue line). The negligible change in natural units reflects the model parameterization, which was near optimal: i.e. little to no learning was required.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Single lesion model</head><p>The first lesion was to the parameter matrix A (i.e. extrinsic connections): the strength of the most plausible connections was reduced relative to the strength of implausible connections by lowering the precision hyperparameter,x A , from 1 (as in the control model) to 0.8. This partial disconnection decreases the posterior confidence over the causes of what the model hears and therefore impedes belief updating. We introduced this lesion at the first trial. The ensuing primary lesion model was simulated across 100 trials, for 50 different iterations (using the same random initialization seeds as the control model). By using the same initialization seeds we test for specific counterfactuals, i.e. had it not been for the lesion, the control and this model would have performed in exactly the same way.</p><p>The effect of the first lesion is determined by the model's capacity to update beliefs, which triggers experiencedependent plasticity and changes in KL-divergence. Over time this effect is inevitably diminished as the model becomes confident about particular causes of data (even if they maybe wrong).</p><p>This model attained (on average) 62% correct responses, after 100 trials. Figure <ref type="figure" target="#fig_0">1</ref> shows the performance trajectory-as measured by proportion of correct responses (black line). We observed a sharp initial drop in performance that plateaued after the 40th trial.</p><p>Figure <ref type="figure" target="#fig_1">2</ref> shows the plasticity-related changes for the parameter matrix A after the first lesion, i.e. the changes in KL-divergence (Fig. <ref type="figure" target="#fig_1">2A</ref>-black line). Initially, there was a heightened period of plasticity: the rate of plasticityrelated change (Fig. <ref type="figure" target="#fig_1">2B</ref>-black line gradient) was 1.75-1.25 during the first 5 trials. However, there was a slowing of changes after the 20th trial, as the gradient dropped to below 0.2.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Dual lesion models</head><p>The second lesion was to the parameter matrix B (i.e. intrinsic connections): the strength of plausible connections was reduced relative to the implausible connections by lowering the precision hyperparameter, x B from 1 (in the control and single lesion models) to 0.7 (severe lesion) or 0.9 (mild lesion). These lesions correspond to reduced confidence with which the model can predict the present from the past, relative to control and single lesion models. Anatomically, they imply a disruption to the (intrinsic) recurrent excitatory self-connections that we have associated with transition probabilities; slightly interrupted for mild and substantially interrupted for severe lesions. Heuristically, these can be thought of as different levels of attenuation of the gain of a post-synaptic neuron's response to a presynaptic afferent. Computationally, slightly interrupted connections (i.e. mild lesions) can still maintain appropriate beliefs over time, in contrast to substantially interrupted synaptic connectivity (i.e. severe lesion). Consequently, experience-dependent plasticity is substantially reduced with severe lesions because beliefs cannot be updated over time-in response to precise fluctuations in pre-and post-synaptic activity (see the belief update equations in the <ref type="url" target="https://academic.oup.com/braincommsarticle-lookup/doi/10.1093/braincomms/fcaa164#supplementary-data">Supplementary material</ref>).</p><p>We introduced these B lesions to two lesion models at the 20th trial. Both lesion models had previously experienced the primary A lesion, at the first trial. The effect of the first lesion is negligible at the point of the second lesion i.e. changes in KL-divergence are &lt;0.5 nats (Fig. <ref type="figure" target="#fig_1">2</ref>). Similar effects would be expected in late stages of recovery after neurological damage.</p><p>The lesion models were simulated across 100 trials, for 50 different iterations (using the same random initialization seeds as the control model). As before, the same seeds imply that with no dual lesions, the control and lesion models would have identical performance. Model no. 1 (severe secondary lesion) had (on average) 34% correct responses, after 100 trials. This simulation had an initial performance drop, as measured by proportion of correct responses, after the second lesion, with performance stabilizing after the 80th trial (Fig. <ref type="figure" target="#fig_0">1</ref>-green line). In contrast, model no. 2 (mild secondary lesion) had (on average) 84.5% correct responses, after 100 trials which is better than the model with the single lesion. The performance after the mild second lesion improved rapidly, with plateauing after the 80th trial (Fig. <ref type="figure" target="#fig_0">1</ref>-magenta line). The second (milder) lesion is an example of a paradoxical lesion, where the second lesion undoes the functional deficit caused by the initial insult. These performance differences are explained below by (i) observing how the system relearns when the ability to update beliefs is progressively impaired and (ii) simulating how electrophysiological responses in the intrinsic connections differ with each type of lesion.</p><p>Plasticity-related changes after secondary lesions to the intrinsic connections were evaluated for the both model parameters (A and B). The effects on the extrinsic connections (A) are illustrated in Fig. <ref type="figure" target="#fig_1">2</ref> and the effects on the intrinsic connections (B) are shown in Fig. <ref type="figure" target="#fig_2">3</ref>. In model no. 1, the second (severe) lesion impedes plasticity in the extrinsic connections A-note the negative rate of change in the green line in Fig. <ref type="figure" target="#fig_1">2B</ref>-and augments learning in the intrinsic connections B as the system attempts to recover (see green line in Fig. <ref type="figure" target="#fig_2">3B</ref> where the rate of change is 10% to 30% until the 25th trial). That is, a severe lesion to the parameter matrix B intensifies the volatility of state transitions and impairs the model's ability to repeat the target word. Thus, any additional trials do little in terms of resolving uncertainty about states, due to the ambiguous relationship between state transitions, but cause an overall decline in sensory precision via learning as the model recurrently repeats the wrong target word. This results in maladaptive plasticity-and functional recovery.</p><p>In contrast, the second (mild) lesion in model no. 2, augments the plasticity in extrinsic connections A i.e. an (average) rate of change (gradient) increase in 0.3, compared to the single lesion simulation (magenta versus black line in Fig. <ref type="figure" target="#fig_1">2B</ref>) and this is maintained over 100 trials (Fig. <ref type="figure" target="#fig_1">2A</ref> magenta versus black line). In the intrinsic connections B, however, the mild (model no. 2) secondary lesion produces an initial increase in plasticity (0.2), compared to the single lesion with no change, which rapidly drops to 0.0-0.4 (magenta line in Fig. <ref type="figure" target="#fig_2">3B</ref>). That is, a mild lesion to parameter matrix B only minimally affects the precision over state transitions and facilitates the model's ability to repeat the target word. Thus, additional trials help resolve the (slight) uncertainty about states, by allowing for more confident beliefs over state transitions, and cause an increase in sensory precision as the model learns to repeat the correct target word. This results in adaptive plastic changes in the model.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Physiological predictions</head><p>In the above simulations, we saw that mild secondary lesions to the (within region) intrinsic connections facilitate recovery from an initial lesion to the extrinsic connections. We now investigate how the simulated electrophysiology differs for the different types of lesions investigated. The simulated local field potential responses are based on the belief updating described in the <ref type="url" target="https://academic.oup.com/braincommsarticle-lookup/doi/10.1093/braincomms/fcaa164#supplementary-data">Supplementary material</ref>. More concretely, the form of the (variational) message passing mandated by active inference allows us to associate variables with idealized electrophysiological recordings <ref type="bibr">(Friston et al., 2017a;</ref><ref type="bibr">Parr et al., 2020)</ref>. Here, we plot local field potentials, after bandpass filtering between 4 and 32 Hz <ref type="bibr">(Friston et al., 2017a)</ref>. This is calculated from membrane depolarization (i.e. post-synaptic potential) gradients computed using the inputs from other neurons. Figure <ref type="figure">4</ref> shows these simulated local field potentials for a particular neuronal ensemble at the second lesion location (in the intrinsic connections). Both the control and single lesion simulations (that preserve intrinsic connections) exhibit similar, balanced evoked responses for the duration of the 100 trials. In contrast, the two dual lesion models exhibit a distinct change in evoked responses after the second lesion. Both models exhibit an increase in total inhibitory potential, which is greater with mild (model no. 2) than with severe (model no. 1) lesions. However, while model no. 1 (severe dual lesion) shows an attenuation of excitatory evoked response after the first few trials, model no. 2 (with mild dual lesions) shows a marked increase in excitatory synaptic potential, across trials. The simulated local field potentials therefore illustrate how the mild secondary lesions rebalance the inhibitory synaptic potentials seen with the severe secondary lesions. This results in accentuated excitatory and inhibitory responses compared to control and single lesion model. It is these enhanced responses that may facilitate learning following a mild secondary lesion to the intrinsic connectivity compared to a single lesion to the extrinsic connectivity.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>The brain is a dynamic system, where specific (steady) states are determined from complex interactions among neuronal ensembles <ref type="bibr" target="#b48">(Sporns et al., 2004;</ref><ref type="bibr">Parr et al., 2020)</ref>. Damage to the brain will disrupt these interactions <ref type="bibr">(Kinsbourne, 1970;</ref><ref type="bibr" target="#b1">Alstott et al., 2009)</ref>. Under some circumstances, the introduction of additional lesions to an already dysfunctional brain may lead to changes that partly or wholly rectify the imbalance by creating or amplifying new kinds of excitatory and inhibitory interactions. In this article, we demonstrate that the severity of the secondary lesion to intrinsic connections can trigger qualitatively different responses; paradoxical or otherwise. Our electrophysiological simulations illustrate that learning differences can manifest as changes to the excitatoryinhibitory balance that underwrite evoked neuronal responses.</p><p>Our results highlight a complementary interpretation of the narrative surrounding excitatory-inhibitory balance, in terms of Bayesian inference. This is because we distinguish between two types of parameters-mediating prior beliefs and likelihoods. The intrinsic (B) parameters can be regarded as encoding prior beliefs (given the recent past, what is expected in the present before observing it), while the extrinsic (A) parameters encode likelihoods (given the states of the world, what is expected to be seen or heard). Precise priors preclude large updates from prior to posterior (i.e. inhibition), while precise likelihoods promote such updates (i.e. excitation). Following a loss of precision in the likelihood, the belief-updating becomes restricted by the prior which, when attenuated, restores balance.</p><p>Following on from <ref type="bibr" target="#b58">(Zeiler et al., 2016)</ref>, our results revealed a self-limiting period of plasticity that could mediate recovery from a previous insult by amplifying and rebalancing excitatory and inhibitory connections-and thereby improving the overall message passing within (a simulated) cortical hierarchy. It is this type of plasticity that may underlie recovery of function after dual lesions. The neurobiological manifestation of this plasticity corresponds to long-term synaptic plasticity, as previously discussed in <ref type="bibr">Friston et al. (2017a)</ref>. At the neuronal level, the persistent synaptic activation-determined by changes in the estimated state-induces plasticity leading to either strengthening or weakening of the connections between synaptically connected neurons (i.e. outcomes and states or state transitions). Neurobiological, this can be read as long-term potentiation <ref type="bibr" target="#b4">(Bliss and Lømo, 1973;</ref><ref type="bibr" target="#b26">Malenka and Nicoll, 1999)</ref>; namely, a persistent strengthening of connections (states-outcomes) based on stimuli (outcomes) or long-term depression <ref type="bibr" target="#b25">(Lynch et al., 1977)</ref>, which entails a long-lasting decrease in synaptic strength. However, in our model we consider neuronal populations and synaptic plasticity is modelled at an aggregated level.</p><p>When the secondary lesion is severe, however, heightened plasticity can be maladaptive-as the lesioned area disproportionally tries to recover lost connectivity (model no. 1 with severe dual lesions). Our simulations therefore highlight a specific type of inhibitory-excitatory balance: increased inhibitory and excitatory synaptic potential-that promotes plasticity. This forms a testable hypothesis for future work: can introducing this particular type of modification to inhibitory-excitatory balance in perilesional regions-via pharmacological modulation or deep brain stimulation <ref type="bibr" target="#b3">(Bestmann, 2015;</ref><ref type="bibr" target="#b24">Little and Bestmann, 2015)</ref>-reverse functional deficits? Our results suggest that targeted rehabilitative therapy may only engender functional improvements if it (i) induces wide-spread plasticity in the neural network and (ii) is delivered during the post-infarction sensitive period. In a sense, such therapies tend to target the attenuated likelihood, focusing on re-learning of this excitatory input. There is potential to complement this with concurrent 'unlearning' of priors that have become maladaptive.</p><p>The main limitation of this work stems from the simplicity of the generative model used and the type of in-Figure <ref type="figure">4</ref> Simulated local field potentials. These plots show the simulated local field potentials for each model for a target word across the 100 trials (x-axis). These are plotted after bandpass filtering between 4 and 32 Hz <ref type="bibr">(Friston et al., 2017a)</ref>. This is calculated from membrane depolarization (i.e. post-synaptic potential) gradients computed using the inputs from other neurons. The blue shows the trajectory of evoked responses over arbitrary units (y-axis), where positive indicates excitatory responses and negative indicates inhibitory responses. The top row presents the control model, the second row shows the single lesion model and the last two rows show the dual lesion models. Each plot represents a single instantiation of the simulated models.</p><p>silico lesions. In most instances, patient data suggests multiple areas lesioned in a single instance of brain damage. However, this model provides new (theoretical) insights into one way that patients could recover after secondary lesions. Specifically, we have shown that functional facilitation, after a secondary lesion to the intrinsic connections, can result from changes in the inhibitory-excitatory balances that promote appropriate levels of plasticity in the overall system. In this work, the results are implementation-agnostic i.e. practically, inhibitory-excitatory changes could have been mediated by transcallosal commissural projections linking homotopic regions <ref type="bibr">(Sprague, 1966a;</ref><ref type="bibr" target="#b20">Kapur, 1996)</ref> or intra-hemispheric inhibitory-excitatory updates. Future work is needed to distinguish between the two types of inhibitory-excitatory interactions (inter and intra) after an in-silico lesion. This would involve equipping the current generative model with additional state factors that represent homologue regions. This would allow the inclusion of other types of damage (e.g. to inhibitory extrinsic connections) that might also facilitate recovery.</p><p>In this work, we have focused on discrete definitions of mild and severe lesions; as parameterized by the precision hyperparameter. This allowed us to demonstrate that a secondary mild lesion can trigger paradoxical responses, relative to a severe one. However, for future work, a sufficiently large space of lesion sub-types might need to be considered by adjusting the precision hyperparameter on a more fine-grained scale. This would allow for a more quantitative definition of mild, severe and perhaps other lesions.</p><p>Lastly, an interesting avenue of future research would be to focus on whether and how non-invasive neurostimulation techniques such as direct current stimulation, transcranial magnetic stimulation and/or focused ultrasound can induce a paradoxical response (without the need for a second lesion).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conclusions</head><p>In this paper, we used an active inference model <ref type="bibr">(Friston et al., 2017a)</ref> to ask how certain secondary brain lesions can reverse the functional deficits caused by an initial insult to the extrinsic connections. By introducing severe and mild secondary lesions to the intrinsic connections, we show that plasticity-related changes and relearning were increased when the second lesion was mild. In contrast, a severe secondary lesion resulted in maladaptive plasticity which impeded relearning. The same model was also used to make physiological predictions, by appealing to Bayesian belief updating schemes used in active inference. The simulated local field potentials suggest that paradoxical functional facilitation is a result of a specific form of inhibitory-excitatory rebalancing: increased inhibitory and excitatory synaptic potentials to evince an apparent increase in cortical excitability. In contrast, non-paradoxical lesions reduced the amplitude of evoked responses. These quantitative predictions indicate how this framework could be used to investigate the neurophysiology of paradoxical lesions.</p><p>In summary, the above simulations fully endorse the hypotheses concerning synaptic disinhibition and plasticity as key mechanisms that underwrite paradoxical lesions <ref type="bibr" target="#b20">(Kapur, 1996;</ref><ref type="bibr" target="#b56">Vuilleumier et al., 1996;</ref><ref type="bibr" target="#b15">Hilgetag et al., 1999;</ref><ref type="bibr" target="#b14">Hilgetag, 2000;</ref><ref type="bibr" target="#b58">Zeiler et al., 2016;</ref><ref type="bibr" target="#b2">Bansal et al., 2019;</ref><ref type="bibr" target="#b55">Valero-Cabre ´et al., 2020)</ref>. Not only do the simulations offer proofs of principle that these mechanisms can explain the phenomenology of paradoxical lesions, the implicit mechanisms emerge directly from a Bayes-optimal response to brain injury.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Figure 1</head><label>1</label><figDesc>Figure 1 Proportion correct. The line plot shows the stimulated (mean) proportion of correct responses for each model across the 100 trials, with 95% confidence interval. The x-axis is the trial number and the y-axis is the correct number of responses (%). Blue line reports the control model, black line reports the model with single lesion, green line reports the model with dual lesion no. 1 (severe dual lesion) and magenta line reports the model with dual lesion no. 2 (mild dual lesion). The vertical black dashed line represents when the first lesion was introduced (1st trial), and the vertical grey dashed line represents when the second lesion was introduced (20th trial) to the model.</figDesc><graphic coords="5,64.46,59.87,228.46,145.13" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Figure 2</head><label>2</label><figDesc>Figure 2 Measuring plasticity in extrinsic (likelihood) connections A-the first lesion location. (A) Plots plasticity in the first lesion location, for each model across 100 trials, with 95% confidence intervals and (B) shows the gradients (rate of change) for the plasticity-related changes for the lesioned models over 10 trials to ensure smoothing out of any noise. (A) The x-axis is the trial number and the y-axis represents the KL-divergence (measured in nats) between initial and current distribution. Blue line reports the control model, black line reports the model with single lesion, green line reports dual lesion model no. 1 (with the severe dual lesion), magenta line reports dual lesion model no. 2 (with the mild dual lesion). The vertical black dashed line indicates when the first lesion was introduced (1st trial), and the vertical grey dashed line indicates when the second lesion was introduced (20th trial). (B) The x-axis is the trial number and the y-axis represents the gradient for all lesioned models.</figDesc><graphic coords="6,67.75,59.87,468.92,164.41" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Figure 3</head><label>3</label><figDesc>Figure 3 Measuring plasticity in intrinsic (prior transition) connections B-the second lesion location. This figure uses the same format as previous figure: (A) plots plasticity in the second lesion location, for each model across 100 trials, with 95% confidence intervals and (B) shows the gradients (rate of change) for the plasticity-related changes for the lesioned models. (A) The x-axis is the trial number and the yaxis represents the KL-divergence (measured in nats) between initial and current distribution. (B) The x-axis is the trial number and the y-axis represents the gradient for the dual lesioned models.</figDesc><graphic coords="7,76.25,59.87,468.92,158.85" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><graphic coords="2,121.83,73.59,360.93,294.80" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><graphic coords="8,91.79,59.87,420.92,375.93" type="bitmap" /></figure>
+		</body>
+		<back>
+
+			<div type="funding">
+<div><head>Funding</head><p>This work was funded by <rs type="funder">Medical Research Council</rs> (<rs type="grantNumber">MR/S502522/1</rs> to N.S.; <rs type="grantNumber">MR/M023672/1</rs> to C.J.P.), <rs type="funder">Wellcome Trust</rs> (Ref: <rs type="grantNumber">203147/Z/16/Z</rs> and <rs type="grantNumber">205103/Z/16/Z</rs> to C.J.P. and K.J.F.).</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_V3RrGbk">
+					<idno type="grant-number">MR/S502522/1</idno>
+				</org>
+				<org type="funding" xml:id="_uXC6Dsp">
+					<idno type="grant-number">MR/M023672/1</idno>
+				</org>
+				<org type="funding" xml:id="_XGg5CST">
+					<idno type="grant-number">203147/Z/16/Z</idno>
+				</org>
+				<org type="funding" xml:id="_JpXEjZZ">
+					<idno type="grant-number">205103/Z/16/Z</idno>
+				</org>
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data availability</head><p>The data presented below has been simulated using generic belief updating and can be implemented using standard routines (here spm_MDP_VB_X.m). These routines are available as MATLAB code in the SPM academic software: <ref type="url" target="http://www.fil.ion.ucl.ac.uk/spm/">http://www.fil.ion.ucl.ac.uk/spm/</ref>software/. In addition, the code required to reproduce the simulations and figures has been included in the following GitHub repository: <ref type="url" target="https://github.com/ucbtns/paradoxicalesions">https://github.com/ucbtns/paradoxicalesions</ref>.</p></div>
+			</div>
+
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Competing interests</head><p>The authors report no competing interests.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Supplementary material</head><p><ref type="url" target="https://academic.oup.com/braincommsarticle-lookup/doi/10.1093/braincomms/fcaa164#supplementary-data">Supplementary  material</ref> is available at Brain Communications online.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Synaptic depression and cortical gain control</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">F</forename><surname>Abbott</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Varela</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Sen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Nelson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">275</biblScope>
+			<biblScope unit="page" from="221" to="224" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Modeling the Impact of lesions in the human brain</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Alstott</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Breakspear</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Hagmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Cammoun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Sporns</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS Comput Biol</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<date type="published" when="2009">2009. 1000408</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Role of microRNAs in stroke recovery</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Bansal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Prathap</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Gupta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Chaurasia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Chaudhary</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Family Med Prim Care</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page" from="1850" to="1854" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<monogr>
+		<title level="m" type="main">Computational neurostimulation</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bestmann</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2015">2015</date>
+			<publisher>Elsevier</publisher>
+			<pubPlace>Netherlands</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Long-lasting potentiation of synaptic transmission in the dentate area of the anaesthetized rabbit following stimulation of the perforant path</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">V</forename><surname>Bliss</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Lømo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Physiol</title>
+		<imprint>
+			<biblScope unit="volume">232</biblScope>
+			<biblScope unit="page" from="331" to="356" />
+			<date type="published" when="1973">1973</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">The rises and falls of disconnection syndromes</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Catani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">H</forename><surname>Ffytche</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">128</biblScope>
+			<biblScope unit="page" from="2224" to="2239" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Unilateral disappearance of essential tremor after cerebral hemispheric infarct</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">E</forename><surname>Constantino</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">D</forename><surname>Louis</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurol</title>
+		<imprint>
+			<biblScope unit="volume">250</biblScope>
+			<biblScope unit="page" from="354" to="355" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Light deprivation produces accelerated behavioral recovery of function from neglect produced by unilateral medial agranular prefrontal cortex lesions in rats</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">V</forename><surname>Corwin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Vargo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behav Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">56</biblScope>
+			<biblScope unit="page" from="187" to="196" />
+			<date type="published" when="1993">1993</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Active inference on discrete state-spaces: a synthesis</title>
+		<author>
+			<persName><forename type="first">Da</forename><surname>Costa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Parr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Sajid</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Veselic</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Neacsu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">arXiv preprint arXiv</title>
+		<imprint>
+			<date type="published" when="2020">2020. 200107203</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">The anatomy of choice: dopamine and decision-making</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Schwartenbeck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Fitzgerald</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Moutoussis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Behrens</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Dolan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Phil Trans R Soc B</title>
+		<imprint>
+			<biblScope unit="volume">369</biblScope>
+			<biblScope unit="page">20130481</biblScope>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Active inference and learning</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Fitzgerald</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Rigoli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Schwartenbeck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O'</forename><surname>Doherty</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Pezzulo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurosci Biobeh Rev</title>
+		<imprint>
+			<biblScope unit="volume">68</biblScope>
+			<biblScope unit="page" from="862" to="879" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Active inference: a process theory</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Fitzgerald</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Rigoli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Schwartenbeck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Pezzulo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neural Comput</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page" from="1" to="49" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">The graphical brain: belief propagation and active inference</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Parr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>De Vries</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Netw Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page" from="381" to="414" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Cortical neurons: isolation of contrast gain control</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">S</forename><surname>Geisler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">G</forename><surname>Albrecht</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Vis Res</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="1409" to="1410" />
+			<date type="published" when="1992">1992</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Spatial neglect and paradoxical lesion effects in the cat-a model based on midbrain connectivity</title>
+		<author>
+			<persName><forename type="first">C-C</forename><surname>Hilgetag</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurocomputing</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="issue">33</biblScope>
+			<biblScope unit="page" from="793" to="799" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Inter-hemispheric competition of sub-cortical structures is a crucial mechanism in paradoxical lesion effects and spatial neglect</title>
+		<author>
+			<persName><forename type="first">C-C</forename><surname>Hilgetag</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Ko ¨tter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Young</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Progress in brain research</title>
+		<imprint>
+			<biblScope unit="page">121</biblScope>
+			<date type="published" when="1999">1999</date>
+			<publisher>Elsevier</publisher>
+			<pubPlace>Netherlands</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<monogr>
+		<title/>
+		<author>
+			<persName><forename type="first">Tmh</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Prejawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Parker</forename><surname>Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Oberhuber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename></persName>
+		</author>
+		<imprint/>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Dissecting the functional anatomy of auditory word repetition</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Green</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front Hum Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page">246</biblScope>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<monogr>
+		<title level="m" type="main">Paradoxes in Parkinson&apos;s disease and other movement disorders</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Jha</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Brown</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2011">2011</date>
+			<publisher>Cambridge: University Press Cambridge</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Cerebral hierarchies: predictive processing, precision and the pulvinar</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Kanai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Komura</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Shipp</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Friston</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Philos Trans R Soc Lond Ser B, Biol Sci</title>
+		<imprint>
+			<biblScope unit="volume">370</biblScope>
+			<date type="published" when="2015">2015. 20140169</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Paradoxical functional facilitation in brain-behaviour research</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Kapur</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">119</biblScope>
+			<biblScope unit="page" from="1775" to="1790" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Positive clinical neuroscience: explorations in positive neurology</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Kapur</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Cole</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Manly</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Viskontas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ninteman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Hasher</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroscientist</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="354" to="369" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Mechanisms of unilateral neglect</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kinsbourne</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Advances in psychology</title>
+		<imprint>
+			<publisher>North-Holland</publisher>
+			<date type="published" when="1987">1987</date>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="page" from="69" to="86" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Multimodal sensory neglect in rats with radical unilateral posterior isocortical and superior collicular ablations</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Kirvel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Greenfield</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Meyer</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Comp and Physiol Psychol</title>
+		<imprint>
+			<biblScope unit="volume">87</biblScope>
+			<biblScope unit="page" from="156" to="162" />
+			<date type="published" when="1974">1974</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Removal of two halves restores the whole: reversal of visual hemineglect during bilateral cortical or collicular inactivation in the cat</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Little</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bestmann</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Progress in brain research</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page" from="1143" to="1156" />
+			<date type="published" when="1996">2015. 1996</date>
+			<publisher>Elsevier</publisher>
+			<pubPlace>Netherlands</pubPlace>
+		</imprint>
+	</monogr>
+	<note>Lomber SG, Payne BR Computational neurostimulation for Parkinson&apos;s disease Vis Neurosci</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Heterosynaptic depression: a postsynaptic correlate of long-term potentiation</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">S</forename><surname>Lynch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Dunwiddie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Gribkoff</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">266</biblScope>
+			<biblScope unit="page" from="737" to="739" />
+			<date type="published" when="1977">1977</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Long-term potentiation-a decade of progress?</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename><surname>Malenka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Nicoll</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">285</biblScope>
+			<biblScope unit="page" from="1870" to="1874" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">William P. van Wagenen and the first corpus callosotomies for epilepsy: historical vignette</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Mathews</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Linskey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">K</forename><surname>Binder</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">JNS</title>
+		<imprint>
+			<biblScope unit="volume">108</biblScope>
+			<biblScope unit="page" from="608" to="613" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Inhibitory connectivity defines the realm of excitatory plasticity</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Mongillo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Rumpel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Loewenstein</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page" from="1463" to="1470" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">The anatomo-functional connectivity of word repetition: insights provided by awake brain tumor surgery</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Moritz-Gasser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Duffau</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front Hum Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page">405</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Auditory neuropathy-neural and synaptic mechanisms</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Moser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Starr</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat Rev Neurol</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="135" to="149" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">How damaged brains repeat words: a computational approach</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Nozari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">S</forename><surname>Dell</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Lang</title>
+		<imprint>
+			<biblScope unit="volume">126</biblScope>
+			<biblScope unit="page" from="327" to="337" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Mechanisms for recovery of motor function following cortical damage</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Nudo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr Opin Neurobiol</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page" from="638" to="644" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Recovery after brain injury: mechanisms and principles</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Nudo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front Hum Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page">887</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Prefrontal computation as active inference</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Parr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">V</forename><surname>Rikhye</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Halassa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cerebral Cortex</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="682" to="695" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">The anatomy of inference: generative models and brain structure</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Parr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front Comput Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page">90</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Computational neuropsychology and Bayesian inference</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Parr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Rees</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front Hum Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page">61</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Modules or mean-fields?</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Parr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Sajid</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Entropy</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page">552</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Reversible visual hemineglect</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">R</forename><surname>Payne</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">G</forename><surname>Lomber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Geeraerts</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Van Der Gucht</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Vandenbussche</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci</title>
+		<imprint>
+			<biblScope unit="volume">93</biblScope>
+			<biblScope unit="page" from="290" to="294" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Cortical interneurons that specialize in disinhibitory control</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">J</forename><surname>Pi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Hangya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Kvitsiani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">I</forename><surname>Sanders</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">J</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kepecs</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">503</biblScope>
+			<biblScope unit="page" from="521" to="524" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Light sensitivity in cortical scotomata contralateral to small islands of blindness</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Po ¨ppel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Richards</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Exp Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page" from="125" to="130" />
+			<date type="published" when="1974">1974</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Functional circuitry underlying visual neglect</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Rushmore</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Valero-Cabre</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">G</forename><surname>Lomber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">C</forename><surname>Hilgetag</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">R</forename><surname>Payne</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">129</biblScope>
+			<biblScope unit="page" from="1803" to="1821" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<author>
+			<persName><forename type="first">N</forename><surname>Sajid</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Ball</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Active inference: demystified and compared</title>
+		<imprint>
+			<date type="published" when="2019">2019. 190910863</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Degeneracy and redundancy in active inference</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Sajid</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Parr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cereb Cortex</title>
+		<imprint>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<monogr>
+		<title level="m" type="main">Sphingomyelin in brain and cognitive development: preliminary data</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Schneider</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Hauser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Oliveira</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Cazaubon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">C</forename><surname>Mottaz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">V</forename><surname>Neill</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/ENEURO.0421-18.2019</idno>
+		<imprint>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Evidence for surprise minimization over value maximization in choice behavior</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Schwartenbeck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">H</forename><surname>Fitzgerald</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Mathys</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Dolan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kronbichler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Friston</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sci Rep</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page">16575</biblScope>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Computational phenotyping in psychiatry: a worked example</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Schwartenbeck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Friston</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">eNeuro</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page" from="49" to="65" />
+			<date type="published" when="2016">2016. 2016</date>
+			<publisher>ENEURO</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<analytic>
+		<title level="a" type="main">Visual fields of cats with cortical and tectal lesions</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Sherman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">185</biblScope>
+			<biblScope unit="page" from="355" to="357" />
+			<date type="published" when="1974">1974</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<analytic>
+		<title level="a" type="main">Organization, development and function of complex brain networks</title>
+		<author>
+			<persName><forename type="first">O</forename><surname>Sporns</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Chialvo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kaiser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">C</forename><surname>Hilgetag</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Cogn Sci</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page" from="418" to="425" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<analytic>
+		<title level="a" type="main">Interaction of cortex and superior colliculus in mediation of visually guided behavior in the cat</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Sprague</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">1966</biblScope>
+			<biblScope unit="page" from="1544" to="1547" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b50">
+	<analytic>
+		<title level="a" type="main">Visual, acoustic and somesthetic deficits in the cat after cortical and midbrain lesions</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Sprague</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Thalamus</title>
+		<imprint>
+			<biblScope unit="page" from="391" to="417" />
+			<date type="published" when="1966">1966</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b51">
+	<analytic>
+		<title level="a" type="main">The role of the superior colliculus in visually guided behavior</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Sprague</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">H</forename><surname>Meikle</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Exp Neurol</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="115" to="146" />
+			<date type="published" when="1965">1965</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b52">
+	<analytic>
+		<title level="a" type="main">Mechanism of disinhibition after brain lesions</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Starkstein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">G</forename><surname>Robinson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Nerv Ment Dis</title>
+		<imprint>
+			<biblScope unit="volume">185</biblScope>
+			<biblScope unit="page" from="108" to="114" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b53">
+	<monogr>
+		<title level="m" type="main">Revisiting &apos;brain modes&apos; in a new computational era: approaches for the characterization of brain-behavioural associations</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">N</forename><surname>Toba</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Godefroy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Rushmore</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Zavaglia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Maatoug</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">C</forename><surname>Hilgetag</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2020">2020</date>
+			<publisher>Oxf Univ Press</publisher>
+			<biblScope unit="volume">143</biblScope>
+			<biblScope unit="page" from="1088" to="1098" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b54">
+	<analytic>
+		<title level="a" type="main">Lichtheim 2: synthesizing aphasia and the neural basis of language in a neurocomputational model of the dual dorsal-ventral language pathways</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Ueno</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Saito</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">T</forename><surname>Rogers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Lambon-Ralph</forename><surname>Ma</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">72</biblScope>
+			<biblScope unit="page" from="385" to="396" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b55">
+	<analytic>
+		<title level="a" type="main">Perturbationdriven paradoxical facilitation of visuo-spatial function: revisiting the &apos;Sprague effect&apos;</title>
+		<author>
+			<persName><forename type="first">´a</forename><surname>Valero-Cabre</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">N</forename><surname>Toba</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">C</forename><surname>Hilgetag</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Rushmore</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cortex</title>
+		<imprint>
+			<biblScope unit="volume">122</biblScope>
+			<biblScope unit="page" from="10" to="39" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b56">
+	<analytic>
+		<title level="a" type="main">Unilateral spatial neglect recovery after sequential strokes</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Vuilleumier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Hester</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Assal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Regli</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurology</title>
+		<imprint>
+			<biblScope unit="volume">46</biblScope>
+			<biblScope unit="page" from="184" to="189" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b57">
+	<analytic>
+		<title level="a" type="main">Subcortical modulation of spatial attention including evidence that the Sprague effect extends to man</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Weddell</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Cogn</title>
+		<imprint>
+			<biblScope unit="volume">55</biblScope>
+			<biblScope unit="page" from="497" to="506" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b58">
+	<analytic>
+		<title level="a" type="main">Paradoxical motor recovery from a first stroke after induction of a second stroke: reopening a postischemic sensitive period</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">R</forename><surname>Zeiler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Hubbard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">M</forename><surname>Gibson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Zheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Ng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O'</forename><surname>Brien</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurorehabil Neural Repair</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="794" to="800" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

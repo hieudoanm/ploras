@@ -1,0 +1,1649 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Evidence for shared conceptual representations for sign and speech</title>
+				<funder ref="#_HQj9wAA #_ZAc4esV #_3EubRNW">
+					<orgName type="full">Wellcome Trust</orgName>
+				</funder>
+				<funder ref="#_jRFsXAT">
+					<orgName type="full">Economic and Social Research Council Research Centre Grant (Deafness Cognition and Language Research Centre (DCAL)</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>openRxiv</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2019-05-02">2019-05-02</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="consolidated" source="crossref">
+					<analytic>
+						<author role="corresp">
+							<persName><roleName>Dr</roleName><forename type="first">Samuel</forename><surname>Evans</surname></persName>
+							<email>s.evans1@westminster.ac.uk</email>
+							<idno type="ORCID">0000-0001-9667-0671</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Institute of Cognitive Neuroscience</orgName>
+								<address>
+									<country>UCL</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Dept of Psychology</orgName>
+								<orgName type="institution">University of Westminster</orgName>
+							</affiliation>
+							<affiliation key="aff4">
+								<orgName type="department">Institute of Cognitive Neuroscience</orgName>
+								<address>
+									<addrLine>UCL Alexandra House 17 Queen Square</addrLine>
+									<postCode>WC1N 3AZ</postCode>
+									<settlement>London</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Cathy</forename><surname>Price</surname></persName>
+							<idno type="ORCID">0000-0001-7448-4835</idno>
+							<affiliation key="aff2">
+								<orgName type="institution">Wellcome Trust Centre for Neuroimaging</orgName>
+								<address>
+									<country>UCL</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Jörn</forename><surname>Diedrichsen</surname></persName>
+							<idno type="ORCID">0000-0003-0264-8532</idno>
+							<affiliation key="aff3">
+								<orgName type="department">Brain and Mind Institute</orgName>
+								<orgName type="institution">University of Western Ontario</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Eva</forename><surname>Gutierrez-Sigut</surname></persName>
+							<idno type="ORCID">0000-0002-6569-2138</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Institute of Cognitive Neuroscience</orgName>
+								<address>
+									<country>UCL</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Mairéad</forename><surname>Macsweeney</surname></persName>
+							<idno type="ORCID">0000-0002-2315-3507</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Institute of Cognitive Neuroscience</orgName>
+								<address>
+									<country>UCL</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Evidence for shared conceptual representations for sign and speech</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<publisher>openRxiv</publisher>
+							<date type="published" when="2019-05-02" />
+						</imprint>
+					</monogr>
+					<idno type="MD5">D7BADC859ECDFF5663913348A4B2CC82</idno>
+					<idno type="DOI">10.1101/623645</idno>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-10-16T13:56+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Do different languages evoke different conceptual representations? If so, greatest divergence might be expected between languages that differ most in structure, such as sign and speech. Unlike speech bilinguals, hearing sign-speech bilinguals use languages conveyed in different modalities. We used functional magnetic resonance imaging and representational similarity analysis (RSA) to quantify the similarity of semantic representations elicited by the same concepts presented in spoken British English and British Sign Language in hearing, early sign-speech bilinguals. We found shared representations for semantic categories in left posterior middle and inferior temporal cortex. Despite shared category representations, the same spoken words and signs did not elicit similar neural patterns. Thus, contrary to previous univariate activation-based analyses of speech and sign perception, we show that semantic representations evoked by speech and sign are only partially shared. This demonstrates the unique perspective that sign languages and RSA provide in understanding how language influences conceptual representation.</p><p>.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Introduction</head><p>Conceptual knowledge is fundamental to human cognition. Recent evidence suggests that conceptual representations are flexible and contextually defined <ref type="bibr" target="#b0">1,</ref><ref type="bibr" target="#b1">2</ref> .</p><p>Does the language that we use influence the nature of stored conceptual representations? If this is the case, we might predict that languages that differ most in structure, such as sign and speech, would show the greatest divergence between conceptual representations. Sign languages are visuo-spatial natural languages that are distinct from surrounding spoken languages. Hearing people with signing deaf parents are bilingual in sign and speech. These individuals offer a unique insight into the influence of both modality and bilingualism on semantic processing. Semantic cognition engages a distributed left lateralised fronto-temporoparietal network <ref type="bibr" target="#b2">3,</ref><ref type="bibr" target="#b3">4</ref> . Strong evidence for modality independent neural representations comes from studies using multivariate cross-classification of functional Magnetic Resonance Imaging (fMRI) data that show that neural patterns elicited by an item in one modality (e.g., pictures) can predict patterns for the same item presented in a different modality (e.g., spoken words). These studies have identified common patterns within hearing participants for pictures, identifiable sounds and spoken and written words in the inferior temporal, parietal and prefrontal cortex <ref type="bibr" target="#b4">[5]</ref><ref type="bibr" target="#b5">[6]</ref><ref type="bibr" target="#b6">[7]</ref> . Data from patients with semantic dementia also suggest an important role for the inferior anterior temporal lobe in semantic cognition, as a modality independent "hub" <ref type="bibr" target="#b1">2</ref> .</p><p>However, studies of the influence of modality on semantic processing in hearing participants might reflect the eliciting of common oral language representations via visual and auditory stimuli <ref type="bibr" target="#b7">8,</ref><ref type="bibr" target="#b8">9</ref> . Therefore, contrasting representations evoked by sign and speech in hearing sign-speech bilinguals, offers a stronger test of the influence been obscured to comply with the policy of BioRxiv. Participants saw the faces of the signers. (Fig. <ref type="figure" target="#fig_3">1b</ref>) Within the scanner, participants attended to speech and sign and pressed a button to identify items that were not in one of the three target categories (e.g., umbrella). The dissimilarity between neural patterns evoked by the signs and spoken words were tau-a correlated with different theoretical models. These models included (Fig. <ref type="figure" target="#fig_3">1c</ref>) a semantic feature model derived from the CSLB concept property norms <ref type="bibr" target="#b27">28</ref> . The color bar reflects the degree of semantic dissimilarity between items. This semantic feature model can be decomposed into two independent components: (Fig. <ref type="figure" target="#fig_3">1d</ref>) An item-based dissimilarity model that predicts that each item is uniquely represented, e.g., an 'apple' is more dissimilar to other items than to itself and does not predict any broader semantic relatedness between items and (Fig <ref type="figure" target="#fig_3">1e</ref>) </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>RESULTS</head><p>In the scanner, hearing early sign-speech bilinguals were presented with 9 conceptual items from the 3 semantic categories: fruit, animals or transport. Each item was presented as a sign or as a spoken word and was produced by a male or a female language model (Fig. <ref type="figure" target="#fig_3">1a</ref>). Participants were instructed to press a button to detect occasional items, 8% of the trials, that were not from one of the 3 target categories (Fig. <ref type="figure" target="#fig_3">1b</ref>). Performance in the scanner indicated that participants were fully engaged with the semantic monitoring task (see Supplementary Information 1).</p><p>A univariate GLM analysis indicated that speech and sign language engaged similar fronto-temporal networks, consistent with previous studies <ref type="bibr" target="#b19">[20]</ref><ref type="bibr" target="#b20">[21]</ref><ref type="bibr" target="#b21">[22]</ref><ref type="bibr" target="#b22">[23]</ref><ref type="bibr" target="#b23">[24]</ref> (see Supplementary Information 2). <ref type="url" target="http://creativecommons.org/licenses/by/4.0/">.  CC-BY 4.0 International license</ref> a certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under The copyright holder for this preprint (which was not this version posted May 2, 2019. ; <ref type="url" target="https://doi.org/10.1101/623645">https://doi.org/10.1101/623645</ref> doi: bioRxiv preprint</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Shared semantic representations for speech and sign</head><p>Our criteria for identifying shared semantic representations for speech and sign were as follows. First, using a searchlight analysis, we identified regions in which there were reliably positive distances (see methods) between items withinmodality (e.g. averaging the speech-speech distances and the sign-sign distances).</p><p>We calculated distances only between items from the different language models (e.g. different speakers and signers respectively) to exclude similarities driven by low-level perceptual properties. In the identified regions, we then tested for shared semantic representations applying the following criteria: (A) a significant fit to the semantic feature model in the within-modality distances (e.g. both the across speaker, speech-speech, and the across signer, sign-sign, distances) and (B) a significant fit of the semantic feature model to the across-modality distances (e.g. speech-sign and sign-speech distances). We also expected, (C) no evidence of a difference in strength of fit to the semantic model between speech and sign, (D) no fit to a model predicting greater distances between items from a different, as compared to the same speaker, in the speech-speech distances, or from a different, as compared to the same signer, in the sign-sign distances and (E) no fit to a model predicting sensitivity to the iconicity of sign, a perceptual feature present in sign but not speech.</p><p>Reliable within-modality distances were identified in six clusters (Fig. <ref type="figure" target="#fig_2">2a</ref> Only the response in the left posterior middle and inferior temporal gyri (pMTG/ITG) cluster was consistent with shared semantic representations (see Fig. <ref type="figure" target="#fig_2">2a</ref> cluster 6; Supplementary Information 3 for full details). In this cluster, there was a significant fit to the (A) within-modality semantic feature model (t (16) = 3.622, p = 0.001, d z = 0.879, Fig <ref type="figure" target="#fig_2">2d</ref>) and (B) across-modality semantic feature model (t (16) = 3.076, p = 0.004, d z = 0.746, Fig <ref type="figure" target="#fig_2">2d</ref>). Whilst there was (C) no evidence for differential sensitivity in the encoding of semantics for speech and sign (t (16) = 0.400, p = 0.694, d z = 0.097), (D) no sensitivity to the acoustic or visual features associated with speaker (see model in Fig. <ref type="figure">3e</ref>) or signer identity (see model in Fig. <ref type="figure">4e</ref>), both ps &gt; 0.063, or (E) no influence of the iconicity structure of sign in the signsign or across-modality distances, both ps &gt; 0.106 (see Supplementary Information <ref type="figure">4</ref> and Supplementary Fig. <ref type="figure" target="#fig_2">2</ref>).</p><p>The fit of the semantic feature model (Fig. <ref type="figure" target="#fig_3">1c</ref>) can be further decomposed into item-based dissimilarity (Fig. <ref type="figure" target="#fig_3">1d</ref>) and category-based dissimilarity (Fig. <ref type="figure" target="#fig_3">1e</ref>). For within-modality distances, the left pMTG/ITG region showed a significant fit to both the semantic category (t (16) = 1.980, p = 0.033, d z = 0.480) and item-based model (t (16) = 4.185, p = 3.50 x 10 -4 , d z = 1.015). The critical analyses across-modality, indicated that the category-based model showed a significant fit to the data (t (16) = 2.509, p = 0.012, d z = 0.608), whereas the item-based model did not (t (16) = 0.475, p = 0.321, d z = 0.115). There was no evidence of a difference in the strength of fit to the category model in the within-modality as compared to the across-modality distances (t (16) = 0.135, p = 0.894, dz = 0.033), suggesting that semantic categories were represented equally robustly within-and across-modality. By contrast, the item model was a significantly better fit to the within-modality than the across-modality distances (t (16) = 3.376, p = 0.004, dz = 0.819, Fig. <ref type="figure" target="#fig_2">2f</ref>), providing strong evidence that item-based representations are less robustly encoded across-190</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>modality. 191</head><p>Together, these results suggest that semantic category structure drives the 192 commonality between activation patterns for sign and speech in left pMTG/ITG. 193 Indeed, this can be seen in the Multidimensional Scaling (MDS) solution (Fig. <ref type="figure" target="#fig_2">2c</ref>) 194 used to visualise the similarity structure of the Representational Dissimilarity Matrix 195 (RDM). Fig. <ref type="figure" target="#fig_2">2e</ref> illustrates the similar ordering of the category centroids both within 196 and across each modality. 197 198 <ref type="url" target="http://creativecommons.org/licenses/by/4.0/">.  CC-BY 4.0 International license</ref> a certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under The copyright holder for this preprint (which was not this version posted May 2, 2019. ; <ref type="url" target="https://doi.org/10.1101/623645">https://doi.org/10.1101/623645</ref> doi: bioRxiv preprint RUNNING HEAD: Influence of modality on conceptual representations 10 comparisons excluded from the analysis. The color bar reflects the predicted strength of dissimilarity. Plots (Figs. 2c-f) show the response in cluster 6, the left pMTG/ITG. (Fig. 2c) shows the non-metric MDS representation of the response in left pMTG/ITG: the left panel shows within sign distances magnified to make the representational structure clearer and the right panel shows the equivalent speech representations. In these magnified images, lines connect the same conceptual item produced by each speaker or signer, marked as speaker/signer 1 or speaker/signer 2 on the figure. (Fig. 2d) In the left pMTG/ITG, there was a significant fit to the semantic feature model in both the within-and across-modality distances. Violin plots show distributions and individual data points for the z transformed values, including the 90% confidence interval and the noise ceiling (grey rectangle). The relative contribution of item-based (Fig. 1d) and category-based (Fig. 1e) to this fit was assessed. This showed there to be a significant fit to the category-based model both within-and across-modality, without evidence of a difference in fit when they were compared with one another. The MDS representation (Fig. 2e) showing the mean centroid of each category within each modality for fruit (red), animals (green), blue (transport), with dashed line connecting centroids across-modality, highlights the within and across-modality category-based dissimilarity. Plot (Fig. 2f) demonstrates that the item-based model was a significant fit to the within-modality, but not across-modality distances, and that the item-based model was a better fit to the within-as compared to across-modality distances.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Modality specific representations</head><p>Using a searchlight analysis, we tested for regions in which the average of the speech-speech distances were greater than the sign-sign distances and vice versa. This identified speech-specific and sign-specific processing regions. Within these regions we tested for modality specific semantic representations evidenced by (A) a fit to the semantic feature model (Fig. <ref type="figure" target="#fig_3">1c</ref>) and (B) a fit to the semantic category model (Fig. <ref type="figure" target="#fig_3">1e</ref>) in the speech-speech or sign-sign distances for speech or sign respectively and (C) no evidence of a fit to the speaker or signer identity model (see the models in Fig. <ref type="figure">3e</ref> and <ref type="figure">4e</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Speech specific responses</head><p>For speech, the searchlight analysis revealed four clusters:  [58 -34 18] and (4) right putamen and insula [30 - 10 10]   (see Fig. <ref type="figure">3a</ref>). Within these regions, we tested for speech specific semantic representations adjusting the critical alpha level to p &lt; 0.013 to account for tests in four clusters. In one of the four clusters, the right anterior STG [58 -4 -2] (Fig. <ref type="figure">3a</ref>, cluster 1), there was a significant fit to the semantic feature model (t (16) = 2.529, p = 0.011, d z = 0.613, see Fig <ref type="figure">3b</ref> and Fig. <ref type="figure">3h</ref>). This was driven by a fit to the item-level model (t (16) = 5.229, p = 4.14 x 10 -5 , d z = 1.268, see Fig. <ref type="figure">3c</ref> and Fig. <ref type="figure">3h</ref>). This region was additionally sensitive to the acoustic differences between speakers (t (16) = 5.330, p = 3.39 x 10 -5 , d z = 1.293, see Fig. <ref type="figure">3e</ref> and Fig. <ref type="figure">3h</ref>) suggesting the presence of speech form representations rather than speech selective semantic representations (see Fig. <ref type="figure">3f</ref> and Fig. <ref type="figure">3g</ref> for MDS solution highlighting speaker-based similarity). None of the four regions showed a response consistent with speech specific semantic representations, as the category-based model (Fig. <ref type="figure">3d</ref>) was not a significant fit in any region (all ps &gt; 0.110, see fit to the speaker model in the right STG in Fig. <ref type="figure">3h</ref>).  <ref type="url" target="http://creativecommons.org/licenses/by/4.0/">.  CC-BY 4.0 International license</ref> a certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under The copyright holder for this preprint (which was not this version posted May 2, 2019. ; <ref type="url" target="https://doi.org/10.1101/623645">https://doi.org/10.1101/623645</ref> doi: bioRxiv preprint RUNNING HEAD: Influence of modality on conceptual representations 14 for items from speaker 1 (red) and speaker 2 (blue). Smaller circles represent the observed response for each item. Grey lines connect each item to centroid. (Fig. 3h) Violin plots show model fits for z transformed values for each model, with distributions and individual data points and 90% confidence intervals and noise ceiling (grey box shown). This shows a significant fit to the semantic feature model, driven by item-based rather than category-based similarity structure and additional sensitivity to speaker identity, consistent with abstract spoken word form representations rather than modality specific semantic processing. Sign specific responses Greater representational distances for sign than speech were identified in five regions: (1) a cluster spreading across left V1-V3 [-6 -98 16], (2) a cluster within right V1-V3 [22 -90 16], (3) a cluster in the left LOC and MT/V5 [-44 -80 -6], (4) left superior occipital gyrus and superior parietal lobule [-10 -84 42] and (5) left lingual gyrus spreading to the cerebellum [-4 -48 -8] (see Fig. 4a). Within these regions, we tested for sign-specific semantic representations, adjusting the critical alpha level to p &lt; 0.010 to account for tests in five clusters. Analogous to the findings for speech, the response in these regions was not consistent with sign-specific semantic representations, as the category-based model was not a significant fit in any region (all ps &gt; 0.037). The response in clusters in the left V1-V3 and right V1-V3 cluster were consistent with sign form representations characterised by a significant fit to the semantic feature model (both ps &lt; 3.10 x 10 -5 ) but driven by item-based encoding (ps &lt; 1.34 x 10 -7 ) with additional sensitivity to signer identity (both ps &lt; 3.29 X 10 -7 , see Fig. 4). . CC-BY 4.0 International license a certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under The copyright holder for this preprint (which was not this version posted May 2, 2019. ; https://doi.org/10.1101/623645 doi: bioRxiv preprint Fig. 4. Sign specific neural responses. (Fig. 4a) A searchlight analysis identified regions with greater representational distances for sign compared to speech, thresholded at p &lt; 0.005 peak level, FDR corrected at q &lt; 0.05 at the cluster level. Clusters are numbered according to the text in the results section. Models (Figs. 4b-d) show the within sign models: (Fig. 4b) Within-sign semantic feature model, (Fig. 4c) Within-sign item-based model, (Fig. 4d) Within-sign category-based model and (Fig. 4e) Between-signer model. Models (Figs. 4b-d) test dissimilarities across signer (e.g. from signer 1 to 2) to identify representations abstracted from perceptual features. Color bar reflects predicted strength of dissimilarity. White boxes are comparisons excluded from analysis. Plots (Figs. 4f-h) show responses in cluster 1, the left V1-V3. (Fig. 4f) Shows the non-metric MDS solution and (Fig. 4g) the same solution highlighting the signer identity encoding in the left V1-V3 cluster. Large circles represent the centroids for items from signer 1 (red) and signer 2 . CC-BY 4.0 International license a certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under The copyright holder for this preprint (which was not this version posted May 2, 2019. ; https://doi.org/10.1101/623645 doi: bioRxiv preprint (blue). Smaller circles represent the observed response for each item. Grey lines connect each item to centroid. (Fig. 4h) Violin plots show model fits for z transformed values for each model fit, with distributions and individual data points and 90% confidence intervals and noise ceiling (grey box shown). Plots show a significant fit to the semantic feature model, driven by item-based rather than category-based similarity structure and an additional sensitivity to signer identity within the left V1-V3, consistent with abstract sign form representations rather than modality specific semantic processing.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>DISCUSSION</head><p>On the basis of univariate analyses of fMRI data it has been assumed that the same underlying semantic representations support the perception of spoken and signed languages <ref type="bibr" target="#b28">29</ref> . We tested this assumption, using RSA, to quantify the similarity of neural patterns evoked by the same conceptual items presented as BSL and spoken British English: two languages that differ in their modality of expression. We tested for similarity at the level of individual items and semantic categories. Shared category representations, that were abstracted from surface acoustic and visual form, were found in the left pMTG/ITG. In this region, both individual items and categories were encoded within-modality. Across-modality, we found evidence for common coding of semantic categories. We did not detect evidence of common item-level representations across modalities. Furthermore, item-level encoding was significantly stronger within-as compared to acrossmodality. In sign-specific and speech-specific areas, mainly in visual and auditory primary and association cortices respectively, there was evidence for modality specific item-based representations. In these regions, we did not see evidence for category-based structure and the representations retained sensitivity to auditory and visual features, suggestive of phonological word and sign form representations rather than language specific semantic representations. Taken together, our data are consistent with shared semantic representations between speech and sign, at only a broad level of semantic specificity. In the following sections, we discuss the implications of these findings.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Shared semantic representations in pMTG/ITG</head><p>We identified shared representations for semantic categories in sign and speech within the left pMTG/ITG. This is consistent with studies showing common category representations for the same items presented as pictures, environmental sounds, and spoken and written words in this region <ref type="bibr" target="#b4">5,</ref><ref type="bibr" target="#b6">7</ref> . Indeed, activation of the left pMTG/ITG is associated with the extraction of meaning from both the auditory and visual modalities. For example, it is activated when reading words <ref type="bibr" target="#b29">30</ref> , in the perception of semantically ambiguous speech <ref type="bibr" target="#b30">31</ref> and during sign language perception <ref type="bibr" target="#b24">25,</ref><ref type="bibr" target="#b25">26,</ref><ref type="bibr" target="#b31">32</ref> .</p><p>Common semantic coding for sign and speech was limited to category representations and there was no evidence for direct correspondences between individual spoken words and signs. Partially shared semantic representation between languages is consistent with computational models of bilingualism, such as the Distributed Feature Model <ref type="bibr" target="#b32">33</ref> . These models predict a single semantic store, in which each language weights semantic features independently <ref type="bibr" target="#b12">13,</ref><ref type="bibr" target="#b32">33,</ref><ref type="bibr" target="#b33">34</ref> . The factors contributing to differing weights between signed and spoken languages may be greater than, and different to, those contributing to divergence between spoken languages. Studies of spoken language processing show that lexical-semantic access is affected by the phonological structure of the lexicon. For example, words from dense phonological neighbourhoods activate semantic representations less strongly <ref type="bibr" target="#b34">35</ref> due to cascading activation between phonology and semantics <ref type="bibr" target="#b35">36</ref> . Indeed, many computational models of speech processing do not make distinctions between form and meaning <ref type="bibr" target="#b36">37</ref> . Similar architectures have been suggested for sign <ref type="url" target="http://creativecommons.org/licenses/by/4.0/">.  CC-BY 4.0 International license</ref> a certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under The copyright holder for this preprint (which was not this version posted May 2, 2019. ; <ref type="url" target="https://doi.org/10.1101/623645">https://doi.org/10.1101/623645</ref> doi: bioRxiv preprint processing <ref type="bibr" target="#b37">38</ref> . As natural languages, signed and spoken languages have very different phonologies and phonological neighbourhoods. This might affect the strength and structure of semantic activation within sign and speech lexicons, with the possible result of reducing the commonality of conceptual representations between the languages.</p><p>Another possibility is that the influence of greater iconicity found in sign languages <ref type="bibr" target="#b38">39</ref> may reduce the degree of similarity between semantic representations of sign and speech. However, this is an unlikely explanation for the lack of itemlevel correspondences between individual words and signs in the current dataset, as we did not observe an effect of iconicity in the response in the left pMTG/ITG. There are, however, more opaque form-meaning links that differ across speech and sign.</p><p>For example, the handshape "I" (extension of the little finger alone) denotes a number of BSL signs that have negative connotations: bad, wrong, awful, poison <ref type="bibr" target="#b39">40</ref> .</p><p>Similarly, English words beginning with "gl" are often associated with light of low intensity: gleam, glow, glint, glimmer, glint <ref type="bibr" target="#b38">39</ref> . Canonical signs can also carry additional layers of meaning that allow communication of the size, location, movement and other features of the referent; aspects of meaning that cannot be communicated by the paralinguistic features of the voice. Again, these features may fundamentally change the nature of semantic representation. These potential explanations for the lack of item-level correspondences need to be tested in future.</p><p>For example, based on these findings, we might predict differences in the representation of specific semantic categories, for example, representations for tools might be expected to differ between unimodal (e.g. speech-speech) and bimodal (e.g. sign-speech) bilinguals, on the basis that signs evoke greater specificity in the semantic features associated with how they are handled.</p><p><ref type="url" target="http://creativecommons.org/licenses/by/4.0/">.  CC-BY 4.0 International license</ref> a certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under The copyright holder for this preprint (which was not this version posted May 2, 2019. ; <ref type="url" target="https://doi.org/10.1101/623645">https://doi.org/10.1101/623645</ref> doi: bioRxiv preprint</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>RUNNING HEAD: Influence of modality on conceptual representations 19</head><p>An alternative explanation is that the absence of shared item-level correspondences reflects the finer spatial scale of neural representations for individual items which might be beyond the resolution of fMRI <ref type="bibr" target="#b40">41</ref> . However, this would seem unlikely given the identification of within-modality item-level encoding. Equally, it might also reflect our methodological choices. We asked participants to monitor for category rather than item-level distinctions <ref type="bibr" target="#b41">42</ref> . We decided to use a category-based task to maximise the likelihood of finding commonality between the languages, which we assumed would be more robust at a broader level of semantic specificity.</p><p>Another possibility is that we did not have a high enough signal to noise ratio in areas in which across-modality item level representations might be expected. A posterior-anterior gradient of function has been suggested within the inferior temporal cortex that reflects a wider-to-narrower window of semantic specificity <ref type="bibr" target="#b1">2,</ref><ref type="bibr" target="#b42">43</ref> .</p><p>The anterior inferior portion of the inferior temporal cortex is particularly susceptible to signal drop out. Hence, the absence of shared item-level encoding might reflect reduced signal quality in this region. However, tSNR maps for our data indicate relatively good signal quality in most of the anterior inferior temporal cortex (see Supplementary Information 3). Furthermore, drop out in the anterior inferior ATL was similar to that found in the left pMTG/ITG and the superior ATL, regions in which we found significant representational structure. We chose not to use a dual echo sequence to mitigate against drop out <ref type="bibr" target="#b43">44</ref> , as our sequence was optimised for signal quality in the posterior temporal cortex, the region most consistently activated by both sign and speech in previous univariate studies. Future studies using dual echo sequences and item-level discriminative tasks are necessary to exclude the possibility that these methodological details obscured identification of item-level correspondences in this study. </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>RUNNING HEAD: Influence of modality on conceptual representations 20</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Modality specific representations</head><p>Greater representational structure for speech, than sign, was found in the bilateral superior temporal cortex and the right insula. Within these regions, only a cluster in the right anterior superior temporal cortex was a significant fit to the semantic model. This was shown to be driven by the encoding of individual spoken words. A role for the anterior superior temporal cortex in representing the identity of spoken words is consistent with studies in which the intelligibility of speech has been parametrically varied or contrasted with nonspeech sounds <ref type="bibr" target="#b44">45,</ref><ref type="bibr" target="#b45">46</ref> and the suggestion that spoken word representations are detected in the more superior portion of the ATL 2 . This region was additionally sensitive to speaker identity, suggesting that spoken word forms and speaker characteristics are jointly encoded. This is consistent with a role for the right anterior superior temporal cortex in representing speaker identity <ref type="bibr" target="#b46">47</ref> and weak joint sensitivity to spoken word and speaker identity in the right superior temporal cortex <ref type="bibr" target="#b47">48</ref> . The fact that representations of spoken word forms were identified in the right, but not left anterior STG, is unexpected. One possibility is that it is due to the greater involvement of right hemisphere structures in language processing in early bilinguals <ref type="bibr" target="#b48">49</ref> .</p><p>Regions containing greater representational structure for sign, than speech, were found in the bilateral occipital cortices, as well as in the left superior parietal lobule. This is consistent with the greater visual and body-space processing demands of sign language perception <ref type="bibr" target="#b28">29</ref> and the growing evidence for superior parietal cortex involvement in sign perception and production 50 . As for speech, a subset of regions showing greater representational structure for sign than speech showed a significant fit with the semantic model, and this was driven by item-level encoding, consistent with visual sign form representations. Paralleling the findings for speech, a number of these regions also exhibited a joint sensitivity to the identity of the sign and the signer.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conclusions</head><p>For the first time, we quantified the similarity of neural representations for the same conceptual items presented as sign and speech. We found similarity between conceptual representations, at the category level, in the left pMTG/ITG. We did not find evidence for regions in which there were direct one-toone mappings between individual spoken words and signs. This may suggest that sign and speech share partially, but not fully, overlapping semantic representations.</p><p>This result is unexpected. Evidence to date has led researchers, including ourselves, to propose extensive similarity in the neural processes underlying sign and speech <ref type="bibr" target="#b28">29</ref> . Our findings suggest the need to rethink this assumption and highlight the unique perspective that sign language can provide on language processing and semantic representation more broadly.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Online Methods</head><p>Participants Ethical approval was granted by the UCL ethics committee. Data were collected from 18 right handed early sign-speech bilinguals with no known neurological, hearing or language learning impairments. One participant's data was removed from the set due to an incidental finding, leaving a final data set of 17 participants (Mean age=33; range 20-52 years; female=12). Fifteen participants learned British Sign Language (BSL) from a deaf parent and two from an older deaf sibling. Two of the participants who learned sign language from a deaf parent did not learn BSL from birth; one, learned AUSLAN from birth and learned BSL from the age of twenty-one, the other, was exposed to another sign language from birth, before learning BSL from 3 years of age. As a group the participants self-reported excellent signing ability (mean = 6/7, SD= 0.86, range = 4-7).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Stimuli</head><p>Stimuli consisted of nine core items for which neural responses were analysed. Each core item was presented 48 times across the whole experiment, in different modalities (sign/ speech) and by different models (male/ female) (see 'paradigm' for more details). These nine items belonged to three categories: fruit (orange, grapes and apple), animals (mouse, lion and monkey) and transport (train, bus and bicycle). Items within each category were similar and were distinct from other categories on the basis of their semantic features, as evidenced by the CSLB concept property norms <ref type="bibr" target="#b27">28</ref> (see Fig. <ref type="figure" target="#fig_3">1c</ref>). Items were chosen to ensure that the categories were matched for age of acquisition (fruit M = 3.78; animals M = 4.52; transport = 4.04), imageability (fruit M = 618; animals M = 610; transport M = 640), familiarity (fruit M = 566; animals M = 521; transport M = 551) and the number of syllables and phonemes in spoken English <ref type="bibr" target="#b50">[51]</ref><ref type="bibr" target="#b51">[52]</ref><ref type="bibr" target="#b52">[53]</ref><ref type="bibr" target="#b53">[54]</ref> . In addition, we ensured that the BSL equivalents of the spoken words were matched across category for handshape, location, movement and handedness, and that iconicity <ref type="bibr" target="#b54">55</ref> was similar across categories (fruit M = 3.80; animals M = 3.92; transport M = 4.23; 1 low -7 high iconicity).</p><p>Speech samples were recorded by a male and female Southern British English (SBE) speaker in an acoustically shielded booth with 16-bit quantisation and a sampling rate of 22050 Hz using Adobe Audition. Spoken words were excised at the zero crossing point. They were then filtered to account for the frequency response of the Sensimetric headphones used in the scanner (<ref type="url" target="http://www.sens.com/products/model-s14/">http://www.sens.com/products/model-s14/</ref>) and the overall amplitude was Root Mean Square (RMS) equalised to ensure a similar perceived loudness (see Fig. 1a <ref type="url" target="http://creativecommons.org/licenses/by/4.0/">.  CC-BY 4.0 International license</ref> a certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under The copyright holder for this preprint (which was not this version posted May 2, 2019. ; <ref type="url" target="https://doi.org/10.1101/623645">https://doi.org/10.1101/623645</ref> doi: bioRxiv preprint</p><p>for oscillograms). The mean duration of the auditory stimuli for the core items was 558ms (range = 323-865 ms), these sounds were similar in duration across semantic categories (fruit M = 573 ms; animals M = 575 ms; transport M = 533 ms) and gender of the speaker (male M = 557 ms; female M = 564 ms). The phonetic distance between each of the spoken words was calculated using the Levenshtein distance <ref type="bibr" target="#b55">56</ref> . This was achieved by calculating the number of phoneme insertions, deletions and/or substitutions necessary to turn one word into the other, divided by the number of phonemes in the longest word. The absolute value of the difference in Levenshtein distance between each item was calculated. These distances did not correlate with the semantic feature distances (r = 0.063, n = 36, p = 0.713), hence semantic structure was not confounded with phonetic structure.</p><p>The BSL signs were all common variants in southern England as shown in the BSL SignBank <ref type="bibr" target="#b56">57</ref> (<ref type="url" target="http://bslsignbank.ucl.ac.uk/dictionary/">http://bslsignbank.ucl.ac.uk/dictionary/</ref>). Signs were recorded with a Sony Handycam HDR-CX130 on a blue background by a male and a female deaf native signer with a sampling rate of 50 fps and an aspect ratio of 1920x1080. The blue background was keyed out and replaced with a dark grey background. Videos were down-sampled to 30 frames per second and a resolution of 960 x 540 with Adobe Premiere for presentation in the scanner. All signs were produced with corresponding BSL mouthing. The signs were recorded in isolation such that the hands returned to a neutral position resting on the knees between each sign. During editing, the start and end-points of a sign were identified as a 'hold' (very brief pause in movement of the hands) to remove the transitional movement into and out of the neutral hands on the lap. Still frames of the hold points at the beginning and end of each sign, with duration of 333ms, were inserted to ensure that the signs were easily perceived in the scanner. The mean duration of the sign stimuli was 1107ms (range = 867-1400ms). The signs were similar in duration as a function of semantic category (fruit M = 1079ms; animals M = 1055ms; transport M = 1128ms) and gender of the signer (male M = 1087ms; female M = 1086ms).</p><p>An iconicity dissimilarity measure <ref type="bibr" target="#b54">55</ref> for the signs was calculated by taking the absolute value of the difference between ratings of each item with every other. These distances did not correlate with semantic feature similarity (r = -0.126, n =36, p=0.465), hence semantic structure was not confounded with iconicity.</p><p>Participants were shown 36 additional items in the scanner to facilitate a semantic monitoring task (see Fig. <ref type="figure" target="#fig_3">1b</ref>) for which neural activity was not analysed.</p><p>The additional items consisted of 18 items from outside the categories of fruit, animal and transport, e.g. buildings, clothes, furniture and tools, which were included as target filler trials. Plus, an additional 18 non-target filler trials, 6 per category, of other types of fruit, animals or transport that were included to reduce habituation to the nine core items (see 'Paradigm' below for details of number of presentations).</p><p>Each individual filler item was produced by only one of the speakers or signers, with the number of items from each speaker and signer balanced. The full set of stimuli are available here: <ref type="url" target="https://osf.io/ek8ty/">https://osf.io/ek8ty/</ref>.</p><p>Prior to scanning, participants were familiarised with the signs and spoken words. Participants saw each sign stimulus and heard each word produced by both sign and speech models and were required to name each item in spoken English.</p><p>They were shown all core items, target and non-target fillers. Sign recognition was high (core items: mean = 17/18, min = 15/18, max = 18/18; filler items: mean = 32/36, min = 21/36, max = 35/36). On the very few occasions that participants interpreted a sign as a non-intended English word, due to regional variations in <ref type="url" target="http://creativecommons.org/licenses/by/4.0/">.  CC-BY 4.0 International license</ref> a certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under The copyright holder for this preprint (which was not this version posted May 2, 2019. ; <ref type="url" target="https://doi.org/10.1101/623645">https://doi.org/10.1101/623645</ref> doi: bioRxiv preprint signs, participants were told the intended spoken label and asked to repeat it. They were then retested on all the items in the experiment to ensure retention. Seventeen out of 18 participants required one round of correction, the remaining participant required a second round. Participants practiced a mock version of the within scanner task on a laptop prior to scanning.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Paradigm</head><p>In the scanner, participants were required to attend to the signed and spoken stimuli and to press a button when they encountered an item from outside the categories of fruit, animals or transport, e.g. a target filler item (see Fig. <ref type="figure" target="#fig_3">1b</ref>). The handedness of the button press was counterbalanced across participants.</p><p>Data were collected in 6 runs. In each run, each of the 9 core items were presented twice in each of the following formats: sign and speech; male and female model. Therefore each core item was presented 8 times in each run (2x2x2), with 72 core trials in total (9 items x 8 instances). Within each run, core items were presented as two concatenated mini blocks of 36 trials. Within each mini block items were randomised with the constraint that the same concept (e.g., 'orange') could not be presented consecutively, regardless of modality, to reduce habituation.</p><p>In addition, in each run there were 6 target filler trials (non fruits, transport or animals) for which participants were required to press a button and 6 non-target fillers ('other' fruits, transport or animal items). The total number of trials was balanced within run for modality (e.g. whether sign or speech) and language model (e.g. speaker and signer). The filler trials (target and non-target fillers) were interspersed within each run regularly but unpredictably. An additional, seven null trials lasting 4 seconds were regularly but unpredictably interspersed within the each run. During these trials a white fixation cross was presented on a grey background in the absence of sound or additional visual stimulation for 4 seconds.</p><p>In summary, each of 6 runs consisted of 91 trials (72 core trials, 6 target filler trials, 6 non-target filler trials, 7 null trials). The order of modality of presentation of the items (speech/sign) was counter balanced across pairs of participants, such that items presented as signs to participant 1 were presented as speech to participant 2, and vice versa. Each stimulus was presented for its natural duration and was followed by a fixation cross lasting 3 seconds, before the start of the next trial.</p><p>After scanning, participants provided iconicity ratings on the sign stimuli that they had viewed in the scanner using the technique described by Vinson et al. <ref type="bibr" target="#b54">55</ref> .</p><p>They then took part in a multiple arrangement task in which they arranged pictures of the core and filler items "based on their similarity" using a drag and drop interface <ref type="bibr" target="#b57">58</ref> .</p><p>The Euclidean distances derived from this arrangement correlated highly with the CSLB concept property norms for the core items (r = 0.904, n = 36, p = 4.42 x 10 -14 ), suggesting that the semantic feature norms provided a good summary of the semantic space of our participant group.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data Acquisition</head><p>Data was acquired with a 3-Tesla scanner using a Magnetom TIM Trio systems (Siemens Healthcare, Erlangen, Germany) with a 32 channel headcoil. A 2D epi sequence was used comprising forty 3mm thick slices using a continuous ascending sequence (TR=2800ms, TA=2800ms, FA= 90°, TE=30ms, matrix size= 64x64, in-plane resolution: 3mm x 3mm, interslice gap = 1mm). Six runs of data were acquired each lasting ~6-7 minutes with around 136 brain volumes collected per run; the exact number of volumes was dependent on the stimuli included in each <ref type="url" target="http://creativecommons.org/licenses/by/4.0/">.  CC-BY 4.0 International license</ref> a certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under The copyright holder for this preprint (which was not this version posted May 2, 2019. ; <ref type="url" target="https://doi.org/10.1101/623645">https://doi.org/10.1101/623645</ref> doi: bioRxiv preprint run. EPI data collection lasted around 45 minutes. This was followed by a fieldmap, acquired using a double-echo FLASH gradient echo sixty-four slice sequence (TE1=10ms, TE2=12.46ms, in-plane view 192x192 mm, in-plane resolution: 3mm x 3mm, interslice gap = 1mm). At the end of the session a high-resolution T1 weighted structural image was collected using a 3D Modified Driven Equilibrium Fourier Transform (MDEFT) sequence (TR=1393ms, TE=2.48ms, FA= 16°, 176 slices, voxel size = 1 × 1 × 1 mm).</p><p>In the scanner, stimuli were presented using the COGENT toolbox (<ref type="url" target="http://www.vislab.ucl.ac.uk/cogent.php">http://www.vislab.ucl.ac.uk/cogent.php</ref>) running in MATLAB. Auditory stimuli were presented at the same comfortable listening level for all participants. Visual images were presented using a JVC DLA-SX21 projector, with a screen resolution of 1024x768 and frame rate of 60Hz, using back projection onto a within bore screen at a distance of 62cm from the participants' eyes.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Univariate Analysis</head><p>Data were analysed using SPM12 (<ref type="url" target="http://www.fil.ion.ucl.ac.uk/spm/">http://www.fil.ion.ucl.ac.uk/spm/</ref>). The first six images of each run were removed to account for T1 equilibrium effects. The structural and functional images were centred at the anterior commissure. Functional scans were slice time corrected to the middle slice, realigned to the first image and unwarped using field maps. The structural image was co-registered to the mean functional image. The parameters derived from segmentation, using the revised SPM12 segmentation routines, were applied to normalise the functional images that were re-sampled to 2x2x2mm. The normalized images were then smoothed with a Gaussian kernel of 6-mm full-width half maximum. Data were analyzed using a general linear model with a 360 second high-pass filter and AR1 correction for auto-correlation. In the first level design matrices, events were modelled with a canonical hemodynamic response function</p><p><ref type="url" target="http://creativecommons.org/licenses/by/4.0/">.  CC-BY 4.0 International license</ref> a certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under The copyright holder for this preprint (which was not this version posted May 2, 2019. ; <ref type="url" target="https://doi.org/10.1101/623645">https://doi.org/10.1101/623645</ref> doi: bioRxiv preprint</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>RUNNING HEAD: Influence of modality on conceptual representations</head><p>28 marking the onset of the stimulus and duration in seconds. The design matrices included a regressor for the onset of the speech trials, sign trials, filler target and non-target trials in each modality (4 regressors), button presses when the target was present in each modality (e.g. hits) (2 regressors) and button presses when the target trials were absent for each modality (e.g. false alarms) (2 regressors), six movement regressors of no interest and the session means. The rest condition constituted an implicit baseline. Contrast images of [speech &gt; rest] and [sign &gt; rest] were taken to the second level to conduct one sample t-tests.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Representational similarity analysis (RSA)</head><p>At the first level, data were analysed with SPM12. Analyses were conducted in native space. Images were slice time corrected to the middle slice, realigned to the first image and unwarped using fieldmaps, but were not normalised or smoothed. The images were segmented, using the revised SPM12 segmentation routine, to estimate the transformation from native space to MNI space and vice versa. In the first level model in native space, the two repetitions of each core item presented in each modality and by each speaker and signer were modelled as a separate regressor (36 regressors: 9 core items x 2 modalities x 2 language models). Additional regressors were included modelling the onset of filler target and filler non-target trials for each modality (4 regressors), plus button presses when the target was present in each modality (e.g. hits) (2 regressors) and button presses when the target trials were absent for each modality (e.g. false alarms) (2 regressors). This constituted 42 regressors per run, plus 6 motion parameter regressors and 6 session means. A high pass filter set at 360 seconds and AR(1) correction was applied. RSA analysis was conducted with the latest version of the RSA toolbox (<ref type="url" target="https://github.com/rsagroup/rsatoolbox">https://github.com/rsagroup/rsatoolbox</ref>) <ref type="bibr" target="#b58">59</ref> . The representational distances estimated from the first level betas were used to calculate <ref type="url" target="http://creativecommons.org/licenses/by/4.0/">.  CC-BY 4.0 International license</ref> a certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under The copyright holder for this preprint (which was not this version posted May 2, 2019. ; <ref type="url" target="https://doi.org/10.1101/623645">https://doi.org/10.1101/623645</ref> doi: bioRxiv preprint</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>RUNNING HEAD: Influence of modality on conceptual representations 29</head><p>the cross-validated Mahalanobis (crossnobis) distances using the RSA toolbox <ref type="bibr" target="#b58">59</ref> .</p><p>These crossnobis distances employ multivariate noise normalisation that downweight correlated noise across voxels, thereby increasing sensitivity to experimental effects <ref type="bibr" target="#b59">60</ref> . The cross-validation across imaging runs ensures that the estimated distances between neural patterns are not systematically biased by run-specific noise, which allows us to test the distances directly against zero (as one would test cross-validated classification accuracy against chance). Therefore, the crossnobis distance provides a measurement on a ratio scale with an interpretable zero value that reflects an absence of distance between items.</p><p>A volumetric searchlight analysis <ref type="bibr" target="#b60">61</ref> was conducted using a spherical 8mm searchlight containing 65 voxels, consistent with the parameters used in previous studies of language processing <ref type="bibr" target="#b47">48</ref> . In the searchlight analysis, the crossnobis distance between each core stimulus and every other was calculated to generate a Representational Dissimilarity Matrix (RDM) for every voxel and its surrounding neighbourhood. The resulting RDM reflected sign-sign, speech-speech or speechsign distances, that constitute within and across-modality dissimilarities. In the searchlight analyses, the average of speech-speech and sign-sign distances (e.g. combined within-modality distances) and the average of the speech-speech and sign-sign distances separately were returned to the voxel at the centre of each sphere in three separate searchlight analyses. Within-modality distances were calculated only between items from the different language models (e.g. different speakers and signers respectively) to exclude similarities driven by low-level perceptual properties. Each participants' native space whole brain searchlight map was normalised to MNI space. These maps were inclusively masked with a &gt;20% probability grey matter mask, using the canonical MNI brain packaged with SPM12.</p><p><ref type="url" target="http://creativecommons.org/licenses/by/4.0/">.  CC-BY 4.0 International license</ref> a certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under The copyright holder for this preprint (which was not this version posted May 2, 2019. ; <ref type="url" target="https://doi.org/10.1101/623645">https://doi.org/10.1101/623645</ref> doi: bioRxiv preprint</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>RUNNING HEAD: Influence of modality on conceptual representations 30</head><p>The resulting normalised, masked images were submitted to SPM12 for one sample t-tests testing for greater than zero within-modality distances and paired t-tests testing for differences between the speech-speech and sign-sign distances at the second level. All statistical maps are presented at an uncorrected peak level threshold of p &lt; 0.005, FDR cluster corrected at q &lt; 0.05 to identify regions of interest for subsequent analysis.</p><p>The clusters identified from these analyses were used as Regions of Interest (ROIs) in which to test theoretical models of brain function. Note that ROI analyses are advised when testing special populations in which sample sizes are necessarily restricted <ref type="bibr" target="#b61">62</ref> . Using ROIs that contain reliable representational structure, e.g. greater than zero distances, provides an additional protection against spurious distancemodel correlations in regions in which there is no reliable representational structure. This approach is agnostic to the type of representational structure identified by the searchlights ensuring that ROI selection and model validation are independent from one another, and hence this does not represent "double dipping" <ref type="bibr" target="#b62">63</ref> .</p><p>As each cluster contains multiple RDMs, one for each searchlight contained within the cluster, the RDMs were averaged, to provide a single representative RDM for each cluster, and each participant. These distances were then used to test hypothetical models of brain function (described below). The non-parametric Tau-a correlation was used in preference to Pearson or Spearman correlation as the models contained tied ranks <ref type="bibr" target="#b58">59</ref> . The resulting correlation coefficient was converted to a Pearson's r value, then to a Fisher-transformed Z value, to permit parametric statistical analysis <ref type="bibr" target="#b63">64</ref> . Noise ceilings <ref type="bibr" target="#b58">59</ref> were estimated within-modality and acrossmodality separately as appropriate for each model. The lower bound was estimated by calculating the mean z converted Tau-a correlation coefficient between each participant's RDM and the average RDM for the group excluding that participant (e.g. leaving one participant out). This is an estimate of the fit that should be achieved if the theoretical model captures all systematic variation in the RDM across subjects in this region. The upper bound was estimated by calculating the mean z converted, Tau-a correlation between each participant's RDM and the average RDM for the group including that participant. This value constitutes a theoretical maximum of the best possible fit that can be achieved between the data and a model with this region.</p><p>These limits provide a benchmark against which to assess the quality of model fit as they reflect the bounds of the best possible model fit that could be expected given the noise in the data.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Models</head><p>A semantic model was tested using the CSLB concept property norms <ref type="bibr" target="#b27">28</ref> (Fig. <ref type="figure" target="#fig_3">1c</ref>). This kind of feature-based semantic model can account for the ability to categorize by semantic group, e.g. a zebra is an animal, and to tell-apart unique items, e.g. that a zebra differs from a horse. As such, the similarities expressed by the model can be decomposed into two independent components. One, an itembased model that predicts that each item is uniquely represented, e.g., an 'orange' is more dissimilar to all other items than to itself, and does not predict any other relatedness between items (Fig. <ref type="figure" target="#fig_3">1d</ref>). The other, a model in which item-to-item similarities are not tested, but category structure is predicted (Fig. <ref type="figure" target="#fig_3">1e</ref>) -referred to as a category-based model. An additional model testing for dissimilarities based on speaker (Fig. <ref type="figure">3e</ref>) and signer identity (Fig. <ref type="figure">4e</ref>) was also tested, e.g. models predicting trials from speaker/signer 1 to be more dissimilar than trials from speaker/signer 2, and vice versa. The purpose of this model was to test for neural dissimilarities based on lower level acoustic and visual features. </p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><figDesc>a category-based model in which the between-item similarities are predicted by the semantic feature model, but where the within-item similarities are not tested. White squares in this model indicate comparisons that were excluded.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>): ( 1 )( 4 )</head><label>14</label><figDesc>in bilateral V1-V3 and the LOC [-14 -96 10], (2) the right anterior superior temporal gyrus [58 -4 -2], (3) the left anterior superior and middle temporal gyrus [-60 -10 -2], the right middle temporal gyrus and MT/V5 [52 -68 6], (5) the right insular [36 -12 14] and (6) the left posterior middle and inferior temporal gyrus (left pMTG/ITG) [-48 -62 -6]. . CC-BY 4.0 International license a certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under The copyright holder for this preprint (which was not this version posted May 2, 2019. ; https://doi.org/10.1101/623645 doi: bioRxiv preprint</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Fig. 2 .</head><label>2</label><figDesc>Fig. 2. Shared semantic representations for speech and sign. (Fig. 2a) A searchlight analysis identified brain regions containing positive withinmodality representational distances, thresholded at p &lt; 0.005 peak level, FDR corrected at q &lt; 0.05 at the cluster level. These regions are numbered according to the text in the results section. (Fig. 2b) Representational distances in these regions were Tau-a correlated with the semantic feature model within-and across-modality. The red boxes illustrate the withinmodality distances, with the upper red box testing for abstracted speech representations (e.g. from speaker 1 to 2), and the lower red box testing for abstracted representations for sign (e.g. from signer 1 to 2). The blue box contains all across-language distances. Each 9x9 submatrix of dissimilarities is predicted from the semantic feature model (Fig. 1c). White boxes are</figDesc><graphic coords="10,94.14,68.22,424.58,405.90" type="vector_box" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>( 1 )</head><label>1</label><figDesc>right anterior STG extending to the temporal pole [58 -4 -2], (2) left anterior STG [-56 -8 2], (3) right posterior STG/STS</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>.</head><figDesc>CC-BY 4.0 International license a certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under The copyright holder for this preprint (which was not this version posted May 2, 2019. ; https://doi.org/10.1101/623645 doi: bioRxiv preprint RUNNING HEAD: Influence of modality on conceptual representations 13</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><head>Fig. 3 .Fig. 4 .</head><label>34</label><figDesc>Fig. 3. Speech-specific neural responses. (Fig. 3a) A searchlight analysis identified regions with greater representational distances for speech compared to sign, thresholded at p &lt; 0.005 peak level, FDR corrected at q &lt; 0.05 at the cluster level. Clusters are numbered according to the text in the results section. Models (Figs. 3b-e) show the within speech models that were tested: (Fig. 3b) Within-speech semantic feature model, (Fig. 3c) Within-speech item-based model, (Fig 3d) Within-speech category-based model and (Fig. 3e) Between-speaker model. All models (Figs. 3b-d) test dissimilarities across speaker (e.g. from speaker 1 to 2) in order to identify representations abstracted from perceptual features. Color bar reflects predicted strength of dissimilarity. White boxes are comparisons excluded from analysis. Plots (Figs. 3f-h) show the response in cluster 1, the right anterior STG: (Fig. 3f) Shows the non-metric MDS solution and (Fig. 3g) the same solution highlighting speaker identity encoding. Large circles represent the centroids</figDesc><graphic coords="13,94.14,68.22,424.58,354.06" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><head>.</head><figDesc>CC-BY 4.0 International license a certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under The copyright holder for this preprint (which was not this version posted May 2, 2019. ; https://doi.org/10.1101/623645 doi: bioRxiv preprint</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Tables 733 Table 1 :</head><label>7331</label><figDesc>MNI coordinates for RSA analyses -3 local maxima more than 8 mm apart 734International license a certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under The copyright holder for this preprint (which was not this version posted May 2, 2019. International license a certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under The copyright holder for this preprint (which was not this version posted May 2, 2019. ; https://doi.org/10.1101/623645 doi: bioRxiv preprint</figDesc><table><row><cell>bioRxiv preprint</cell><cell>doi:</cell><cell>CC-BY 4.0 ; https://doi.org/10.1101/623645</cell><cell></cell><cell>.</cell></row><row><cell cols="3">Region</cell><cell cols="2">X Y</cell><cell>Z</cell><cell>Extent Z Value</cell></row><row><cell cols="3">Within-modality representational structure</cell><cell></cell><cell></cell></row><row><cell cols="3">Right superior temporal gyrus</cell><cell cols="2">58 -4</cell><cell>-2</cell><cell>1545</cell><cell>5.283</cell></row><row><cell cols="3">Right inferior parietal lobule</cell><cell cols="2">64 -30</cell><cell>14</cell><cell>4.968</cell></row><row><cell cols="3">Right superior temporal gyrus</cell><cell cols="2">52 -2</cell><cell>-8</cell><cell>4.861</cell></row><row><cell cols="3">Left superior occipital gyrus</cell><cell cols="2">-14 -96</cell><cell>10</cell><cell>2629</cell><cell>4.677</cell></row><row><cell cols="3">Right superior occipital gyrus</cell><cell cols="3">14 -100 16</cell><cell>4.479</cell></row><row><cell cols="3">Right cuneus</cell><cell>6</cell><cell>-92</cell><cell>22</cell><cell>4.226</cell></row><row><cell cols="3">Left superior temporal gyrus</cell><cell cols="2">-60 -10</cell><cell>-2</cell><cell>1276</cell><cell>4.500</cell></row><row><cell cols="3">Left middle temporal gyrus</cell><cell cols="2">-64 -30</cell><cell>6</cell><cell>4.476</cell></row><row><cell cols="3">Left middle temporal gyrus</cell><cell cols="2">-64 -44</cell><cell>2</cell><cell>4.175</cell></row><row><cell cols="3">Left inferior temporal gyrus</cell><cell cols="2">-48 -62</cell><cell>-6</cell><cell>172</cell><cell>4.361</cell></row><row><cell cols="3">Left middle occipital gyrus</cell><cell cols="2">-42 -64</cell><cell>0</cell><cell>3.122</cell></row><row><cell cols="3">Right insula</cell><cell cols="2">36 -12</cell><cell>14</cell><cell>194</cell><cell>4.178</cell></row><row><cell cols="3">Right putamen</cell><cell cols="2">30 -8</cell><cell>10</cell><cell>4.160</cell></row><row><cell cols="3">Right middle temporal gyrus</cell><cell cols="2">52 -68</cell><cell>6</cell><cell>279</cell><cell>3.954</cell></row><row><cell cols="3">Right middle temporal gyrus</cell><cell cols="2">56 -48</cell><cell>0</cell><cell>3.748</cell></row><row><cell cols="3">Right middle temporal gyrus</cell><cell cols="2">54 -54</cell><cell>6</cell><cell>3.574</cell></row><row><cell cols="3">Greater representational structure for</cell><cell></cell><cell></cell></row><row><cell cols="3">speech compared to sign</cell><cell></cell><cell></cell></row><row><cell cols="3">Right superior temporal gyrus</cell><cell cols="2">58 -4</cell><cell>-2</cell><cell>754</cell><cell>4.877</cell></row><row><cell cols="3">Right superior temporal gyrus</cell><cell cols="2">52 0</cell><cell>-8</cell><cell>4.779</cell></row></table></figure>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>ACKNOWLEDGEMENTS</head><p>This research was funded by a <rs type="funder">Wellcome Trust</rs> <rs type="grantName">Senior Research Fellowship</rs> awarded to MM [<rs type="grantNumber">100229/Z/12/Z</rs>]. CP is supported by a <rs type="funder">Wellcome Trust</rs> <rs type="grantName">Principal Research Fellowship</rs> [<rs type="grantNumber">097720/Z/11/Z</rs>]. We would also like to acknowledge support from an <rs type="funder">Economic and Social Research Council Research Centre Grant (Deafness Cognition and Language Research Centre (DCAL)</rs> [<rs type="grantNumber">RES-620-28-0002</rs>] and a <rs type="funder">Wellcome Trust</rs> <rs type="grantName">Centre Grant</rs> (<rs type="grantNumber">203147/Z/16/Z</rs>). Thank you to <rs type="person">Monika Grigorova</rs> and <rs type="person">Will Dawson</rs> for help in collecting this data.</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_HQj9wAA">
+					<idno type="grant-number">100229/Z/12/Z</idno>
+					<orgName type="grant-name">Senior Research Fellowship</orgName>
+				</org>
+				<org type="funding" xml:id="_ZAc4esV">
+					<idno type="grant-number">097720/Z/11/Z</idno>
+					<orgName type="grant-name">Principal Research Fellowship</orgName>
+				</org>
+				<org type="funding" xml:id="_jRFsXAT">
+					<idno type="grant-number">RES-620-28-0002</idno>
+				</org>
+				<org type="funding" xml:id="_3EubRNW">
+					<idno type="grant-number">203147/Z/16/Z</idno>
+					<orgName type="grant-name">Centre Grant</orgName>
+				</org>
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>DATA AVAILABILITY</head><p>At the time of data collection participants did not consent to sharing their data via an open repository. Therefore, the data of this study are not publicly available.</p><p>However, the data are available from the corresponding author upon request.</p></div>
+			</div>
+
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>CONFLICTS OF INTEREST</head><p>The authors declare no competing financial interests</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>AUTHOR CONTRIBUTIONS</head><p>S.E., M.M., J.D., C.P. &amp; E.G. designed the study. S.E. collected the data. S.E., J.D., M.M. analysed the data. All authors contributed to writing the article.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>These models can be tested within-modality, e.g. correlated within speechspeech and sign-sign distances combined or separately, or across-modality, e.g. correlated with speech-sign distances. The testing of models using across-modality distances is equivalent to cross decoding representational structure between speech and sign, positive evidence provides support for common representational structure across languages <ref type="bibr" target="#b64">65</ref> . Note that we only test for across-modality semantic representations in areas in which there is evidence of within-modality representational structure. As negative correlations are not plausible, greater than 0 model fits were assessed with one-tailed, one sample t-tests. Two-tailed paired ttests were used to assess differences in fit between models. Multidimensional Scaling (MDS) was conducted to visualise the similarity structure of the RDMs by calculating the averaged participant RDM and applying non-metric MDS, consistent with the non-parametric correlational approach.</p><p><ref type="url" target="http://creativecommons.org/licenses/by/4.0/">.  CC-BY 4.0 International license</ref> a certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under The copyright holder for this preprint (which was not this version posted May 2, 2019. ; <ref type="url" target="https://doi.org/10.1101/623645">https://doi.org/10.1101/623645</ref> doi: bioRxiv preprint</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Conceptual representations in mind and brain: Theoretical developments, current evidence and future directions</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kiefer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Pulvermüller</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cortex</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="page" from="805" to="825" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">The neural and computational bases of semantic cognition</title>
+		<author>
+			<persName><forename type="first">Lambon</forename><surname>Ralph</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Jefferies</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Patterson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Rogers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">T</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Rev. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="page" from="42" to="55" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Where Is the Semantic System? A Critical Review and Meta-Analysis of 120 Functional Neuroimaging Studies</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Binder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">H</forename><surname>Desai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">W</forename><surname>Graves</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">L</forename><surname>Conant</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cereb. Cortex</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="2767" to="2796" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">A review and synthesis of the first 20years of PET and fMRI studies of heard speech, spoken language and reading</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">62</biblScope>
+			<biblScope unit="page" from="816" to="847" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Brain Regions That Represent Amodal Conceptual Knowledge</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">L</forename><surname>Fairhall</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Caramazza</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="10552" to="10558" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Commonality of neural representations of words and pictures</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">V</forename><surname>Shinkareva</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">L</forename><surname>Malave</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Mason</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M</forename><surname>Mitchell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Just</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">54</biblScope>
+			<biblScope unit="page" from="2418" to="2425" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Modalityindependent decoding of semantic information from the human brain</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Simanova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Hagoort</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Oostenveld</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Van Gerven</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cereb. Cortex</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="426" to="434" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Learning to read facilitates the retrieval of phonological representations in rapid automatized naming: Evidence from . CC-BY 4.0 International license a certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under The copyright holder for this preprint</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Araújo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Fernandes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Huettig</surname></persName>
+		</author>
+		<idno type="DOI">10.1101/623645</idno>
+		<idno>doi:10.1111/desc.12783</idno>
+		<ptr target="https://doi.org/10.1101/623645" />
+	</analytic>
+	<monogr>
+		<title level="j">Dev. Sci. e</title>
+		<imprint>
+			<biblScope unit="page">12783</biblScope>
+			<date type="published" when="2018">2019. 2018</date>
+		</imprint>
+	</monogr>
+	<note>which was not this version posted May 2 doi: bioRxiv preprint unschooled illiterate, ex-illiterate, and schooled literate adults</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Development of Phonological Awareness skill</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Anthony</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Francis</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Dir. Psychol. Sci</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="255" to="259" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Semantic facilitation and translation priming effects in Chinese-English bilinguals</title>
+		<author>
+			<persName><forename type="first">H.-C</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M.-L</forename><surname>Ng</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mem. Cognit</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="454" to="462" />
+			<date type="published" when="1989">1989</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Interlingual interference in a bilingual version of the stroop color-word task</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Preston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">E</forename><surname>Lambert</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Verbal Learning Verbal Behav</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page" from="295" to="301" />
+			<date type="published" when="1969">1969</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Interlingual word associations</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Kolers</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Verbal Learning Verbal Behav</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page" from="291" to="300" />
+			<date type="published" when="1963">1963</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Forward and backward number translation requires conceptual mediation in both balanced and unbalanced bilinguals</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Duyck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Brysbaert</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Exp. Psychol. Hum. Percept. Perform</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="889" to="906" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Common and segregated neuronal networks for different languages revealed using functional magnetic resonance adaptation</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">W L</forename><surname>Chee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">S</forename><surname>Soon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">L</forename><surname>Lee</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Cogn. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="85" to="97" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Distinct Distributed patterns of neural activity are associated with two languages in the bilingual brain</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Xu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Baldauf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">Q</forename><surname>Chang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Desimone</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">H</forename><surname>Tan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Adv</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Language control in the bilingual brain</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Crinion</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">312</biblScope>
+			<biblScope unit="page" from="1537" to="1540" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">CC-BY 4.0 International license a certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under The copyright holder for this preprint</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Buchweitz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">V</forename><surname>Shinkareva</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Mason</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M</forename><surname>Mitchell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Just</surname></persName>
+		</author>
+		<idno type="DOI">10.1101/623645</idno>
+		<ptr target="https://doi.org/10.1101/623645" />
+	</analytic>
+	<monogr>
+		<title level="j">Brain Lang</title>
+		<imprint>
+			<biblScope unit="volume">120</biblScope>
+			<biblScope unit="page" from="282" to="289" />
+			<date type="published" when="2012">2019. 2012</date>
+		</imprint>
+	</monogr>
+	<note>which was not this version posted May 2 doi: bioRxiv preprint Identifying bilingual semantic neural representations across languages</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Brain-Based Translation: fMRI Decoding of Spoken Words in Bilinguals Reveals Language-Independent Semantic Representations in Anterior Temporal Lobe</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Correia</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="page" from="332" to="338" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Neural overlap of L1 and L2 semantic representations across visual and auditory modalities: a decoding approach</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Van De Putte</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>De Baene</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Duyck</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychologia</title>
+		<imprint>
+			<biblScope unit="volume">113</biblScope>
+			<biblScope unit="page" from="68" to="77" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Neural correlates of British sign language comprehension: spatial processing demands of topographic language. TL -14</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Macsweeney</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Cogn. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="1064" to="1075" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Speech-like cerebral activity in profoundly deaf people processing signed languages: Implications for the neural basis of human language</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">A</forename><surname>Petitto</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl. Acad. Sci</title>
+		<imprint>
+			<biblScope unit="volume">97</biblScope>
+			<biblScope unit="page" from="13961" to="13966" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Neural correlates of fingerspelling, text, and sign processing in deaf American Sign Language-English bilinguals</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Emmorey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Mccullough</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Weisberg</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Lang. Cogn. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="749" to="767" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Sign and speech: Amodal commonality in left hemisphere dominance for comprehension of sentences</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">L</forename><surname>Sakai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Tatsuno</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Suzuki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Kimura</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Ichida</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">128</biblScope>
+			<biblScope unit="page" from="1407" to="1417" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Regional Cerebral Blood Flow in Sign Language Users</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Soderfeldt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ronnberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Risberg</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Lang</title>
+		<imprint>
+			<biblScope unit="volume">46</biblScope>
+			<biblScope unit="page" from="59" to="68" />
+			<date type="published" when="1994">1994</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">CC-BY 4.0 International license a certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under The copyright holder for this preprint</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Macsweeney</surname></persName>
+		</author>
+		<idno type="DOI">10.1101/623645</idno>
+		<ptr target="https://doi.org/10.1101/623645" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="1605" to="1618" />
+			<date type="published" when="2004">2019. 2004</date>
+		</imprint>
+	</monogr>
+	<note>Dissociating linguistic and nonlinguistic gestural which was not this version posted May 2</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Lexical and sentential processing in British Sign Language. Hum</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Macsweeney</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Mapp</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="63" to="76" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Representational similarity analysisconnecting the branches of systems neuroscience</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Kriegeskorte</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mur</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Bandettini</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Syst. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page">4</biblScope>
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">The Centre for Speech, Language and the Brain (CSLB) concept property norms</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">J</forename><surname>Devereux</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">K</forename><surname>Tyler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Geertzen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Randall</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Res. Methods</title>
+		<imprint>
+			<biblScope unit="volume">46</biblScope>
+			<biblScope unit="page" from="1119" to="1127" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">The signing brain: the neurobiology of sign language</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Macsweeney</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Capek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Campbell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Woll</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Cogn. Sci</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="432" to="440" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Demonstrating the implicit processing of visually presented words and pseudowords</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J S</forename><surname>Wise</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">S J</forename><surname>Frackowiak</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cereb. Cortex</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page" from="62" to="70" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Roles of frontal and temporal regions in reinterpreting semantically ambiguous sentences</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Vitello</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Warren</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">T</forename><surname>Devlin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Rodd</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Hum. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page" from="1" to="14" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Neural systems underlying British Sign Language and audio-visual English processing in native users</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Macsweeney</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">125</biblScope>
+			<biblScope unit="page" from="1583" to="1593" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Determinants of Word Translation</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M B</forename><surname>De Groot</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Exp. Psychol. Learn. Mem. Cogn</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="page" from="1001" to="1018" />
+			<date type="published" when="1992">1992</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<monogr>
+		<title level="m" type="main">Conceptual representation in bilingual memory: Effects of concreteness and cognate status in word association. Biling. Lang. by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under The copyright holder for this preprint</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Van Hell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>De Groot</surname></persName>
+		</author>
+		<idno type="DOI">10.1101/623645</idno>
+		<ptr target="https://doi.org/10.1101/623645" />
+		<imprint>
+			<date type="published" when="2003">2019. 2003</date>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page" from="193" to="211" />
+		</imprint>
+	</monogr>
+	<note>which was not this version posted May 2</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Activation, Competition, and Frequency in Lexical Access</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Marslen-Wilson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cogn. Model. Speech Process. Psycholinguist. Comput. Perspect</title>
+		<imprint>
+			<biblScope unit="page" from="148" to="172" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Semantic priming is affected by real-time phonological competition: Evidence for continuous cascading systems</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Apfelbaum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Blumstein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Mcmurray</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychon. Bull. Rev</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="page" from="141" to="149" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Integrating Form and Meaning: A Distributed Model of Speech Perception</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">G</forename><surname>Gaskell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">D</forename><surname>Marslen-Wilson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Lang. Cogn. Process</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="613" to="656" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Lexical access in sign language: A computational model</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">K</forename><surname>Caselli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Cohen-Goldberg</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Psychol</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page" from="1" to="11" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Iconicity as a general property of language: Evidence from spoken and signed languages</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Perniss</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Thompson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Vigliocco</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Psychol</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page" from="1" to="15" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Modality-Dependent and -Independent Factors in the Organisation of the Signed Language Lexicon: Insights From Semantic and Phonological Fluency Tasks in BSL</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Marshall</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Rowley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Atkinson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Psycholinguist. Res</title>
+		<imprint>
+			<biblScope unit="volume">43</biblScope>
+			<biblScope unit="page" from="587" to="610" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">The effect of spatial resolution on decoding accuracy in fMRI multivariate pattern analysis</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gardumi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">132</biblScope>
+			<biblScope unit="page" from="32" to="42" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Taskdependent decoding of speaker and vowel identity from auditory cortical . CC-BY 4.0 International license a certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under The copyright holder for this preprint</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bonte</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Hausfeld</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Scharke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Valente</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Formisano</surname></persName>
+		</author>
+		<idno type="DOI">10.1101/623645</idno>
+		<ptr target="https://doi.org/10.1101/623645" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="page" from="4548" to="4557" />
+			<date type="published" when="2014">2019. 2014</date>
+		</imprint>
+	</monogr>
+	<note>which was not this version posted May 2 doi: bioRxiv preprint response patterns</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Understanding What We See: How We Derive Meaning From Vision</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Clarke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">K</forename><surname>Tyler</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Cogn. Sci</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="677" to="687" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">A comparison of dual gradient-echo and spin-echo fMRI of the inferior temporal lobe</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Halai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">R</forename><surname>Welbourne</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Embleton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Parkes</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hum. Brain Mapp</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="page" from="4118" to="4128" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">What has replication ever done for us? Insights from neuroimaging of speech perception</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Evans</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Hum. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Comprehending auditory speech: previous and potential contributions of functional MRI</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Evans</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Mcgettigan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Lang. Cogn. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Modulation of neural responses to speech by directing attention to voices or verbal content</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Von Kriegstein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Eger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kleinschmidt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">L</forename><surname>Giraud</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cogn. Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="48" to="55" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<analytic>
+		<title level="a" type="main">Hierarchical organization of auditory and motor representations in speech perception: Evidence from searchlight similarity analysis</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Evans</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">H</forename><surname>Davis</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cereb. Cortex</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<analytic>
+		<title level="a" type="main">Lateralizing language function with pre-operative functional magnetic resonance imaging in early proficient bilingual patients</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Połczyńska</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Japardi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">Y</forename><surname>Bookheimer</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Lang</title>
+		<imprint>
+			<biblScope unit="volume">170</biblScope>
+			<biblScope unit="page" from="1" to="11" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<analytic>
+		<title level="a" type="main">The neural circuits recruited for the production of signs and fingerspelled words</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Emmorey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Mehta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Mccullough</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Grabowski</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Lang</title>
+		<imprint>
+			<biblScope unit="volume">160</biblScope>
+			<biblScope unit="page" from="30" to="41" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b50">
+	<analytic>
+		<title level="a" type="main">A program for deriving neighbourhood size and other . CC-BY 4.0 International license a certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under The copyright holder for this preprint</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Davis</surname></persName>
+		</author>
+		<author>
+			<persName><surname>N-Watch</surname></persName>
+		</author>
+		<idno type="DOI">10.1101/623645</idno>
+		<ptr target="https://doi.org/10.1101/623645" />
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Res. Methods</title>
+		<imprint>
+			<biblScope unit="volume">37</biblScope>
+			<biblScope unit="page" from="65" to="70" />
+			<date type="published" when="2005">2019. 2005</date>
+		</imprint>
+	</monogr>
+	<note>which was not this version posted May 2</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b51">
+	<analytic>
+		<title level="a" type="main">Age-of-acquisition ratings for 30,000 English words</title>
+		<author>
+			<persName><forename type="first">V</forename><surname>Kuperman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Stadthagen-Gonzalez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Brysbaert</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Res. Methods</title>
+		<imprint>
+			<biblScope unit="volume">44</biblScope>
+			<biblScope unit="page" from="978" to="990" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b52">
+	<analytic>
+		<title level="a" type="main">The MRC Psycholinguistic Database: Machine Readable Dictionary, Version 2</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Wilson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Res. Methods, Instruments Comput</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="6" to="11" />
+			<date type="published" when="1988">1988</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b53">
+	<analytic>
+		<title level="a" type="main">Imageability ratings for 3 , 000 monosyllabic words</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Cortese</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Fugett</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Res. Methods, Instruments, Comput</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page" from="384" to="387" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b54">
+	<analytic>
+		<title level="a" type="main">The British Sign Language (BSL) norms for age of acquisition, familiarity, and iconicity</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">P</forename><surname>Vinson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Cormier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Denmark</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Schembri</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Vigliocco</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Res. Methods</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="page" from="1079" to="1087" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b55">
+	<analytic>
+		<title level="a" type="main">Binary codes capable of correcting deletions, insertions, and reversals</title>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">I</forename><surname>Levenshtein</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Soviet Physics Doklady</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page" from="707" to="710" />
+			<date type="published" when="1966">1966</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b56">
+	<analytic>
+		<title level="a" type="main">Building BSL SignBank: The lemma dilemma revisited</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Fenlon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Cormier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Schembri</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Int. J. Lexicogr</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="page" from="169" to="206" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b57">
+	<analytic>
+		<title level="a" type="main">Inverse MDS: Inferring dissimilarity structure from multiple item arrangements</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Kriegeskorte</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mur</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Psychol</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page" from="1" to="13" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b58">
+	<analytic>
+		<title level="a" type="main">A toolbox for representational similarity analysis</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Nili</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS Comput. Biol</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page">1003553</biblScope>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b59">
+	<analytic>
+		<title level="a" type="main">Reliability of dissimilarity measures for multi-voxel pattern analysis</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Walther</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2015.12.012</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b60">
+	<analytic>
+		<title level="a" type="main">CC-BY 4.0 International license a certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made available under The copyright holder for this preprint</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Kriegeskorte</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Goebel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Bandettini</surname></persName>
+		</author>
+		<idno type="DOI">10.1101/623645</idno>
+		<ptr target="https://doi.org/10.1101/623645" />
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl. Acad. Sci. U. S. A</title>
+		<imprint>
+			<biblScope unit="volume">103</biblScope>
+			<biblScope unit="page" from="3863" to="3868" />
+			<date type="published" when="2006">2019. 2006</date>
+		</imprint>
+	</monogr>
+	<note>Information-based functional which was not this version posted May 2</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b61">
+	<analytic>
+		<title level="a" type="main">Scanning the Horizon: challenges and solutions for neuroimaging research</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Poldrack</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Clim. Chang. 2013 -Phys. Sci. Basis</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page" from="1" to="30" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b62">
+	<analytic>
+		<title level="a" type="main">Circular analysis in systems neuroscience: the dangers of double dipping</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Kriegeskorte</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">K</forename><surname>Simmons</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">S F</forename><surname>Bellgowan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">I</forename><surname>Baker</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="535" to="540" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b63">
+	<analytic>
+		<title level="a" type="main">Converting Kendall&apos;s Tau For Correlational Or Meta-Analytic Analyses</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Walker</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Jmasm</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Mod. Appl. Stat. Methods</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page" from="525" to="530" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b64">
+	<analytic>
+		<title level="a" type="main">Multivariate cross-classification: applying machine learning techniques to characterize abstraction in neural representations</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">T</forename><surname>Kaplan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Man</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">G</forename><surname>Greening</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Hum. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page">151</biblScope>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b65">
+	<analytic>
+		<title level="a" type="main">CC-BY 4.0 International license a certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Nichols</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Brett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Andersson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Wager</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">B</forename><surname>Poline</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="page" from="653" to="660" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+	<note>Valid conjunction inference with the minimum statistic It is made available under</note>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

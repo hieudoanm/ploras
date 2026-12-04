@@ -1,0 +1,1956 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Enhanced left superior parietal activation during successful speech production in patients with left dorsal striatal damage and error-prone neurotypical participants</title>
+				<funder ref="#_P6fF2dV #_CsQEkzG">
+					<orgName type="full">Wellcome Trust</orgName>
+				</funder>
+				<funder ref="#_K6DWydU">
+					<orgName type="full">Stroke Association</orgName>
+				</funder>
+				<funder ref="#_HQtfSfn">
+					<orgName type="full">Medical Research Council</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Oxford University Press (OUP)</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2022-08-13">13 August 2022</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="consolidated" source="crossref">
+					<analytic>
+						<author role="corresp">
+							<persName><forename type="first">Sharon</forename><surname>Geva</surname></persName>
+							<email>sharon.geva@cantab.net.</email>
+							<affiliation key="aff0">
+								<orgName type="department">Institute of Neurology</orgName>
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<addrLine>12 Queen Square</addrLine>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Letitia</forename><forename type="middle">M</forename><surname>Schneider</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Institute of Neurology</orgName>
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<addrLine>12 Queen Square</addrLine>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">Department of Cognition, Emotion, and Methods in Psychology</orgName>
+								<orgName type="department" key="dep2">Faculty of Psychology</orgName>
+								<orgName type="institution">University of Vienna</orgName>
+								<address>
+									<addrLine>Universitätsring 1</addrLine>
+									<postCode>1010</postCode>
+									<settlement>Vienna</settlement>
+									<country key="AT">Austria</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Shamima</forename><surname>Khan</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Institute of Neurology</orgName>
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<addrLine>12 Queen Square</addrLine>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Diego</forename><forename type="middle">L</forename><surname>Lorca-Puls</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Institute of Neurology</orgName>
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<addrLine>12 Queen Square</addrLine>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="department" key="dep1">Sección Neurología</orgName>
+								<orgName type="department" key="dep2">Departamento de Especialidades</orgName>
+								<orgName type="department" key="dep3">Facultad de Medicina</orgName>
+								<orgName type="institution">Universidad de Concepción</orgName>
+								<address>
+									<addrLine>Victor Lamas 1290</addrLine>
+									<postCode>4030000</postCode>
+									<settlement>Concepción</settlement>
+									<country key="CL">Chile</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff5">
+								<orgName type="department">School of Psychology and Sports Sciences</orgName>
+								<orgName type="institution">Anglia Ruskin University</orgName>
+								<address>
+									<addrLine>East Road</addrLine>
+									<postCode>CB1 1PT</postCode>
+									<settlement>Cambridge</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Andrea</forename><surname>Gajardo-Vidal</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Institute of Neurology</orgName>
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<addrLine>12 Queen Square</addrLine>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="department">Faculty of Health Sciences</orgName>
+								<orgName type="institution">Universidad del Desarrollo</orgName>
+								<address>
+									<addrLine>Ainavillo 456</addrLine>
+									<postCode>4070001</postCode>
+									<settlement>Concepción</settlement>
+									<country key="CL">Chile</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Storm</forename><surname>Anderson</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Rachel</forename><surname>Bruce</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Megan</forename><surname>Docksey</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Kate</forename><surname>Ledingham</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Louise</forename><surname>Lim</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Sophie</forename><surname>Roberts</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Thomas</forename><forename type="middle">M H</forename><surname>Hope</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Institute of Neurology</orgName>
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<addrLine>12 Queen Square</addrLine>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">David</forename><forename type="middle">W</forename><surname>Green</surname></persName>
+							<affiliation key="aff4">
+								<orgName type="department" key="dep1">Department of Experimental Psychology</orgName>
+								<orgName type="department" key="dep2">Faculty of Brain Sciences</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<addrLine>26 Bedford Way</addrLine>
+									<postCode>WC1H 0AP</postCode>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Cathy</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Institute of Neurology</orgName>
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<addrLine>12 Queen Square</addrLine>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Enhanced left superior parietal activation during successful speech production in patients with left dorsal striatal damage and error-prone neurotypical participants</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Cerebral Cortex</title>
+						<idno type="ISSN">1047-3211</idno>
+						<idno type="eISSN">1460-2199</idno>
+						<imprint>
+							<publisher>Oxford University Press (OUP)</publisher>
+							<biblScope unit="volume">33</biblScope>
+							<biblScope unit="issue">7</biblScope>
+							<biblScope unit="page" from="3437" to="3453"/>
+							<date type="published" when="2022-08-13">13 August 2022</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">F26A913DF080E61E1A10AFF4BADE4D73</idno>
+					<idno type="DOI">10.1093/cercor/bhac282</idno>
+					<note type="submission">Received: March 25, 2022. Revised: June 24, 2022. Accepted: June 25, 2022</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-10-16T13:20+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>aphasia</term>
+					<term>fMRI</term>
+					<term>putamen</term>
+					<term>recovery</term>
+					<term>stroke</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Functional imaging studies of neurotypical adults report activation in the left putamen during speech production. The current study asked how stroke survivors with left putamen damage are able to produce correct spoken responses during a range of speech production tasks. Using functional magnetic resonance imaging, activation during correct speech production responses was assessed in 5 stroke patients with circumscribed left dorsal striatal lesions, 66 stroke patient controls who did not have focal left dorsal striatal lesions, and 54 neurotypical adults. As a group, patients with left dorsal striatal damage (our patients of interest) showed higher activation than neurotypical controls in the left superior parietal cortex during successful speech production. This effect was not specific to patients with left dorsal striatal lesions as we observed enhanced activation in the same region in some patient controls and also in more error-prone neurotypical participants. Our results strongly suggest that enhanced left superior parietal activation supports speech production in diverse challenging circumstances, including those caused by stroke damage. They add to a growing body of literature indicating how upregulation within undamaged parts of the neural systems already recruited by neurotypical adults contributes to recovery after stroke.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Introduction</head><p>The putamen is involved in several interacting corticostriatal circuits, each subserving different functions <ref type="bibr" target="#b23">(Haber 2016)</ref>. It receives rich input from all cerebral lobes and sends output back to the cortex via the globus pallidus and the thalamus <ref type="bibr" target="#b5">(Alexander et al. 1986)</ref>. The left putamen and the caudate nucleus (which together form the dorsal striatum) contribute to a wide range of motor and cognitive functions including speech and language processing <ref type="bibr" target="#b36">(Murdoch 2001)</ref>. Although functional imaging studies of healthy adults have provided evidence for involvement of the putamen in language and speech production <ref type="bibr" target="#b56">(Viñas-Guasch and Wu 2017)</ref>, group studies of stroke survivors have not consistently associated left dorsal striatal damage with the occurrence and/or type of aphasia <ref type="bibr" target="#b12">(D'esposito and Alexander 1995;</ref><ref type="bibr" target="#b43">Russmann et al. 2003;</ref><ref type="bibr" target="#b31">Komiya et al. 2013)</ref>. Likewise, lesion-symptom mapping studies have produced mixed results <ref type="bibr" target="#b10">(Colombo et al. 1989;</ref><ref type="bibr">Kang et al. 2017;</ref><ref type="bibr">Kim et al. 2021)</ref>. These inter-study discrepancies may be attributable to a number of factors, such as inter-patient variability in symptoms within each aphasic syndrome <ref type="bibr" target="#b7">(Bates et al. 2005)</ref> and/or the speed and degree of recovery, which in turn may be the consequence of other variables such as the degree of damage to surrounding areas and/or premorbid factors.</p><p>When language impairments are observed in stroke survivors with focal damage to the left dorsal striatum, they generally take the form of impaired speech production with preserved comprehension <ref type="bibr" target="#b4">(Alexander and Loverme 1980;</ref><ref type="bibr" target="#b9">Brunner et al. 1982;</ref><ref type="bibr" target="#b13">Damasio et al. 1982;</ref><ref type="bibr" target="#b58">Wallesch et al. 1983;</ref><ref type="bibr" target="#b35">Mega and Alexander 1994;</ref><ref type="bibr" target="#b54">Troyer et al. 2004)</ref>. The symptoms reported include word finding difficulty <ref type="bibr" target="#b4">(Alexander and Loverme 1980;</ref><ref type="bibr" target="#b9">Brunner et al. 1982;</ref><ref type="bibr" target="#b58">Wallesch et al. 1983;</ref><ref type="bibr" target="#b54">Troyer et al. 2004)</ref>, paraphasias <ref type="bibr" target="#b9">(Brunner et al. 1982;</ref><ref type="bibr" target="#b13">Damasio et al. 1982;</ref><ref type="bibr" target="#b58">Wallesch et al. 1983)</ref>, and reduced fluency <ref type="bibr" target="#b35">(Mega and Alexander 1994;</ref><ref type="bibr" target="#b54">Troyer et al. 2004)</ref>, with dysarthria observed in some studies <ref type="bibr" target="#b4">(Alexander and Loverme 1980;</ref><ref type="bibr" target="#b13">Damasio et al. 1982;</ref><ref type="bibr" target="#b35">Mega and Alexander 1994)</ref>, but not others <ref type="bibr" target="#b9">(Brunner et al. 1982;</ref><ref type="bibr" target="#b58">Wallesch et al. 1983)</ref>. Supporting these results from studies of stroke survivors, intraoperative direct electrical stimulation in patients with gliomas demonstrated that stimulation of the dominant anterior putamen causes speech arrest, whereas stimulation of the head of caudate nucleus causes perseverations during picture naming <ref type="bibr" target="#b42">(Robles et al. 2005)</ref>.</p><p>The effect of dorsal striatal damage on speech production observed in some patients raises the following question: how do stroke survivors with left putamen damage successfully produce speech? One possibility is that undamaged regions compensate for the lost function by upregulating their activation. Such upregulation can occur either (i) within the "normal" network, in which case upregulated regions would also be activated in neurotypical participants, or, (ii) in new regions, not routinely used for the specific function pre-stroke.</p><p>In principle, functional imaging allows us to address the question of how some stroke survivors with left putamen damage are able to produce correct responses during speech production tasks. Several single and multiple case studies have used functional magnetic resonance imaging (fMRI) to investigate word production in stroke patients with left subcortical damage <ref type="bibr" target="#b29">(Kim et al. 2002;</ref><ref type="bibr" target="#b19">Fridriksson et al. 2005;</ref><ref type="bibr" target="#b2">Abutalebi et al. 2009;</ref><ref type="bibr" target="#b47">Seghier et al. 2014)</ref>. However, evidence of abnormal modulation of the system that supports language processing requires the inclusion of neurotypical adult controls, and only 2 case studies meet this criterion <ref type="bibr" target="#b19">(Fridriksson et al. 2005;</ref><ref type="bibr" target="#b47">Seghier et al. 2014)</ref>. The first <ref type="bibr" target="#b19">(Fridriksson et al. 2005)</ref> presented a case study of a patient with foreign accent syndrome following focal left putamen damage and revealed increased activation, compared with neurotypical controls (NC), in the left central sulcus and left ventral angular gyrus during overt picture naming. The second <ref type="bibr" target="#b47">(Seghier et al. 2014</ref>) presented a case study of a patient with damage to the left dorsal striatum and adjacent white matter and showed higher than normal activation in, and connectivity with, the left premotor cortex when overtly reading words and naming pictures <ref type="bibr" target="#b47">(Seghier et al. 2014)</ref>. The small number of studies and participants, and the inconsistency in the results across studies, make it difficult to generate specific anatomical predictions for the current study. And while both studies show evidence of upregulation within the network activated during language processing in neurotypical adults, they did not report how consistently this upregulation is observed in the presence versus absence of stroke damage to the putamen.</p><p>Using fMRI, we examined the brain regions that support correct responses during a variety of overt speech production tasks in 5 stroke survivors with damage to the left dorsal striatum (i.e. including the putamen) compared with 54 NC and 66 stroke survivors who did not have focal left striatal damage. First, we identified which parts of the brain show abnormally high or low activation in patients with focal left dorsal striatal damage compared with NC, during 11 different speech production tasks and 2 semantic decision tasks. Regions showing "abnormal activation" during correct (accurate) speech production responses became our regions of interest (ROI). The various tasks allowed us to identify activation associated with different levels of articulatory demands in Experiment 1, or stimulus modality, verbal input, and semantic input in Experiment 2. This was motivated by the fact that such linguistic parameters are known to affect speech production <ref type="bibr" target="#b18">(Forster and Chambers 1973;</ref><ref type="bibr" target="#b57">Vitevitch 2002;</ref><ref type="bibr" target="#b44">Saletta et al. 2016)</ref> and have been previously associated with language-related dorsal striatal function (e.g. <ref type="bibr" target="#b52">Tettamanti et al. 2005;</ref><ref type="bibr" target="#b53">Thames et al. 2012)</ref>.</p><p>Second, we assessed how specific the abnormal effects were to patients with left focal dorsal striatal damage by comparing ROI activation, during accurate speech production, in patients with a wide range of different lesion sites. Third, we examined the normal function of the ROIs by comparing ROI activation during 13 different tasks in our NC group. Finally, we examined whether ROI activation, during accurate speech production, was sensitive to how easily NC could perform the in-scanner speech production tasks. This involved splitting the NC into 2 groups, based on accuracy levels. If ROI activation is higher in NC who make more versus less errors, then it may be related to increased demands on an errorprone speech production system. Such a result would be in keeping with other studies that have highlighted the role of executive mechanisms in language recovery <ref type="bibr" target="#b22">(Geranmayeh et al. 2017)</ref>, and findings showing that recovery is mediated by the same network that supports task performance in neurotypical adults <ref type="bibr">(Stefaniak et al. 2021</ref><ref type="bibr">(Stefaniak et al. , 2022))</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Materials and methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Participants</head><p>Patients were recruited from the Predicting Language Outcome and Recovery After Stroke (PLORAS) database, which records behavioral, demographic, and imaging data from participants with a history of adult stroke <ref type="bibr" target="#b48">(Seghier et al. 2016)</ref>. Cognitive and language abilities were assessed using the Comprehensive Aphasia Test (CAT; <ref type="bibr" target="#b51">Swinburn et al. 2004)</ref>, which includes a 6-task cognitive screen and 21 speech and language tests. If their speech production abilities were sufficiently good, and they were able to tolerate the magnetic resonance imaging (MRI) environment, patients were invited to complete an fMRI study at a later date.</p><p>Among the 71 patients who completed the fMRI paradigm reported here (see below), we identified 5 patients of interest (POI) who had focal stroke damage to the left dorsal striatum, including the putamen. These patients were initially identified based on a neurologist's description of the location and extent of the lesion, Patient ID: from the PLORAS database, Sex = male (M) or female (F), lesion volume in cm 3 , "stroke to fMRI," "stroke to CAT," and "CAT to fMRI" are measured in years. which is available for all the patients in our database.</p><p>We then examined the structural MRI of the selected patients, to confirm that the lesion was indeed restricted to the left dorsal striatum. For 2 of these patients, the lesion affected only the left putamen, for 2 others the lesion extended from the putamen into the left caudate nucleus, and for the fifth patient the lesion affected the putamen and the surrounding white matter (Table <ref type="table" target="#tab_0">1</ref> and Fig. <ref type="figure" target="#fig_0">1</ref>). All 5 POI self-reported speech and language difficulties after their stroke but had largely recovered by the time they were tested with the CAT, more than a year later. Specifically, CAT scores were in the non-aphasic range for object naming, reading (words and nonwords) and repetition (words or nonwords) though one patient had a borderline score for word reading and another for nonword repetition (<ref type="url" target="https://academic.oup.com/cercor/article-lookup/doi/10.1093/cercor/bhac282#supplementary-data">Supplementary Table</ref>  <ref type="table" target="#tab_0">1</ref>).</p><p>All other patients who completed the fMRI study were assigned to one of 2 patient control groups: patient controls with no damage to the left dorsal striatum (PCnostr, n = 35), and patient controls with damage to the left dorsal striatum (PC-str, n = 31), which extended to other gray or white matter structures distant to the left dorsal striatum, e.g. in parietal, frontal, and/or temporal regions; see Fig. <ref type="figure" target="#fig_1">2</ref> for lesion distribution. We included the PC-nostr group to test if abnormal activation seen in POI is lesion-site specific, and the PC-str group for testing if this activation can also be seen when the left dorsal striatal damage is not focal. The fourth group included NC (n = 54) who had no history of neurological or psychiatric illness. POI did not significantly differ from the control groups in the proportion of males and females (Chi square test, P &gt; 0.05 for all) and did not differ from any of the control groups in age at scan (independent sample t-test, P &gt; 0.05, though we note a trend for POI being older than NC, t (57) = 1.90, P = 0.062). POI had significantly less years of formal education than the NC (independent sample t-test, t (57) = 3.63, P = 0.001), but not compared with the patient control groups (independent sample t-test, P &gt; 0.05 for both). Nor did they differ from the patient control groups in age at stroke or time since stroke (independent sample t-test, P &gt; 0.05 for all). POI had significantly smaller lesions than patient controls (independent sample t-test, t (35.0) = 4.46, P &lt; 0.001 for comparing POI and PC-nostr, t (32.6) = 4.32, P &lt; 0.001 for comparing POI and PC-str) as quantified by an automated lesion identification software <ref type="bibr" target="#b46">(Seghier et al. 2008</ref>; see section "Processing of structural MRI data" below for details). Summaries of demographic and clinical details for each group of participants are given in Table <ref type="table" target="#tab_1">2</ref>.</p><p>All participants were native English speaking and right handed (according to the Edinburgh Inventory; Oldfield 1971), with normal or corrected-to-normal vision and hearing, and gave written informed consent to participate in the study, in accordance with the Declaration of Helsinki and the London Queen Square Research Ethics Committee (study codes: 13/LO/1515 and 19/LO/1755).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>In-scanner tasks</head><p>All participants performed 2 different experiments, combined in the same fMRI paradigm. Experiment 1 included 5 tasks, previously described by <ref type="bibr" target="#b45">Sanjuán et al. (2015)</ref>.</p><p>Experiment 2 included 8 tasks, previously described by <ref type="bibr" target="#b38">Oberhuber et al. (2016)</ref>. Both experiments used a set of 120 objects, and pictures of these objects were realistically colored line drawings.</p><p>In Experiment 1, 3 tasks required overt speech production and 2 required a semantic decision, one with visual stimuli and a second with auditory stimuli. The semantic decision tasks were used as high-level baselines, which controlled for visual input (in visual semantic decision), auditory input (in auditory semantic decision), and object recognition (in both semantic decision tasks).</p><p>Each of the 5 tasks in Experiment 1 had 20 trials, and each trial presented 2 objects. To ensure that inter-patient variability could not be attributed to order = 5) PC-nostr (n = 35) PC-str (n = 31) NC (n = 54) Sex, n Females/Males 2/3 10/25 14/17 33/21 Age at fMRI (years) M (SD) 59 (10) 60 (12) 58 (9) 44 (18) Range 48-72 26-76 44-76 20-76 Education (years) M (SD) 14.0 (2.1) 15.1 (3.2) 14.1 (2.6) 16.3 (1.3) Range 12-17 10-22 12-20 14-18 Age at stroke onset (years) M (SD) 51 (16) 52 (12) 48 (12) N/A Range 25-68 25-70 26-75 Time post-stroke at fMRI (years) M (SD) 8.8 (8.4) 7.5 (5.4) 9.5 (6.6) N/A Range 1.9-22.9 0.9-21.7 0.9-23.9 Lesion volume (cm 3 ) M (SD) 15.5 (17.2) 93.4 (92.7) 93.2 (90.4) N/A Range 3.8-45.9 3.0-382.2 0 a -372.0 a 0 = the automated lesion identification software did not segment the lesion (see section "Processing of structural MRI data"), and therefore, the lesion volume is defined as 0 cm 3 . M = mean.</p><p>differences, all participants performed the 5 tasks in the same following order:</p><p>(1) Visual semantic decision: Each trial comprised pictures of 2 non-interacting objects/animals that were either semantically related (e.g. cup and teapot) or unrelated (e.g. table and tortoise). Participants pressed the left button of a response box to semantically related items and the right button to indicate semantically unrelated items, using their index and middle fingers. Participants used their dominant hand unless unable to do so, in which case they used their non-dominant hand. (2) Naming 2 objects: Participants viewed pictures of 2 objects/animals that were always semantically unrelated and non-interacting and named both objects using the phrase "x and y" (e.g. "bus and horse"). (3) Verb production: Participants viewed pictures of 2 animals/objects interacting in one of 4 different ways (eating, drinking, jumping, and falling) and produced the infinitive form of the verb that describes the interaction. By way of illustration, we provide 4 examples. If the picture depicted a donkey eating a carrot the correct spoken response is "eating." If the depiction showed bread falling out of a basket, the correct response would be "falling"; in the case of a king drinking from a cup, "drinking" would be correct and where a kangaroo is seen jumping over a car, "jumping" is the correct response. (4) Sentence production: Participants saw pictures of 2 animals/objects interacting in 4 different ways (as in the verb production task) and produced a Subject-Verb-Object sentence (e.g. "The boy is jumping on the bed"). (5) Auditory semantic decision: Participants heard the names of 2 objects that were either semantically related (e.g. dolphin and sea) or semantically unrelated (e.g. fridge and camera) and indicated if the items were semantically related or not using a button press, as in Task 1.</p><p>The stimuli were divided into 6 sets of 20 stimuli each (A, B, C, D, E, F). Task 1 presented A&amp;B, Task 2 presented A&amp;C, Task 3 presented B&amp;D, Task 4 presented C&amp;E, and Task 5 presented E&amp;F. When a stimulus set was repeated, the objects were paired in a new way (e.g. zebra and lion on presentation 1 and zebra and fence on presentation 2). Sets D and F (40 objects) were not repeated.</p><p>Experiment 2 was included to see if results from Experiment 1 can be replicated in a different set of tasks, and to study the effects of various language factors on activation. It was conducted immediately after Experiment 1 and included 8 overt speech production tasks, with 40 trials each, that were designed to vary factorially the demands on verbal input processing (words and pseudowords vs. object pictures/sounds or meaningless patterns), semantic input processing (words and object pictures/sounds vs. pseudowords and meaningless patterns), and stimulus modality (visual vs. auditory). Tasks were presented in the following order:</p><p>(1) Reading aloud familiar animal or object names, using stimulus sets A and D (presented as pictures in Experiment 1). (2) Repeating heard familiar animal or object names, using stimulus sets B and D (previously presented as pictures or written words). (3) Naming familiar animals or objects from pictures, using sets F (previously presented as auditory object names) and E (previously presented as auditory object names and pictures). (4) Naming the color of meaningless patterns, created by scrambling both global and local features of the object pictures, which were then manually edited to accentuate one of 5 colors (i.e. blue, orange, red, yellow, and green) with 8 repetitions of each color. (5) Naming familiar animals or objects from their sounds, taken from the NESSTI sound library <ref type="bibr" target="#b25">(Hocking et al. 2013)</ref>. This task presented 3 stimuli from each of the sets B, C, and F, 2 from set A, and 1 from set D, along with 8 new objects. The participants were familiarized with all these object sounds prior to the experiment to ensure that they were easily recognizable. (6) Reading aloud pseudowords, created using a nonword generator <ref type="bibr" target="#b15">(Duyck et al. 2004</ref>) that matched the pseudowords to the real words used in the word reading/repetition tasks, for bigram frequency, number of orthographic neighbors, and spoken word length (for details see <ref type="bibr" target="#b38">Oberhuber et al. 2016</ref>). ( <ref type="formula">7</ref>) Repeating heard pseudowords from the same nonword generator. (8) Saying whether a voice producing humming sounds, with no semantic or verbal input (auditory humming), was most likely to be "male" or "female."</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Procedure</head><p>Prior to scanning, each participant was trained on all tasks, except the sound naming task, using different stimuli from those presented in the scanner. For the sound naming task (task 5 in Experiment 2), we used the same stimuli in the practice and scanning sessions because pilot testing showed that neurotypical participants required more practice on this condition to achieve highly accurate and consistent object recognition. To reduce repetition effects, the stimuli for the sound naming task were presented in a different order during fMRI data acquisition than during the practice session. Each task was executed during its own scanning run with 4 blocks of trials alternating with 16 s of resting while fixating on a central cross. Scanning started with the instructions "Get ready" displayed on the screen during which 5 dummy scans were acquired. Each of the 4 blocks was preceded by a displayed instruction to prepare for the next condition (e.g. "Repeat"), lasting for the length of 1 repetition time (TR = 3080 ms), and followed by 16 s of rest.</p><p>In Experiment 1, each of the 4 blocks had 5 trials with each trial presenting 2 objects. Trials were presented at a rate of one trial per 5 s with 2.5 s stimulus duration (followed by 2.5 s rest) in the visual modality, and 1.76-2.5 s stimulus duration (followed by 2.5-3.24 s rest) in the auditory modality.</p><p>In Experiment 2, each of the 4 blocks had 10 trials presented at a rate of one trial every 2.5 s. Visual stimuli remained on the screen for 1.5 s followed by 1 s fixation, and the mean durations for presentation of auditory stimuli were: 0.63, 0.65, 1.45, and 1.05 s for words, pseudowords, object sounds, and humming, respectively.</p><p>Data acquisition per participant for both experiments combined lasted on average 90 min including setting up, getting the participant into the scanner, and structural and functional imaging.</p><p>Stimuli were presented using COGENT (<ref type="url" target="http://www.vislab.ucl.ac.uk/cogent.php">http://www.  vislab.ucl.ac.uk/cogent.php</ref>) and run in MATLAB 2010a (MathWorks, Sherbon, MA). During all conditions, participants were asked to keep their body and head as still as possible and their eyes open with fixation on the cross at the center of the screen. Visual stimuli were presented using an LCD projector on a screen placed at the head-end of the scanner bore and an adjustable mirror placed on the head coil to allow participants' viewing of the screen. Pictures subtended a visual angle of 7.4 degrees, with a screen resolution of 1024 × 768 (after scaling to 350 × 350 pixels). Words and pseudowords were presented in lower case Helvetica. Their visual angle ranged from 1.47 to 4.41 degrees with the majority of words (with 5 letters) extending 1.84-2.2 degrees. Auditory stimuli were presented using headphones designed to filter in-scanner noise (MR Confon, Magdeburg, Germany). Volume was adjusted for each participant to maximize audibility during a practice task of single word repetition, in which it was confirmed that participants could hear the stimuli over the scanner noise.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>In-scanner behavioral data</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Behavioral response acquisition</head><p>For the semantic decision tasks, response time and type were recorded from a button press using an MRI compatible button box. In all other tasks, overt spoken responses were recorded using a noise-canceling MRI compatible microphone (FOMRI III™ Optoacoustics, Or-Yehuda, Israel). They were transcribed at the time of imaging and scored for accuracy off-line by listening to the audio files. Each response was categorized as correct (e.g. both "fridge" and "refrigerator" were accepted as correct naming responses for a picture of a fridge) or incorrect (when the response did not match the target and/or was delayed).</p><p>Reaction times (RTs) for spoken responses were obtained from the audio files using an adaptive moving window filter that was tailored to each participant. The optimal window length (i.e. the width which maximally smoothed the audio stream) was based on a portion of the audio file collected during the resting baseline between blocks of stimuli. After smoothing the whole time series, we defined the onset of speech as a rise in the absolute amplitude of the smoothed audio stream beyond 3 SDs from the mean. We analyzed the average RT per condition per participant, for correct trials only. Due to technical issues, we missed 10 data points (data point = RT averaged over trials within one of the 13 tasks) corresponding to 0.6% of the 1625 data points acquired (13 tasks × 125 participants). One data point was missing from each of 3 NC and 5 patient controls and 2 data points were missing from a further, fourth NC (10 data points in total).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Analysis of behavioral performance</head><p>The in-scanner behavioral responses were analyzed using IBM SPSS Statistics for Windows (version 27.0, IBM Corp., Armonk, NY).</p><p>To examine the relation between performance (accuracy and RT) and demographic (education, age at scan) or stroke-related variables (time between stroke and scan, lesion volume), we used 2-tailed Spearman's rho, with Benjamini-Hochberg False Discovery Rate (FDR) correction for multiple comparisons. Correlations are reported for the entire cohort of participants (n = 125), and also separately for the NC (n = 54) and the full patient cohort (n = 71). We then tested whether accuracy scores and RTs show group differences and interactions with task parameters, separately in the 2 experiments. As the 2 patient control groups (PC-nostr and PC-str) did not differ in either accuracy or response time on any of the 13 tasks, the data of the 2 groups was combined (PC) for all behavioral analyses.</p><p>Experiment 1: Using independent Multivariate analysis of variances (MANOVAs), we tested for the main effect of group (POI, PC, NC) and task (3 × 3 MANOVA for the 3 speech production tasks: naming 2 objects, verb production, and sentence production; and a 3 × 2 MANOVA for the 2 semantic decision tasks: visual and auditory).</p><p>Experiment 2: Using a factorial design, and 3 × 2 × 2 × 2 MANOVAs, we tested for the main effects of group (POI, PC, NC), verbal input, semantic input, and stimulus modality, together with their interactions.</p><p>Post hoc tests were conducted using independent sample 2-tailed t-tests. We did not compare RT between presentation modalities in either experiment, as stimulus presentation time could not be matched for the auditory and visual conditions, and because in the semantic decision tasks of Experiment 1, some patients used their nondominant hand (because of stroke-related difficulties with their dominant hand), making their response potentially slower.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Acquisition of MRI data</head><p>We used a 3 T Trio scanner (Siemens Healthcare, Erlangen, Germany) to acquire all images. An optimized 3D modified driven equilibrium Fourier transform sequence was used to acquire the anatomical high-resolution T1-weighted structural images with a voxel size of 1 × 1 × 1 mm (TR/echo time [TE]/inversion time = 7.92/ 2.48/910 msec; f lip angle = 7 • , matrix size = 256 × 224, 176 sagittal slices).</p><p>Functional images were acquired using a 12-channel head coil and a gradient-echo EPI sequence with 3 × 3 mm in-plane resolution (TR/TE = 3080/30 msec, flip angle = 90 • , field of view = 192 mm, matrix size = 64 × 64, slice thickness = 2 mm, interslice gap = 1 mm, 44 axial slices). 66 image volumes per session (i.e. task) were acquired, including 5 dummy scans to allow for magnetization to reach equilibrium. The TR was chosen to maximize whole-brain coverage and to ensure that slice acquisition onset was offset with stimulus onset, which allowed for distributed sampling of slice acquisition across the study <ref type="bibr" target="#b55">(Veltman et al. 2002)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Processing of structural MRI data</head><p>The T1-weighted anatomical whole-brain volume of each participant was analyzed with an automated lesion identification toolbox <ref type="bibr" target="#b46">(Seghier et al. 2008)</ref>. The toolbox is a modification of the unified segmentation-normalization routine implemented in SPM8, which has been shown to be more accurate and robust compared with other methods, when dealing with lesioned brains <ref type="bibr" target="#b11">(Crinion et al. 2007</ref>). The toolbox converts a scanner-sensitive raw image into a quantitative assessment of structural abnormality by first segmenting the whole brain into 4 tissue classes: gray matter, white matter, and cerebrospinal fluid (as used in the standard routine), with the addition of a fourth (atypical tissue) class. This fourth class represents outlier voxels within gray and white matter that are far from the normal range of the voxel values in NC. The tissue affected by a lesion will therefore be identified as an outlier and classified as atypical. The 4 generated tissue priors are then used in the next segmentation run, which repeats the same process again. This ensures that the normalization procedure weights the abnormal tissue appropriately and helps to avoid misclassification of damaged voxels. The output is a binary image that delineates the lesion(s) and here was used to estimate lesion volume and visualize the lesions of the patient controls. The software does not delineate lesions &lt;1 cm 3 (the default automated setting), and therefore did not generate a binary lesion image for 3 patients who had multiple small lacunae. In order to maintain consistent lesion volume calculation across the entire cohort, the lesion volumes for these 3 patients were entered as 0. All automatically generated lesion images were inspected by eye, and compared with the lesion description reported by a neurologist.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Pre-processing and first level modeling of functional MRI data</head><p>Data pre-processing was performed in the Statistical Parametric Mapping software (SPM12; Wellcome Centre for Human Neuroimaging, London, UK; <ref type="url" target="https://www.fil.ion.ucl.ac.uk/spm/">https://www.  fil.ion.ucl.ac.uk/spm/</ref>), running in MATLAB environment (2021a Mathworks, Sherbon, MA). Functional volumes were spatially realigned to the first EPI volume and unwarped to compensate for nonlinear distortions caused by head movement or magnetic field inhomogeneity. We used the unwarping procedure in which the interaction between head movement and any inhomogeneity in the T2 * signal is modeled. To spatially normalize all realigned EPI scans to the MNI standard space, we co-registered the mean EPI image to the anatomical T1 image, spatially normalized the anatomical image using the new unified segmentationnormalization routine and applied the deformation field parameters to the EPI images. The original resolution of the images was maintained during normalization. After the normalization procedure, the functional images were spatially smoothed with a 6-mm full-width halfmaximum isotropic Gaussian kernel to compensate for residual anatomical variability and to permit application of Gaussian random-field theory for statistical inference <ref type="bibr" target="#b20">(Friston et al. 1995)</ref>. Each preprocessed functional volume was individually inspected for oddities before statistical analyses.</p><p>For the first level analysis of each participant, data from each task were entered into a subject-specific fixedeffect analysis using the general linear model <ref type="bibr" target="#b20">(Friston et al. 1995)</ref>. Stimulus functions were convolved with a canonical hemodynamic response function. To exclude low-frequency confounds, the data were high-pass filtered using a set of discrete cosine basis functions with a cut-off period of 128 s. We maximized brain coverage by including all voxels whose mean value is at least 20% of the global signal. All stimulus onset times were modeled as single events. Correct, incorrect, and no responses were modeled separately, and the results focus only on activation observed during correct responses.</p><p>For each subject-specific first level analysis, we compared activation for correct trials to rest, for each task (5 tasks in Experiment 1 and 8 tasks in Experiment 2). As some participants had low performance on specific tasks, allowing for only a limited number of trials to be included in the first level contrasts (Task &gt; Rest), the activation signal might be less robustly estimated in the patients than the NC. This might result in more error variance in the patient group and less significant activation. We addressed this in 2 ways. First, we computed the main effect of speech production compared with rest; i.e. (Tasks 2, 3, and 4 &gt; Rest) in Experiment 1 and (all 8 speech production tasks &gt; Rest) in Experiment 2. This ensured that multiple correct trial responses contributed to the effect. For example, although POI PS0619 made only 55% correct responses during the auditory object naming task (Experiment 2), accuracy rose to 83% correct (267/320 trials) across all 8 speech production tasks, providing a high number of trials to estimate the main effect of speech production. Second, we evaluated whether activation was proportional to the number of trials entered into the contrast (which was equivalent to task accuracy). No contrasts, which combined tasks from the 2 different experiments, were computed.</p><p>To examine neural activation within the dorsal striatum, in each of the 5 POI with focal damage to this region, we focused on activation within an anatomical mask that included the bilateral putamen and caudate nucleus, derived from IBASPM <ref type="bibr" target="#b3">(Alemán-Gómez et al. 2006</ref>) implemented in Pickatlas <ref type="bibr" target="#b34">(Maldjian et al. 2003)</ref>. The statistical threshold was set at P &lt; 0.001 uncorrected.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Second level analysis of functional MRI</head><p>For the main analyses of interest (POI &gt; NC; POI &lt; NC) we only report results which are significant at a standard voxel-level threshold of P &lt; 0.05 family-wise-error (FWE) corrected for multiple comparisons across the whole brain. For the follow-up (post hoc) ROI analyses, we report results at a more lenient voxel-level threshold of P &lt; 0.001 uncorrected, in order to (i) avoid misrepresenting null results when trends are found and (ii) apply small volume correction when the contrast for the post hoc test was orthogonal to the contrast generating the ROI. When results are not significant at a corrected threshold level, we also present the activation of individual participants (in addition to the group result) and analyze the interpatient variability in activation, see details below.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Dorsal striatal activation in each patient of interest, during speech production</head><p>Separate second level analyses were conducted for each of the 5 POI. In each analysis, the patient was modeled as one group and the 54 NC were modeled as a second group. The data were the first level speech production contrasts from either Experiment 1 or Experiment 2 (10 different analyses in total). We tested for group differences (NC &gt; each POI) within the anatomical mask, described above, that included the bilateral putamen and caudate nucleus, derived from IBASPM <ref type="bibr" target="#b3">(Alemán-Gómez et al. 2006)</ref>. The statistical threshold was set at P &lt; 0.001 uncorrected.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>The effect of dorsal striatal damage on whole-brain activation during speech production</head><p>The second level analysis of Experiment 1 included 4 groups (POI, NC, PC-nostr, PC-str) and 5 tasks, with 2 covariates (age and education that were not perfectly matched across group). From this analysis, we identified ROIs that were more or less activated (voxel-level statistical threshold of P &lt; 0.05 FWE-corrected for multiple comparisons across the whole brain) for POI than NC for speech production (across 3 tasks) compared with both rest and semantic decision (across 2 tasks). This resulted in 4 contrasts: (POI &gt; NC) and (NC &gt; POI), for (3 speech production tasks &gt; Rest) and (3 speech production tasks &gt; 2 semantic tasks).</p><p>Regions showing higher or lower activation for POI than NC, during speech production compared with rest, and compared with semantic processing, became our ROI for further analyses.</p><p>A separate second level analysis was conducted for Experiment 2, with 4 groups (POI, NC, PC-nostr, PC-str) and the 8 speech production tasks. Focusing on the ROI from Experiment 1, we report group differences (i.e. POI vs. NC, PC-nostr, or PC-str) for the main effect of speech production (across conditions) compared with rest and the interactions between group and (i) verbal versus nonverbal input; (ii) semantic versus nonsemantic input; and (iii) stimulus modality (visual vs. auditory).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Normal function of the ROIs</head><p>To examine whether activation in the ROIs is sensitive to the differing demands of verbal input, semantic input, stimulus modality, sentence processing, and articulation in the intact brain, we conducted a second level analysis with one group (NC), 13 tasks (5 tasks from Experiment 1, 8 tasks from Experiment 2), no covariates, and a voxellevel statistical threshold of P &lt; 0.05 FWE-corrected for multiple comparisons across the whole brain. In Experiment 1 the following contrasts were examined: (i) speech production &gt; semantic tasks (tasks 2, 3, 4 &gt; tasks 1 and 5); (ii) sentence production &gt; naming 2 objects (task 4 &gt; task 2); (iii) naming 2 objects &gt; verb production (task 2 &gt; task 3); and, (iv) verb production &gt; semantic decision (task 3 &gt; tasks 1 and 5). In analyzing the data of Experiment 2 we used the full 2 × 2 × 2 factorial analysis.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Post hoc analysis of functional MRI data</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Inter-patient variability in ROI activation</head><p>We describe the occurrence of enhanced activation (compared with NC) in each of the patient groups (POI, PC-nostr, PC-str) in Experiment 1 and 2. To examine whether ROI activation values in patients were related to (i) lesion volume; (ii) time post-stroke; and, (iii) performance (accuracy and RT); we used 2-tailed Spearman's rho tests and Benjamini-Hochberg FDR correction for multiple comparisons. Activation values were defined as the task-specific average principal eigenvariate within a 3-mm radius sphere centered on the peak coordinates of the ROI and were extracted using the eigenvariate function in SPM12, and averaged across the relevant conditions (e.g. verbal input, semantic input).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>The effect of performance on activation in NC</head><p>For the first analysis, NC were divided into 2 groups based on their accuracy level across tasks (above or below the mean group accuracy), and for the second analysis, based on their RT across tasks (faster or slower than mean group RT). Using 2 independent 2 × 2 × 2 MANOVAs, we tested for the effects of Group (High vs. Low Accuracy or Fast vs. Low RT), Experiment (Experiment 1 vs. Experiment 2), and Region, on activation during speech production. Post hoc tests were conducted using independent sample 2-tailed t-tests. Activation was defined as above.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Behavioral performance inside the scanner</head><p>Across the entire cohort of participants, higher accuracy was associated with faster RTs on correct trials, in both experiments. In addition, older age and fewer years of formal education were associated with lower accuracy and slower response times. Among the entire cohort of patients, larger lesions correlated with lower accuracy and slower responses in Experiment 1, but not in Experiment 2. There were no significant correlations between time post-stroke and performance in either experiment (Spearman's rho, P &lt; 0.05 FDR-corrected for all significant results, see <ref type="url" target="https://academic.oup.com/cercor/article-lookup/doi/10.1093/cercor/bhac282#supplementary-data">Supplementary Table</ref>  <ref type="table" target="#tab_1">2</ref> for further details). Correlations within the POI group were not calculated due to sample size, however, in all significant pairwise correlations, individual values for all 5 POI fell within the 95% confidence interval of the correlation observed in the patient controls.</p><p>Performance in most tasks, in both Experiment 1 and 2, was best (highest accuracy, lowest response times) for NC and worst for PC (<ref type="url" target="https://academic.oup.com/cercor/article-lookup/doi/10.1093/cercor/bhac282#supplementary-data">Supplementary Figs</ref>. <ref type="figure" target="#fig_0">1</ref> and <ref type="figure" target="#fig_1">2</ref><ref type="url" target="https://academic.oup.com/cercor/article-lookup/doi/10.1093/cercor/bhac282#supplementary-data">). POI  accuracy did not differ from NC accuracy in either Exper- iment 1 or 2, but POI were slower during Experiment 1,  not Experiment 2. For complete MANOVAs and post hoc  t-tests results see Supplementary Material Sections 2.1  and 2.2</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Dorsal striatal activation in each patient of interest during speech production</head><p>Individual analyses of data for each POI showed significant activation in undamaged parts of the dorsal striatum during speech production, with, as expected, significantly lower activation than NC, particularly within the boundaries of each patient's lesion (see Fig. <ref type="figure" target="#fig_2">3</ref> for Experiment 1 activation). When the POI were treated as a group, the difference between dorsal striatum activation in POI and NC did not reach significance (P &gt; 0.001 uncorrected) due to inter-patient differences in lesion location/extent and the precise locus of activation in undamaged parts of the dorsal striatum. Similar results were found in Experiment 2, see <ref type="url" target="https://academic.oup.com/cercor/article-lookup/doi/10.1093/cercor/bhac282#supplementary-data">Supplementary Fig</ref>. <ref type="figure" target="#fig_2">3</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>The effect of dorsal striatum damage on whole-brain activation during speech production</head><p>In Experiment 1, we found no clusters where activation was significantly reduced in the POI group compared with the NC group. However, POI had higher activation than NC (P &lt; 0.05 FWE-corrected) and PC (P &lt; 0.001 uncorrected) during speech production compared with both rest and semantic decision, in the medial part of the left superior parietal cortex (ROI-PAR 1 Exp. 1 in Table <ref type="table" target="#tab_2">3</ref>). This region included the somatosensory cortex in the postcentral gyrus and cingulate gyrus, Brodmann Areas 1-3 and 5 (Figs. <ref type="figure" target="#fig_3">4</ref> and <ref type="figure" target="#fig_4">5</ref>) and became our ROI for further analyses.</p><p>In Experiment 2, the superior parietal ROI was not significantly more activated in POI than NC during successful speech production (8 tasks &gt; Rest). However, it was significantly more activated for POI than NC (P &lt; 0.05 FWE-corrected) during tasks with verbal input, for the contrasts: (Verbal input &gt; Rest) and (Verbal &gt; Nonverbal input), with a corresponding trend for POI compared with PC (P &lt; 0.001 uncorrected; see ROI-PAR 1 Exp. 2 in Table <ref type="table" target="#tab_2">3</ref>, and Figs. <ref type="figure" target="#fig_4">5</ref> and <ref type="figure" target="#fig_5">6</ref>).</p><p>This significant interaction between POI &gt; NC and the verbal versus nonverbal input conditions is particularly interesting because, in NC, the effect of verbal &gt; nonverbal input conditions was not significant in the parietal ROI but was significant in the left dorsal striatum (Table <ref type="table" target="#tab_3">4</ref>) in a cluster spanning the anterior and posterior putamen (P &lt; 0.05 FWE-corrected). The interactions between Group (POI vs. NC) and (i) Semantic input, or (ii) Stimulus modality were not significant (P &gt; 0.05 FWE-corrected across the whole brain).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Normal function of left superior parietal ROI</head><p>In the NC group, the parietal ROI was significantly more activated (P &lt; 0.05 FWE-corrected across the whole brain) during speech production compared with semantic decision or rest in Experiment 1, and across all 8 speech production tasks compared with rest in Experiment 2 (Fig. <ref type="figure" target="#fig_5">6</ref>). In Experiment 1, activation in the parietal ROI also increased with the demands on speech articulation, as measured by the number of words that are required in each response. Specifically, greater activation was observed (P &lt; 0.05 FWE-corrected across the whole brain) for: (Naming 2 objects [Task 2] &gt; Verb production [Task 3]), and (Verb production [Task 3] &gt; Semantic  2) in a whole-brain analysis (ROI-PAR 2 ) partially overlapped with ROI-PAR 1 (Fig. <ref type="figure" target="#fig_3">4</ref>). All Z-scores for POI &gt; NC are significant at a voxel-level threshold of P &lt; 0.05 FWE-corrected for multiple comparisons across the whole brain, unless marked ( §). For POI &gt; PC and PC &gt; NC, Z-scores are significant at a voxel-level threshold of P &lt; 0.001 uncorrected, or P &lt; 0.05 FWE-corrected for multiple comparisons across the whole brain (when marked with an asterisk). Note that POI &gt; PC effects cannot be explained by damage to the ROI in the PC groups because only one of the 66 PC participants had damage to the ROI. Peak coordinates are in MNI space; cluster size in number of voxels is reported with a voxel-level statistical threshold of P &lt; 0.001 uncorrected. decisions [Tasks 1 &amp; 5], which do not require overt articulation); see Table <ref type="table" target="#tab_3">4</ref> and Fig. <ref type="figure" target="#fig_5">6</ref>. There was a strong trend for higher activation in the parietal ROI for (Sentence production [Task 4] &gt; Naming 2 objects [Task 2]) at P &lt; 0.001 uncorrected. The same pattern of activation was found in the left dorsal striatum (ROI-dSTR; Table <ref type="table" target="#tab_3">4</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Inter-patient variability in left superior parietal ROI activation</head><p>At an individual patient level (Fig. <ref type="figure" target="#fig_4">5</ref>), all POI showed ROI activation greater than the maximum activation for NC during reading and repetition (the verbal input tasks in Experiment 2) but, for 2 POI, activation was within the (high) normal range during the speech production tasks in Experiment 1.</p><p>In control patients (PC), the incidence of enhanced activation in the parietal ROI (i.e. greater than the maximum activation for NC) was not significantly different in PC-str and PC-nostr (Chi square test, P &gt; 0.05), as enhanced activation in the parietal ROI was observed in 2/31 (6.5%) PC-str and 4/35 (11.4%) PC-nostr in Experiment 1, and 7/31 (22.6%) PC-str and 6/35 (17.1%) PC-nostr in Experiment 2. Among the 2 PC-str participants showing enhanced activation in Experiment 1, only one also showed enhanced activation in Experiment 2. Similarly, among the 4 PC-nostr participants showing enhanced activation in Experiment 1, 3 showed enhanced activation also in Experiment 2.</p><p>In addition, variability in parietal ROI activation among patients could not be explained by time post-stroke, lesion volume (whole-brain or only left hemisphere), or performance (accuracy or RT; Spearman's rho, P &gt; 0.05 for all).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>The effect of performance variables on ROI activation in NC</head><p>Most interestingly, comparing activation levels between neurotypical participants with high and low accuracy scores (i.e. above or below the mean group accuracy) across seven speech production tasks (3 tasks from Experiment 1 and 4 verbal input tasks from Experiment 2), revealed a significant main effect of Experiment (Experiment 1 vs. Experiment 2, F (52,1) = 42.6, P &lt; 0.001), and Region (ROI-PAR vs. ROI-dSTR, F (52,1) = 40.1, P &lt; 0.001).</p><p>And while there was no significant effect of Accuracy Group (F (52,1) = 2.6, P = 0.114), there was a significant interaction between Accuracy Group and Experiment (F (52,1) = 15.7, P &lt; 0.001) and a trend for interaction between Accuracy Group and ROI (F (52,1) = 3.9, P = 0.053).</p><p>Post hoc tests showed that in Experiment 1, neurotypical participants with lower accuracy had significantly higher activation in the parietal region (t (52) = 2.9, P = 0.006) and a trend in the same direction in the dorsal striatal region (t (52) = 1.9, P = 0.052). In Experiment 2, there was no significant difference in parietal activation between the lower and higher accuracy groups (t (52) = 0.02, P = 0.986), but dorsal striatal activation was significantly higher in participants with higher accuracy (t (38.4) = 2.12, P = 0.041). See <ref type="url" target="https://academic.oup.com/cercor/article-lookup/doi/10.1093/cercor/bhac282#supplementary-data">Supplementary Fig</ref>. <ref type="figure" target="#fig_3">4</ref><ref type="url" target="https://academic.oup.com/cercor/article-lookup/doi/10.1093/cercor/bhac282#supplementary-data">.  When participants were divided into 2 groups based  on average RT (i.e. faster or slower than mean group  RT), there was no significant effect of RT Group on  activation, and no significant interactions between RT  Group and Experiment or Region (P &gt; 0.05 for all). See  Supplementary Fig</ref>. <ref type="figure" target="#fig_3">4</ref>.</p><p>Lastly, for sentence production, there was a sufficient number of incorrect trials for us to test whether the left superior parietal ROIs were more activated for correct than incorrect trials. Focusing only on participants who made &gt;1 sentence production error, we found significantly higher activation for correct &gt; incorrect trials in NC (n = 42, ROI-PAR 1 Exp. 1 and ROI-PAR 2 Exp. 2), PC (n = 63, ROI-PAR 1 Exp. 1), and POI (n = 5, ROI-PAR 1 Exp. 1 and ROI-PAR 2 Exp. 2) using a voxel threshold P &lt; 0.05 <ref type="url" target="https://academic.oup.com/cercor/article-lookup/doi/10.1093/cercor/bhac282#supplementary-data">FWE-corrected across the ROI, see Supplementary  Section 6 for further details</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>In the neurotypical brain, left dorsal striatal activation contributes to speech production <ref type="bibr">(Jacquemot and Bachoud-Lévi 2021)</ref>. The goal of this study was to identify the neural mechanisms that support successful speech production in patients with focal left dorsal striatal damage affecting the putamen (POI). Compared with the activation patterns of a control group of neurotypical participants (NC), POI showed higher activation during correct overt spoken responses in a left superior parietal region that included the dorsal portion of the somatosensory cortex, and parts of the cingulate gyrus (Experiment 1) and precuneus (Experiment 2). Enhanced left superior parietal activation was also seen among some of the patient controls regardless of lesion location (i.e. in both PC-str and PC-nostr), which suggests that upregulation in this region is not lesionsite specific but rather is associated with the effort required to successfully perform the speech production tasks. Data from the NC support this hypothesis, as in this participant group, left superior parietal activation for correct spoken responses increased (i) with the demands on articulation, and (ii) in participants who made more errors (Experiment 1). Below, we consider the functional contribution of the parietal ROI in relation to the left dorsal striatum and the implications for understanding normal and post-stroke speech production.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Understanding the function of the left superior parietal cortex and left dorsal striatum during correct spoken responses</head><p>Our data from neurotypical participants show that activation in the left superior parietal ROI and the left dorsal striatum increase with the demands on articulation Table 3), and averaged across the relevant tasks. Black lines represent the group averages. Red line represents the maximum value in the NC group.</p><p>(Experiment 1). Most interestingly, neurotypical participants who are more error-prone, also had enhanced activation, in both of these regions, during accurate speech production in Experiment 1. This suggests that the left superior parietal ROI and the left dorsal striatum are working harder to sustain successful speech production in participants who are error-prone.</p><p>The findings from Experiment 2 provide two sources of tentative evidence that the left parietal ROI may help to compensate for loss of function when the left dorsal striatum is damaged. First, neurotypical participants who were more error-prone had lower left dorsal striatal activation in Experiment 2 despite higher left superior parietal activation in Experiment 1. Second, activation for speech production in response to verbal (reading and repeating) compared with nonverbal stimuli (pictures, colors, sounds, and humming) was greater in the left dorsal striatal for NC, but in the left parietal ROI for patients (who had reduced activation in the left dorsal striatum).</p><p>The enhanced parietal responses in Experiment 1 but not in Experiment 2 may be explained by (i) our previous finding <ref type="bibr" target="#b16">(Ekert et al. 2021</ref>) that object naming activation is higher when 2 objects are presented per stimulus compared with when only 1 object is presented per stimulus, even when the total number of objects is controlled, and (ii) the study design, as our participants were presented with the same object concepts in Experiments 1 and 2, and these concepts were therefore less novel in Experiment 2. Higher parietal activation may therefore be related to the naming task in Experiment 1 being more challenging.</p><p>Experimental data from different domains allow for further refinement. In a previous study, activation in the vicinity of our parietal ROI (peak coordinate: x = -16, y = -44, z = 64) was found when multilinguals were engaged in simultaneous interpretation (i.e. translating into one language while listening to a different language), an especially taxing linguistic task requiring both input processing and overt language production (Hervais- <ref type="bibr" target="#b24">Adelman et al. 2015)</ref>. Parietal activation in this study was also associated with the overlap of speech input and overt interpretation suggesting it is especially required for moment-to-moment control and response initiation. In a second study, parietal activation in the same vicinity was observed (peak coordinate x = -20, y = -42, z = 62) when participants comprehended speech in noise, over merely hearing but not understanding it <ref type="bibr" target="#b8">(Bishop and Miller 2009)</ref>. In both these studies, the effects were also seen in the bilateral putamen and caudate nuclei. One plausible, but untested, hypothesis is that dorsal striatal activation is related to online language control, whereas parietal activation is linked to increased attention during high-level language monitoring <ref type="bibr" target="#b8">(Bishop and Miller 2009;</ref><ref type="bibr" target="#b24">Hervais-Adelman et al. 2015)</ref>.</p><p>Pulling these results together leads to the hypothesis that enhanced left superior parietal activation may reflect increased demand on the sensorimotor control of speech production to avoid errors. This increase is not restricted to the challenges induced by left dorsal striatal damage, but evident in some patient controls with lesions outside the dorsal striatum, in more error prone neurotypical participants, and during performance of more demanding speech production tasks. This suggestion is in line with prior studies that described the parietal somatosensory region as a hub for sensory-motor integration in both macaque and humans <ref type="bibr" target="#b32">(Leh et al. 2007;</ref><ref type="bibr">Passarelli et al. 2021)</ref>. The parietal somatosensory region is part of a well-established "sensorimotor circuit" that supports motor function by connecting parietal somatosensory and frontal motor cortices to the putamen and then to the lateral thalamus <ref type="bibr" target="#b5">(Alexander et al. 1986)</ref>. A recent meta-analysis and ROI-PAR 2 for Experiment 2 (bottom). As PC-nostr and PC-str did not differ in activation in 10 of the 11 overt speech production tasks (exception being PC-nostr &gt; PC-str for verb production), their data were combined (PC). Activation = the mean of the principal eigenvariate within a 3 mm radius sphere centered on the peak coordinates reported in Table <ref type="table" target="#tab_2">3</ref>. The box represents the interquartile range (IQR), and the hinges represent the minimum and maximum values (excluding outliers). Stars represent outliers, defined as values that are &gt; 3 times the IQR either above Q3 or below Q1. Full circles represent values which are &gt;1.5 times the IQR. Encircled in red are task specific outliers, see <ref type="url" target="https://academic.oup.com/cercor/article-lookup/doi/10.1093/cercor/bhac282#supplementary-data">Supplementary Material Section 4</ref>. Experiment 1 tasks from left to right are: visual semantic decision (vSem); auditory semantic decision (aSem); naming 2 visual objects (v2Obj); verb production (vVerb); sentence production (vSent). The speech production tasks are purple and the semantic decision tasks are gray. Experiment 2 tasks from left to right are: visual word reading (vW); visual pseudoword reading (vP); visual object naming (vO); visual color naming (vC); auditory word repetition (aW); auditory pseudoword repetition (aP); auditory object naming (aO); auditory humming (aH). Green = visual presentation, blue = auditory presentation, light colors = verbal input, dark colors = nonverbal input, stripes = semantic input, no stripes = nonsemantic input.</p><p>of language studies (Viñas-Guasch and Wu 2017) further characterized this circuit by showing that the left superior parietal lobule and precuneus are functionally connected with the left anterior putamen in healthy human adults performing various language tasks.</p><p>Based on our data, we cannot determine if this enhancement of activation is specific to speech production tasks, or to tasks in which the patients, as a group, have impaired performance. Future studies can define the specificity of this enhanced activation by including tasks in which the patient group has intact performance.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Enhanced left superior parietal activation in post-stroke aphasia</head><p>The region of enhanced left parietal activation within the POI group was also activated during speech production in neurotypical adult participants. This adds to previous studies suggesting that aphasia recovery after stroke is frequently supported by undamaged parts of the same system activated by neurotypical adults <ref type="bibr" target="#b21">(Geranmayeh et al. 2014;</ref><ref type="bibr">Stefaniak et al. 2021)</ref>. Upregulation in the left superior parietal ROI could either be (i) within the striatal-cortical network, driven by residual function in the (partially damaged) striatum, or (ii) in a neural circuit that is independent of the left putamen and compensates when the putamen circuit is dysfunctional. If the former is true, then we would expect that gradual decreases in left dorsal striatum activation would result in proportional increases in left superior parietal activation, in neurotypical participants. Although we found that successful speech production, in error-prone neurotypical participants was associated with higher left superior parietal activation in Experiment 1 and lower left dorsal striatal activation in Experiment 2, we did not observe a significant trade-off in activation between these 2 regions within experiment. Further experiments are therefore required to understand the relationship between left dorsal striatal and left superior parietal activation in both NC and patients with varying degrees of damage to each region, as well as varying degrees of recovery.</p><p>Our observation that left superior parietal activation was also enhanced in patients with damage to other left and right hemisphere regions may help to explain why the left superior parietal cortex (along with several other regions) was found, in a meta-analysis, to be hyperactivated during resting state fMRI in patients with aphasia compared with healthy adults <ref type="bibr">(Du et al. 2020)</ref>. Variability in how the left superior parietal cortex responds to task demands may ref lect other factors that influence performance (e.g. age and education) and premorbid differences in functional anatomy. These variables may also explain inconsistent reports of how superior parietal activation during object naming is inf luenced by speech and language therapy in patients with post-stroke aphasia <ref type="bibr" target="#b0">(Abel et al. 2014;</ref><ref type="bibr" target="#b1">Abel et al. 2015)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Future directions and study caveats</head><p>The main limitation of our study is that, although we studied patients with focal damage to the left dorsal striatum, there was variability in the precise location of the lesions. This variability might explain why we did not find significant group effects in activation and underactivation within the dorsal striatum, despite the fact that each of our POI showed these effects in the individual subject analyses (Fig. <ref type="figure" target="#fig_2">3</ref>).</p><p>Our results concern patients with left dorsal striatal lesions. Although right striatal damage has not previously been associated with language deficits (cf. <ref type="bibr" target="#b58">Wallesch et al. 1983)</ref>, a meta-analysis of functional imaging studies in healthy adults suggested that the right putamen is likely to play some role in language processing, even if secondary and more restricted than that of the left <ref type="bibr" target="#b56">(Viñas-Guasch and Wu 2017)</ref>. Further studies are therefore required to investigate if subtler speech production impairments result from right striatal damage and the recovery patterns that might follow.</p><p>Given the size of our POI group we could not examine in this study if damage to distinct parts of the left dorsal striatum (e.g. head of caudate vs. putamen, or anterior vs. posterior putamen) result in differential effects. Precise lesion location might be especially crucial when small complex structures such as the basal ganglia are affected. For example, it is known that the source of input to the putamen (bilaterally) changes when moving along the rostral-caudal axis (reviewed in <ref type="bibr" target="#b17">Ell et al. 2011)</ref>, and that the functional connectivity pattern for the anterior and posterior putamen differs significantly during language tasks (Viñas-Guasch and Wu 2017). It has also been shown that the posterior putamen is involved in well-learnt responses, whereas the anterior putamen is involved in novel response selection <ref type="bibr" target="#b27">(Jueptner and Weiller 1998;</ref><ref type="bibr" target="#b33">Lehéricy et al. 2005;</ref><ref type="bibr" target="#b6">Bapi et al. 2006</ref>). Accordingly, activation in the posterior putamen was previously associated with reading or repeating of words more than pseudowords, whereas activation in the anterior putamen was associated with reading of pseudowords <ref type="bibr" target="#b37">(Oberhuber et al. 2013)</ref>, and of low-frequency words <ref type="bibr" target="#b41">(Rao and Singh 2015)</ref>. These effects were observed bilaterally, but were more significant in the left hemisphere. Hence, future studies with larger cohorts are needed to define how damage to different parts of the dorsal striatum affects language recovery and the neural mechanisms underpinning it.</p><p>We described patients' speech impairments early after stroke based on medical notes and retrospective ratings by the patients themselves. Future studies could determine the relationship between speech impairments early after stroke, and functional brain reorganization at the chronic stage, by acquiring standardized behavioral data at the acute stage and following the patients longitudinally.</p><p>Our results are also restricted to those patients who were able to participate in this relatively demanding fMRI study. Future studies, using shorter and simpler experimental tasks (e.g. pre-defined single word responses) can examine if the results obtained here are applicable to patients with more severe aphasic symptoms.</p><p>Future studies are also needed to establish whether the enhanced left parietal activation documented here is beneficial or detrimental to behavioral performance, by applying noninvasive neurostimulation to the area of enhanced activation in recovered patients. In this sense, significantly higher left parietal activation for correct compared with incorrect spoken responses during sentence production, as we have shown here, does seem to suggest that this region may help to compensate for loss of function following damage to the left dorsal striatum and/or other speech production regions. Finally, the direction of functional connectivity between the left striatum and left superior parietal cortex in both neurotypical and patient populations could be assessed using Dynamic Causal Modeling. These sorts of studies may also allow us to infer whether upregulation in the left superior parietal ROI is driven by (i) residual function in the left striatum; or (ii) a neural circuit that is independent of the left striatum.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Summary and conclusions</head><p>We reported on task-dependent abnormal brain activation in a group of patients with focal lesions to the left dorsal striatum. We found higher than normal activation in the left superior parietal lobe in 2 experiments employing different speech production tasks. By examining the variability within the patient group, across patient groups, across different tasks, and in neurotypical participants, we provide evidence that left superior parietal activation is associated with enhanced speech production demands, with sensitivity to the number of words articulated as well as the nature of the task (verbal &gt; nonverbal). Future longitudinal studies can examine how left superior parietal activation in stroke survivors unfolds over time, whether activation is related to recovery and therapy gains, and importantly, the causal effect of this activation. Altogether, our study enhances our understanding of the neural mechanisms that support language processing in challenging conditions, with stroke affecting language processing regions being one such case.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Fig. 1 .</head><label>1</label><figDesc>Fig. 1. Lesions in POI with focal left dorsal striatal damage. Axial slices in MNI space showing lesions of the 5 POI, marked in red on the first slice. Z coordinates (from left to right) = 1, 7, 11, 17. Patient's ID numbers from the PLORAS database are displayed above the images.</figDesc><graphic coords="3,49.83,218.74,240.04,423.64" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Fig. 2 .</head><label>2</label><figDesc>Fig. 2. Lesion locations for the patient controls. Lesion overlap maps of binary lesion images generated by the automated lesion identification software, overlaid on sagittal slices in MNI space. (A) PC-nostr (n = 35); (B) PC-str (n = 31). Each panel displays the left hemisphere on top and the right hemisphere below it. Colors represent the number of patients with a lesion to each voxel, according to the axes below. x coordinates are displayed above the images.</figDesc><graphic coords="4,48.24,52.75,492.01,477.16" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Fig. 3 .</head><label>3</label><figDesc>Fig. 3. Dorsal striatal activation in POI in experiment 1. Thresholded activation during speech production in Experiment 1, displayed within the boundaries of the dorsal striatum bilaterally. Activation (Green) is derived from each participant's first level analysis, for the contrast (3 speech production tasks &gt; rest). Underactivation (red) is derived from second level analyses, for the contrast (NC group &gt; each patient). Activations are presented at a voxel-level statistical threshold of P &lt; 0.05 FWE-corrected across the whole brain, other than: (PS2057 tasks &gt; rest) and (NC &gt; PS2371), which are displayed at a voxel-level statistical threshold of P &lt; 0.001 uncorrected. Patient's ID numbers from the PLORAS database and z coordinates are displayed above the images.</figDesc><graphic coords="10,84.24,54.40,420.01,414.04" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Fig. 4 .</head><label>4</label><figDesc>Fig. 4. Areas of enhanced activation in the left superior parietal cortex. ROI-PAR 1 (POI &gt; NC, for 3 speech production tasks &gt; 2 semantic decision tasks) is shown in yellow, and ROI-PAR 2 (POI &gt; NC, for verbal &gt; nonverbal input) is shown in red. The overlap between the 2 ROIs is shown in orange. The peak coordinate of each ROI (ROI-PAR 1 in the top panel, ROI-PAR 2 in the bottom panel) is marked by a cross on sagittal (left), coronal (middle), and axial (right) slices in MNI space. Clusters of activation are displayed at a voxel-level statistical threshold of P &lt; 0.001 uncorrected. MNI coordinates are displayed above the images.</figDesc><graphic coords="11,60.45,52.06,480.04,385.84" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>Fig. 5 .</head><label>5</label><figDesc>Fig. 5. Inter-subject variability in the parietal ROI for speech production tasks. Individual activation in Experiment 1 (ROI-PAR 1 , top) and Experiment 2 (ROI-PAR 2 , bottom) within the POI, NC, PC-nostr, and PC-str groups.y-axis represents the mean of the principal eigenvariate within a 3-mm radius sphere centred on the peak coordinate (Table3), and averaged across the relevant tasks. Black lines represent the group averages. Red line represents the maximum value in the NC group.</figDesc><graphic coords="13,49.83,52.75,240.04,417.16" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><head>Fig. 6 .</head><label>6</label><figDesc>Fig.6. Task-dependent activations in the parietal ROI. Activation (y axis) for each group of participants (POI, NC, PC) in ROI-PAR 1 for Experiment 1 (top) and ROI-PAR 2 for Experiment 2 (bottom). As PC-nostr and PC-str did not differ in activation in 10 of the 11 overt speech production tasks (exception being PC-nostr &gt; PC-str for verb production), their data were combined (PC). Activation = the mean of the principal eigenvariate within a 3 mm radius sphere centered on the peak coordinates reported in Table3. The box represents the interquartile range (IQR), and the hinges represent the minimum and maximum values (excluding outliers). Stars represent outliers, defined as values that are &gt; 3 times the IQR either above Q3 or below Q1. Full circles represent values which are &gt;1.5 times the IQR. Encircled in red are task specific outliers, see Supplementary Material Section 4. Experiment 1 tasks from left to right are: visual semantic decision (vSem); auditory semantic decision (aSem); naming 2 visual objects (v2Obj); verb production (vVerb); sentence production (vSent). The speech production tasks are purple and the semantic decision tasks are gray. Experiment 2 tasks from left to right are: visual word reading (vW); visual pseudoword reading (vP); visual object naming (vO); visual color naming (vC); auditory word repetition (aW); auditory pseudoword repetition (aP); auditory object naming (aO); auditory humming (aH). Green = visual presentation, blue = auditory presentation, light colors = verbal input, dark colors = nonverbal input, stripes = semantic input, no stripes = nonsemantic input.</figDesc><graphic coords="14,54.21,52.03,480.04,504.88" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1 .</head><label>1</label><figDesc>Demographics and testing details for the POI.</figDesc><table><row><cell>Patient ID</cell><cell>Lesion location</cell><cell>Age at stroke</cell><cell>Sex</cell><cell>Lesion</cell><cell>Stroke to</cell><cell>Stroke to</cell><cell>CAT to fMRI</cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell>volume</cell><cell>CAT</cell><cell>fMRI</cell><cell></cell></row><row><cell>PS0619</cell><cell>L putamen, internal capsule</cell><cell>54</cell><cell>M</cell><cell>45.94</cell><cell>4.5</cell><cell>9.9</cell><cell>5.4</cell></row><row><cell></cell><cell>superior longitudinal fasciculus</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>PS0883</cell><cell>L putamen and part of head of</cell><cell>48</cell><cell>F</cell><cell>9.93</cell><cell>1.7</cell><cell>1.9</cell><cell>0.2</cell></row><row><cell></cell><cell>caudate nucleus</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>PS2057</cell><cell>L putamen</cell><cell>25</cell><cell>M</cell><cell>11.10</cell><cell>21.2</cell><cell>22.9</cell><cell>1.7</cell></row><row><cell>PS2371</cell><cell>L anterior putamen</cell><cell>58</cell><cell>M</cell><cell>6.98</cell><cell>2.8</cell><cell>4.6</cell><cell>1.8</cell></row><row><cell>PS2439</cell><cell>L lateral putamen and body of</cell><cell>68</cell><cell>F</cell><cell>3.76</cell><cell>2.9</cell><cell>4.6</cell><cell>1.7</cell></row><row><cell></cell><cell>caudate nucleus</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_1"><head>Table 2 .</head><label>2</label><figDesc>Demographic and clinical details of the participant groups.</figDesc><table><row><cell>Variable</cell><cell>POI (n</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_2"><head>Table 3 .</head><label>3</label><figDesc>Left superior parietal regions of enhanced activation among POI.</figDesc><table><row><cell>Region</cell><cell>Condition</cell><cell cols="2">Peak coordinates</cell><cell></cell><cell cols="2">Cluster size Z-score</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>x</cell><cell>y</cell><cell>z</cell><cell></cell><cell cols="4">POI &gt; NC POI &gt; PC-nostr POI &gt; PC-str PC &gt; NC</cell></row><row><cell>ROI-PAR 1 (Exp. 1)</cell><cell cols="2">3 speech production tasks &gt; Rest -18</cell><cell>-40</cell><cell>62</cell><cell>53</cell><cell>5.09</cell><cell>3.90</cell><cell>4.19</cell><cell>ns</cell></row><row><cell></cell><cell>3 speech production &gt; 2</cell><cell></cell><cell></cell><cell></cell><cell>64</cell><cell>5.56</cell><cell>4.51</cell><cell>4.43</cell><cell>3.37</cell></row><row><cell></cell><cell>semantic tasks</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>ROI-PAR 1 (Exp. 2)</cell><cell cols="2">8 speech production tasks &gt; Rest -15</cell><cell>-40</cell><cell>74</cell><cell>2</cell><cell>3.22  §</cell><cell>ns</cell><cell>ns</cell><cell>ns</cell></row><row><cell></cell><cell>Verbal input &gt; Rest</cell><cell>-12</cell><cell>-43</cell><cell>74</cell><cell>25</cell><cell>4.76</cell><cell>3.61</cell><cell>3.80</cell><cell>ns</cell></row><row><cell></cell><cell>Verbal &gt; Nonverbal input</cell><cell></cell><cell></cell><cell></cell><cell>16</cell><cell>4.97</cell><cell>4.29</cell><cell>4.78  *</cell><cell>ns</cell></row><row><cell>ROI-PAR 2 (Exp. 2)</cell><cell>Verbal input &gt; Rest</cell><cell>-12</cell><cell>-40</cell><cell>74</cell><cell>101</cell><cell>4.99</cell><cell>3.83</cell><cell>4.09</cell><cell>ns</cell></row><row><cell></cell><cell>Verbal &gt; Nonverbal input</cell><cell>-15</cell><cell>-43</cell><cell>74</cell><cell>25</cell><cell>5.04</cell><cell>4.39</cell><cell>4.87</cell><cell></cell></row></table><note><p>* ns</p><p>Anatomical and statistical details of the left superior parietal ROI where activation for speech production compared with semantic decision was significantly greater for POI than NC in Experiment 1 (ROI-PAR 1 , Exp. 1). The peak left superior parietal activation in Experiment 2 (verbal input tasks, Exp.</p></note></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_3"><head>Table 4 .</head><label>4</label><figDesc>Activation in ROIs among NC.Statistical details of NC activation in left superior parietal cortex (ROI-PAR 1 ), and left dorsal striatum (ROI-dSTR) in Experiments 1 and 2 (Exp. 1, Exp. 2). All Z-scores are significant at a voxel-level threshold of P &lt; 0.05 FWE-corrected for multiple comparisons across the whole brain, except those marked with an asterisk, which were significant at P &lt; 0.001 uncorrected. Peak coordinates are in MNI space; cluster size in number of voxels is reported with a voxel-level statistical threshold of P &lt; 0.001 uncorrected.</figDesc><table><row><cell>Region</cell><cell>Condition</cell><cell cols="2">Peak coordinates</cell><cell></cell><cell>Cluster size</cell><cell>z-score</cell></row><row><cell></cell><cell></cell><cell>x</cell><cell>y</cell><cell>z</cell><cell></cell><cell></cell></row><row><cell>Experiment 1</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>ROI-PAR 1</cell><cell>Speech production &gt; Semantic decision</cell><cell>-18</cell><cell>-37</cell><cell>62</cell><cell>64</cell><cell>7.50</cell></row><row><cell></cell><cell>Sentence production &gt; Naming 2 objects</cell><cell>-27</cell><cell>-40</cell><cell>68</cell><cell>11</cell><cell>4.02  *</cell></row><row><cell></cell><cell>Naming 2 objects &gt; Verb production</cell><cell>-18</cell><cell>-37</cell><cell>56</cell><cell>25</cell><cell>5.32</cell></row><row><cell></cell><cell>Verb production &gt; Semantic decision</cell><cell>-18</cell><cell>-37</cell><cell>65</cell><cell>34</cell><cell>5.29</cell></row><row><cell>ROI-dSTR</cell><cell>Speech production &gt; Semantic decision</cell><cell>-30</cell><cell>-13</cell><cell>-4</cell><cell>392</cell><cell>7.75</cell></row><row><cell></cell><cell>Sentence production &gt; Naming 2 objects</cell><cell>-21</cell><cell>14</cell><cell>-4</cell><cell>9</cell><cell>4.12  *</cell></row><row><cell></cell><cell>Naming 2 objects &gt; Verb production</cell><cell>-21</cell><cell>17</cell><cell>8</cell><cell>160</cell><cell>6.98</cell></row><row><cell></cell><cell>Verb production &gt; Semantic decision</cell><cell>-18</cell><cell>-22</cell><cell>20</cell><cell>80</cell><cell>5.46</cell></row><row><cell></cell><cell></cell><cell>-30</cell><cell>-10</cell><cell>-7</cell><cell>23</cell><cell>5.07</cell></row><row><cell>Experiment 2</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>ROI-PAR 2</cell><cell>8 speech production tasks &gt; Rest</cell><cell>-15</cell><cell>-37</cell><cell>65</cell><cell>6</cell><cell>5.23</cell></row><row><cell>ROI-dSTR</cell><cell>8 speech production tasks &gt; Rest</cell><cell>-21</cell><cell>-1</cell><cell>11</cell><cell>454</cell><cell>8.67</cell></row><row><cell></cell><cell>Verbal input &gt; Rest</cell><cell>-21</cell><cell>5</cell><cell>5</cell><cell>448</cell><cell>8.74</cell></row><row><cell></cell><cell>Verbal &gt; Nonverbal input</cell><cell>-21</cell><cell>5</cell><cell>2</cell><cell>139</cell><cell>6.26</cell></row></table></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p>Downloaded from academic.oup.com/cercor/article/33/7/3437/6664818 by University of Birmingham user on 16 October 2026</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgments</head><p>PLORAS team members contributed to the acquisition and analysis of behavioral data. They include: <rs type="person">Storm Anderson</rs>, <rs type="person">Rachel Bruce</rs>, <rs type="person">Megan Docksey</rs>, <rs type="person">Kate Ledingham</rs>, <rs type="person">Louise Lim</rs>, <rs type="person">Sophie Roberts</rs>, and <rs type="person">Hayley Woodgate</rs>. We are indebted to the patients and their carers for their generous assistance with our research.</p></div>
+			</div>
+			<div type="funding">
+<div><head>Funding</head><p>This work was supported by the <rs type="funder">Wellcome Trust</rs> (grant numbers <rs type="grantNumber">203147/Z/16/Z</rs> and <rs type="grantNumber">205103/Z/16/Z</rs> to CJP); the <rs type="funder">Medical Research Council</rs> (grant number <rs type="grantNumber">MR/M023672/1</rs> to CJP); and the <rs type="funder">Stroke Association</rs> (grant number <rs type="grantNumber">TSA 2014/02</rs> to CJP and DWG).</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_P6fF2dV">
+					<idno type="grant-number">203147/Z/16/Z</idno>
+				</org>
+				<org type="funding" xml:id="_CsQEkzG">
+					<idno type="grant-number">205103/Z/16/Z</idno>
+				</org>
+				<org type="funding" xml:id="_HQtfSfn">
+					<idno type="grant-number">MR/M023672/1</idno>
+				</org>
+				<org type="funding" xml:id="_K6DWydU">
+					<idno type="grant-number">TSA 2014/02</idno>
+				</org>
+			</listOrg>
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Conflict of interest statement: None declared.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Supplementary material</head><p><ref type="url" target="https://academic.oup.com/cercor/article-lookup/doi/10.1093/cercor/bhac282#supplementary-data">Supplementary material</ref> is available at Cerebral Cortex online.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Neural underpinnings for model-oriented therapy of aphasic word production</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Abel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Weiller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Huber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Willmes</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychologia</title>
+		<imprint>
+			<biblScope unit="volume">57</biblScope>
+			<biblScope unit="page" from="154" to="165" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Therapyinduced brain reorganization patterns in aphasia</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Abel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Weiller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Huber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Willmes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Specht</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">138</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="1097" to="1112" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Bilingual aphasia and language control: a follow-up fMRI and intrinsic connectivity study</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Abutalebi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Pad</forename><surname>Rosa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Tettamanti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Green</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">F</forename><surname>Cappa</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Lang</title>
+		<imprint>
+			<biblScope unit="volume">109</biblScope>
+			<biblScope unit="issue">2-3</biblScope>
+			<biblScope unit="page" from="141" to="156" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">IBASPM: toolbox for automatic parcellation of brain structures</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Alemán-Gómez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Melie-García</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Valdés-Hernandez</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">12th Annual Meeting of the Organization for Human Brain Mapping</title>
+		<meeting><address><addrLine>Florence, Italy</addrLine></address></meeting>
+		<imprint>
+			<publisher>NeuroImage</publisher>
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Aphasia after left hemispheric intracerebral hemorrhage</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Alexander</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">R</forename><surname>Loverme</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurology</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page" from="1193" to="1202" />
+			<date type="published" when="1980">1980</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Parallel Organization of Functionally Segregated Circuits Linking Basal Ganglia and Cortex</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">E</forename><surname>Alexander</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">R</forename><surname>Delong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">L</forename><surname>Strick</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Annu Rev Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="357" to="381" />
+			<date type="published" when="1986">1986</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">fMRI investigation of cortical and subcortical networks in the learning of abstract and effector-specific representations of motor sequences</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">S</forename><surname>Bapi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">P</forename><surname>Miyapuram</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">X</forename><surname>Graydon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Doya</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="714" to="727" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Analyzing aphasia data in a multidimensional symptom space</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Bates</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Saygin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Moineau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Marangolo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Pizzamiglio</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Lang</title>
+		<imprint>
+			<biblScope unit="volume">92</biblScope>
+			<biblScope unit="page" from="106" to="116" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">A multisensory cortical network for understanding speech in noise</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">W</forename><surname>Bishop</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Miller</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Cogn Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page" from="1790" to="1804" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Basal ganglia participation in language pathology</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Brunner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">H</forename><surname>Kornhuber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Seemüller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Suger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">W</forename><surname>Wallesch</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Lang</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="281" to="299" />
+			<date type="published" when="1982">1982</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Language disturbances following vascular lesions restricted to the left basal ganglia, thalamus, and white matter</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Colombo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Sorgato</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Scarpa</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychology</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="75" to="80" />
+			<date type="published" when="1989">1989</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Spatial normalization of lesioned brains: performance evaluation and impact on fMRI analyses</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Crinion</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ashburner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Brett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Price</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Friston</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage</title>
+		<imprint>
+			<biblScope unit="volume">37</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="866" to="875" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Subcortical aphasia: distinct profiles following left putaminal hemorrhage</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>D'esposito</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Alexander</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurology</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="38" to="41" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Aphasia with nonhemorrhagic lesions in the basal ganglia and internal capsule</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Damasio</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Damasio</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Rizzo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Varney</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Gersh</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Arch Neurol</title>
+		<imprint>
+			<biblScope unit="volume">39</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="15" to="20" />
+			<date type="published" when="1982">1982</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<monogr>
+		<title level="m" type="main">The changed functional status of the brain was involved in patients with poststroke aphasia: coordinate-based (activation likelihood estimation) meta-analysis</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Du</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>He</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Peng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Yong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Cen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Wang</surname></persName>
+		</author>
+		<imprint/>
+	</monogr>
+	<note>Brain Behav. 2020:10:e01867</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">WordGen: a tool for word selection and nonword generation in Dutch</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Duyck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Desmet</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Lpc</forename><surname>Verbeke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M ;</forename><surname>Brysbaert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">German</forename><surname>English</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">French</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behav Res Methods Instrum Comput</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="488" to="499" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">A databased approach for selecting pre-and intra-operative language mapping tasks</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">O</forename><surname>Ekert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Kirkman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Green</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/fnins.2021.743402</idno>
+		<ptr target="https://doi.org/10.3389/fnins.2021.743402" />
+	</analytic>
+	<monogr>
+		<title level="j">Front Neurosci</title>
+		<imprint>
+			<biblScope unit="page">15</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Contributions of the putamen to cognitive function</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">W</forename><surname>Ell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Helie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Hutchinson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Horizons in neuroscience research</title>
+		<editor>
+			<persName><forename type="first">A</forename><surname>Costa</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">E</forename><surname>Villalba</surname></persName>
+		</editor>
+		<meeting><address><addrLine>Hauppauge, NY</addrLine></address></meeting>
+		<imprint>
+			<publisher>Nova Science Publishers</publisher>
+			<date type="published" when="2011">2011</date>
+			<biblScope unit="page" from="29" to="52" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Lexical access and naming time</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">I</forename><surname>Forster</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Chambers</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Verbal Learning Verbal Behav</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="627" to="635" />
+			<date type="published" when="1973">1973</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Brain damage and cortical compensation in foreign accent syndrome</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Fridriksson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ryalls</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Rorden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">S</forename><surname>Morgan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>George</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">C</forename><surname>Baylis</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurocase</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="319" to="324" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Spatial registration and normalization of images</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ashburner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">D</forename><surname>Frith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J-B</forename><surname>Poline</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Heather</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Rsj</forename><surname>Frackowiak</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hum Brain Mapp</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="165" to="189" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Task-induced brain activity in aphasic stroke patients: what is driving recovery?</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Geranmayeh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Sle</forename><surname>Brownsett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Rjs</forename><surname>Wise</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">137</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="2632" to="2648" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Domaingeneral subregions of the medial prefrontal cortex contribute to recovery of language after stroke</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Geranmayeh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">W</forename><surname>Chau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Rjs</forename><surname>Wise</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Leech</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Hampshire</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page" from="1947" to="1958" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Corticostriatal circuitry</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">N</forename><surname>Haber</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Dialogues Clin Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="7" to="21" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">fMRI of simultaneous interpretation reveals the neural basis of extreme language control</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Hervais-Adelman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Moser-Mercer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Michel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Golestani</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cereb Cortex</title>
+		<imprint>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page" from="4727" to="4739" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">NESSTI: norms for environmental sound stimuli</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Hocking</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Dzafic</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kazovsky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Copland</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS One</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page">73382</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<monogr>
+		<title level="m" type="main">Striatum and language processing: where do we stand?</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Jacquemot</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A-C</forename><surname>Bachoud-Lévi</surname></persName>
+		</author>
+		<idno>Cognition. 2021:213:104785</idno>
+		<imprint/>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">A review of differences between basal ganglia and cerebellar control of movements as revealed by functional imaging studies</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Jueptner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Weiller</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page" from="1437" to="1449" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Subcortical aphasia after stroke</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">K</forename><surname>Kang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">M</forename><surname>Sohn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">K</forename><surname>Han</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">J</forename><surname>Paik</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Ann Rehabil Med</title>
+		<imprint>
+			<biblScope unit="volume">2017</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="725" to="733" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Reorganization of cortical language areas in patients with aphasia: a functional MRI study</title>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">H</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">H</forename><surname>Ko</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">B</forename><surname>Parrish</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">G</forename><surname>Kim</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Yonsei Med J</title>
+		<imprint>
+			<biblScope unit="volume">43</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="441" to="445" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Neural substrates of subcortical aphasia in subacute stroke: voxel-based lesion symptom mapping study</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">C</forename><surname>Jeong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Choi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">S</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">E</forename><surname>Han</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">J</forename><surname>Paik</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurol Sci</title>
+		<imprint>
+			<biblScope unit="volume">2021</biblScope>
+			<biblScope unit="issue">420</biblScope>
+			<biblScope unit="page">117266</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Recovery process and prognosis of aphasic patients with left putaminal hemorrhage: relationship between hematoma type and language modalities</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Komiya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Sakai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Horikoshi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Naganuma</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Stroke Cerebrovasc Dis</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="132" to="142" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Fronto-striatal connections in the human brain: a probabilistic diffusion tractography study</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Leh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ptito</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Chakravarty</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Strafella</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurosci Lett</title>
+		<imprint>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="113" to="118" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Distinct basal ganglia territories are engaged in early and advanced motor sequence learning</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Lehéricy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Benali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Van</forename><surname>De Moortele</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">F</forename><surname>Pélégrini-Issac</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Waechter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Ugurbil</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Doyon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci</title>
+		<imprint>
+			<biblScope unit="issue">35</biblScope>
+			<biblScope unit="page" from="12566" to="12571" />
+			<date type="published" when="2005">2005</date>
+			<pubPlace>U S A.</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">An automated method for neuroanatomic and cytoarchitectonic atlas-based interrogation of fMRI data sets</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Maldjian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Laurienti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Kraft</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Burdette</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="1233" to="1239" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Subcortical aphasia: the core profile of capsulostriatal infarction</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Mega</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Alexander</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurology</title>
+		<imprint>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="1824" to="1829" />
+			<date type="published" when="1994">1994</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Subcortical brain mechanisms in speech and language</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">E</forename><surname>Murdoch</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Folia Phoniatr Logop</title>
+		<imprint>
+			<biblScope unit="volume">53</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="233" to="251" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Functionally distinct contributions of the anterior and posterior putamen during sublexical and lexical reading</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Oberhuber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><forename type="middle">P</forename><surname>Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Tmh</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Prejawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Green</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/fnhum.2013.00787</idno>
+		<ptr target="https://doi.org/10.3389/fnhum.2013.00787" />
+	</analytic>
+	<monogr>
+		<title level="j">Front Hum Neurosci</title>
+		<imprint>
+			<biblScope unit="page">7</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Four functionally distinct regions in the left supramarginal gyrus support word processing</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Oberhuber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Tmh</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Parker</forename><surname>Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Prejawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Green</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Price</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cereb Cortex</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page" from="4212" to="4226" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">The assessment and analysis of handedness: the Edinburgh inventory</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename><surname>Oldfield</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychologia</title>
+		<imprint>
+			<biblScope unit="volume">1971</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="97" to="113" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">The superior parietal lobule of primates: a sensory-motor hub for interaction with the environment</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Passarelli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Gamberini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Fattori</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Integr Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">2021</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="157" to="171" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Visuospatial complexity modulates reading in the brain</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Rao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">C</forename><surname>Singh</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Lang</title>
+		<imprint>
+			<biblScope unit="volume">141</biblScope>
+			<biblScope unit="page" from="50" to="61" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">The role of dominant striatum in language: a study using intraoperative electrical stimulations</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">G</forename><surname>Robles</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Gatignol</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Capelle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Mitchell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Duffau</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurol Neurosurg Psychiatry</title>
+		<imprint>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page" from="940" to="946" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Acute infarction limited to the lenticular nucleus: clinical, etiologic, and topographic features</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Russmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Vingerhoets</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ghika</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Maeder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Bogousslavsky</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Arch Neurol</title>
+		<imprint>
+			<biblScope unit="volume">60</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="351" to="355" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">Orthography and modality influence speech production in adults and children</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Saletta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Goffman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">P</forename><surname>Hogan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Speech Lang Hear Res</title>
+		<imprint>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="1421" to="1435" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Dissociating the semantic function of two neighbouring subregions in the left lateral anterior temporal lobe</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Sanjuán</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Tmh</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Parker</forename><surname>Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">'</forename><forename type="middle">Ō</forename><surname>Prejawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Oberhuber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Guerin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Green</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Price</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychologia</title>
+		<imprint>
+			<biblScope unit="volume">76</biblScope>
+			<biblScope unit="page" from="153" to="162" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Lesion identification using unified segmentation-normalisation models and fuzzy clustering</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ramlackhansingh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Crinion</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="1253" to="1266" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<analytic>
+		<title level="a" type="main">The importance of premotor cortex for supporting speech production after left capsular-putaminal damage</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Bagdasaryan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">E</forename><surname>Jung</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="issue">43</biblScope>
+			<biblScope unit="page" from="14338" to="14348" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<analytic>
+		<title level="a" type="main">The PLORAS database: a data repository for predicting language outcome and recovery after stroke</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Patel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Prejawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ramsden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Selmer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Lim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Browne</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Rae</forename><forename type="middle">J</forename><surname>Haigh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Ezekiel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage</title>
+		<imprint>
+			<biblScope unit="page" from="1208" to="1212" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+	<note>Pt B</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<monogr>
+		<title level="m" type="main">Language networks in aphasia and health: a 1000 participant activation likelihood estimation meta-analysis</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Stefaniak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Rsw</forename><surname>Alyahya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Lambon</forename><surname>Ralph</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename></persName>
+		</author>
+		<idno>NeuroImage. 2021:233:117960</idno>
+		<imprint/>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b50">
+	<analytic>
+		<title level="a" type="main">The multidimensional nature of aphasia recovery post-stroke</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Stefaniak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Geranmayeh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Lambon</forename><surname>Ralph</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">2022</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="1354" to="1367" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b51">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">K</forename><surname>Swinburn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Porter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Howard</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="s">Comprehensive aphasia test. East Sussex</title>
+		<imprint>
+			<date type="published" when="2004">2004</date>
+			<publisher>Psychology Press</publisher>
+			<pubPlace>UK</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b52">
+	<analytic>
+		<title level="a" type="main">Basal ganglia and language: phonology modulates dopaminergic release</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Tettamanti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Moro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Messa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Moresco</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Rizzo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Carpinelli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Matarrese</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Fazio</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Perani</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroreport</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="397" to="401" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b53">
+	<analytic>
+		<title level="a" type="main">Basal ganglia structures differentially contribute to verbal fluency: evidence from human immunodeficiency virus (HIV)-infected adults</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Thames</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Foley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Wright</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Panos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ettenhofer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ramezani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Streiff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>El-Saden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Goodwin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">Y</forename><surname>Bookheimer</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychologia</title>
+		<imprint>
+			<biblScope unit="volume">50</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="390" to="395" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b54">
+	<analytic>
+		<title level="a" type="main">Cognitive and motor functioning in a patient with selective infarction of the left basal ganglia: evidence for decreased non-routine response selection and performance</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">K</forename><surname>Troyer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Black</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Armilio</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Moscovitch</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychologia</title>
+		<imprint>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page" from="902" to="911" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b55">
+	<analytic>
+		<title level="a" type="main">The importance of distributed sampling in blocked functional magnetic resonance imaging designs</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Veltman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mechelli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="1203" to="1206" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b56">
+	<analytic>
+		<title level="a" type="main">The role of the putamen in language: a meta-analytic connectivity modeling study</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Viñas-Guasch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">J</forename><surname>Wu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Struct Funct</title>
+		<imprint>
+			<biblScope unit="volume">222</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page" from="3991" to="4004" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b57">
+	<analytic>
+		<title level="a" type="main">The influence of phonological similarity neighborhoods on speech production</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Vitevitch</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Exp Psychol Learn Mem Cogn</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="735" to="747" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b58">
+	<analytic>
+		<title level="a" type="main">Lesions of the basal ganglia, thalamus, and deep white matter: differential effects on language functions</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">W</forename><surname>Wallesch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">H</forename><surname>Kornhuber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Brunner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Kunz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Hollerbach</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Suger</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Lang</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="286" to="304" />
+			<date type="published" when="1983">1983</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

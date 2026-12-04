@@ -1,0 +1,915 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">A tutorial on group effective connectivity analysis, part 2: second level analysis with PEB</title>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">Peter</forename><surname>Zeidman</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<address>
+									<addrLine>12 Queen Square London</addrLine>
+									<postCode>WC1N 3AR</postCode>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Amirhossein</forename><surname>Jafarian</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<address>
+									<addrLine>12 Queen Square London</addrLine>
+									<postCode>WC1N 3AR</postCode>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Mohamed</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="laboratory">Cognitive Neuroimaging Unit, ECAE</orgName>
+								<address>
+									<region>Abu Dhabi</region>
+									<country key="AE">UAE</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Vladimir</forename><surname>Litvak</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<address>
+									<addrLine>12 Queen Square London</addrLine>
+									<postCode>WC1N 3AR</postCode>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Hayriye</forename><surname>Cagnan</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="department">Nuffield Department of Clinical Neurosciences Level</orgName>
+								<address>
+									<addrLine>6 West Wing John Radcliffe Hospital Oxford</addrLine>
+									<postCode>OX3 9DU</postCode>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Cathy</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<address>
+									<addrLine>12 Queen Square London</addrLine>
+									<postCode>WC1N 3AR</postCode>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Karl</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<address>
+									<addrLine>12 Queen Square London</addrLine>
+									<postCode>WC1N 3AR</postCode>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">A tutorial on group effective connectivity analysis, part 2: second level analysis with PEB</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date/>
+						</imprint>
+					</monogr>
+					<idno type="MD5">A0EBEF5F7193AB60951AC036CC006054</idno>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-10-16T13:55+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>This tutorial provides a worked example of using Dynamic Causal Modelling (DCM) and Parametric Empirical Bayes (PEB) to characterise inter-subject variability in neural circuitry (effective connectivity). This involves specifying a hierarchical model with two or more levels. At the first level, state space models (DCMs) are used to infer the effective connectivity that best explains a subject's neuroimaging timeseries (e.g. fMRI, MEG, EEG). Subject-specific connectivity parameters are then taken to the group level, where they are modelled using a General Linear Model (GLM) that partitions between-subject variability into designed effects and additive random effects. The ensuing (Bayesian) hierarchical model conveys both the estimated connection strengths and their uncertainty (i.e., posterior covariance) from the subject to the group level; enabling hypotheses to be tested about the commonalities and differences across subjects. This approach can also finesse parameter estimation at the subject level, by using the group-level parameters as empirical priors. We walk through this approach in detail, using data from a published fMRI experiment that characterised individual differences in hemispheric lateralization in a semantic processing task. The preliminary subject specific DCM analysis is covered in detail in a companion paper. This tutorial is accompanied by the example dataset and step-by-step instructions to reproduce the analyses.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1">Introduction</head><p>Neuroimaging studies typically have a hierarchical form. At the first (within subject) level, the neural responses of individual subjects are inferred from measurements (e.g. fMRI, EEG, MEG) by specifying and fitting suitable models. The ensuing model parameters are then taken to the second (between subject) level, where the commonalities and differences across subjects are assessed. There may be further levels of the hierarchy; for example, each group of subjects may have been sampled from different populations. This naturally suggests the use of a hierarchical model that links individual subjects to the population(s) from which they were sampled. In this paper, we address the practicalities of hierarchical modelling in brain connectivity studies.</p><p>Dynamic Causal Modelling (DCM) is the predominant analysis framework for inferring effective connectivity; namely, the directed causal influences among neural populations that mediate an effect of one population on another <ref type="bibr" target="#b6">(Friston et al., 2003)</ref>. In this context, a model is a set of differential equations that describe the transformations from experimental stimulation through neural activity to observed data. The model has parameters, such as the strength of particular neural connections, which are estimated from the data using a Bayesian (probabilistic) method called Variational Laplace <ref type="bibr" target="#b4">(Friston et al., 2007)</ref>. This provides a probability density over the possible values of the parameters (e.g., connection strengths), as well as a score for the quality of the model, called the log-evidence or (negative) variational free energy.</p><p>Having inferred every subject's connectivity strengths, the next challenge is how to quantify the commonalities and differences across subjects. For example, one may wish to test for differences between a patient group and a control group, or investigate whether the dose of a drug alters certain connections, or whether there is a relationship between connection strengths and behavioural measures.</p><p>To enable these kinds of hypotheses to be tested efficiently, DCM was recently supplemented with a hierarchical model over parameters, using the Parametric Empirical Bayes (PEB) framework <ref type="bibr" target="#b7">(Friston et al., 2016)</ref>. Readers familiar with mass-univariate analysis in neuroimaging (Statistical Parametric Mapping, SPM) will be accustomed to the 'summary statistic' approach, which begins with quantifying effects at the first or within-subject level, followed by a second level analysis to test whether these effects are conserved over subjects. The PEB framework enables a similar workflow for DCM, illustrated schematically in Figure <ref type="figure" target="#fig_0">1</ref> in the context of the example fMRI experiment presented here. A DCM is specified for each subject and DCM parameters are estimated from the data (Figure <ref type="figure" target="#fig_0">1</ref>, bottom). The parameters of interest are then collated and modelled at the second level using a General Linear Model (GLM), and any unexplained between-subject variability is captured by a covariance component model.</p><p>Therefore, individual differences in connection strengths are decomposed into hypothesised group-level effects, plus any unexplained random effects (RFX), illustrated in Figure <ref type="figure" target="#fig_0">1</ref>  <ref type="bibr">(top)</ref>. Having estimated the group-level parameters (e.g., group-average connection strengths), hypotheses can be tested by comparing the evidence for different mixtures of these parameters -a process referred to as Bayesian model comparison. In this tutorial, we only introduce Bayesian model comparison at the point at which a hypothesis is tested. In group studies, the hypothesis is, by definition, about between subject effects (as opposed to which DCM best accounts for subject specific data). Our focus is therefore on comparing different models of between-subject effects on (condition specific changes in) within-subject connectivity. A simple alternative to using parametric empirical Bayes is to take the estimated connectivity parameters from all subjects and run classical statistics such as ANCOVA or MANCOVA. However, the PEB framework offers a number of advantages over this. As illustrated in Figure <ref type="figure" target="#fig_0">1</ref>, estimated parameters in DCM are probability densities. Taking just the expected values (peaks) from the probability density would ignore the estimated covariance (uncertainty) of the parameters. By contrast, the PEB framework takes both the expected values and the covariance of the parameters to the group level. A useful implication is that more precise parameter estimates will have greater influence on the group-level result, so subjects with noisy data and uncertain parameter estimates will be down-weighted. Additionally, each level of the hierarchy places constraints on the level below, expressing the prior belief that it would be surprising if any individual subject had radically different connectivity than the rest of the group, beyond those sources of between-subject variability modelled explicitly. This can give improved parameter estimates at the single subject level, which could be important in settings where precise inferences about individual subjects are needed (e.g., when identifying potential biomarkers).</p><p>The PEB framework may be contrasted with an established approach for group-level modelling of effective connectivity; namely, Random Effects Bayesian Model Selection (RFX BMS), introduced in <ref type="bibr" target="#b23">Stephan et al. (2009)</ref>. With RFX BMS, multiple DCMs are specified per subject, where each DCM corresponds to one hypothesis about the network architecture. These DCMs are fitted to each subject's data. A hierarchical model is then defined, which estimates the relative probability that any randomly selected person from the population would have had their data generated by each DCM. The 'random effect' in this context is which model generated each subject's data; i.e., some subjects may have had their data generated by model 1, others by model 2, etc. This sort of random effect on models may be particularly appropriate when subjects vary in their neural architecture in terms of the presence or absence of particular connections; for example, when testing for functional dysconnections in schizophrenia <ref type="bibr" target="#b5">(Friston, 1998)</ref>. The RFX BMS method has also benefited from extensive validation <ref type="bibr" target="#b20">(Rigoux et al., 2014)</ref>.</p><p>The PEB approach differs fundamentally, in that is a hierarchical model with random effects on parameters rather than models. In other words, it assumes that all subjects have the same basic architecture but differ in terms of the strengths of connections within that architecture. Only one DCM is specified per subject and the estimated parameters are taken to the group level, where hypotheses about these between subject differences are tested. With this approach, parameters may be treated as 'fixed effects' or 'random effects' (i.e., sampled from a wider population) by setting appropriate priors on between-subject variability in the hierarchical model. Unlike the BMS RFX approach, hypothesised between-subject effects can be continuous behavioural or clinical measures (e.g., a brain lateralisation index -LI -in this study), rather than the presence or absence of connections. Also, by comparing the free energy of group-level PEB models, hypotheses can be tested in terms of different mixtures of first level effects (connections) and second level effects (covariates), affording a flexibility in the questions that can be addressed. Crucially, by only inverting one 'full' DCM per subject in the PEB approach -rather than multiple DCMs per subject -one does not run into the problem of different DCMs falling into different local optima -a particular problem for neural mass models used with electrophysiological data.</p><p>To illustrate PEB in this setting, we analysed data from a previously published fMRI study on the lateralisation of semantic processing, using DCM and PEB. The first level DCM analysis is described in the first part of the tutorial (please see companion paper), which focused on the specifics of fMRI data analysis. Here, we address the more generic issue of how to model commonalities and differences among subjects in effective connectivity at the group level, regardless of the imaging modality. After introducing the example dataset, we describe the specification of a PEB model and demonstrate testing hypotheses using Bayesian Model Reduction (BMR) -a particularly efficient form of Bayesian model selection. We conclude by illustrating how predictive validity can be assessed using cross-validation. The example dataset and a step-by-step guide to running these analyses are available from <ref type="url" target="https://github.com/pzeidman/dcm-peb-example">https://github.com/pzeidman/dcm-peb-example</ref> .</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2">Notation</head><p>Vectors are denoted by lower case letters in bold italics (𝒂) and matrices by upper case letters in bold italics (𝑨). Other variables and function names are written in plain italics (𝑓). The dot symbol (⋅) on its own means multiplication and when positioned above a variable (e.g. 𝑧) denotes the derivative of a variable with respect to time. An element in row 𝑚 and column 𝑛 of matrix 𝑨 is denoted by 𝑨 𝒎𝒏 . All variables and their dimensions are listed in Table <ref type="table" target="#tab_0">1</ref>. To help associate methods with their implementation in the SPM software (<ref type="url" target="http://www.fil.ion.ucl.ac.uk/spm/software/">http://www.fil.ion.ucl.ac.uk/spm/software/</ref>), MATLAB function names are provided in bold text, such as (spm_dcm_fit.m).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3">Experimental design</head><p>We used data from a previously published fMRI experiment on language lateralisation with 60 subjects <ref type="bibr" target="#b22">(Seghier et al., 2011)</ref>. To recap, this experiment investigated how the left and right frontal lobes interact during semantic (relative to perceptual) processing of words. While language is typically thought to be left lateralised, the right hemisphere also responds in language tasks, and this experiment focussed on individual differences in the degree of lateralisation. At the within-subject level, it was a balanced 2x2 factorial design with factors: stimulus type (Words or Pictures) and task (Semantic or Perceptual matching). There was also a single factor at the between-subject level: Laterality Index (LI). This is a measure of functional brain asymmetry, derived from the number of activated voxels in each hemisphere in an initial SPM analysis. A positive LI (towards +1) indicated left hemisphere dominance, whereas a negative LI (towards -1) indicated right hemisphere dominance. The main question addressed by this experiment was: what neural circuitry underlies individual differences in LI?</p><p>Analysing a group connectivity study begins by identifying which effects would be expected to occur at the within-subject level, and which would be expected at the between-subject level. Typically, withinsubject effects consist of one measurement per trial, whereas between-subject effects consist of one measurement per subject. Here, the effects of words and pictures were at the within-subject level, so we included these in each subject's first level General Linear Model (GLM) and subsequent DCM, whereas LI was a between-subject measure, so we only introduced it in the second level PEB analysis. Other factors of no interest (e.g., age, gender, and handedness) were also included at the between-subjects level.</p><p>As detailed in the next section, fitting DCMs to the fMRI data provided us with estimates of parameters of interest per subject: the effects of words and pictures on the inhibitory self-connections in: 1) left ventral frontal, lvF, 2) left dorsal frontal, ldF, 3) right ventral frontal, rvF and 4) right dorsal frontal, rdF cortex.</p><p>Here, we asked which mixtures of these eight parameters best explained the commonalities across subjects, and which best explained individual differences due to LI. We hypothesised that the commonalities across subjects, and the LI differences, could be expressed in:</p><p>1. the network's response to pictures and / or words, 2. the network's response in dorsal and / or ventral regions, 3. the network's response in left and / or right hemisphere regions. These hypotheses formed independent factors in our analysis, and we will detail the specification and comparison of group level models that varied across these factors (Figure <ref type="figure" target="#fig_1">2</ref>). We will also illustrate the comparison of group level models in a less constrained manner, using an automatic search of the hypothesis or model space. First, we will briefly reprise the first level DCM analysis, which quantified the effects of pictures and words on each connection for each subject. The red curved lines indicate inhibitory self -connections that were allowed to be modulated by the task. Models varied according to the three factors shown. Additionally, a 'null' model (not shown) was specified with no modulation to serve as a baseline. This gave rise to 3 × 3 × 3 + 1 = 28 models.</p><p>4 First level analysis: DCM Our connectivity analysis began by specifying one DCM for fMRI model for each subject (Figure <ref type="figure" target="#fig_0">1</ref>, bottom). Here, we focussed on the subset of parameters from these models that quantified the change in each brain region's inhibitory self-connection due to words and pictures (matrix 𝑩 in the DCM neural model). These parameters had values greater than zero if there was an increase in self-inhibition due to the stimuli, and so a reduction in sensitivity to inputs from the rest of the network. They had values less than zero if there was a reduction in self-inhibition (i.e., disinhibition) due to the stimuli, thus increasing sensitivity to inputs from the network. We shall write these parameters of interest as 𝜽 𝒊 (𝟏) for subject 𝑖,</p><p>where the superscript number 1 indicates the first level of analysis.</p><p>We then inverted each subject's DCM. This involves finding the (posterior density over) parameters that maximises a score for the model, called (negative) variational free energy 𝐹 (1) . This approximates (a lower bound on) the log model evidence ln 𝑝(𝒀 𝒊 |𝑚), which is the log of the probability of having observed the data 𝒀 𝒊 given the model 𝑚. In short, Bayesian model inversion provides an estimate of log evidence and a multivariate normal probability density over the parameters:</p><formula xml:id="formula_0">𝑝(𝜽 𝒊 (𝟏) |𝒀 𝒊 ) ∼ 𝑁(𝝁 𝒊 , 𝚺 𝒊 )</formula><p>1.</p><p>where 𝝁 𝒊 is a vector of the expected values of the parameters (e.g., the connection strengths) and 𝚺 𝒊 is their posterior covariance matrix. Elements on the leading diagonal of 𝚺 𝒊 are the posterior variance (uncertainty) of each parameter and the off-diagonal elements are their corresponding covariance.</p><p>The estimation scheme, called variational Laplace <ref type="bibr" target="#b4">(Friston et al., 2007)</ref>, tunes the parameters (e.g. connection strengths) with the objective of making the predicted neuroimaging timeseries match the observed timeseries as closely as possible (maximising accuracy), while penalizing movement of the parameters away from their prior values (minimizing complexity). The ideal compromise between accuracy and complexity maximises the free energy 𝐹 (1) . However, this process inherently involves uncertainty: multiple settings of the parameters could provide similarly good explanations for the data.</p><p>Furthermore, there will typically be some collinearity between the parameters, meaning their effect on the predicted timeseries cannot be disambiguated. DCM quantifies this uncertainty by returning a full probability density over the parameters -both their expected values and covariance -as defined in Equation 1.</p><p>Having inverted each subject's DCM, we ran a PEB analysis (spm_dcm_peb.m). The first step is to collate the parameter estimates of interest from all subjects 𝜽 (𝟏) . There were two quantities from each subject:</p><p>the expected values the parameters 𝝁 (𝟏) = [𝝁 𝟏 (𝟏) , … , 𝝁 𝑵 (𝟏) ] 𝑇 and their covariance matrices 𝚺 (𝟏) = (𝚺 𝟏 (𝟏) , … , 𝚺 𝐍 (𝟏) ). By only taking parameters to the group level that are needed to test hypotheses, we can ensure an efficient testing of model's or hypotheses about group effects. For example, a priori, we expect laterality to effect differences in neuronal coupling -but not haemodynamics. This means evidence for an effect of lateralisation from neuronal parameters may be confounded by including haemodynamic parameters; especially in the presence of collinearity or conditional dependence. Effectively, parameters not included in the group level analysis (e.g. related to haemodynamics), are treated as fixed effectsmeaning they are not treated as if they are sampled from a wider population -and are therefore released from the constraint of being concentrated around some group mean.</p><p>5 Second level analysis: Parametric Empirical Bayes (PEB)</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.1">Theory</head><p>In this section, we offer a brief overview of the theory behind the PEB framework, before illustrating its application to the example dataset. The framework specifies a hierarchical statistical model of connectivity parameters:</p><formula xml:id="formula_1">𝜽 (𝟐) = 𝜼 + 𝝐 (𝟑) 𝜽 (𝟏) = 𝐗𝛉 (𝟐) + 𝝐 (𝟐) 𝒚 𝒊 = Γ i (𝜽 𝒊 (𝟏) ) + 𝐗 𝟎 𝛃 𝐢 + 𝝐 𝒊 (𝟏)</formula></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>2.</head><p>Starting with the last line of Equation <ref type="formula">2</ref>, the observed neuroimaging data 𝐲 𝐢 for subject 𝑖 are modelled as having been generated by a DCM (or by any nonlinear model) -denoted by Γ i -with parameters 𝜽 𝒊 (𝟏) .</p><p>Any known uninteresting effects, such as the mean of the signal, are modelled by a GLM with design matrix 𝐗 𝟎 and parameters 𝛃 𝐢 . The observation noise is modelled as residuals 𝝐 𝒊 (𝟏) . The second line of Equation <ref type="formula">2</ref>is the second level of the PEB model. It says that the vector of all subjects' neural parameters 𝜽 (𝟏) , ordered by subject and then by parameter, can be described by a GLM with design matrix 𝑿 and group-level parameters 𝜽 (𝟐) .</p><p>The group-level design matrix 𝑿 encodes the hypothesised sources of variation across subjects, with one column for each experimental effect (called regressors or covariates). For every column in the design matrix there is a corresponding entry in parameter vector 𝜽 (𝟐) which is estimated from the data. Each of these parameters is the group-level effect of one covariate (e.g. LI, handedness or gender) on one connection. Any differences between subjects not captured by this model are defined as zero-mean (I.I.D.) additive noise 𝝐 (𝟐) . These are the random effects (RFX). In other words, from the point of view of a generative model, to generate a single subject's data, one would first sample a parameter vector from the prior distribution (level 3), and add a random effect for this subject (level 2). Finally, one would generate data using the DCM and add some observation noise (level 1). More levels could be added to the hierarchy; for example, to model nested groups of subjects. However, Equation 2 stops at two levels and specifies that parameters 𝜽 (𝟐) would have fixed prior expected value 𝜼 and residuals 𝝐 (𝟑) , expressed in the first line of Equation 2. In summary, this hierarchical model partitions the variability in connectivity parameters across subjects into hypothesized group-level effects 𝑿𝜽 (𝟐) and uninteresting betweensubject variability 𝝐 (𝟐) .</p><p>To turn this into a statistical (i.e. probabilistic) model, we first define the probability density over the error terms:</p><formula xml:id="formula_2">𝝐 𝒊 (𝟏) ~𝑁(𝟎, 𝚺 𝒊 (𝟏) ) 𝝐 (𝟐) ~𝑁(𝟎, 𝚺 (𝟐) ) 𝝐 (𝟑) ~𝑁(𝟎, 𝚺 (𝟑) )</formula></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>3.</head><p>Where the covariance matrices 𝚺 𝒊 (𝟏) , 𝚺 (𝟐) and 𝚺 (𝟑) are I.I.D. and define the zero-mean additive noise at each level of the hierarchy. The model can then be written in terms of probability densities:</p><formula xml:id="formula_3">P(𝐘, 𝛉 (𝟏) , 𝛉 (𝟐) ) = ∑ ln 𝑝(𝒚 𝒊 |𝜽 (𝟏) ) ⏟ 1st level + 𝑖 ln 𝑝(𝜽 (𝟏) |𝜽 (𝟐) ) ⏟ 2nd level + ln 𝑝(𝜽 (𝟐) ) ⏟ Group priors 𝑝(𝜽 (𝟐) ) = 𝑁(𝜼, 𝚺 (𝟑) ) 𝑝(𝜽 (𝟏) |𝜽 (𝟐) ) = 𝑁(𝐗𝛉 (𝟐) , 𝚺 (𝟐) ) 𝑝(𝒚 𝒊 |𝜽 𝒊 (𝟏) ) = 𝑁(Γ i (𝜽 𝒊 (𝟏) ), 𝚺 𝐢 (𝟏) )</formula></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>4.</head><p>Equation 4 specifies the joint probability of all three quantities of interest; namely, data from all subjects 𝒀, the DCM parameters of all subjects 𝜽 (𝟏) and the group-level parameters 𝜽 (𝟐) . The last equality states that the timeseries for subject 𝑖 is generated by their DCM, with covariance (uncertainty) determined by their observation noise. The penultimate equality links the neural parameters of the individual subjects to group-level effects, and the second equality defines the priors on the group-level parameters. Each level acts as a constraint on the level below -meaning that group level parameters constrain the estimates of the individual subjects.</p><p>Configuring the PEB model for an experiment only requires specifying the second level design matrix 𝑿, detailed in the next section. The software provides default prior probability densities for the betweensubject variability 𝚺 (𝟐) and the second level neural parameters 𝜽 (𝟐) . In brief, the priors used for inverting subject-specific DCMs are used as the prior variance around the group mean, while random effects at the between subject level are set to 1/16 of this variance. This assumes that people only acquire data from multiple subjects when the random effects from subject to subject are less than (i.e., have a quarter of the standard deviation) the range of values that one expects a priori. For details, please see Appendix 1: PEB connectivity priors specification and Appendix 2: PEB random effects specification.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.2">PEB: Design matrix specification</head><p>The group-level design matrix 𝑿 defines the hypotheses about between-subject variability. It is specified An important decision -when preparing the between-subjects design matrix -is whether to mean-centre regressors which follow the (first) constant term. If they are mean-centred, then the first regressor (the column of ones) would correspond to the mean (changes in) connectivity over subjects, and the between-subject effects would add to or subtract from this. If they were not mean-centred, then the first regressor would correspond to the baseline or intercept of the model. Here, we mean-centred, endowing the first regressor with the interpretation of the group mean connectivity.</p><p>The within-subjects design matrix (Figure <ref type="figure" target="#fig_4">3</ref>, middle) defines which DCM connectivity parameters can receive between-subject effects (via setting each element on the leading diagonal to 1 or 0). We wanted all between-subjects effects to have the potential to influence all DCM parameters of interest, so we set this to be the identity matrix (ones on the leading diagonal, zeros elsewhere). Here, this corresponds to the effects of pictures on each of the four regions, followed by the effects of words on each of the four regions. The two parts of the design matrix are combined by the software (spm_dcm_peb.m) according to:</p><formula xml:id="formula_4">𝑿 = 𝑿 𝑩 ⊗ 𝑿 𝑾</formula></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>5.</head><p>Where ⊗ is the Kronecker tensor product, which replicates matrix 𝑿 𝑾 for each element of 𝑿 𝑩 . This is a subtle aspect of PEB that makes things slightly more complicated than simply modelling experimental effects on some response variable. Here, we have to specify what the experimental (between-subject) effects actually acts upon; namely, which (within-subject) parameters. For example, the effect of laterality may be expressed in all connectivity parameters -or just one parameter. By default, the software assumes that every experimental (between-subject) effect can be expressed on every (withinsubject) parameter.</p><p>A part of the resulting design matrix 𝑿 is shown in Figure  Middle: the within-subjects design matrix, where the diagonal encodes which DCM parameters receive group-level effects. This was set to the identity matrix to include all between-subject effects on all DCM parameters. Right: The resulting design matrix, computed according to Equation 5. Each row corresponds to one DCM parameter from one subject and each column corresponds to one group-level effect (e.g. gender) on one DCM parameter. For display purposes only, the regressors were z-scored and thresholded to produce colours in a consistent range.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.3">PEB: Model estimation</head><p>Having specified the design matrix one can now invert the PEB model, which furnishes two useful quantities: the estimated group-level parameters and the group-level free energy. The parameter estimates correspond to a multivariate Gaussian density:</p><formula xml:id="formula_5">𝑝(𝜽 (𝟐) |𝒀)~𝑁(𝒎 𝜽 (𝟐) , 𝐒 𝜽 (𝟐) )</formula></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>6.</head><p>Where vector 𝒎 𝜽 (𝟐) are the estimated betas or weights on the covariates in the design matrix 𝑿 and the covariance matrix 𝐒 𝜽 (𝟐) specifies uncertainty over these weights. (This should not be confused with 𝚺 (𝟐) in Equation <ref type="formula">3</ref>, which specifies the between-subject variability.)</p><p>Figure <ref type="figure" target="#fig_5">4</ref> (left) shows the estimated second level parameters pertaining to the effects of interest; namely, the group average and the effect of LI (spm_dcm_peb_review.m). The heights of the bars are 𝒎 𝜽 (𝟐) in Equation <ref type="formula">6</ref>and the error bars were computed from the leading diagonal of covariance matrix 𝐒 𝜽 (𝟐) .</p><p>Parameters 1-8 are the commonalities (group average connectivity parameters) across all subjects and parameters 9-16 are the differences in connectivity due to LI score. Each parameter quantifies the change in an inhibitory self-connection due to words or pictures.</p><p>To focus on a specific example -which will be relevant to the analyses which follow -consider the DCM parameter quantifying the effect of words on the inhibitory self-connection of region rdF. This was represented by two PEB GLM parameters, indicated in Figure <ref type="figure" target="#fig_5">4</ref> (left) with dashed lines. Parameter number eight is the average effect of words on rdF across subjects and parameter number 16 is the difference in this effect between subjects due to LI. From this plot, we can see that words increased region rdF's inhibitory self-connection. The effect size was 0.41 in the units of the underlying DCM.</p><p>Parameter number 16 shows that the effect of words on rdF also correlated positively with LI score. The effect size was 1.79, meaning that the contribution of LI was to increase the rdF self-connection by 1.79 times the LI score. Note that these are just unstandardized effects sizes; to formally test hypotheses about where laterality effects are manifest, model comparisons are required, which we will return to shortly. Figure <ref type="figure" target="#fig_5">4</ref> (right) shows the estimated between-subject variability (i.e., random effects) of the eight DCM connectivity parameters, corresponding to the leading diagonal of matrix 𝚺 (𝟐) in Equation <ref type="formula">3</ref>. Inversion of the full PEB model also returned a score for its quality -the (negative) variational free energy 𝐹 (2) -which approximates the log model evidence:</p><formula xml:id="formula_6">𝐹 (2) ≈ ln 𝑝(𝒀|𝑚)</formula></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>7.</head><p>This is the log of the probability of observing the neuroimaging data (from all subjects) given the entire hierarchical model 𝑚. Note there is a distinction between the free energy at the first level (relating to individual subjects' DCMs) and the second level (relating to the entire group and our model of between subject effects). At the first level, the free energy of a DCM is its accuracy minus its complexity; where complexity is the difference (KL-divergence) between the estimated parameters and the priors. At the second level, the free energy is the sum of all subjects' DCMs accuracies, minus the complexity induced by fitting the DCMs and the second-level GLM (see Equation <ref type="formula">10 of Friston et al. (2016)</ref>). By comparing the free energy of PEB models -with different sets of GLM parameters switched on and off -and selecting the PEB models with the greatest free energy, one can now find the optimal explanation for the dataset as a whole.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.4">Inference: Comparing reduced PEB models</head><p>Having estimated the parameters 𝜽 (𝟐) of the group-level GLM, we next test hypotheses, finding out whether there is an effect of laterality and, if so, where it is expressed. In the PEB framework, this is done by comparing the evidence for reduced GLMs that have certain combinations of parameters 'switched off' (fixed at their prior expectation of zero). Comparing full and reduced models in this way is conceptually similar to performing an F-test in classical statistics. In practice, the evidence and parameters of the reduced models can be derived analytically from the full model in a matter of milliseconds, using a procedure referred to as Bayesian Model Reduction (BMR, see Appendix 3: Bayesian</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Model Comparison and Reduction).</head><p>We defined a set of candidate models to identify the best explanation for the commonalities across subjects and the best explanation for the LI differences, in terms of the three experimental factors defined above (Figure <ref type="figure" target="#fig_1">2</ref>). Each factor had three levels, plus a null hypothesis, necessitating 3 × 3 × 3 + 1 = 28 candidate models to evaluate all combinations of the factors, shown schematically in Figure <ref type="figure" target="#fig_6">5A</ref>.</p><p>This is referred to as a factorial model space, because each of the three factors can be imagined as an axis on a graph, with each of the models situated somewhere in the space formed by those axes.</p><p>We asked which of the 28 models (patterns of switched on / switched off parameters) was the best explanation for the commonalities across subjects and which was the best explanation for the LI differences. This meant comparing the evidence for a total of 28 × 28 = 784 reduced GLMs (spm_dcm_peb_bmc.m). Figure <ref type="figure" target="#fig_6">5B</ref> shows the resulting matrix 𝑷 of posterior probabilities, where element 𝑃 𝑖,𝑗 is the probability of the GLM that had its commonalities parameters configured according to model 𝑖 and its LI parameters configured according to model 𝑗. It is clear from Figure <ref type="figure" target="#fig_6">5B</ref> that one GLM stood out (56% posterior probability). Its commonalities parameters were deployed according to model 4 and its LI parameters were deployed according to model 15. This result is shown more clearly by marginalising (summing) over the columns and rows and re-normalising, to give the probability for each model of the commonalities (Figure <ref type="figure" target="#fig_6">5C</ref>) and LI differences (Figure <ref type="figure" target="#fig_6">5D</ref>). Model 4, which was the best explanation for the commonalities across subjects, had modulation by words and pictures in dorsal regions (Figure <ref type="figure" target="#fig_6">5E</ref>). Model 15, which was the best explanation for the differences across subjects due to LI, had words specifically modulating the self-connection of rdF (Figure <ref type="figure" target="#fig_6">5F</ref>).</p><p>Despite the relatively strong probability for these two models, no single model could be described as an overall winner (&gt; 95% probability), which is unsurprising given the large number of models. To summarise the parameters across all models, we computed the Bayesian Model Average (BMA). This is the average of the parameters from different models, weighted by the models' posterior probabilities <ref type="bibr" target="#b8">(Hoeting et al., 1999;</ref><ref type="bibr" target="#b14">Penny et al., 2006)</ref>. The averaged parameters are shown in Figure <ref type="figure" target="#fig_6">5G</ref> and the values are listed in Table <ref type="table" target="#tab_1">2</ref>. To focus our analysis on just those parameters that had the greatest evidence of being non-zero, we thresholded the BMA to only include parameters that had a 95% posterior probability of being present vs absent (this thresholding based on the free energy is detailed in Appendix 3). As illustrated in Figure <ref type="figure" target="#fig_6">5H</ref>, in common across subjects, pictures increased self-inhibition in region ldF and dis-inhibited rdF; shifting the balance of activation towards the right hemisphere with no differences across subjects due to LI score. By contrast, words increased self-inhibition in rdF, which was further increased in subjects with more positive LI scores; i.e. with greater left-lateralisation of brain responses. We may conclude, therefore, that individual differences in LI score could be explained by differences in the gain or excitability of region rdF, when presented with words. Average (BMA) of the parameters over all models. H. The BMA thresholded at posterior probability &gt; 95% for clarity. The schematic illustrates the parameters which survived thresholding. P=Pictures, W=Words, LI=Laterality Index</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.5">Inference: family analysis</head><p>In the model comparison above, there were three factors with three levels each, plus a 'null' model, giving 3 × 3 × 3 + 1 = 28 models of the commonalities across subjects and 28 models of the LI differences, thus 28 × 28 = 784 candidate models in total. Rather than conclude the analysis by plotting 784 values, it is clearer to provide a single statistic for each of the three factors. To do this, we grouped the 784 models into 'families' according to each of the experimental factors and compared the pooled evidence of each family <ref type="bibr" target="#b17">(Penny et al., 2010)</ref>. The results, computed using spm_dcm_peb_bmc_fam.m, are shown in Figure <ref type="figure">6</ref> and are described in the sections which follow.</p><p>Figure <ref type="figure">6</ref> Family-wise analyses for each of three experimental factors (F1-3). Each plot is a separate analysis with the same 784 PEB models grouped into different families. The families are illustrated in Figure <ref type="figure" target="#fig_1">2</ref> (additionally, family 4 was added to each analysis, containing just the null model with no modulation by words or pictures). For each plot, element 𝑃(𝑚, 𝑛) represents the pooled probability for models in which the commonalities parameters were set according to family 𝑚 and the Laterality Index parameters were set according to family 𝑛. For example, for Factor 1, element 𝑃(1,2) is the pooled probability for all models with commonalities parameters set according to family 1 (pictures and words modulating connections) and Laterality Index parameters set according to family 2 (only words modulating connections).</p><p>5.5.1 Factor 1: Was the network modulated by whether the stimuli were words and / or pictures?</p><p>We grouped the 784 GLMs into four families according to the Task factor (see Figure <ref type="figure" target="#fig_1">2</ref>), plus the null model with no modulation. For example, family 1 included all models that had both pictures and words modulating the network. The evidence for the models within each family was pooled, and the families were compared under the prior that each family was equally likely. There was 86% probability that model 1 (pictures and words both modulating) was the best explanation for the commonalities and that model 2 (only words) was the best model for LI differences. Therefore, we found that the frontal network was modulated by words and pictures, but LI differences were specifically explained by the response to words.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.5.2">Factor 2: Did the stimuli modulate dorsal and / or ventral regions?</head><p>We next grouped the same 784 models into families defined by factor 2 (dorsal vs ventral). The probability that family 2 (dorsal regions) best explained both the commonalties and the laterality differences was 69%. The second best model, with 20% probability, had family 1 (both dorsal and ventral regions) for the commonalities. We can conclude that task effects were mainly expressed in the dorsal regions, and the effect of LI was specific to dorsal regions.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>5.5.3</head><p>Factor 3: Did the stimuli modulate left and / or right hemisphere?</p><p>Finally, we organised the same models according to factor 3. There was 84% probability that family 1 (both left and right regions) were modulated by words and pictures, whereas family 3 (right hemisphere) was the best explanation for differences due to LI. Therefore, differences in hemispheric asymmetry across subjects could be explained specifically by differences in the right hemisphere.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.6">Interim summary: Hypothesis-based analyses</head><p>To summarise the analyses so far, we first estimated a single DCM for each subject with all DCM parameters of interest switched on. We then formed a 'full' second level GLM with parameters representing the group average connection strengths (commonalities), the differences between subjects due to LI, and covariates of no interest (handedness, age and gender). We then compared 784 reduced versions of this GLM with different combinations of parameters -representing the commonalities and laterality differences across subjects -switched off. This provided free energy scores quantifying the evidence for each candidate model. By creating families of reduced GLMs -and pooling their evidencewe were able to address the effect of between-subject factors on within-subject parameters (i.e., condition specific changes in connectivity).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.7">Inference: Search over reduced PEB models</head><p>In the analyses above, large numbers of pre-defined models were compared (in seconds) using a technology called Bayesian Model Reduction (BMR). If there were no strong hypotheses about betweensubject effects on connectivity, and the objective was simply to 'prune' any GLM parameters that did not contribute to the model evidence, BMR can be used to automatically search over reduced models. This more exploratory approach is conducted under the assumption that all reduced models are equally probable a priori, and thus the 'full' model only contains parameters that are biologically plausible.</p><p>For this experiment, the GLM contained 40 parameters in total (five between subject effects on eight DCM parameters -Figure <ref type="figure" target="#fig_4">3</ref>, right) and the objective was to find the best reduced GLM with certain parameters switched off. Evaluating all possible reduced GLMs would require evaluating 2 40 = 1.099 × 10 12 models, which is not possible in a reasonable amount of time. Therefore, to reduce the computational demand, an automatic search procedure is used (spm_dcm_peb_bmc.m), originally referred to as 'post-hoc' DCM analysis <ref type="bibr" target="#b2">(Friston and Penny, 2011;</ref><ref type="bibr" target="#b21">Rosa et al., 2012)</ref>. This procedure compares the evidence for reduced models using Bayesian Model Reduction, iteratively discarding parameters that do not contribute to model evidence. The iterative procedure stops when discarding any parameter starts to decrease model evidence. Technically, this is known as a greedy search and allows thousands of models to be compared quickly and efficiently.</p><p>A Bayesian Model Average (BMA) is then calculated over the 256 models from the final iteration of the greedy search, and the result for our data is shown in Figure <ref type="figure" target="#fig_7">7</ref>. The middle and right plots show the parameters with a posterior probability of being non-zero greater than 0.95. It is clear that the estimated response to words and the difference in the response to words due to LI were remarkably similar to the analysis above; however, in this illustrative analysis we did not have to declare any specific a priori models. The estimated response to pictures was slightly different, effecting rvF rather than rdF. If this difference was of experimental interest, these two explanations could be compared in terms of their free energy and the relative probability of each explanation quantified. Posterior parameter estimates based on the BMA. Only parameters relating to commonalities and Laterality Index are shown. Middle: Thresholded BMA, where parameters with probability greater than 95% of being present vs. absent were retained. Each parameter's individual probability was assessed by comparing the evidence for all models (from the final iteration of a greedy search) which had the parameter switched on, versus all models which had the parameter switched off.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Right:</head><p>The schematic shows effects of Pictures (P), Words (W) and Laterality Index (LI).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.8">Inference: Network structure</head><p>Although our hypotheses were about changes in effective connectivity due to words and pictures (parameter matrix 𝑩 from the DCM neural model), it is useful to present these results in the context of the average effective connectivity across experimental conditions (parameter matrix 𝑨). This is because the 𝑩 parameters encode the deviation from the average connection strengths 𝑨 for each experimental condition. To bring these parameters to the group level, we specified and estimated a separate PEB model for the average connectivity 𝑨, and performed an automatic search over reduced models. While these analyses could have been done in the same PEB model, including a large number of parameters can </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="7">Analysis summary</head><p>The above analyses characterised the effective connectivity underlying individual differences in lateralisation, in the context of a semantic processing task. We asked whether the commonalities and LI differences across subjects were expressed in condition specific changes in connectivity due to picture and / or word stimuli, in dorsal and / or ventral regions, and in left and / or right hemispheres (Figure <ref type="figure" target="#fig_1">2</ref>).</p><p>Comparisons of PEB models showed that in common across subjects, the frontal network was modulated by pictures and words, in dorsal regions of both hemispheres (Figure <ref type="figure">6</ref>). The parameters revealed a double dissociation between picture and word stimuli: pictures inhibited responses in region ldF, whereas words inhibited responses in rdF (Figure <ref type="figure" target="#fig_6">5H</ref>). Differences between subjects -due to LI score -were specifically expressed in the response to words in the dorsal region of the right hemisphere (Figure <ref type="figure" target="#fig_6">5H</ref> and Figure <ref type="figure">6</ref>). This effect was positive, meaning that having a higher LI score (being more left lateralized) was associated with greater inhibition of region rdF. Cross-validation showed that this effect was sufficiently large to predict left-out subjects' LI.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="8">Discussion</head><p>We have illustrated an empirical (i.e. hierarchical) Bayesian procedure for conducting group connectivity analyses, using DCM and PEB. This begins with a first level analysis, modelling within-subject effects using neural models (DCMs). The connectivity parameters of interest are then taken to a second level analysis, where they are modelled using a Bayesian GLM. Hypotheses are tested by comparing the evidence for the full GLM against reduced GLMs, where certain parameters are switched off (i.e., fixed at zero). Finally, the predictive validity of the model parameters is assessed using cross-validation.</p><p>The PEB framework <ref type="bibr" target="#b7">(Friston et al., 2016)</ref> introduced hierarchical modelling of neural parameters to DCM, linking individual subjects to the group level. This has so far proved useful for modelling fMRI data <ref type="bibr" target="#b0">(Dijkstra et al., 2017;</ref><ref type="bibr" target="#b13">Park et al., 2017;</ref><ref type="bibr" target="#b9">Jung et al., 2018;</ref><ref type="bibr">Zhou et al., 2018a;</ref><ref type="bibr" target="#b25">Zhou et al., 2018b)</ref> and MEG / EEG / LFP data <ref type="bibr" target="#b18">(Pinotsis et al., 2016;</ref><ref type="bibr" target="#b1">Fardo et al., 2017;</ref><ref type="bibr" target="#b12">Papadopoulou et al., 2017;</ref><ref type="bibr" target="#b15">Penny et al., 2018)</ref>. It has been validated in terms of reproducibility in the context of ERP data <ref type="bibr" target="#b11">(Litvak et al., 2015)</ref> and -going forward -will benefit from further validation to assess the suitability of certain priors in novel applications. While this study has demonstrated the main features of the framework, there are others we did not cover for brevity. For instance, to pull subjects' parameter estimates out of local minima, the first level model estimation can be re-initialized multiple times, using the group-level posteriors from the PEB model as empirical priors for each subject <ref type="bibr" target="#b3">(Friston et al., 2015)</ref>. This may be particularly useful where highly non-linear DCMs are in play. Furthermore, PEB analyses do not need to be limited to two levels. In a recent study investigating changes in the motor system following thalamic surgery for tremor, resting state fMRI data from multiple time points were modelled using separate DCMs <ref type="bibr" target="#b13">(Park et al., 2017)</ref>. The DCM parameters from each time point were collated into a subject-specific PEB model, forming the second level of the hierarchy. The second level parameters were then taken up to the group level, modelled using a third-level GLM, to capture commonalities and differences among subjects. By using this PEB-of-PEBs approach, the deep hierarchies implicit in certain kinds of experimental designs can be modelled explicitly.</p><p>Here, we presented two methods for testing hypotheses at the group level -either designing a set of models / families explicitly, or automatically searching over potentially thousands of reduced models to 'prune' parameters that did not contribute to model evidence. While the two approaches gave similar results on the dataset presented here, this is not guaranteed to be the case generally, and there are disadvantages to using an automatic (greedy) search. The large number of possible models means the search cannot usually be exhaustive, and so a better solution may be found by a well thought-out set of models. Furthermore, an automatic model search introduces the temptation to construct post-hoc explanations for the surviving parameters. Given the number of possible reduced models, one might emphasise the utility of a priori hypotheses when using Bayesian model reduction.</p><p>Specifying the PEB model in this study involved setting the between-subjects design matrix a priori. A complementary application of hierarchical modelling would be to discover group membership; i.e., to perform unsupervised classification or clustering of subjects based on their connectivity. A recently developed approach for this combines DCM with finite mixture models in a single hierarchical model <ref type="bibr" target="#b19">(Raman et al., 2016)</ref>. A complementary approach is possible with the PEB scheme, by searching over candidate group assignments using Bayesian Model Reduction (BMR). It would be interesting to compare this against sampling approaches, which are generally slower but constitute the gold standard in terms of robustness.</p><p>Future studies will be able to evaluate other advantages of the PEB approach. For instance, we would expect parameters from outlier subjects to be suppressed by the constraints placed upon them by grouplevel empirical priors. Additionally, estimating a single 'full' DCM for each subject may offer additional benefit: we speculate that a 'full' model with all parameters in play will typically engender a 'smoother' free energy landscape than reduced models with fewer parameters. In other words, having a high dimensional parameter space can, counterintuitively, ensure more robust convergence; in the sense that there are more opportunities to escape from local minima in high dimensional parameter spaces. This may be particularly prescient for electrophysiological DCMs, where the models are more non-linear. To get started with the PEB framework, we refer readers to the illustrated step-by-step guide and example data accompanying this article at <ref type="url" target="https://github.com/pzeidman/dcm-peb-example">https://github.com/pzeidman/dcm-peb-example</ref>.</p><p>9</p><p>Tables  </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="10">Appendix 1: PEB connectivity priors specification</head><p>In the PEB framework, the first-level models have priors defined by a multivariate normal density 𝑝(𝜽 (𝟏) ) = 𝑁(𝝁 𝟎 (𝟏) , 𝚺 𝟎 (𝟏) ), which are the same for each subject. The second-level model is a Bayesian GLM with parameters 𝜽 (𝟐) . For convenience, the priors on these parameters 𝑝(𝜽 (𝟐) ) are derived from the first level priors. By default, the second level priors are identical to those of the first level, except the prior variance is adjusted based on the scaling of the design matrix 𝑿. The norm of the columns of betweensubjects design matrix 𝑿 𝑩 is calculated as follows:</p><p>𝐿 = 𝑁 SS(𝑿 𝑩 )</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>8.</head><p>Where function SS is the sum-of-squares and 𝑁 is the number of subjects. The second level prior is defined according to:</p><p>𝑝(𝜽 (𝟐) ) = 𝑁(𝜼, 𝚺 (𝟑) ) 𝛈 = 𝛍 𝟎 (𝟏) 𝚺 (𝟑) = 𝐿 ⊗ 𝚺 𝟎 (𝟏) 𝛼</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>9.</head><p>This specification has the effect of scaling the prior variance of all second level parameters relating to a particular covariate by the norm of that covariate. Here, we set the fixed parameter 𝛼 to one, meaning that we expected the effect sizes at the second level to be the same as the first level (aside from the scaling).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="11">Appendix 2: PEB random effects specification</head><p>Any differences between subjects not captured by the second-level Bayesian GLM are defined as additive noise or random effects (RFX) 𝝐 (𝟐) :</p><formula xml:id="formula_7">𝝐 (𝟐) ~𝑁(𝟎, 𝚺 (𝟐) ) 𝚷 (𝟐) = 𝚺 (𝟐) -1 = 𝑰 𝑺 ⊗ (𝑸 𝟎 + ∑ 𝑒 -𝛾 𝑗 𝑸 𝐣 𝑗 )</formula><p>10.</p><p>This is zero-mean additive noise with precision matrix (inverse of the covariance matrix) 𝚷 (𝟐) . The second line of Equation <ref type="formula">10</ref> (𝑸 𝒋 ) 𝑗,𝑗 = ( 𝑣 𝑗 𝛽 ) -1 = 𝛽 𝑣 𝑗</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>11.</head><p>Where 𝑣 𝑗 is the prior variance of any single subject's DCM parameter 𝑗 and fixed parameter 𝛽 = 16. This equation says that we expect the between-subject variance to be smaller than the within-subject effect size; i.e. the expected between-subject standard deviation is a quarter of the prior standard deviation of the corresponding parameter. This means that the default between-subject precision for each parameter encoded on the leading diagonal of 𝑸 is 16/1 = 16.  12.</p><p>In practice, the model evidence 𝑝(𝑦|𝑚) cannot be computed exactly. In the DCM / PEB framework it is approximated by the (negative) variational free energy, which to recapitulate Equation 7 is:</p><formula xml:id="formula_8">𝐹 ≈ ln 𝑝(𝑦|𝑚)</formula></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>13.</head><p>Having computed the free energy for two models 𝐹 1 and 𝐹 2 , it is usually more convenient to work with the log of the Bayes factor:</p><formula xml:id="formula_9">ln 𝐵𝐹 1 = 𝐹 1 -𝐹 2 14.</formula><p>This follows because division becomes subtraction when the values are logs. Sometimes the log Bayes factor is reported directly, or alternatively it can be expressed as the posterior probability for one model over another. This is given by Bayes rule under equal priors for each model:</p><p>𝑝(𝑚 1 |𝑦) = 𝑝(𝑦|𝑚 1 ) 𝑝(𝑦) = 𝑝(𝑦|𝑚 1 ) 𝑝(𝑦|𝑚 1 ) + 𝑝(𝑦|𝑚 2 ) = 1 1 + 𝑝(𝑦|𝑚 2 ) 𝑝(𝑦|𝑚 1 ) = 1 1 + 𝐵𝐹 2 = 1 1 + exp(ln 𝐵𝐹 2 ) = 1 1 + exp(-ln 𝐵𝐹 1 )</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>15.</head><p>The final line is simply a sigmoid function of the log Bayes factor. For example, a Bayes factor of 20 in favour of model 1 (20 times greater evidence for model 1 than model 2) is the same as a log Bayes factor of ln 20 = 3, which is equivalent to posterior probability 𝑝(𝑚 1 |𝑦) = 0.95. This value is typically used as the threshold for 'strong evidence' in favour of model 1 <ref type="bibr" target="#b10">(Kass and Raftery, 1995)</ref>. This approach can easily be generalized to the case where there are more than two models, by computing the log Bayes factor of each model relative to the model with the lowest evidence.</p><p>Bayesian model comparison is predicated on computing the free energy for each model. In the setting where a 'full' model has been estimated, with all parameters of interest informed by the data, Bayesian Model Reduction (BMR) enables the free energy and parameters for 'reduced' models to be computed analytically under certain mild assumptions <ref type="bibr" target="#b2">(Friston and Penny, 2011;</ref><ref type="bibr" target="#b7">Friston et al., 2016)</ref>. The difference between a full and a reduced model is the priors: for example, in a reduced model, a certain subset of connections may be switched off (i.e., fixed at zero). This enables large numbers of models to be evaluated in seconds. BMR is used extensively in the PEB framework (spm_log_evidence_reduce.m), for example to search over potentially thousands of reduced models.</p><p>One application of BMR -used in this paper -was to threshold the parameters of a PEB model based on the free energy (e.g. Figure <ref type="figure" target="#fig_6">5H</ref>). This involved, for each parameter 𝑗, performing a Bayesian model comparison of the PEB model with parameter 𝑗 'switched on' (free to vary) versus the equivalent PEB model with parameter 𝑗 'switched off' (fixed at its prior expectation of zero). The difference in evidence can then be converted to a posterior probability using Equation 15 -and it is common to focus discussion on the parameters that exceed a certain posterior probability threshold. The advantage of thresholding using this approach -rather than just selecting parameters that have marginal posteriors (error bars) that deviate from zero -is that the full covariance of the parameters is considered when computing a difference in free energy. A proper assessment is therefore made as to whether the parameter contributed to model evidence.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Figure 1 .</head><label>1</label><figDesc>Figure 1. The two-level Parameter Empirical Bayes (PEB) model used in our analysis. At the first level (bottom of the figure), a forward model (DCM) describes how neural activity causes the fMRI timeseries of each subject 𝑖 = 1 … 𝑁. The parameters from the neural part of the model are taken to the group level (upper part of the figure), where they are modelled as a linear combination of a group mean, a group difference due to laterality index, covariates of no interest (not shown) and random effects (RFX) variability. Image credits: "Brain image" by parkjisun and "CT Scan" by Vectors Market from the Noun Project.</figDesc><graphic coords="3,72.00,375.26,441.78,203.75" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Figure 2</head><label>2</label><figDesc>Figure 2 Model space. Each picture is a network of four frontal brain regions. The grey circles in the top row of each picture are left dorsal (ldF) and right dorsal (rdF) frontal cortex, and the circles in the bottom row of each picture are left ventral (lvF) and right ventral (rvF) frontal cortex.The red curved lines indicate inhibitory self -connections that were allowed to be modulated by the task. Models varied according to the three factors shown. Additionally, a 'null' model (not shown) was specified with no modulation to serve as a baseline. This gave rise to 3 × 3 × 3 + 1 = 28 models.</figDesc><graphic coords="6,139.40,225.30,315.80,324.92" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><figDesc>in two parts: between-subject effects 𝑿 𝑩 and within-subject effects 𝑿 𝑾 . The between-subject design matrix (Figure3, left) encodes covariates or regressors in each column, with one row per subject. The software implementation in SPM expects the first column to be ones (to model the commonalities across subjects; i.e., constant or group mean) and the second column is usually the effect of interest. Other covariates are placed in the subsequent columns. For this experiment, we included covariates encoding the group mean, LI score, handedness, gender and age. (We computed the LI score by taking the first principal component of the four different measures used in<ref type="bibr" target="#b22">Seghier et al. (2011).)</ref> </figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><figDesc>3 (right). The first eight columns encode the group mean of each connectivity parameter. Columns 9-16 encode the effect of LI on each connectivity parameter, and the remaining columns encode the effects of handedness, gender and age. The rows are ordered subject-wise, corresponding to DCM parameters of interest from subject one, then from subject two, etc.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>Figure 3</head><label>3</label><figDesc>Figure3The group-level design matrix 𝐗. Left: the between-subjects design matrix, with regressors (covariates) modelling the group mean, laterality index, handedness, gender and age.</figDesc><graphic coords="10,72.00,562.16,417.40,160.65" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><head>Figure 4</head><label>4</label><figDesc>Figure4Parameters of the group-level Bayesian General Linear Model (GLM). Left: the posterior parameter estimates, corresponding to the first 16 regressors in design matrix X. These represent the commonalities (average) across subjects (GLM parameters 1-8) and the difference in connectivity due to Laterality Index (LI, GLM parameters 9-16). The units are the same as the parameters in the underlying DCMs; i.e., unitless log scaling parameters that scale the default selfconnection strength of -0.5Hz. Dotted lines indicate parameters relating to the modulation of region rdF by words, discussed in the text. Right: the estimated between-subject variance of each connectivity parameter, after accounting for kno wn effects. Parameters have the same order in both plots: 1=Modulation (B) of lvF by pictures, 2=ldF by pictures 3=rvF by pictures, 4=rdF by pictures, 5=lvF by words, 6=ldF by words, 7=rvF by words, 8=rdF by words.</figDesc><graphic coords="12,72.00,72.00,451.30,233.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><head>Figure 5</head><label>5</label><figDesc>Figure 5 Comparison in a pre-defined model space. A. Connectivity parameters switched on (white) and off (black) in each model. See the legend of Figure 4 for the identity of each parameter. B.Joint probability of all candidate models. The model in row 𝑖 column 𝑗 had its commonalities parameters set according to model 𝑖 and its laterality index (LI) parameters set according to model 𝑗. The best model was number 4 for the commonalities and 69 for laterality differences, with 56% posterior probability. C. The same result shown in part B, summed over the columns and renormalized, to give the posterior probability for the commonalit ies across subjects. D. The same result shown in panel B, summed over the rows and re-normalized, to give the posterior probability for the models of laterality index (LI). E-F. Schematic diagrams of models 4 and 15. Curved lines are self-connections modulated by words and / or pictures. G. Bayesian Model</figDesc><graphic coords="14,72.00,131.99,451.30,491.25" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_7"><head>Figure 7</head><label>7</label><figDesc>Figure 7 BMA performed on the final 256 models of an automatic parameter search. Left:Posterior parameter estimates based on the BMA. Only parameters relating to commonalities and Laterality Index are shown. Middle: Thresholded BMA, where parameters with probability greater than 95% of being present vs. absent were retained. Each parameter's individual probability was assessed by comparing the evidence for all models (from the final iteration of a greedy search) which had the parameter switched on, versus all models which had the parameter switched off. Right: The schematic shows effects of Pictures (P), Words (W) and Laterality Index (LI).</figDesc><graphic coords="17,72.00,325.28,451.30,182.80" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_8"><head>Figure 8</head><label>8</label><figDesc>Figure8Leave-one-out cross validation. Left: the out-of-samples estimate of (mean-centred) Laterality Index for each subject (red line) with 95% confidence i nterval (shaded area). The black dashed line is the actual group effect. Right: The actual subject effect plotted against the expected value of the estimated subject effect.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_9"><figDesc>Figure9. Each component 𝑗 = 1 … 𝐽 is a matrix with a single non-zero entry, which for convenience is set as a function of the corresponding first level DCM parameter's variance:</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_10"><head>Figure 9</head><label>9</label><figDesc>Figure9The form of the precision components. Each component 𝑸 𝒋 has a single non-zero entry at element (𝑗, 𝑗), which is set to 16. These are scaled by the corresponding log scaling parameters 𝛾 𝑗 . See Equation10for further details.</figDesc><graphic coords="24,140.77,210.27,313.67,69.00" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_11"><head>12</head><figDesc>Appendix 3: Bayesian Model Comparison and ReductionHypotheses are tested in PEB by comparing the evidence for different models, which is called Bayesian model comparison or selection (c.f. Penny, 2012). The relative evidence for model 𝑚 1 relative to model 𝑚 2 is given by the Bayes factor in favour of model 1:</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_12"><graphic coords="15,72.00,279.82,451.30,190.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_13"><graphic coords="18,96.05,520.81,403.20,219.84" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1 :</head><label>1</label><figDesc>Symbols used in this paper</figDesc><table><row><cell cols="2">Variable Dimension</cell><cell>Meaning</cell></row><row><cell>𝛼</cell><cell>1 × 1</cell><cell>Ratio of prior uncertainty about group-level effects to prior</cell></row><row><cell></cell><cell></cell><cell>uncertainty about first-level effects.</cell></row><row><cell>𝛽</cell><cell>1 × 1</cell><cell>Ratio of within-subject prior variance (uncertainty) to between-</cell></row><row><cell></cell><cell></cell><cell>subject prior RFX variance (variability).</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_1"><head>Table 2 :</head><label>2</label><figDesc>BMA of PEB parameters: Expected values of estimated commonalities and LI differences</figDesc><table><row><cell></cell><cell>Commonalities</cell><cell></cell><cell cols="2">Laterality Index</cell></row><row><cell>Region</cell><cell>Pictures</cell><cell>Words</cell><cell>Pictures</cell><cell>Words</cell></row><row><cell>lvF</cell><cell>-0.02</cell><cell>0.02</cell><cell>0</cell><cell>0</cell></row><row><cell>ldF</cell><cell>0.40</cell><cell>0.06</cell><cell>-0.001</cell><cell>-0.02</cell></row><row><cell>rvF</cell><cell>-0.07</cell><cell>0</cell><cell>0</cell><cell>0.01</cell></row><row><cell>rdF</cell><cell>-0.23</cell><cell>0.38</cell><cell>-0.02</cell><cell>1.74</cell></row><row><cell cols="5">* 'Pictures' and 'Words' are the log of scaling parameters that multiply up or down the default self-</cell></row><row><cell cols="2">connection (-0.5Hz).</cell><cell></cell><cell></cell><cell></cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_2"><head>Table 3 :</head><label>3</label><figDesc>BMA of PEB parameters: Average connectivity across experimental conditions (A-matrix)</figDesc><table><row><cell>Source</cell><cell>Target</cell><cell cols="2">Commonalities Laterality index</cell></row><row><cell>lvF</cell><cell>lvF</cell><cell>-0.20</cell><cell>0</cell></row><row><cell>lvF</cell><cell>ldF</cell><cell>0.16</cell><cell>-0.35</cell></row><row><cell>lvF</cell><cell>rvF</cell><cell>0.08</cell><cell>0</cell></row><row><cell>ldF</cell><cell>lvF</cell><cell>0.08</cell><cell>0</cell></row><row><cell>ldF</cell><cell>ldF</cell><cell>-0.18</cell><cell>0</cell></row><row><cell>ldF</cell><cell>rdF</cell><cell>0.06</cell><cell>0</cell></row><row><cell>rvF</cell><cell>lvF</cell><cell>0.10</cell><cell>0</cell></row><row><cell>rvF</cell><cell>rvF</cell><cell>-0.30</cell><cell>0</cell></row><row><cell>rvF</cell><cell>rdF</cell><cell>0.08</cell><cell>0</cell></row><row><cell>rdF</cell><cell>ldF</cell><cell>0.18</cell><cell>0.46</cell></row><row><cell>rdF</cell><cell>rvF</cell><cell>0</cell><cell>0</cell></row><row><cell>rdF</cell><cell>rdF</cell><cell>-0.32</cell><cell>0</cell></row></table><note><p>* Between-region connections are in units of Hz. Self-connections, where the source and target are the same, are the log of scaling parameters that multiply up or down the default value -0.5Hz.</p></note></figure>
+		</body>
+		<back>
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>cause a dilution of evidence effect, as well as inducing a much larger search space. Examining each set of parameters separately can therefore help to keep the analysis focused and tractable. The parameter estimates are listed in Table <ref type="table">3</ref>. There were two non-trivial effects of Laterality Index: lvF-&gt;ldF (-0.35Hz) and rdF-&gt;ldF (0.48Hz). Thus, in subjects with greater left hemisphere dominance as scored by a more positive LI, region ldF was more inhibited by lVF and more excited by rdF, independent of whether the stimuli were pictures or words.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="6">Prediction: Cross-validation</head><p>In the previous steps, we identified a laterality effect on the response of region rdF to words. Our final question was whether the size of this effect was large enough to be interesting; i.e., whether we could predict a subject's LI from their neural response. Questions of this sort -assessing predictive validity -are particularly important for studies determining the clinical significance of model parameters. To address this we used leave-one-out cross validation (spm_dcm_loo.m). A PEB model was fitted to all but one subject, and covariates for the left-out subject were predicted. This was repeated with each subject left out and the accuracy of the prediction was recorded. For the technical details of this procedure see</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Appendix 4: Leave-one out cross-validation with PEB.</head><p>We assessed whether we could predict subjects' LI based on their modulation of rdF by words, as well as their known covariates -handedness, age and gender. The red line in Figure <ref type="figure">8</ref> (left) shows the predicted (mean-centred) LI score for each left out subject. The shaded area is the 90% credible interval of the prediction and the dashed black line is the actual mean-centred LI. In this example, 44 out of 60 of subjects had their true LI within the estimated 90% credible interval (shaded area). Figure <ref type="figure">8</ref> (right) plots the out-of-samples correlation of the actual LI against the (expected value of) the predicted LI for each left-out subject. The Pearson's correlation coefficient was 0.34, p=0.004. Therefore, we can conclude that the effect size estimated by DCM was sufficiently large to predict the left-out subjects' LI with performance above chance, although there was still a lot of variability to be explained.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="13">Appendix 4: Leave-one out cross-validation with PEB</head><p>The implementation of Leave-one out (LOO) cross-validation in the PEB framework (spm_dcm_loo.m) is most simply explained with an example. Consider a dataset with five subjects, each of whom has one parameter of interest in their first level DCM model. These subjects are drawn from two groups, where each group has mean parameter values 0.7 and 0.3. Following model estimation, their parameters have expected values: 0.7, 0.6, 0.8, 0.2 and 0.4 respectively. To create the training set, we leave out the first subject and specify a GLM on the remaining four:</p><formula xml:id="formula_10">𝜽 (𝟏) = 𝑿𝜽 (𝟐) + 𝝐 (𝟐) [ 0.6 0.8 0.2 0.4 ] = [ 1 1 1 1 1 -1 1 -1 ] 𝜽 (𝟐) + 𝝐 (𝟐)</formula></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>16.</head><p>The design matrix 𝑿 has two regressors -to model the group mean and the group difference. Calculating the parameters of this GLM, using the standard formula, gives:</p><formula xml:id="formula_11">𝜽 (𝟐) = (𝐗 T 𝐗) -1 𝐗 T 𝛉 (𝟏) = [ 0.5 0.2 ]</formula></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>17.</head><p>This says that the group average connectivity is value 0.5, plus or minus 0.2 depending on the subject's group. Now we have an estimated model based on the training data, we can predict the row of the design matrix 𝑿 𝒊 for the left out subject 𝑖, given their connection strength 𝜽 𝒊 (𝟏) . Specifically, we know the first element of this subject's row in the design matrix, but not the second:</p><formula xml:id="formula_12">𝑿 𝒊 = [1 𝑥 𝑖 ]</formula></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>18.</head><p>Where 𝑥 𝑖 is the unknown group membership. Recall that the left out subject had connectivity parameter 𝜽 𝒊 (𝟏) = 0.7. We can construct a GLM for this subject as follows:</p><p>𝜃 𝑖 (1) = [𝜽 (𝟐) ] 𝑇 [𝑿 𝒊 ] 𝑇 + 𝜖 (2) ⇒ 0.7 = [0.5 0.2] [ 1 𝑥 𝑖 ] + 𝜖 (2)</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>19.</head><p>Here, the role of the design matrix and parameters has been switched -we know the parameters 𝜽 (𝟐) , and we want to infer the missing element of the design matrix 𝑥 𝑖 . Solving this equation gives 𝑥 𝑖 = 1, which is the correct group membership assignment for this subject.</p><p>To apply this approach in the PEB framework, for predicting discrete or continuous variables, a grouplevel PEB model is fitted to the training data in the usual way, which includes all but the left-out subject 𝑖.</p><p>The hierarchical model over parameters is therefore:</p><formula xml:id="formula_13">𝑝(𝜽 𝑻𝑹𝑨𝑰𝑵 (𝟏) |𝜽 𝑻𝑹𝑨𝑰𝑵 (𝟐) ) = 𝑁(𝑿 𝑻𝑹𝑨𝑰𝑵 • 𝛉 𝑻𝑹𝑨𝑰𝑵 (𝟐) , 𝚺 𝑻𝑹𝑨𝑰𝑵 (𝟐) )</formula></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>20.</head><p>Where subscript 𝑇𝑅𝐴𝐼𝑁 refers to training data. A separate PEB model is then fitted to the test data, which includes only the left out subject 𝑖, configured as follows:</p><p>𝑝(𝜽 𝑻𝑬𝑺𝑻 (𝟐) ) = 𝑁(𝜂, 𝚺 (𝟑) ) 𝑝(𝜽 𝑻𝑬𝑺𝑻 (𝟏) |𝜽 𝑻𝑬𝑺𝑻 (𝟐) ) = 𝑁(𝐗 𝑻𝑬𝑺𝑻 𝛉 𝑻𝑬𝑺𝑻 (𝟐) , 𝚺 𝑻𝑬𝑺𝑻 (𝟐) ) 𝜂 𝑝 = { 0, 𝑝 = 𝑘 𝑋 𝑖 (𝑝), 𝑝 ≠ 𝑘 [𝚺 (𝟑) ] 𝑚,𝑚 = { 4 • var(𝑿 𝑻𝑹𝑨𝑰𝑵 ) + 𝑐, 𝑚 = 𝑘 𝑐, otherwise 𝐗 𝑻𝑬𝑺𝑻 = [𝛉 𝑻𝑹𝑨𝑰𝑵 (𝟐) ] 𝑇</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>21.</head><p>Where subscript 𝑇𝐸𝑆𝑇 indicates the test subject and 𝑘 is the index of the column in the design matrix we are trying to predict. The first two lines of Equation 22 recapitulate the definition of the second level model in the PEB framework. The third and fourth lines define the prior expectation and covariance respectively for the test subject's parameters. The prior expectation 𝜼 is a vector where each element 𝜂 𝑝 equals the corresponding element in the subject's row in the original design matrix 𝑿 𝒊 , except for the value to be predicted, which is set to zero. The prior variance (uncertainty) for the parameter to be predicted is set to a multiple of the regressor's variance in the training data. To improve stability of the model estimation, a positive additive constant 𝑐 is added to the prior variance of all parameters, which decreases over repeated estimations of the left-out subject's model (with values = [1, 𝑒 -1 , 𝑒 -2 , 𝑒 -3 ] ).</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Distinct Top-down and Bottom-up Brain Connectivity During Visual Perception and Imagery</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Dijkstra</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Zeidman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ondobaka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Maj</forename><surname>Van Gerven</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Friston</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Scientific reports</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page">5677</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Expectation violation and attention to pain jointly modulate neural gain in somatosensory cortex</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Fardo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Auksztulewicz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Allen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Dietz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Roepstorff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage</title>
+		<imprint>
+			<biblScope unit="volume">153</biblScope>
+			<biblScope unit="page" from="109" to="121" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Post hoc Bayesian model selection</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Penny</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage</title>
+		<imprint>
+			<biblScope unit="volume">56</biblScope>
+			<biblScope unit="page" from="2089" to="2099" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Empirical Bayes for DCM: A Group Inversion Scheme</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Zeidman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Litvak</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front Syst Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page">164</biblScope>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Variational free energy and the Laplace approximation</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Mattout</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Trujillo-Barreto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ashburner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Penny</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="page" from="220" to="234" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">The disconnection hypothesis</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Schizophrenia research</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="115" to="125" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Dynamic causal modelling</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Harrison</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Penny</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="1273" to="1302" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Bayesian model reduction and empirical Bayes for group (DCM) studies</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Litvak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Oswal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Razi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">E</forename><surname>Stephan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Bcm</forename><surname>Van Wijk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Ziegler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Zeidman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage</title>
+		<imprint>
+			<biblScope unit="volume">128</biblScope>
+			<biblScope unit="page" from="413" to="431" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Bayesian model averaging: a tutorial</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Hoeting</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Madigan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">E</forename><surname>Raftery</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">T</forename><surname>Volinsky</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Statistical</title>
+		<imprint>
+			<biblScope unit="volume">science</biblScope>
+			<biblScope unit="page" from="382" to="401" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Effective connectivity during working memory and resting states: A DCM study</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Jung</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Pae</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">H</forename><surname>Choi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Tak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">K</forename><surname>Choi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Park</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Park</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Cheong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">J</forename><surname>Park</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage</title>
+		<imprint>
+			<biblScope unit="volume">169</biblScope>
+			<biblScope unit="page" from="485" to="495" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Bayes factors</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Kass</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">E</forename><surname>Raftery</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Am Stat Assoc</title>
+		<imprint>
+			<biblScope unit="volume">90</biblScope>
+			<biblScope unit="page" from="773" to="795" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Empirical Bayes for Group (DCM) Studies: A Reproducibility Study</title>
+		<author>
+			<persName><forename type="first">V</forename><surname>Litvak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Garrido</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Zeidman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Friston</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Frontiers in human neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page">670</biblScope>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Dynamic causal modelling of seizure activity in a rat model</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Papadopoulou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Cooray</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Rosch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Moran</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Marinazzo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Friston</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage</title>
+		<imprint>
+			<biblScope unit="volume">146</biblScope>
+			<biblScope unit="page" from="518" to="532" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Hierarchical Dynamic Causal Modeling of Resting-State fMRI Reveals Longitudinal Changes in Effective Connectivity in the Motor System after</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">J</forename><surname>Park</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Pae</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Jang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Razi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Zeidman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">S</forename><surname>Chang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Chang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Thalamotomy for Essential Tremor. Front Neurol</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page">346</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<monogr>
+		<title level="m" type="main">Bayesian model selection and averaging. Statistical Parametric Mapping: The analysis of functional brain images</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Penny</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Mattout</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Trujillo-Barreto</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2006">2006</date>
+			<publisher>Elsevier</publisher>
+			<pubPlace>London</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Dynamic Causal Modeling of Preclinical Autosomal-Dominant Alzheimer&apos;s Disease</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Penny</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Iglesias-Fuster</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">T</forename><surname>Quiroz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">J</forename><surname>Lopera</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Bobes</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Alzheimers Dis</title>
+		<imprint>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Comparing dynamic causal models using AIC, BIC and free energy</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">D</forename><surname>Penny</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage</title>
+		<imprint>
+			<biblScope unit="volume">59</biblScope>
+			<biblScope unit="page" from="319" to="330" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Comparing families of dynamic causal models</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">D</forename><surname>Penny</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">E</forename><surname>Stephan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Daunizeau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Rosa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M</forename><surname>Schofield</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS computational biology</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page">1000709</biblScope>
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Intersubject variability and induced gamma in the visual cortex: DCM with empirical Bayes and neural fields</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Pinotsis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Perry</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Litvak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">D</forename><surname>Singh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Human brain mapping</title>
+		<imprint>
+			<biblScope unit="volume">37</biblScope>
+			<biblScope unit="page" from="4597" to="4614" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">A hierarchical model for integrating unsupervised generative embedding and empirical Bayes</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Raman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Deserno</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Schlagenhauf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">E</forename><surname>Stephan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of neuroscience methods</title>
+		<imprint>
+			<biblScope unit="volume">269</biblScope>
+			<biblScope unit="page" from="6" to="20" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Bayesian model selection for group studiesrevisited</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Rigoux</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">E</forename><surname>Stephan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Daunizeau</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage</title>
+		<imprint>
+			<biblScope unit="volume">84</biblScope>
+			<biblScope unit="page" from="971" to="985" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Post-hoc selection of dynamic causal models</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Rosa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Penny</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of neuroscience methods</title>
+		<imprint>
+			<biblScope unit="volume">208</biblScope>
+			<biblScope unit="page" from="66" to="78" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Lateralization is predicted by reduced coupling from the left to right prefrontal cortex during semantic decisions on written words</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Josse</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cerebral cortex</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page" from="1519" to="1531" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Bayesian model selection for group studies</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">E</forename><surname>Stephan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">D</forename><surname>Penny</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Daunizeau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Moran</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage</title>
+		<imprint>
+			<biblScope unit="volume">46</biblScope>
+			<biblScope unit="page" from="1004" to="1017" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">The Hierarchical Organization of the Default, Dorsal Attention and Salience Networks in Adolescents and Young Adults</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Zeidman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Razi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cerebral cortex</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="page" from="726" to="737" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Altered intrinsic and extrinsic connectivity in schizophrenia</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Zeidman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Razi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage Clin</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="704" to="716" />
+			<date type="published" when="2018">2018b</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

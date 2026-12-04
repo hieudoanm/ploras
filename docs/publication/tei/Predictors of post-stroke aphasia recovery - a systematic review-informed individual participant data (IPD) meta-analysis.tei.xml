@@ -1,0 +1,1338 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Predictors of Poststroke Aphasia Recovery</title>
+				<funder>
+					<orgName type="full">NIHR Complex Reviews Support Unit</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Scottish Government Health and Social Care Directorates. Anglia, Norwich, UK)</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Tavistock Trust for Aphasia</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Chief Scientist Office</orgName>
+					<orgName type="abbreviated">CSO</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">NMAHP RU</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Nursing, Midwifery and Allied Health Professions Research Unit (NMAHP Research Unit)</orgName>
+				</funder>
+				<funder ref="#_22V4km7">
+					<orgName type="full">National Institute for Health Research Health Services and Delivery Research (NIHR HS&amp;DR</orgName>
+				</funder>
+				<funder ref="#_vW2zeKx">
+					<orgName type="full">NIHR</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Ovid Technologies (Wolters Kluwer Health)</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2021-09-06">September 6, 2021</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="consolidated" source="crossref">
+					<analytic>
+						<author>
+							<persName><forename type="first">Myzoon</forename><surname>Ali</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Kathryn</forename><surname>Vandenberg</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Linda</forename><forename type="middle">J</forename><surname>Williams</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Louise</forename><forename type="middle">R</forename><surname>Williams</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Masahiro</forename><surname>Abo</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Frank</forename><surname>Becker</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Audrey</forename><surname>Bowen</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Caitlin</forename><surname>Brandenburg</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Caterina</forename><surname>Breitenstein</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Stefanie</forename><surname>Bruehl</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">David</forename><forename type="middle">A</forename><surname>Copland</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Tamara</forename><forename type="middle">B</forename><surname>Cranfill</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Marie</forename><forename type="middle">Di</forename><surname>Pietro-Bachmann</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Pamela</forename><surname>Enderby</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Joanne</forename><surname>Fillingham</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Federica</forename><surname>Lucia Galli</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Marialuisa</forename><surname>Gandolfi</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Bertrand</forename><surname>Glize</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Erin</forename><surname>Godecke</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Neil</forename><surname>Hawkins</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Katerina</forename><surname>Hilari</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Jacqueline</forename><surname>Hinckley</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Simon</forename><surname>Horton</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">David</forename><surname>Howard</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Petra</forename><surname>Jaecks</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Elizabeth</forename><surname>Jefferies</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Luis</forename><forename type="middle">M T</forename><surname>Jesus</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Maria</forename><surname>Kambanaros</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Eun</forename><surname>Kyoung Kang</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Eman</forename><forename type="middle">M</forename><surname>Khedr</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Anthony</forename><surname>Pak-Hin Kong</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Tarja</forename><surname>Kukkonen</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Marina</forename><surname>Laganaro</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Matthew</forename><forename type="middle">A</forename><surname>Lambon Ralph</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Ann</forename><surname>Charlotte Laska</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Béatrice</forename><surname>Leemann</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Alexander</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Roxele</forename><forename type="middle">R</forename><surname>Lima</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Antje</forename><surname>Lorenz</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Brian</forename><surname>Mac Whinney</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Rebecca</forename><surname>Shisler Marshall</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Flavia</forename><surname>Mattioli</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">İlknur</forename><surname>Maviş</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Marcus</forename><surname>Meinzer</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Reza</forename><surname>Nilipour</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Enrique</forename><surname>Noé</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Nam-Jong</forename><surname>Paik</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Rebecca</forename><surname>Palmer</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Ilias</forename><surname>Papathanasiou</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Brigida</forename><forename type="middle">F</forename><surname>Patricio</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Isabel</forename><surname>Pavão Martins</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Cathy</forename><surname>Price</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Tatjana</forename><surname>Prizl Jakovac</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Elizabeth</forename><surname>Rochon</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Miranda</forename><forename type="middle">L</forename><surname>Rose</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Charlotte</forename><surname>Rosso</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Ilona</forename><surname>Rubi-Fessen</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Marina</forename><forename type="middle">B</forename><surname>Ruiter</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Claerwen</forename><surname>Snell</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Benjamin</forename><surname>Stahl</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Jerzy</forename><forename type="middle">P</forename><surname>Szaflarski</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Shirley</forename><forename type="middle">A</forename><surname>Thomas</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Mieke</forename><surname>Van De Sandt-Koenderman</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Ineke</forename><surname>Van Der Meulen</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Evy</forename><surname>Visch-Brink</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Linda</forename><surname>Worrall</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Heather</forename><surname>Harris Wright</surname></persName>
+						</author>
+						<author role="corresp">
+							<persName><roleName>PhD</roleName><forename type="first">Marian</forename><forename type="middle">C</forename><surname>Brady</surname></persName>
+							<email>m.brady@gcu.ac.uk</email>
+							<affiliation key="aff0">
+								<orgName type="institution">NMAHP Research Unit</orgName>
+								<address>
+									<addrLine>A433 Govan Mbeki Bldg</addrLine>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="institution">Glasgow Caledonian University</orgName>
+								<address>
+									<postCode>G4 0BA</postCode>
+									<country>United Kingdom. Email</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Predictors of Poststroke Aphasia Recovery</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">Stroke</title>
+						<title level="j" type="abbrev">Stroke</title>
+						<idno type="ISSN">0039-2499</idno>
+						<idno type="eISSN">1524-4628</idno>
+						<imprint>
+							<publisher>Ovid Technologies (Wolters Kluwer Health)</publisher>
+							<biblScope unit="volume">52</biblScope>
+							<biblScope unit="issue">5</biblScope>
+							<biblScope unit="page" from="1778" to="1787"/>
+							<date type="published" when="2021-09-06">September 6, 2021</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">7D5269580C76E78447684985CBF935D9</idno>
+					<idno type="DOI">10.1161/strokeaha.120.031162</idno>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-10-16T13:56+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>aphasia ◼ comprehension ◼ demography ◼ language ◼ survivor</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>The REhabilitation and recovery of peopLE with Aphasia after StrokE (RELEASE) Collaborators* BACKGROUND AND PURPOSE: The factors associated with recovery of language domains after stroke remain uncertain. We described recovery of overall-language-ability, auditory comprehension, naming, and functional-communication across participants' age, sex, and aphasia chronicity in a large, multilingual, international aphasia dataset. METHODS: Individual participant data meta-analysis of systematically sourced aphasia datasets described overall-language ability using the Western Aphasia Battery Aphasia-Quotient;</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>auditory comprehension by Aachen Aphasia Test (AAT) Token Test; naming by Boston Naming Test and functional-communication by AAT Spontaneous-Speech Communication subscale.</head><p>Multivariable analyses regressed absolute score-changes from baseline across language domains onto covariates identified a priori in randomized controlled trials and all study types. Change-from-baseline scores were presented as estimates of means and 95% CIs. Heterogeneity was described using relative variance. Risk of bias was considered at dataset and metaanalysis level.</p><p>RESULTS: Assessments at baseline (median=43.6 weeks poststroke; interquartile range [4-165.1]) and first-follow-up (median=10 weeks from baseline; interquartile range [3-26]) were available for n=943 on overall-language ability, n=1056 on auditory comprehension, n=791 on naming and n=974 on functional-communication. Younger age (&lt;55 years, +15.4 Western Aphasia Battery Aphasia-Quotient points [CI, 10.0-20.9], +6.1 correct on AAT Token Test [CI, 3.2-8.9]; +9.3 Boston Naming Test points [CI, 4.7-13.9]; +0.8 AAT Spontaneous-Speech Communication subscale points [CI, 0.5-1.0]) and enrollment &lt;1 month post-onset (+19.1 Western Aphasia Battery Aphasia-Quotient points [CI, 13.9-24.4]; +5.3 correct on AAT Token Test [CI, 1.7-8.8]; +11.1 Boston Naming Test points [CI, 5.7-16.5]; and +1.1 AAT Spontaneous-Speech Communication subscale point [CI, 0.7-1.4]) conferred the greatest absolute change-from-baseline across each language domain. Improvements in language scores from baseline diminished with increasing age and aphasia chronicity. Data exhibited no significant statistical heterogeneity. Risk-of-bias was low to moderate-low.</p><p>CONCLUSIONS: Earlier intervention for poststroke aphasia was crucial to maximize language recovery across a range of language domains, although recovery continued to be observed to a lesser extent beyond 6 months poststroke.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>needed to clarify the nature and role of demography, stroke, and aphasia profiles on language recovery after stroke.</p><p>Clinical guidelines <ref type="bibr" target="#b10">11</ref> recommend communication of realistic prognoses for recovery. However, accurate prognostication based on existing evidence is challenging, <ref type="bibr" target="#b11">12</ref> due to use of single-center studies offering small sample sizes <ref type="bibr" target="#b12">13</ref> and investigating single language domains, <ref type="bibr" target="#b13">14</ref> thereby limiting information on the recovery potential across the spectrum of impaired language domains and demography for people with aphasia.</p><p>Severity of aphasia at onset has been linked with recovery <ref type="bibr" target="#b14">15,</ref><ref type="bibr" target="#b15">16</ref> but is often categorized in broad terms (eg, mild/ moderate/severe) <ref type="bibr" target="#b6">7</ref> or as an item within a global stroke severity measure, <ref type="bibr" target="#b16">17</ref> lacking sensitivity to provide clinically meaningful indications of recovery potential across the range of affected language domains. Previous studies examining aphasia profiles and recovery have been limited to literature reviews and aggregated summary data, <ref type="bibr" target="#b17">18</ref> retrospective review of hospital records, <ref type="bibr" target="#b18">19,</ref><ref type="bibr" target="#b19">20</ref> nonstandardized determination of aphasia, or aggregation within systematic reviews, <ref type="bibr" target="#b12">13</ref> often using English-speaking datasets, uncontrolled and nonrandomized studies. <ref type="bibr" target="#b20">21</ref> Associations between age, sex, and language recovery have been suggested, but the nature of that interaction remains unclear. <ref type="bibr" target="#b6">7,</ref><ref type="bibr" target="#b21">22</ref> The degree of recovery from aphasia across the poststroke trajectory is also uncertain, despite variable evidence for early intervention, <ref type="bibr" target="#b22">23</ref> with some suggesting intervention should be delayed. <ref type="bibr" target="#b23">24</ref> The recovery potential across the spectrum of people with aphasia requires analysis of large samples reflecting a range of demographic variables, across multiple geographic centers, with detailed assessment of language domains, using standardized methods of data collection, within a clinically relevant time-frame. A pragmatic approach using existing datasets may inform clinical insights and direct future research. Systematic review-based Individual Participant Data (IPD) meta-analysis allows for individual representation and exploration of missing data, as well as individual adjustment for prognostic factors on a larger scale. Examining IPD from several studies facilitates greater participant representation, <ref type="bibr" target="#b24">25</ref> enables subgroup analyses, and can synthesize smaller and disparate datasets at IPD level without bias that might be introduced through the use of single-center meta-analyses.</p><p>We conducted an IPD meta-analysis using a rigorous, systematically collated international aphasia research database to identify demographic, stroke-and languagerelated factors associated with aphasia recovery.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>METHODS</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Ethics, Protocol, Registration, and Guidelines</head><p>The Rehabilitation and Recovery of People With Aphasia After Stroke Project collated data from completed aphasia studies (University ethical approval: HLS/NCH/15/09; PROSPERO; CRD42018110947; IRAS; database ID 179505). The protocol for development of this database including search strategy and eligibility criteria was published elsewhere <ref type="bibr" target="#b25">26</ref> ; methods and findings are reported according to the PRISMA-IPD guidelines.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data Availability</head><p>Where contributors have given permission, fully anonymized datasets will be made available to the wider research community through the Collaboration of Aphasia Trialists (<ref type="url" target="https://www">https://www</ref>. aphasiatrials.org/aphasia-dataset/) from December 2020.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Procedures</head><p>We systematically identified datasets with at least 10 people with poststroke aphasia, documented language assessments and time since index stroke from MEDLINE, EMBASE, CINAHL, LLBA, and SpeechBITE (inception to September 2015) supplemented by a search of trial registrations to identify emerging datasets beyond this period. Building upon previous aggregated trial data syntheses, <ref type="bibr" target="#b26">27</ref> we extracted anonymized IPD on demography (age, sex, handedness, language of assessment, education level, socioeconomic status), time from stroke onset to inclusion in the primary research study, type of stroke, study design, language outcome data (overall-language-ability, auditory comprehension, naming, other spoken language, reading comprehension, writing, and functional-communication), and timing of language assessment. Assessment instruments were categorized by the language domain measured; categorizations were reviewed, discussed, and accepted by the Rehabilitation and Recovery of People With Aphasia After Stroke Collaborators a priori. We retained complete IPD on language domain assessments where available at both baseline and first follow-up (Figure <ref type="figure" target="#fig_1">1</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Standardization of Outcomes</head><p>We converted IPD gathered on multiple assessment instruments into one standardized measurement for each language domain (see Table <ref type="table">I</ref> in the Data Supplement) as previously reported. <ref type="bibr" target="#b25">26</ref> Data integrity was assessed by performing checks for ranges, missingness, and expected formats. Selection, detection, attrition, and reporting biases were assessed at study and database level.</p><p>Primary analysis was based on randomized controlled trial (RCT) IPD; secondary analyses included all study designs (RCT plus non-RCT group comparisons, cohort, case series and registry datasets). Analyses were specified a priori and comprised at least 2 source datasets. Our primary outcome was mean absolute change in language domain score from baseline to first follow-up. Secondary outcomes were absolute and relative proportions of change in language scores from baseline.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Nonstandard Abbreviations and Acronyms</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>AAT-TT</head><p>Aachen Aphasia Test Token Test IPD individual participant data IQR interquartile range RCT randomized controlled trial SLT speech and language therapy</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>CLINICAL AND POPULATION SCIENCES</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Statistical Analysis</head><p>A one-stage meta-analysis approach combined available IPD from eligible datasets with analyses preserving the clustering of participants within each study and were generated using SAS/ STAT software, Version 9.4 of the SAS System for Windows.</p><p>Where possible, we presented data according to whether the participant had access to speech and language therapy (SLT). People with aphasia following a first stroke, allocated to receive no study-mediated SLT, no standard care SLT, and who were enrolled within 15 days of stroke onset (reducing the possibility of unreported historical SLT exposure) were described as the No SLT group. People with aphasia who were exposed to any form of SLT (eg, as part of a study or standard SLT care during the study period) were the SLT group. A historical SLT group comprised people who received no study-mediated SLT intervention, no standard SLT care during the study period but who were enrolled after 15 days of onset and, unless otherwise stated, were therefore likely to have received SLT as part of standard care in the past.</p><p>Within each domain, we performed meta-analysis with fixed demographic and recovery effects and included study as a random effect; variance was also evaluated. The absolute change in language domain scores from baseline to first follow-up was regressed onto stroke, aphasia, and demographic covariates specified a priori (baseline language impairment score, age, sex, lesioned hemisphere, stroke type, handedness, language of data collection, and time since stroke). Only variables that were significant at univariable level (P&lt;0.1) were included in the multivariable analysis. Each multivariable analysis included the study as a random covariate to account for possible variability in the outcome measure between studies, with the demographic variables modeled jointly. This allowed us to present each demographic variable as the independent effect following the inclusion of the other variables in the model and allowed us to avoid the effect of confounding. Results were presented as estimate mean change in absolute scores from baseline and 95% confidence limits.</p><p>We described recovery in the context of absolute and relative proportions of change from baseline. Absolute proportion of change was described as the difference between scores at baseline and first follow-up, expressed as a proportion of the maximum possible assessment instrument score Absolute proportion has a ceiling of 100% and assumes that recovery scales are linear; that is, an improvement of 20% anywhere on the scale from a starting point of 0 to 80 is equivalent. Relative proportion is unbounded and emphasizes gains at the more severe end of the scale (eg, a patient recovering from 10% to 30% will improve by 200% on this measure, while a person recovering from 70% to 90% will improve by 29%). We examined chronicity since stroke for each language domain across the following study entry points: 0 to 1, 1 to 3, 3 to 6, and &gt;6 months. We accounted for the skewness of data for each language domain by presenting medians and interquartile ranges (IQRs).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>RESULTS</head><p>We screened 5256 records. From 698 potentially eligible datasets (592 resulted in no data contribution: 193/592 were trial registration records, 318 received no responses, 78 had no available data and 3 declined to participate), 174 research studies were included (IPD=5928; 24.9% of potentially eligible datasets). We included IPD from 47 RCTs, 18 non-RCTs, 5 registries, and 104 case-series/cohort studies and extracted data Downloaded from <ref type="url" target="http://ahajournals.org">http://ahajournals.org</ref> by on September 6, 2021 </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>CLINICAL AND POPULATION SCIENCES</head><p>on demography and language outcomes for analysis; median age was 63 (IQR, 53-72), 3407/5550 (61.4%) were male and median aphasia chronicity was 321 (IQR, 30-1156) days. Table <ref type="table">II</ref> in the Data Supplement describes participant demographics across each language domain. Characteristics of included studies are reported elsewhere. <ref type="bibr" target="#b27">28</ref> Data checks revealed no clustering of transformed language domain scores that were generated from any single assessment instrument (Figure <ref type="figure">I</ref> in the Data Supplement). The transformed values were therefore considered to be accurate and valid. Data at baseline (median=43.6 weeks since stroke; IQR [4-165.1]) and first follow-up (median=10 weeks since baseline; IQR [3-26]) were available for overall-language-ability (n=943; 24 datasets, represented by the Western Aphasia Battery-AQ), auditory comprehension (n=1056; 29 datasets, represented by the Aachen Aphasia Test [AAT] Token Test), naming (n=791, 27 datasets, by Boston Naming Test), and functional-communication (n=974, 23 datasets, represented by the AAT Spontaneous-Speech Communication subscale, Figure <ref type="figure" target="#fig_1">1</ref>). Data were extracted on other spoken language production (n=231, represented by the Porch Index of Communicative Ability), reading comprehension (n=219, represented by the Reading subtest of the Comprehensive Aphasia Test), and writing (n=253, represented by the Writing subtest of the Comprehensive Aphasia Test). Results for language production, reading comprehension, and writing are not presented as they did not meet the threshold for analysis defined a priori (at least 2 datasets), did not include RCT data, or contained too few subgroup data points for reliable analyses.</p><p>There were inadequate data on handedness (lefthanded n=133; ambidextrous n=27) in combination with other key demographic variables to permit informative covariate-adjusted analyses. Socioeconomic status (n=175) and education level (n=3125) were reported using a range of nonaggregable formats (eg, multiple deprivation index, years of education and occupation). In combination with available outcome measurements, these resulted in very small strata within analyses and hindered meaningful covariate adjustment. Education, handedness, and socioeconomic status were therefore excluded as covariates from our analyses.</p><p>There were also insufficient language data on participants where we could be confident that had No SLT before or during the primary research (IPD=0 for overalllanguage-ability; IPD=15 for auditory comprehension; IPD=29 for naming). Data on participants in the historical SLT only group were limited to 2 RCTs (IPD=22) and 3 datasets in all study types (IPD=34); corresponding postintervention follow-up values were unavailable or did not meet our minimum eligibility criteria for analysis. Data are therefore presented on those who had access to SLT during the study intervention period.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Predictors of Language Recovery</head><p>Overall-Language-Ability Within the RCT datasets, the largest mean absolute change in overall-language-ability (presented as Western Aphasia Battery-AQ points) was seen in those aged &lt;55 years (+15.4 points CI [10-20.9] IPD=136, 11 RCTs). Gains were also observed in those aged 56 to 65 years (+12.4points; IPD=141, 11 RCTs), 66 to 75 years (+11.5 points; IPD=96, 10 RCTs), and &gt;75 years (+13.8 points; IPD=109; 7 RCTs; see Table <ref type="table">III</ref> in the Data Supplement).</p><p>When examining aphasia chronicity, enrollment within 1 month of stroke was associated with greatest mean absolute change in overall-language-ability (+19.1 points on the, CI [13.9-24.4]; IPD=260, 8 RCTs). Gains were also significant for participants enrolled at later time points (1-3 months: +16.2 points [IPD=64, 6 RCTs]; 3-6 months: +9.6 points [IPD=16, 3 RCTs] and &gt;6 months +8.2 points [IPD=142, 4 RCTs]).</p><p>Women experienced slightly greater gains in overall-language-ability (+14.3 points from baseline; 95% CI [9-19.5], IPD=206, 11 RCTs) compared with men (+12.3 points 95% CI [7.2-17.4]; IPD=276, 11 RCTs); however, score differences were not clinically meaningful. These observations were also consistent when analyzing data from all study types (see Table <ref type="table">III</ref> in the Data Supplement).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Auditory Comprehension</head><p>Based on the analysis of RCT datasets, younger people experienced greater gains in auditory comprehension (presented as correct items on the AAT Token Test; &lt;55 years: +6.1 correct; CI [3.2-8.9]; IPD=178, 16 RCTs) than older people. More correct responses were observed for enrollment within 1 month of stroke (+5.3 correct, 95% CI [1.7-8.8], IPD=139, 6 RCTs); gains were also evident &gt;6 months post aphasia onset (+1.4 correct, 95% CI [-1.9 to 4.7] IPD=243, 9 RCTs). These observations were also consistent when analyzing data from all study types (Table <ref type="table">IV</ref> in the Data Supplement).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Naming</head><p>Younger people (&lt;55 years; IPD=103, 13 RCTs) experienced a gain of +9.3 points on the Boston Naming Test (CI [4.7-13.9]). Gains of +6.2 and +4.4 points were evident for people aged 66 to 75 years (IPD=97, 12 RCTs) and &gt;75 years (IPD=61, 11 RCTs), respectively. When examining aphasia chronicity, the greatest gain was observed for enrollment within 1 month of stroke (+11.1 points, CI [5.7-16.5], IPD=129, 5 RCTs). Gains were also apparent in those enrolled at 1 to 3 months (+7.7 points; IPD=93, 8 RCTs), 3 to 6 months (+4.3 points; IPD=70, 6 RCTs), and &gt;6 months (+4.1 points; IPD=93, 7 RCTs). These observations were also evident when analyzing all study types (Table <ref type="table">V</ref> in the Data Supplement).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>CLINICAL AND POPULATION SCIENCES</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Functional Communication</head><p>Younger people (&lt;55 years, IPD=147, 14 RCTs) experienced an absolute gain of +0.75 points on the AAT Spontaneous-Speech Communication subscale (CI [0.5-1]). Gains were also seen for those aged 56 to 65 years (+0.7 points; IPD=145, 13 RCTs), 66 to 75 years (+0.55 points; IPD=121, 14 RCTs), and &gt;75 years (+0.65 points; IPD=119, 12 RCTs). When examining chronicity, the greatest absolute gain was observed for enrollment within 1 month of stroke (+1-point, 95% CI [0.7-1.4]; IPD=232, 6 RCTs). Gains were also evident at later time points (1-3 months=+0.87 points [IPD=68, 5 RCTs]; 3-6 months=+0.4 points [IPD=62, 4 RCTs]; &gt;6 months=+0.33 points [IPD=170, 7 RCTs]).</p><p>Women (IPD=236, 14 RCTs) experienced greater gains in functional-communication (+0.76 points [95% CI, 0.5-1]), compared with men (+0.57 points [95% CI, 0.3-0.8]; IPD=296, 14 RCTs). These observations were consistent with analysis of all study types (Table <ref type="table">VI</ref> in the Data Supplement).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Proportion of Recovery Across Each Language Domain</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>RCT Population</head><p>We considered the absolute and relative proportions of change on each language domain score from baseline. The largest absolute proportion of change was observed on measures of functional-communication (median=10%; IQR [0%-26.6%]; 16 RCTs, 608 IPD) and overall-language-ability (median=8.4% IQR [1.3%-22%], 11 RCT, 418 IPD, Figure <ref type="figure" target="#fig_3">2A</ref>), while the largest relative proportion of change was in naming (median=35.7%; IQR [4.2%-133.3%]; 14 RCTs, 293 IPD) and functional-communication (median=25% IQR [0%-98.9%], 16 RCTs, 595 IPD; Figure <ref type="figure" target="#fig_3">2B</ref>).</p><p>We observed a greater absolute (16.7% for overalllanguage-ability; IQR [4.3-35.1]; 12.4% for auditory comprehension; IQR [4-23.9]; 16.7% for naming; IQR [4.5-40]; and 18.9% for functional-communication; IQR [5.6-42.6] Figure <ref type="figure" target="#fig_5">3A</ref>) and relative proportion of change (29.6% for overall-language-ability; IQR [11.3-73.9]; 72.7% for naming; IQR [20-310]; and 52.9% for functional-communication; [9.8-152.9] Figure <ref type="figure" target="#fig_5">3B</ref>) for enrollment within 1 month of onset compared with other time windows poststroke.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>All Study Designs</head><p>Data were available on overall-language-ability (IPD=788, 21 datasets); auditory comprehension (IPD=921, 27 datasets); naming (IPD=646, 24 datasets); and functional-communication (IPD=802, 22 datasets). We observed the largest absolute proportion of change in scores since baseline for functional-communication (9.5% IQR [0%-26.6%]) and overall-language-ability (6.8% IQR [0.3%-19.3%], Figure <ref type="figure">II</ref> in the Data Supplement), and the largest relative proportion of change for naming (IPD=582, 24 datasets; median=24.3% IRQ [0-115.4], see Figure <ref type="figure">II</ref> in the Data Supplement).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Heterogeneity and Bias</head><p>We found no evidence of significant statistical heterogeneity. Within all study types, most participant groups were comparable with respect to demographic, stroke, and aphasia severity variables at baseline, with baseline significant differences for subgroups only evident for age in 3/47 RCTs, sex in 1/47 RCTs, time since stroke in 2/47 RCTs, and language impairment in 1/47 RCTs. RCT datasets within Rehabilitation and Recovery of People With Aphasia After Stroke had a low risk of several sources of bias; most RCTs reported outcome assessor blinding (n=34/47; 75%). Attrition bias was low, and there was a moderate to low risk of selection bias, despite the use of predominantly research datasets. We considered the level of evidence available to be moderate because of potentially eligible datasets being identified in our systematic search but were not confirmed as eligible or contributed to Rehabilitation and Recovery of People With Aphasia After Stroke. <ref type="bibr" target="#b27">28</ref> Our analysis dataset showed no evidence of publication bias by sample size (P=0.77). Comparisons of missingness with the main demographic variables did not reveal any systematic relationships.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>DISCUSSION</head><p>Our findings improve our understanding of poststroke language recovery, the domains that recover most, and the degree of recovery reported (in relative and absolute terms), and in which poststroke time windows the greatest recovery takes place. We observed the greatest improvement for enrollment within 1-month poststroke across all language domains. Improvements in mean absolute scores from baseline diminished with increasing time since stroke, yet still exceeded established group-level benchmarks of significant change for overall-language-ability (5.03 Western Aphasia Battery-AQ points) and naming (3.3 Boston Naming Test points). <ref type="bibr" target="#b28">29</ref> Relative and absolute proportions of change in scores across each language domain were typically the greatest within 1 month of stroke onset.</p><p>Our findings have important implications for the timing of SLT delivery; earlier intervention was associated with the greatest improvement across language domains. However, should early intervention be infeasible, for example, due to concurrent illness or inability to engage in rehabilitation, significant improvements were still observed beyond the acute period. We demonstrated clinical gains in the cohort who were enrolled beyond 6 months poststroke, which included those with a chronicity beyond 2 years. This population typically received usual care before study enrollment and   </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>CLINICAL AND POPULATION SCIENCES</head><p>Test points also exceeded the established group-level benchmarks of significant change for overall-languageability and naming, respectively. <ref type="bibr" target="#b28">29</ref> We employed novel data transformation methods to standardize the language outcome data, and robust data synthesis methods including a systematic search for international and multilingual aphasia studies, including IPD from not only RCTs but also case-series/ cohort studies, registries and non-RCTs. Inclusion of international, clinical datasets alongside research datasets enhanced the relevance of our data. We provided evidence primarily based on RCT sources and validated these observations in data from all study types. Importantly, collation and standardization of data from these sources permitted analysis of a much larger sample size and included a broader range of language domains than previously available. Our analyses preserved the clustering of participants within each trial. <ref type="bibr" target="#b29">30</ref> We reduced the risk of bias and increased applicability by preventing analyses to be undertaken on single datasets. Our operational definition of recovery was based on absolute proportion of change in scores from baseline, consistent with existing definitions. <ref type="bibr" target="#b14">15</ref> While some previous studies have described a beneficial impact of intervention within 3 months of onset, these analyses were based on data from English-language only, uncontrolled and nonrandomized studies. <ref type="bibr" target="#b20">21</ref> Other studies recommended delayed interventions <ref type="bibr" target="#b23">24,</ref><ref type="bibr" target="#b30">31</ref> or reported on SLT initiation after 12 weeks post-onset. <ref type="bibr" target="#b31">32</ref> Our study extends these findings, describing marked improvements in language outcomes for earlier initiation of therapy, compared with later initiation in a large, multilingual, international sample, and provides data across a range of affected language domains.</p><p>We were unable to account for spontaneous recovery in our study. Many potentially important covariates such as language stimulation in the living environment, other concomitant rehabilitation interventions, education level, initial stroke severity, mood disorders, co-existing cognitive impairments, and socioeconomic status were inconsistently available across the datasets, and therefore could not inform our planned analyses. Additionally, there were inadequate data on reading and writing assessments to permit examination of these factors. While we collated data from almost 6000 IPD, presence of single assessment time points, availability of Stroke. 2021;52:1778-1787. DOI: 10.1161/STROKEAHA.120.031162 May 2021 1785 CLINICAL AND POPULATION SCIENCES language domain assessments, demographic and clinical factors only permitted analyses of samples ranging between 943 and 1056 IPD.</p><p>Nevertheless, our estimates and predictors of recovery are robust, use clinically meaningful assessment instruments, adjusting for critical participant confounders and are based on analyses of much larger sample sizes than previously examined. <ref type="bibr" target="#b32">33</ref> Our findings indicate a need for further investigation of therapy-associated recovery effects, and subgroup differences to ascertain which subpopulations may respond better to different types of intervention. Planned analyses will explore the associations between treatments, intensities, durations, dosages, and language outcomes.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>ARTICLE INFORMATION</head><p>Received June 23, 2020; final revision received October 31, 2020; accepted November 25, 2020.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Affiliation</head><p>Nursing, Midwifery and Allied Health Professions Research Unit, Glasgow Caledonian University, United Kingdom.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><figDesc>[ individual change score maximum possible score 100]. ÷ × ( ) Relative proportion of change since baseline was described as the proportion of change in score at first follow up, relative to baseline score [ individual change score baseline score 100].</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Figure 1 .</head><label>1</label><figDesc>Figure 1. Flowchart of individual participant data and dataset inclusion. n=individual participant data.</figDesc><graphic coords="3,56.70,66.73,471.60,234.45" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><figDesc>Downloaded from http://ahajournals.org by on September 6, 2021 Stroke. 2021;52:1778-1787. DOI: 10.1161/STROKEAHA.120.031162 May 2021 1783 CLINICAL AND POPULATION SCIENCES still made clinical gains in language outcomes. In addition to greater improvements observed in the youngest population (&lt;55 years) across all domains, we also observed substantial rehabilitation potential for elderly participants (&gt;75 years), where gains of +13.8 Western Aphasia Battery-AQ and +4.4 Boston Naming</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Figure 2 .</head><label>2</label><figDesc>Figure 2. Absolute and relative proportions of recovery across all language domains in the randomized controlled trial population. IPD indicates individual participant data; MED, median proportion of recovery; and N, number of datasets.</figDesc><graphic coords="6,54.51,66.73,476.98,173.04" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>Figure 3 .</head><label>3</label><figDesc>Figure 3. A, Absolute proportion of recovery across all language domains, stratified by time since index stroke, in randomized controlled trial (RCT) populations. B, Relative proportion of recovery across all language domains, stratified by time since index stroke, in RCT populations. DS indicates datasets; IPD, individual participant data; MED, median recovery; and N, number of datasets. (Continued )</figDesc><graphic coords="6,57.33,331.31,470.34,350.76" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><head>Figure 3</head><label>3</label><figDesc>Figure 3 Continued. Downloaded from http://ahajournals.org by on September 6, 2021</figDesc><graphic coords="7,56.70,66.73,471.60,350.98" type="bitmap" /></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p>Downloaded from http://ahajournals.org by on<ref type="bibr" target="#b27">September 6, 2021</ref> </p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_1"><p>Stroke. 2021;52:1778-1787. DOI: 10.1161/STROKEAHA.120.031162</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgments</head><p>This project arose within the <rs type="institution">Tavistock Trust for Aphasia funded Collaboration of Aphasia Trialists</rs>.</p></div>
+<div><head>Sources of Funding</head><p>This project was funded by the <rs type="funder">National Institute for Health Research Health Services and Delivery Research (NIHR HS&amp;DR</rs> project number <rs type="grantNumber">14/04/22</rs>) and the <rs type="funder">Tavistock Trust for Aphasia</rs> and will be published in full in the Health Services and Delivery Research Journal. Further information is available at <ref type="url" target="www.journalslibrary">www.journalslibrary</ref>. nihr.ac.u/programmes/hsdr/140422#/. The scientific content was reviewed and informed by discussion with the <rs type="funder">NIHR Complex Reviews Support Unit</rs>, also funded by the <rs type="funder">NIHR</rs> (project number <rs type="grantNumber">14/178/29</rs>). The views expressed are those of the author(s) and not necessarily those of the NIHR or the <rs type="institution">Department of Health and Social Care</rs>. The study also received infrastructural support from the <rs type="funder">Nursing, Midwifery and Allied Health Professions Research Unit (NMAHP Research Unit)</rs>; <rs type="funder">NMAHP RU</rs> and <rs type="institution">MCB</rs> are funded by the <rs type="funder">Chief Scientist Office (CSO)</rs>, <rs type="funder">Scottish Government Health and Social Care Directorates. Anglia, Norwich, UK)</rs>, <rs type="person">David Howard</rs> (<rs type="affiliation">School of Education Communication and Language Sciences, Newcastle University, Newcastle Upon Tyne, UK</rs>), <rs type="person">Petra Jaecks</rs> (<rs type="affiliation">Faculty of Linguistics and Literary Studies, Bielefeld University, Bielefeld, Germany</rs>), <rs type="person">Elizabeth Jefferies</rs> (<rs type="affiliation">Department of Psychology, University of York, York, UK</rs>), <rs type="person">Luis M.T. Jesus</rs> (<rs type="affiliation">School of Health Sciences [ESSUA] and Institute of Electronics and Informatics Engineering of Aveiro [IEETA], University of Aveiro, Aveiro, Portugal</rs>), <rs type="person">Maria Kambanaros</rs> (<rs type="affiliation">Department of Rehabilitation Sciences, Cyprus University of Technology, Limassol, Cyprus</rs>), <rs type="person">Eun Kyoung Kang</rs> (<rs type="affiliation">Department of Rehabilitation Medicine, Kangwon National University Hospital, Gangwon-do, Republic of Korea</rs>), <rs type="person">Eman M. Khedr</rs> (<rs type="affiliation">Department of Neurology, Assiut University Hospital, Assiut, Egypt</rs>), <rs type="person">Anthony Pak-Hin Kong</rs> (<rs type="affiliation">School of Communication Sciences and Disorders, University of Central Florida, Orlando, FL</rs>), <rs type="person">Tarja Kukkonen</rs> (<rs type="affiliation">Ear, Nose and Throat [ENT]/Department of Phoniatry, Tampere University Hospital, Tampere, Finland</rs>), <rs type="person">Marina Laganaro</rs> (<rs type="affiliation">Faculty of Psychology and Educational Science, University of Geneva, Geneva, Switzerland</rs>), <rs type="person">Matthew A. Lambon Ralph</rs> (<rs type="affiliation">Medical Research Council Cognition and Brain Sciences Unit, University of Cambridge, Cambridge, UK</rs>), <rs type="person">Ann Charlotte Laska</rs> (<rs type="affiliation">Department of Clinical Sciences, Karolinska Institutet, Danderyd Hospital, Stockholm, Sweden</rs>), <rs type="person">Béatrice Leemann</rs> ( <rs type="affiliation">Neurorééducation, Département des Neurosciences Cli-</rs></p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_22V4km7">
+					<idno type="grant-number">14/04/22</idno>
+				</org>
+				<org type="funding" xml:id="_vW2zeKx">
+					<idno type="grant-number">14/178/29</idno>
+				</org>
+			</listOrg>
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Disclosures</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Marian</head></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><figDesc>Brady received grants from Chief Scientist Office (CSO), Scottish Government Health and Social Care Directorates; EU Cooperation in Science and Technology (COST) funded Collaboration of Aphasia Scientists (IS1208 www. aphasiatrials.org); The Tavistock Trust for Aphasia during the conduct of the study; membership of the Royal College of Speech and Language Therapists. Data from the research of Audrey Bowen is included within the analyses in the RELEASE report. Her post at the University of Manchester is partly funded by research grants and personal awards from NIHR and Stroke Association. Caterina Breitenstein received grants from the German Federal Ministry of Education and Research (BMBF) during the conduct of the study. Erin Godecke received grants from Western Australian State Health Research Advisory Council (SHRAC) Research Translation Project Grants RSD-02720; 2008/2009 during the conduct of the study. Neil Hawkins received grants from National Institute for Health Research during the conduct of the study. Katerina Hilari received grants from The Stroke Association; European Social Fund and Greek National Strategic Reference Framework; The Tavistock Trust for Aphasia outside the submitted work. Petra Jaecks received PhD grant from Weidmüller Stiftung. Brian MacWhinney received grants from National Institutes of Health. Rebecca Marshall received grants from National Institute of Deafness and Other Communication Disorders, National Institutes of Health, during the conduct of the study. Rebecca Palmer received grants from NIHR senior clinical academic lectureship; NIHR HTA; Tavistock Trust for Aphasia outside the submitted work. Ilias Papathanasiou received funding from European Social Fund and Greek National Strategic Reference Framework. Jerzy Szaflarski received personal fees from SK Life Sciences; LivaNova, Inc, personal fees from Lundbeck; NeuroPace, Inc; Upsher-Smith Laboratories, Inc; grants and personal fees from SAGE Pharmaceuticals; UCB Pharma; grants from Biogen; Eisai, Inc, and other from GW Pharmaceuticals, outside the submitted work. Shirley Thomas received research grants from NIHR and The Stroke Association outside the submitted work. Ineke van der Meulen received grants from Stichting Rotterdams Kinderrevalidatiefonds Adriaanstichting, other from Stichting Afasie Nederland, other from Stichting Coolsingel, and other from Bohn Stafleu van Loghum during the conduct of the study. Linda Worrall received a grant from the National Health and Medical Research Council of Australia. Midwifery and Allied Health Professions Research Unit, Glasgow Caledonian University, Glasgow, UK), Kathryn VandenBerg (Nursing, Midwifery and Allied Health Professions Research Unit, Glasgow Caledonian University, Glasgow, UK), Linda J. Williams (Usher Institute, University of Edinburgh, Edinburgh, UK), Louise R. Williams (Nursing, Midwifery and Allied Health Professions Research Unit, Glasgow Caledonian University, Glasgow, UK), Masahiro Abo (Department of Rehabilitation Medicine, The Jikei University School of Medicine, Tokyo, Japan), Frank Becker (Institute of Clinical Medicine, Faculty of Medicine, University of Oslo, Oslo, Norway, &amp; Sunnaas Rehabilitation Hospital, Nesoddtangen, Norway), Audrey Bowen (Division of Neuroscience and Psychology, School of Biological Sciences, Faculty of Biology, Medicine and Health, University of Manchester, Manchester Academic Health Science Centre, Manchester, UK), Caitlin Brandenburg (School of Health and Rehabilitation Sciences, The University of Queensland, Brisbane, QLD, Australia), Caterina Breitenstein (Department of Neurology with Institute of Translational Neurology, University of Münster, Münster, Germany), Stefanie Bruehl (St Mauritius Rehabilitation Centre, Meerbusch, Germany; Clinical and Cognitive Neurosciences, Department of Neurology, Medical Faculty, RWTH Aachen University, Aachen, Germany; and Division of Neuroscience and Experimental Psychology, University of Manchester, Manchester, UK), David A. Copland (School of Health and Rehabilitation Sciences, The University of Queensland, Brisbane, QLD, Australia), Tamara B. Cranfill (Special Education, Eastern Kentucky University, Richmond, KY), Marie di Pietro-Bachmann (Division of Neurorehabilitation, Department of Clinical Neurosciences, University Hospitals and University of Geneva, Geneva, Switzerland), Pamela Enderby (School of Health and Related Research [ScHARR], University of Sheffield, Sheffield, UK), Joanne Fillingham (Nursing Directorate, NHS Improvement, London, UK), Federica Lucia Galli (Neurorehabilitation Clinic, Neurological Sciences Department, Marche Polytechnic University, Ospedali Riuniti di Ancona, Ancona, Italy), Marialuisa Gandolfi (Department of Neuroscience, Biomedicine and Movement Sciences, University of Verona, Verona, Italy), Bertrand Glize (Handicap Activity Cognition Health, University of Bordeaux, Bordeaux, France, &amp; Department of Physical Medicine and Rehabilitation, Centre Hospitalier Universitaire [CHU] de Bordeaux, Bordeaux, France), Erin Godecke ( School of Medical and Health Sciences, Edith Cowan University, Perth, WA, Australia), Neil Hawkins (Institute of Health &amp; Wellbeing, University of Glasgow, Glasgow, UK), Katerina Hilari (Division of Language and Communication Science, City, University of London, London, UK), Jacqueline Hinckley (Nova Southeastern University, Fort Lauderdale, FL), Simon Horton (School of Health Sciences, University of East CLINICAL AND POPULATION SCIENCES niques, Hôpitaux Universitaires de Genève, Geneva, Switzerland), Alexander P. Leff (Department of Brain Repair and Rehabilitation, Institute of Neurology, University College London, London, UK), Roxele R. Lima (Department of Speech Language Pathology, Educational Association Bom Jesus -IELUSC, Santa Catarina, Brazil), Antje Lorenz Institut für Psychologie, Humboldt University Berlin, Berlin, Germany), Brian Mac Whinney (Department of Psychology, Carnegie Mellon University, Pittsburgh, PA), Rebecca Shisler Marshall (Department of Communication Sciences and Special Education, University of Georgia, Athens, GA), Flavia Mattioli (Neuropsychology Unit, Azienda Socio Sanitaria Territoriale [ASST] Spedali Civili of Brescia, Brescia, Italy), İlknur Maviş (Department of Speech and Language Therapy, Anadolu University, Eskişehir, Turkey), Marcus Meinzer (UQ Centre for Clinical Research, The University of Queensland, Brisbane, QLD, Australia), Reza Nilipour (Department of Speech Therapy, University of Social Welfare and Rehabilitation Sciences, Tehran, Islamic Republic of Iran), Enrique Noé (NEURORHB-Hospitales Vithas, Valencia, Spain), Nam-Jong Paik (Department of Rehabilitation Medicine, Seoul National University College of Medicine, Seoul National University Bundang Hospital, Seongnam, Republic of Korea), Rebecca Palmer (School of Health and Related Research [ScHARR], University of Sheffield, Sheffield, UK), Ilias Papathanasiou (Department of Speech and Language Therapy, Technological Educational Institute of Western Greece, Patras, Greece), Brigida F Patricio (Speech Therapy Department of Health School of Polytechnic Institute of Porto, Porto, Portugal), Isabel Pavão Martins (Laboratório de Estudos de Linguagem, Faculdade de Medicina de Lisboa, Universidade de Lisboa, Lisbon, Portugal), Cathy Price (Wellcome Centre for Human Neuroimaging, University College London, London, UK), Tatjana Prizl Jakovac (Department of Speech and Language Pathology, Faculty of Education and Rehabilitation Sciences, University of Zagreb, Zagreb, Croatia), Elizabeth Rochon (Department of Speech-Language Pathology and Rehabilitation Sciences Institute, University of Toronto, Toronto, ON, Canada &amp; Toronto Rehabilitation Institute, Toronto, ON, Canada), Miranda L Rose (School of Allied Health, La Trobe University, Melbourne, VIC, Australia), Charlotte Rosso (Institut du Cerveau et del la Moelle épinière, Sorbonne University, Paris, France &amp; APHP, Urgences Cérébro-Vasculaires, Hôpital de la Pitié Salpêtrière, Paris, France), Ilona Rubi-Fessen (RehaNova Rehabilitation Hospital and Department of Special Education and Rehabilitation, University of Cologne, Cologne, Germany), Marina B. Ruiter (Sint Maartenskliniek, Rehabilitation Centre and Centre for Language Studies, Radboud University, Nijmegen, the Netherlands), Claerwen Snell (Warrington Hospital, Warrington and Halton NHS Foundation Trust, Warrington, UK), Benjamin Stahl (Department of Neurology, Charité Universitätsmedizin Berlin, Berlin, Germany), Jerzy P. Szaflarski (UAB Epilepsy Centre, Department of Neurology, University of Alabama at Birmingham, Birmingham, AL), Shirley A. Thomas (Division of Rehabilitation, Ageing and Wellbeing, School of Medicine, University of Nottingham, Nottingham, UK), Mieke van de Sandt-Koenderman (Rijndam Rehabilitation, Rotterdam, the Netherlands; Department of Rehabilitation Medicine, Erasmus MC, University Medical Center Rotterdam, the Netherlands), Ineke van der Meulen (Rijndam Rehabilitation, Rotterdam, the Netherlands; Department of Rehabilitation Medicine, Erasmus MC, University Medical Center Rotterdam, the Netherlands), Evy Visch-Brink (Department of Neurology and Neurosurgery, Erasmus University Medical Center, Rotterdam, the Netherlands), Linda Worrall (School of Health and Rehabilitation Sciences, The University of Queensland, Brisbane, QLD, Australia), Heather Harris Wright (College of Allied Health Sciences, North Carolina University, Greenville, SC), Marian C. Brady (Nursing, Midwifery and Allied Health Professions Research Unit, Glasgow Caledonian Un University, Glasgow, UK).</figDesc></figure>
+			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Global burden of stroke</title>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">L</forename><surname>Feigin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Norrving</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">A</forename><surname>Mensah</surname></persName>
+		</author>
+		<idno type="DOI">10.1161/CIRCRESAHA.116.308413</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Circ Res</title>
+		<imprint>
+			<biblScope unit="volume">120</biblScope>
+			<biblScope unit="page" from="439" to="448" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Etiology of language network changes during recovery of aphasia after stroke</title>
+		<author>
+			<persName><forename type="first">Camm</forename><surname>Van Oers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">B</forename><surname>Van Der Worp</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">J</forename><surname>Kappelle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Mah</forename><surname>Raemaekers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">M</forename><surname>Otte</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Dijkhuizen</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41598-018-19302-4</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Sci Rep</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page">856</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Predicting outcome after stroke: the role of aphasia</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Gialanella</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bertolinelli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Lissi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Prometti</surname></persName>
+		</author>
+		<idno type="DOI">10.3109/09638288.2010.488712</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Disabil Rehabil</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="122" to="129" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Early versus delayed inpatient stroke rehabilitation: a matched comparison conducted in Italy</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Paolucci</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Antonucci</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">G</forename><surname>Grasso</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Morelli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Troisi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Coiro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bragoni</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/s0003-9993(00)90095-9</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Arch Phys Med Rehabil</title>
+		<imprint>
+			<biblScope unit="volume">81</biblScope>
+			<biblScope unit="page" from="695" to="700" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Communication and Low Mood (CALM): a randomized controlled trial of behavioural therapy for stroke patients with aphasia</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Thomas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">F</forename><surname>Walker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Macniven</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Haworth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">B</forename><surname>Lincoln</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/0269215512462227</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Clin Rehabil</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="398" to="408" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Rehabilitation length of stay in patients suffering from aphasia after stroke</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Gialanella</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Prometti</surname></persName>
+		</author>
+		<idno type="DOI">10.1310/tsr1606-437</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Top Stroke Rehabil</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page" from="437" to="444" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Aphasia after stroke: type, severity and prognosis. The Copenhagen aphasia study</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">M</forename><surname>Pedersen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Vinter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">S</forename><surname>Olsen</surname></persName>
+		</author>
+		<idno type="DOI">10.1159/000073896</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cerebrovasc Dis</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="35" to="43" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Recovery from aphasia and neglect</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Ferro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Mariano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Madureira</surname></persName>
+		</author>
+		<idno type="DOI">10.1159/000047571</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cerebrovasc Dis</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="issue">Suppl 5</biblScope>
+			<biblScope unit="page" from="6" to="22" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<monogr>
+		<title level="m" type="main">Prepared by the Intercollegiate Stroke Working Party. National Clinical Guidline for Stroke</title>
+		<imprint>
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+	<note>th ed. Royal College of Physicians London</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Long-term stability of improved language functions in chronic aphasia after constraint-induced aphasia therapy</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Meinzer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Djundja</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Barthel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Elbert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Rockstroh</surname></persName>
+		</author>
+		<idno type="DOI">10.1161/01.STR.0000169941.29831.2a</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Stroke</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page" from="1462" to="1466" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<monogr>
+		<ptr target="https://www.strokeaudit.org/SupportFiles/Documents/Guidelines/2016-National-Clinical-Guideline-for-Stroke-5t-(1).aspx" />
+		<title level="m">Royal College of Physicians, National Clinical Guidelines for Stroke</title>
+		<imprint>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Predicting recovery in acute poststroke aphasia</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">E</forename><surname>Hillis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">Y</forename><surname>Beh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Sebastian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Breining</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">C</forename><surname>Tippett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Wright</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Saxena</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Rorden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Bonilha</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Basilakos</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/ana.25184</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Ann Neurol</title>
+		<imprint>
+			<biblScope unit="volume">83</biblScope>
+			<biblScope unit="page" from="612" to="622" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Poststroke aphasia frequency, recovery, and outcomes: a systematic review and meta-analysis</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">L</forename><surname>Flowers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Skoretz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">L</forename><surname>Silver</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Rochon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Fang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Flamand-Roze</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Martino</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.apmr.2016.03.006</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Arch Phys Med Rehabil</title>
+		<imprint>
+			<biblScope unit="volume">97</biblScope>
+			<biblScope unit="page" from="2188" to="2201" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Long-term prognosis of aphasia after stroke</title>
+		<author>
+			<persName><forename type="first">El</forename><surname>Hachioui</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Lingsma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">F</forename><surname>Van De Sandt-Koenderman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">W</forename><surname>Dippel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Koudstaal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Visch-Brink</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">G</forename></persName>
+		</author>
+		<idno type="DOI">10.1136/jnnp-2012-302596</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurol Neurosurg Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">84</biblScope>
+			<biblScope unit="page" from="310" to="315" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Improvement in aphasia scores after stroke is well predicted by initial severity</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Lazar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Minzer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Antoniello</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Festa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Krakauer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">S</forename><surname>Marshall</surname></persName>
+		</author>
+		<idno type="DOI">10.1161/STROKEAHA.109.577338</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Stroke</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="page" from="1485" to="1488" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Prognostic factors in aphasia</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Basso</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Aphasiology</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page" from="337" to="348" />
+			<date type="published" when="1992">1992</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Aphasia and dysarthria in acute stroke: recovery and functional outcome</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ali</surname></persName>
+			<affiliation>
+				<orgName type="collaboration">VISTA Collaboration</orgName>
+			</affiliation>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Lyden</surname></persName>
+			<affiliation>
+				<orgName type="collaboration">VISTA Collaboration</orgName>
+			</affiliation>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Brady</surname></persName>
+			<affiliation>
+				<orgName type="collaboration">VISTA Collaboration</orgName>
+			</affiliation>
+		</author>
+		<idno type="DOI">10.1111/ijs.12067</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Int J Stroke</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page" from="400" to="406" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Aphasia recovery: when, how and who to treat?</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Doogan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Dignam</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Copland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Leff</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s11910-018-0891-x</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Curr Neurol Neurosci Rep</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="page">90</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Incidence and profile of inpatient stroke-induced aphasia in Ontario</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Dickey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kagan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Lindsay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Fang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Rowland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Black</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.apmr.2009.09.020</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Canada. Arch Phys Med Rehabil</title>
+		<imprint>
+			<biblScope unit="volume">91</biblScope>
+			<biblScope unit="page" from="196" to="202" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Aphasia burden to hospitalised acute stroke patients: need for an early rehabilitation programme</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Bersano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Burgio</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Gattinoni</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L; Prosit Study</forename><surname>Candelise</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Group</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1747-4949.2009.00349.x</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Int J Stroke</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page" from="443" to="447" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">A meta-analysis of clinical outcomes in the treatment of aphasia</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Robey</surname></persName>
+		</author>
+		<idno type="DOI">10.1044/jslhr.4101.172</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Speech Lang Hear Res</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="page" from="172" to="187" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Aphasia in acute stroke and relation to outcome</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">C</forename><surname>Laska</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Hellblom</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Murray</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Kahan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Von</forename><surname>Arbin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename></persName>
+		</author>
+		<idno type="DOI">10.1046/j.1365-2796.2001.00812.x</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Intern Med</title>
+		<imprint>
+			<biblScope unit="volume">249</biblScope>
+			<biblScope unit="page" from="413" to="422" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Optimal timing of speech and language therapy for aphasia after stroke: more evidence needed</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Nouwens</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">G</forename><surname>Visch-Brink</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Van De Sandt-Koenderman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Dippel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Koudstaal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>De Lau</surname></persName>
+		</author>
+		<idno type="DOI">10.1586/14737175.2015.1058161</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Expert Rev Neurother</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="885" to="893" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Effectiveness of enhanced communication therapy in the first four months after stroke for aphasia and dysarthria: a randomised controlled trial</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Bowen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Hesketh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Patchick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Young</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Davies</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Vail</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">F</forename><surname>Long</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Watkins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Wilkinson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Pearl</surname></persName>
+		</author>
+		<idno type="DOI">10.1136/bmj.e4407</idno>
+	</analytic>
+	<monogr>
+		<title level="j">BMJ</title>
+		<imprint>
+			<biblScope unit="volume">345</biblScope>
+			<biblScope unit="page">4407</biblScope>
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<monogr>
+		<title level="m" type="main">EFSA Panel on dietetic products, nutrition and allergies: scientific opinion on dietary reference values for vitamin D</title>
+		<author>
+			<persName><surname>Efsa Nda Panel</surname></persName>
+		</author>
+		<idno type="DOI">10.2903/j.efsa.2016.4547</idno>
+		<ptr target="https://efsa.onlinelibrary.wiley.com/doi/epdf/10.2903/j.efsa.2016.4547" />
+		<imprint>
+			<date type="published" when="2016-10-08">2016. October 8, 2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">RELEASE: a protocol for a systematic review based, individual participant data, meta-and network meta-analysis, of complex speech-language therapy interventions for stroke-related aphasia</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Brady</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Vandenberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">J</forename><surname>Williams</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">R</forename><surname>Williams</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Abo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Becker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Bowen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Brandenburg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Breitenstein</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Aphasiology</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="page" from="137" to="157" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Speech and language therapy for aphasia following stroke</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Brady</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Kelly</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Godwin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Enderby</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Campbell</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/14651858.CD000425.pub4</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cochrane Database Syst Rev</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">RELEASE: An Individual Participant Data Meta-Analysis, Incorporating Systematic Review and Network Meta-Analysis, of Complex Speech-Language Therapy Interventions</title>
+		<idno type="DOI">10.1161/STROKEAHA.120.031162</idno>
+		<ptr target="http://ahajournals" />
+	</analytic>
+	<monogr>
+		<title level="m">1787 CLINICAL AND POPULATION SCIENCES Stroke-Related Aphasia</title>
+		<imprint>
+			<date type="published" when="2021-05">September 6, 2021 Stroke. 2021. May 2021. 2021</date>
+			<biblScope unit="volume">52</biblScope>
+			<biblScope unit="page" from="1778" to="1787" />
+		</imprint>
+	</monogr>
+	<note>On behalf of the RELEASE Collaborators in Press</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Benchmarks of significant change after aphasia rehabilitation</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Gilmore</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Dwyer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kiran</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.apmr.2018.08.177</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Arch Phys Med Rehabil</title>
+		<imprint>
+			<biblScope unit="volume">100</biblScope>
+			<biblScope unit="page">87</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Meta-analysis of individual participant data: rationale, conduct, and reporting</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">D</forename><surname>Riley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">C</forename><surname>Lambert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Abo-Zaid</surname></persName>
+		</author>
+		<idno type="DOI">10.1136/bmj.c221</idno>
+	</analytic>
+	<monogr>
+		<title level="j">BMJ</title>
+		<imprint>
+			<biblScope unit="volume">340</biblScope>
+			<biblScope unit="page">221</biblScope>
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Efficacy of early cognitive-linguistic treatment for aphasia due to stroke: a randomised controlled trial (Rotterdam Aphasia Therapy Study-3)</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Nouwens</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>De Lau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">G</forename><surname>Visch-Brink</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">M</forename><surname>Van De Sandt-Koenderman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">F</forename><surname>Lingsma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Goosen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Blom</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Koudstaal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Dippel</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/2396987317698327</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Eur Stroke J</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page" from="126" to="136" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Comparison of clinic, home, and deferred language treatment for aphasia. A Veterans Administration Cooperative Study</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">T</forename><surname>Wertz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">G</forename><surname>Weiss</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Aten</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">H</forename><surname>Brookshire</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>García-Buñuel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">L</forename><surname>Holland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Kurtzke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">L</forename><surname>Lapointe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">J</forename><surname>Milianti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Brannegan</surname></persName>
+		</author>
+		<idno type="DOI">10.1001/archneur.1986.00520070011008</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Arch Neurol</title>
+		<imprint>
+			<biblScope unit="volume">43</biblScope>
+			<biblScope unit="page" from="653" to="658" />
+			<date type="published" when="1986">1986</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Patterns of recovery from aphasia in the first 2 weeks after stroke</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Wilson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">K</forename><surname>Eriksson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">H</forename><surname>Brandt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Schneck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Lucanie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">S</forename><surname>Burchfield</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Charney</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">A</forename><surname>Quillen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>De Riesthal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">S</forename><surname>Kirshner</surname></persName>
+		</author>
+		<idno type="DOI">10.1044/2018_JSLHR-L-18-0254</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J Speech Lang Hear Res</title>
+		<imprint>
+			<biblScope unit="volume">62</biblScope>
+			<biblScope unit="page" from="723" to="732" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

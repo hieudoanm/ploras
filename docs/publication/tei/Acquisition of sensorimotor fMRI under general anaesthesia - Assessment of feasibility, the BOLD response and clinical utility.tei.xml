@@ -1,0 +1,1857 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Acquisition of sensorimotor fMRI under general anaesthesia: Assessment of feasibility, the BOLD response and clinical utility</title>
+				<funder ref="#_vedQjBE">
+					<orgName type="full">National Institute for Health Research</orgName>
+					<orgName type="abbreviated">NIHR</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Elsevier BV</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2019-07-02">02 July 2019</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="consolidated" source="crossref">
+					<analytic>
+						<author>
+							<persName><forename type="first">Adam</forename><forename type="middle">Kenji</forename><surname>Yamamoto</surname></persName>
+							<email>a.yamamoto@ucl.ac.uk</email>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Brain Repair and Rehabilitation</orgName>
+								<orgName type="institution" key="instit1">Neuroradiological Academic Unit</orgName>
+								<orgName type="institution" key="instit2">UCL Queen Square Institute of Neurology</orgName>
+								<orgName type="institution" key="instit3">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Lysholm Department of Neuroradiology</orgName>
+								<orgName type="institution">National Hospital for Neurology and Neurosurgery</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Joerg</forename><surname>Magerkurth</surname></persName>
+							<email>j.magerkurth@ucl.ac.uk</email>
+							<affiliation key="aff2">
+								<orgName type="institution" key="instit1">UCL Psychology and Language Sciences</orgName>
+								<orgName type="institution" key="instit2">Birkbeck-UCL Centre for Neuroimaging</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Laura</forename><surname>Mancini</surname></persName>
+							<email>lmancini@nhs.net</email>
+							<idno type="ORCID">0000-0002-4596-3551</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Brain Repair and Rehabilitation</orgName>
+								<orgName type="institution" key="instit1">Neuroradiological Academic Unit</orgName>
+								<orgName type="institution" key="instit2">UCL Queen Square Institute of Neurology</orgName>
+								<orgName type="institution" key="instit3">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Lysholm Department of Neuroradiology</orgName>
+								<orgName type="institution">National Hospital for Neurology and Neurosurgery</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Mark</forename><forename type="middle">J</forename><surname>White</surname></persName>
+							<email>mark.white4@nhs.net</email>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Brain Repair and Rehabilitation</orgName>
+								<orgName type="institution" key="instit1">Neuroradiological Academic Unit</orgName>
+								<orgName type="institution" key="instit2">UCL Queen Square Institute of Neurology</orgName>
+								<orgName type="institution" key="instit3">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="department">Medical Physics and Biomedical Engineering</orgName>
+								<orgName type="institution">University College London Hospital</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Anna</forename><surname>Miserocchi</surname></persName>
+							<email>anna.miserocchi@nhs.net</email>
+							<affiliation key="aff4">
+								<orgName type="department">Department of Neurosurgery</orgName>
+								<orgName type="institution">National Hospital for Neurology and Neurosurgery</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Andrew</forename><forename type="middle">W</forename><surname>Mcevoy</surname></persName>
+							<email>a.mcevoy@ucl.ac.uk</email>
+							<affiliation key="aff4">
+								<orgName type="department">Department of Neurosurgery</orgName>
+								<orgName type="institution">National Hospital for Neurology and Neurosurgery</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ian</forename><surname>Appleby</surname></persName>
+							<email>ian.appleby@nhs.net</email>
+							<affiliation key="aff5">
+								<orgName type="department">Department of Neuroanaesthesia</orgName>
+								<orgName type="institution">National Hospital for Neurology and Neurosurgery</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Caroline</forename><surname>Micallef</surname></persName>
+							<email>caroline.micallef@nhs.net</email>
+							<affiliation key="aff1">
+								<orgName type="department">Lysholm Department of Neuroradiology</orgName>
+								<orgName type="institution">National Hospital for Neurology and Neurosurgery</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">John</forename><forename type="middle">S</forename><surname>Thornton</surname></persName>
+							<email>john.thornton@ucl.ac.uk</email>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Brain Repair and Rehabilitation</orgName>
+								<orgName type="institution" key="instit1">Neuroradiological Academic Unit</orgName>
+								<orgName type="institution" key="instit2">UCL Queen Square Institute of Neurology</orgName>
+								<orgName type="institution" key="instit3">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Lysholm Department of Neuroradiology</orgName>
+								<orgName type="institution">National Hospital for Neurology and Neurosurgery</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Cathy</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+							<email>c.j.price@ucl.ac.uk</email>
+							<affiliation key="aff6">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution" key="instit1">UCL Queen Square Institute of Neurology</orgName>
+								<orgName type="institution" key="instit2">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Nikolaus</forename><surname>Weiskopf</surname></persName>
+							<email>weiskopf@cbs.mpg.de</email>
+							<affiliation key="aff6">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution" key="instit1">UCL Queen Square Institute of Neurology</orgName>
+								<orgName type="institution" key="instit2">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff7">
+								<orgName type="department" key="dep1">Department of Neurophysics</orgName>
+								<orgName type="department" key="dep2">Max Planck Institute for Human Cognitive and Brain Sciences</orgName>
+								<address>
+									<settlement>Leipzig</settlement>
+									<country key="DE">Germany</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Tarek</forename><forename type="middle">A</forename><surname>Yousry</surname></persName>
+							<email>t.yousry@ucl.ac.uk</email>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Brain Repair and Rehabilitation</orgName>
+								<orgName type="institution" key="instit1">Neuroradiological Academic Unit</orgName>
+								<orgName type="institution" key="instit2">UCL Queen Square Institute of Neurology</orgName>
+								<orgName type="institution" key="instit3">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Lysholm Department of Neuroradiology</orgName>
+								<orgName type="institution">National Hospital for Neurology and Neurosurgery</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff8">
+								<orgName type="department">Department of Brain Repair and Rehabilitation</orgName>
+								<orgName type="institution" key="instit1">Neuroradiological Academic Unit</orgName>
+								<orgName type="institution" key="instit2">UCL Queen Square Institute of Neurology</orgName>
+								<orgName type="institution" key="instit3">University College London</orgName>
+								<address>
+									<addrLine>8-11 Queen Square</addrLine>
+									<postBox>Box 65</postBox>
+									<postCode>WC1N 3BG</postCode>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Acquisition of sensorimotor fMRI under general anaesthesia: Assessment of feasibility, the BOLD response and clinical utility</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">NeuroImage: Clinical</title>
+						<title level="j" type="abbrev">NeuroImage: Clinical</title>
+						<idno type="ISSN">2213-1582</idno>
+						<imprint>
+							<publisher>Elsevier BV</publisher>
+							<biblScope unit="volume">23</biblScope>
+							<biblScope unit="page">101923</biblScope>
+							<date type="published" when="2019-07-02">02 July 2019</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">E792285BCE2EC048576C13E48FB5D7CE</idno>
+					<idno type="DOI">10.1016/j.nicl.2019.101923</idno>
+					<note type="submission">Received 16 January 2019; Received in revised form 28 May 2019; Accepted 30 June 2019</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-10-16T14:48+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>fMRI Anaesthesia Brain tumour Intra-operative Neurosurgery fMRI, (functional magnetic resonance imaging)</term>
+					<term>BOLD, (blood oxygenation level dependent)</term>
+					<term>iMRI, (intra-operative MRI)</term>
+					<term>CBF, (cerebral blood flow</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>We evaluated whether task-related fMRI (functional magnetic resonance imaging) BOLD (blood oxygenation level dependent) activation could be acquired under conventional anaesthesia at a depth enabling neurosurgery in five patients with supratentorial gliomas. Within a 1.5 T MRI operating room immediately prior to neurosurgery, a passive finger flexion sensorimotor paradigm was performed on each hand with the patients awake, and then immediately after the induction and maintenance of combined sevoflurane and propofol general anaesthesia. The depth of surgical anaesthesia was measured and confirmed with an EEG-derived technique, the Bispectral Index (BIS). The magnitude of the task-related BOLD response and BOLD sensitivity under anaesthesia were determined. The fMRI data were assessed by three fMRI expert observers who rated each activation map for somatotopy and usefulness for radiological neurosurgical guidance.</p><p>The mean magnitudes of the task-related BOLD response under a BIS measured depth of surgical general anaesthesia were 25% (tumour affected hemisphere) and 22% (tumour free hemisphere) of the respective awake values. BOLD sensitivity under anaesthesia ranged from 7% to 83% compared to the awake state. Despite these reductions, somatotopic BOLD activation was observed in the sensorimotor cortex in all ten data acquisitions surpassing statistical thresholds of at least p &lt; 0.001 uncorr . All ten fMRI activation datasets were scored to be useful for radiological neurosurgical guidance.</p><p>Passive task-related sensorimotor fMRI acquired in neurosurgical patients under multi-pharmacological general anaesthesia is reproducible and yields clinically useful activation maps. These results demonstrate the feasibility of the technique and its potential value if applied intra-operatively. Additionally these methods may enable fMRI investigations in patients unable to perform or lie still for awake paradigms, such as young children, claustrophobic patients and those with movement disorders.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.">Introduction</head><p>Image guidance using awake, pre-operatively acquired functional magnetic resonance imaging (fMRI) is in many neurosurgical units an essential tool when resecting brain tumours. It enables accurate planning and intra-operative guidance, especially in the initial phase of the procedure. As surgery progresses however, cerebral structures on average shift by up to 9 mm <ref type="bibr" target="#b15">(Hill et al., 1998;</ref><ref type="bibr" target="#b27">Nimsky et al., 2000)</ref>, thereby compromising the spatial correspondence of pre-operatively acquired images. This 'brain shift' phenomenon, if unaccounted for, can therefore lead to inadvertent damage to critical brain areas.</p><p>One way of addressing this problem is through the acquisition of intra-operative task-related fMRI <ref type="bibr" target="#b26">(Nimsky, 2011)</ref>. Acquiring intra-operative task-related fMRI is more challenging than intra-operative structural MRI because fMRI relies on (i) the detection of blood oxygenation level dependent (BOLD) activation <ref type="bibr">(Ogawa et al., 1990a)</ref> which is known to be affected by anaesthesia <ref type="bibr" target="#b19">(Kerssens et al., 2005;</ref><ref type="bibr" target="#b22">Marcar et al., 2006;</ref><ref type="bibr">Ogawa et al., 1990b)</ref>; and (ii) activation paradigms that are applicable for unconscious patients. To establish the feasibility of intra-operative task-related fMRI, it is important to establish whether task-related BOLD activation can be detected in patients anaesthetised to the depth required for neurosurgery. Recent studies have shown that BOLD activation in the resting state can be detected in neurosurgical patients <ref type="bibr" target="#b4">(Bisdas et al., 2016;</ref><ref type="bibr" target="#b32">Qiu et al., 2017;</ref><ref type="bibr" target="#b34">Roder et al., 2016)</ref> and prior to these there have been several studies that have shown taskrelated BOLD activation can be detected in anaesthetised patients <ref type="bibr" target="#b9">(Dueck et al., 2005;</ref><ref type="bibr">Gasser et al., 2005a</ref><ref type="bibr">Gasser et al., , 2005b;;</ref><ref type="bibr" target="#b22">Marcar et al., 2006)</ref>. In all of these studies however only a single anaesthetic technique, either intravenous (propofol with or without an opioid) or inhalational (sevoflurane), was used but not propofol and sevoflurane together. Furthermore in none of these studies was there a measure to quantify the depth of the subjects' anaesthesia at the time of fMRI. In standard clinical practice for tumour surgery, general anaesthesia is usually achieved with multiple pharmacological agents (which may include intravenous and inhalational anaesthesia) acting on the central nervous system to suppress consciousness and pain detection <ref type="bibr" target="#b8">(Dinsmore, 2007;</ref><ref type="bibr" target="#b33">Ravussin and Wilder-Smith, 2001)</ref>.</p><p>Establishing the feasibility of detecting task-related BOLD activation in conventionally anaesthetised patients is a pre-requisite prior to the introduction of intra-operative fMRI and its acquisition under general anaesthesia following a craniotomy and exposure of the brain. The aims of our study were firstly to evaluate whether sensorimotor BOLD fMRI activation could be obtained under general anaesthesia at a depth permitting neurosurgery, using a simple, readily implemented passive finger flexion sensorimotor paradigm. We also aimed to determine the relative magnitude of the task-related BOLD response before and after general anaesthesia and the change in BOLD sensitivity, and finally to assess the accuracy of sensorimotor cortex localisation in the context of radiological neurosurgical guidance.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.">Methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.">Patients</head><p>This prospective study received institutional review board approval and all patients gave written informed consent prior to participation. Five patients with intrinsic tumours within the right cerebral hemisphere (two male, three female, mean patient age 33.7 years, SD = 8.9 years) were prospectively recruited following referral for neurosurgical management. None of the patients had undergone previous treatment of their tumours. The inclusion criteria for the study were: a) supratentorial glioma b) undergoing intra-operative MRIguided resection and c) no significant cardiovascular co-morbidity to preclude prolonged imaging under general anaesthesia. Images of each patient's tumour are shown in Fig. <ref type="figure" target="#fig_0">1</ref>. Patient A's tumour was a World Health Organization (WHO) grade II oligoastrocytoma measuring 13.0 cm 3 and was centred on the right anterior cingulate gyrus. Patient B's tumour was a grade III anaplastic oligodendroglioma measuring 36.5 cm 3 centred on the right superior and middle frontal gyri. The posterior margin of the tumour was 1.8 cm from the hand motor region of the right pre-central gyrus and did not result in any distortion of the sensorimotor cortex. Patient C's tumour was a grade II oligoastrocytoma measuring 60.2 cm 3 and was centred on the right posterior temporal lobe involving the middle and inferior temporal gyri. Patient D's tumour was a grade II oligoastrocytoma measuring 38.2 cm 3 involving the right cingulate and superior frontal gyri. The posterior margin of the tumour was 2 cm from the hand motor region of the right pre-central gyrus with no distortion of the sensorimotor cortex. Patient E's tumour was a grade II oligodendroglioma measuring 0.5 cm 3 centred on the right supramarginal gyrus.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.">Clinical management</head><p>The study was performed within an intra-operative MRI (iMRI) operating room at the National Hospital for Neurology and Neurosurgery, a UK national neurosurgical referral centre. The iMRI operating room consists of a 1.5 T MRI system within the operating theatre <ref type="bibr" target="#b41">(White et al., 2015)</ref>. The pharmacological agents used at induction of anaesthesia are listed in Table <ref type="table">1</ref>. These were the intravenous anaesthetic agent propofol, the opioid analgesic fentanyl and the neuromuscular blocking agent atracurium. General anaesthesia was then maintained using the inhalational anaesthetic agent sevoflurane. All patients, except patient D, also received an infusion of a second opioid analgesic remifentanil. The anaesthetic regimen and the dosages of the drugs administered by the neuroanaesthetists were not modified because of study participation. Systemic blood pressure, carbon dioxide concentration and oxygen saturations under anaesthesia were recorded (Table <ref type="table">1</ref>). Carbon dioxide concentrations were maintained within the normal physiological levels of between 4 to 5.7 kilopascals (kPa), with a respiratory rate of 10 to 15 breaths per minute (normoventilation) and blood oxygen saturations were maintained &gt;98% with the use of increased inspired oxygen concentration as is standard clinical practice.</p><p>To quantify the depth of anaesthesia, measurement was performed with the Bispectral Index (BIS) Brain Monitoring System (Covidien, MN, USA). This system records a processed electroencephalography (EEG) measurement with scalp electrodes, resulting in a dimensionless number ranging from 100 (fully awake) to 0 (an isoelectric EEG), this value being the weighted sum of three descriptors which correlate with the depth of the hypnotic state. BIS is used in everyday clinical neurosurgical practice to measure the depth of anaesthesia and can minimise the risk of unintended awareness or excessively deep anaesthesia <ref type="bibr" target="#b25">(Myles et al., 2004)</ref>. A BIS value of between 40 to 60 is considered appropriate for surgical anaesthesia <ref type="bibr" target="#b12">(Gan et al., 1997)</ref>. The BIS measurement was performed twice, immediately before and after the fMRI was completed.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3.">Functional imaging task</head><p>The sensorimotor paradigm involved passive flexion of the patient's digits II to V at the metacarpophalangeal and interphalangeal joints at a frequency of 1 Hz <ref type="bibr" target="#b21">(Magerkurth et al., 2015)</ref>. The paradigm was performed by the same trained clinician (A.K.Y.) who performed the task on each of the five patients to limit any potential variability between patients. A single scanning run consisted of 10 blocks of finger flexion alternating with 10 blocks of rest. Both the task and rest blocks were 16 s each in duration. The total imaging time was 5 min 32 s. Right and left hand data were acquired in two different scanning runs, first on the right hand and then repeated for the left hand, eliciting activation in the cerebral hemispheres without and with the tumour.</p><p>To ensure correct timing for the task, a monitor was displayed within the iMRI operating room which showed the second by second countdown for the periods of task and rest. The paradigm was performed firstly with the patients awake and repeated immediately after anaesthesia, before the craniotomy. When awake, patients were instructed to relax and not to contribute to the movement. The paradigm was selected for its ease of use, applicability to anaesthetised patients and its inter-subject consistency in eliciting activation in the pre-central and post-central gyri (primary motor and sensory cortices).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.4.">MRI parameters</head><p>Data were acquired on a 1.5 T intra-operative MAGNETOM Espree Tim system whole-body MRI (Siemens, Erlangen, Germany) using a 12-channel head coil. Functional acquisitions consisted of gradientecho echo-planar images (EPI) with voxel size 3×3×3 mm 3 , repetition time TR/echo time TE/flip angle = 3100 ms/40 ms/90°, field of view (FOV) = 192 × 192 mm 2 , matrix size = 64 × 64, and 42 slice whole brain coverage. A static magnetic field (B0) map using a double gradient-echo sequence was acquired for correction of susceptibility-induced geometric distortion of the EPI images with the following parameters: TR/TE1/TE2/flip angle = 630 ms/4.92 ms/ 9.68 ms/60°, FOV = 192 × 192 mm 2 , matrix size = 64 × 64, 42 slices. High resolution T1-weighted images were acquired using a sagittally-acquired three-dimensional magnetization prepared rapid acquisition gradient echo (MPRAGE) sequence with voxel size 1.1 × 1.1 × 1.2 mm 3 , TR/TE/TI/flip angle = 2250 ms/3.7 ms/ 1100 ms/15°, FOV = 220×220 mm 2 , matrix size = 192×192, 192 slices.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.5.">fMRI data processing and analysis</head><p>Preprocessing and statistical analysis of the fMRI data were performed in SPM12 (Wellcome Centre for Human Neuroimaging, London, UK), running in MATLAB 2012a (Mathworks, MA, USA). Spatial distortions in the functional data, resulting from non-linearities in the MRI gradient system, were corrected by use of an in-house developed software (NoGradWarp, SPM Toolbox) and applied to the EPI volumes and the voxel displacement map (VDM). Functional images were then unwarped to correct for susceptibility related distortion based on the VDM, spatially realigned to the first EPI volume, co-registered to the anatomical T1-weighted image, spatially normalised to the Montreal Neurological Institute (MNI) template and spatially smoothed with a 6 mm full-width-half-maximum isotropic Gaussian kernel to permit application of Gaussian random-field theory <ref type="bibr" target="#b10">(Friston et al., 1995)</ref>. Subject-specific fixed effect analyses compared functional volumes for task and rest, for each hand separately. Activation was assessed in the pre-and post-central gyri (sensorimotor cortex), which was defined anatomically using the Automated Anatomical Labelling (AAL) atlas <ref type="bibr" target="#b39">(Tzourio-Mazoyer et al., 2002)</ref>. The statistical threshold was corrected for multiple comparisons within these anatomical regions and across the whole brain (p &lt; 0.05). Results were also reported at an uncorrected threshold of p &lt; 0.001 (p &lt; 0.001 uncorr ) to replicate the clinical neuroradiological application of fMRI to neurosurgical planning, where too stringent a statistical threshold can lead to false negative areas of activation and inadvertent damage to functionally important areas.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.6.">Evaluation of the effect of anaesthesia on a) the magnitude of the taskrelated BOLD response and b) BOLD sensitivity</head><p>The magnitude of the task-related BOLD response compared to rest was firstly measured using a region of interest (ROI) defined by the largest cluster of activation during the awake state within the MarsBaR toolbox in SPM <ref type="bibr" target="#b6">(Brett et al., 2002)</ref>, scaling the parameter estimates for each voxel to the mean value across the entire ROI and expressed as a percentage (%). This was performed for each patient on each of their data sets relating to right and left hand activation when awake and under anaesthesia. The ROI was defined from the activation in the awake state because it was likely to provide a better indicator of anaesthesia's effect on the task-related BOLD response across a larger region of the sensorimotor cortex. It also ensured that the measurement was not biased to the anaesthetised state.</p><p>To assess how the task-related BOLD response was affected by anaesthesia and the presence of the tumour, we performed a repeated measures ANOVA with factor 1, state (awake versus anaesthesia) and factor 2, hemisphere (ROI in tumour affected versus tumour free hemisphere). This was conducted in SPSS (IBM SPSS 22, NY, USA) with a statistical threshold of p &lt; 0.05.</p><p>Anaesthesia's effect on BOLD sensitivity was assessed by the use of tscore histograms <ref type="bibr" target="#b38">(Todd et al., 2015)</ref> which represented the number of activated voxels within each patient's ROI. Histograms were calculated for the tumour affected hemisphere when the patients were awake and under anaesthesia (t-score threshold of 3.1) with BOLD sensitivity defined as the ratio of activated voxels anaesthesia / voxels awake × 100%. The order of fMRI data acquisition, with the patients awake then anaesthetised, and selection of the region of interest for data extraction (voxels activated during the awake state) were both expected to bias sensitivity towards the awake state. Our approach therefore ensured that sensitivity in the anaesthetised state was not over-estimated.</p><p>To assess for any association between anaesthesia (sevoflurane concentration and the BIS measurements) and any observed changes in the task-related BOLD response, the data were firstly visually assessed with scatter plots of the independent variables plotted against the ratio of: BOLD response anaesthesia / BOLD response awake . Data were formally assessed for association using the Spearman's correlation coefficient (r s ), with a one-tailed significance level of p &lt; 0.05. BOLD response values are reported to 1 decimal place (DP) with correlation analyses performed on the raw data BOLD values to 4 DP.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Table 1</head><p>The table lists the demographical, clinical and anaesthesia details of the five patients (A to E) participating in the study. Gender F = female M = male, Age = age in years at time of study entry. All patients had tumours in the right cerebral hemisphere and tumour location refers to the lobe containing the tumour (F = frontal, T = temporal, P = parietal). Tumour volume is in cm 3 and was measured following manual segmentation using ITK-SNAP 3.6.0 <ref type="bibr" target="#b43">(Yushkevich et al., 2006)</ref>. Tumour type refers to the histological diagnosis of the tumour (OA = oligoastrocytoma, AO = anaplastic oligodendroglioma, OD = oligodendroglioma, 2 = WHO grade II, 3 = WHO grade III). Anaesthesia refers to the drugs and dosages (mg = milligram, mcg = microgram, %) administered to the patients at induction of general anaesthesia (induction) and at the time of fMRI acquisition (during fMRI). For patient D, remifentanil was not administered (n/a = not applicable). BIS refers to the Bispectral index measurement of the depth of anaesthesia at the time when the fMRI was acquired, with a level of &lt; 60 considered surgical anaesthesia. The BIS value is the average of the two measurements performed before and after fMRI. Three main physiological variables measured under anaesthesia are listed, these are (a) blood pressure measured in mm of mercury (mmHg) (b) end tidal carbon dioxide levels measured in kilopascal (kPa) and (c) oxygen saturation measured as a percentage (%). For sevoflurane and the physiological variables, the values during the left and right hand fMRI acquisitions are listed.</p><p>Patients A B C D E Gender F F M M F Age/years 34.9 44.1 25.5 23.9 40.2 Tumour location F F T F P Tumour volume/cm 3 13.0 36.5 60.2 38.2 0.5 Tumour type OA (2) AO (3) OA (2) OA (2) OD (2) Anaesthesia: induction Propofol (mg) 150 200 200 170 160 Fentanyl (mcg) 300 100 100 300 100 Atracurium (mg) 50 50 50 50 50 Anaesthesia: during fMRI Sevoflurane (end tidal %) Left hand (tumour) 1.94 1.54 1.87 2.29 1.62 Right hand (non tumour) 1.83 1.63 1.87 2.37 1.61 Remifentanil (mg/h) 0.2 0.2 0.2 n/a 0.2 BIS 48 56 29 52 34 Physiological variables Blood pressure (mmHg) Left hand (tumour) 91/47 74/38 97/32 78/46 84/46 Right hand (non tumour) 91/47 70/39 89/32 80/47 85/47 Carbon dioxide (kPa) Left hand (tumour) 4.5 5.7 4.7 4.3 4.3 Right hand (non tumour) 4.6 4.1 4.7 4.3 4.3 Oxygen saturation (%) Left hand (tumour) 100 99 100 100 100 Right hand (non tumour) 100 99 100 100 100</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.7.">Assessment of the clinical utility of anaesthesia fMRI data</head><p>Three expert observers in fMRI (T.A.Y., consultant neuroradiologist with 21 years experience, L.M., senior clinical scientist with 14 years experience and A.K.Y, neuroradiological fellow with 5 years experience) reviewed each data set at a statistical threshold of p &lt; 0.001 uncorr to determine if the activation was in the expected region of the pre-and post-central gyrus based upon localisation of the primary motor cortex using anatomical landmarks <ref type="bibr" target="#b42">(Yousry et al., 1997)</ref>. The data were determined to be either a) useful or b) suboptimal, based upon somatotopy, as to whether they could be used for clinically informing the neurosurgeon as to the location of sensorimotor fMRI activation.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.">Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.1.">fMRI performed awake, prior to anaesthesia</head><p>Task-related BOLD activation in the pre-central and post-central gyri was observed in all patients (Fig. <ref type="figure" target="#fig_0">1</ref>, Table <ref type="table">2</ref>). Table <ref type="table" target="#tab_0">3</ref> shows the magnitude of the task-related BOLD response for each patient which ranged from 0.7% to 1.4%. The group mean magnitude of the taskrelated BOLD response was 1.2% (standard deviation (SD) = 0.3) in the tumour affected hemisphere (left hand activation) and 0.9% (SD = 0.2) in the tumour free hemisphere (right hand activation).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Table 2</head><p>The table lists the fMRI statistical results. These are shown for each of the patients A to E for the task in each sensorimotor cortex when awake and anaesthetised. Hand L = left R = right hand movement. All patients had tumours in the right cerebral hemisphere and so left hand movement resulted in activation in the right sensorimotor cortex (tumour affected hemisphere). Movement of the right hand resulted in activation in the left sensorimotor cortex (tumour free hemisphere). k = number of voxels in the largest cluster, the height threshold was set at t = 4.97 (awake) and t = 3.1 (anaesthesia). x y z = MNI co-ordinates for the peak voxel activation in the cluster. The t-score is listed for the peak voxel of activation and the p values are given at three thresholds: uncorrected (P uncorr ), correction for multiple comparisons within the sensorimotor cortex ROI (P FWE-Corr ROI ) and across the whole brain (P FWE-Corr Brain ).</p><p>Patient State Hand k x y z t-score P Uncorr P FWE-Corr ROI P FWE-Corr Brain A Awake L 147 36 -25 56 12.0 &lt;0.001 &lt;0.001 &lt;0.001 R 248 -42 -16 62 10.1 &lt;0.001 &lt;0.001 &lt;0.001 Anaesthesia L 17 36 -25 59 5.6 &lt;0.001 &lt;0.001 0.003 R 2 -39 -16 56 3.7 &lt;0.001 0.294 1.000 B Awake L 226 48 -13 56 12.9 &lt;0.001 &lt;0.001 &lt;0.001 R 211 -36 -28 59 12.9 &lt;0.001 &lt;0.001 &lt;0.001 Anaesthesia L 133 42 -22 65 8.5 &lt;0.001 &lt;0.001 &lt;0.001 R 109 -45 -16 59 6.1 &lt;0.001 &lt;0.001 &lt;0.001 C Awake L 178 42 -13 56 12.1 &lt;0.001 &lt;0.001 &lt;0.001 R 202 -39 -25 56 7.2 &lt;0.001 &lt;0.001 &lt;0.001 Anaesthesia L 13 42 -19 59 3.9 &lt;0.001 0.106 0.981 R 26 -45 -19 59 5.2 &lt;0.001 0.001 0.016 D Awake L 246 42 -19 53 10.2 &lt;0.001 &lt;0.001 &lt;0.001 R 22 -36 -28 56 6.3 &lt;0.001 &lt;0.001 &lt;0.001 Anaesthesia L 80 45 -16 53 9.0 &lt;0.001 &lt;0.001 &lt;0.001 R 47 -42 -19 53 6.7 &lt;0.001 &lt;0.001 &lt;0.001 E Awake L 86 42 -22 56 9.0 &lt;0.001 &lt;0.001 &lt;0.001 R 40 -33 -28 59 7.2 &lt;0.001 &lt;0.001 &lt;0.001 Anaesthesia L 159 45 -16 62 7.6 &lt;0.001 &lt;0.001 &lt;0.001 R 10 -42 -22 53 3.6 &lt;0.001 0.384 1.000 </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2.">fMRI performed under general anaesthesia</head><p>At the time of fMRI acquisition in the anaesthetised state, BIS measurements ranging from 29 to 56 (Table <ref type="table">1</ref>) confirmed the surgically-appropriate depth of general anaesthesia in all five patients. Under general anaesthesia, activation was observed in both the tumour affected and tumour free sensorimotor cortex in all patients (Fig. <ref type="figure" target="#fig_0">1</ref>, Table <ref type="table">2</ref>). The clusters were mostly reduced in extent under anaesthesia, the exceptions were right hand activation (in the tumour free hemisphere) for patient D and left hand activation (in the tumour affected hemisphere) for patient E. The peak voxel activation in every acquisition surpassed a statistical threshold of p &lt; 0.001 uncorr and were also mostly significant (p &lt; 0.05) after correcting for multiple comparisons across the entire brain.</p><p>The magnitude of the task-related BOLD response under general anaesthesia ranged from 0.1% to 0.5%, the group mean magnitude of the task-related BOLD response was 0.3% (SD = 0.2) in the tumour affected hemisphere and 0.2% (SD = 0.1) in the tumour free hemisphere (Table <ref type="table" target="#tab_0">3</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.3.">Reduction in the task-related BOLD response under anaesthesia</head><p>In all patients, the magnitude of the task-related BOLD response (Table <ref type="table" target="#tab_0">3</ref>) was less in the anaesthesia condition. Compared to awake values, these were 25% in the tumour-affected right hemisphere ((0.3 under anaesthesia/1.2 awake) × 100%) and 22% in the tumour free left hemisphere ((0.2 under anaesthesia/0.9 awake) × 100%). This resulted in a main effect of anaesthesia (F = 8.7, p = 0.042) in the 2 × 2 ANOVA, with no effect of hemisphere (F = 0.54, p = 0.50) and no interaction between anaesthesia and hemisphere (F = 0.008, p = 0.93). Note however, that as the ROIs were defined from the awake state, activation was intentionally biased towards the awake state.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.4.">BOLD sensitivity under anaesthesia</head><p>The effect of anaesthesia on the t-score histograms from the tumour affected right hemisphere, is shown in Fig. <ref type="figure" target="#fig_1">2</ref>. In all patients, there was a leftward shift of the histogram indicating a reduction in the t-scores and the number of activated voxels surpassing the t-score threshold of 3.1 (p &lt; 0.001 uncorr ). BOLD sensitivities under general anaesthesia compared to awake were 7% (Patient C), 11% (Patient A), 26% (Patient D), 45% (Patient B) and 83% (Patient E). BOLD sensitivity under anaesthesia correlated with the ratio of BOLD response anaesthesia / BOLD response awake (Spearman's correlation coefficient 0.9, p = 0.019) with increased sensitivity associated with a greater ratio.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.5.">Assessment for an association between BIS and sevoflurane to the BOLD response</head><p>The scatter plots in Fig. <ref type="figure" target="#fig_2">3</ref> show the BIS values (3A,C) and the sevoflurane concentrations (3B,D) plotted against the ratio of BOLD response anaesthesia / BOLD response awake in each of the five patients. In none of these was there evidence of a clear trend for the ratio to either increase with BIS or to decrease with increasing sevoflurane and the Spearman's correlation coefficients (r s ) for these did not meet statistical significance. For the BIS these were r s = 0.7 (p = 0.094, one-tailed) for both the left hand and right hand. For the sevoflurane concentration, these were r s = -0.6 (p = 0.142, one-tailed) for the left hand and r s = -0.1 (p = 0.436, one-tailed) for the right hand.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.6.">Clinical utility of anaesthesia fMRI data</head><p>In all of the ten data sets, fMRI activation clusters under anaesthesia were assessed to be in the correct somatotopic region of the sensorimotor cortex, being wholly or at least partially encompassed by the cluster when the patients were awake (Fig. <ref type="figure" target="#fig_0">1</ref>). Based upon this correct somatotopy, all ten acquisitions were scored to be useful for radiological neurosurgical guidance.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.">Discussion</head><p>In this prospective study we demonstrated that under conventional anaesthesia, using a simple non-invasive passive sensorimotor paradigm, task-related fMRI provides neurosurgically relevant functional information. In five patients with cerebral gliomas anaesthetised with a combination of sevoflurane, propofol and opioids, significant task-related BOLD activation has been reproducibly obtained in a 1.5T intra-operative MRI suite. The pharmacological agents used for anaesthesia reflect real life clinical practice as our goal was for the conditions to replicate those encountered within the intra-operative environment without any alteration in the anaesthetic regimen occurring as a consequence of participation in the study. The surgical depth of anaesthesia at the time of fMRI acquisition was measured and confirmed in each patient using the Bispectral index, a technique unique to this study.</p><p>In contrast to a previous peripheral nerve electrostimulation method used to elicit sensorimotor cortical activation in anaesthetised patients <ref type="bibr">(Gasser et al., 2005a</ref><ref type="bibr">(Gasser et al., , 2005b))</ref>, the passive finger flexion paradigm performed replicates active finger movement fMRI paradigms which are performed pre-operatively in the work-up of neurosurgical patients. By performing the fMRI twice, firstly with the patients awake immediately prior to the onset of anaesthesia, we demonstrated the robust pattern of activation elicited by this paradigm. The paradigm was readily performed by a trained operator with no reliance on introducing additional specialist equipment into the iMRI environment, facilitating intra-operative implementation in anesthetised subjects.</p><p>In all patients the fMRI activations were in the correct somatotopic region of the sensorimotor cortex with the activation clusters under anaesthesia mostly reduced in extent compared to the awake state. Despite this reduction, all the activation clusters were observed with stringent statistical thresholding. In most cases these activations remained significant after correcting for multiple comparisons across the whole brain (p &lt; 0.05), and all were significant after correction for multiple comparisons within the sensorimotor region or when using an uncorrected threshold of p &lt; 0.001. In contrast to previous studies (such as <ref type="bibr" target="#b24">Meier et al., 2013)</ref>, we selected the same arbitrarily high threshold for each patient because the aim was to investigate reproducibility across the patient group. Even though cluster sizes were mostly reduced under anaesthesia these were unlikely to have represented false-positive activation because (a) they were in the expected somatotopic region of the pre-central and post-central gyri and (b) activation was demonstrated in this region when the paradigm was performed with the patients awake using a stringent statistical threshold of p &lt; 0.05 with whole-brain multiple comparison correction.</p><p>The magnitudes of the BOLD response under general anaesthesia were 25% (tumour affected hemisphere) and 22% (tumour free hemisphere) of those observed in the awake state. The use of the awake ROI was expected to bias this BOLD measurement towards the awake state, however a reduction in the task-related BOLD response following anaesthesia is in keeping with previous reports in animal <ref type="bibr" target="#b0">(Aksenov et al., 2015)</ref> and clinical studies <ref type="bibr" target="#b9">(Dueck et al., 2005;</ref><ref type="bibr" target="#b22">Marcar et al., 2006)</ref>, as is the reduction in the number of activated voxels <ref type="bibr" target="#b22">(Marcar et al., 2006)</ref>. Although we were not able to control for the effect of condition order (anaesthesia after awake) upon the BOLD response, a reduction in the magnitude of the task-related BOLD response under anaesthesia was expected because the anaesthetic agents, sevoflurane and propofol, are known to affect cerebral metabolism <ref type="bibr" target="#b1">(Alkire et al., 1995;</ref><ref type="bibr" target="#b35">Schlünzen et al., 2010)</ref> through an inhibitory effect on neuronal activation secondary to their action on glutamatergic and GABAergic neurotransmission <ref type="bibr" target="#b2">(Alkire et al., 2008)</ref>. A reduction in the BOLD response was also predicted by anaesthesia's perturbation of cerebral blood flow (CBF) which has indirectly been shown to modify the BOLD response <ref type="bibr" target="#b7">(Cohen et al., 2002;</ref><ref type="bibr" target="#b37">Sicard et al., 2003)</ref>. Previous human studies have shown sevoflurane and propofol to both increase <ref type="bibr" target="#b20">(Kolbitsch et al., 2000;</ref><ref type="bibr" target="#b23">Matta et al., 1999)</ref> and decrease <ref type="bibr" target="#b17">(Kaisti et al., 2002)</ref> global CBF, though at a regional level sevoflurane has been shown to consistently reduce CBF within the fronto-parietal lobes, the location of the sensorimotor cortices, compared to the awake state <ref type="bibr" target="#b17">(Kaisti et al., 2002;</ref><ref type="bibr" target="#b31">Qiu et al., 2008)</ref>. In these prior studies sevoflurane was administered at concentrations ranging from 0.5% <ref type="bibr" target="#b31">(Qiu et al., 2008)</ref> to 4% <ref type="bibr" target="#b17">(Kaisti et al., 2002)</ref> with this range including the concentrations of the drug in the current study (range 1.54% to 2.37% (Table <ref type="table">1</ref>)). More subtle, localised perturbation of CBF and neurovascular coupling within the sensorimotor cortex may in part, have accounted for the presence of activated voxels under anaesthesia which were not observed in the awake state (for patients A,B,D,E).</p><p>Alterations in the BOLD response under anaesthesia could have also related to changes in carbon dioxide levels which have been shown to alter CBF <ref type="bibr" target="#b7">(Cohen et al., 2002;</ref><ref type="bibr" target="#b30">Posse et al., 2001)</ref> however as the carbon dioxide levels were controlled at the normal awake physiological range throughout the duration spent under anaesthesia, this is less likely to have been a contributory factor. The reduction in the task-related BOLD response may have also in part, related to the difference in voluntary motor activity when the patients performed the paradigm awake, though a previous study comparing activation elicited by active and passive finger motor tasks on awake subjects showed that BOLD activation in the passive state was comparable to that achieved in the active state <ref type="bibr" target="#b5">(Blatow et al., 2011)</ref>.</p><p>Concomitant with a reduction in the magnitude of the task-related BOLD response, anaesthesia also reduced BOLD sensitivity, illustrated in Fig. <ref type="figure" target="#fig_1">2</ref>, with reduced t-scores observed for all five patients. BOLD sensitivity under anaesthesia intuitively correlated with the ratio of BOLD response anaesthesia / BOLD response awake . There was no clear relationship however between the BIS values or the sevoflurane concentration and this ratio (Fig. <ref type="figure" target="#fig_2">3</ref>). As all patients were anaesthetised with sevoflurane, propofol, fentanyl and a continuous opioid infusion of remifentanil (except in patient D), it was expected that the BIS measurement would be the best overall measure of the depth of anaesthesia rather than relying solely on the sevoflurane concentration alone or an equivalent measure known as the minimum alveolar concentration (MAC). The MAC value has been used in previous sevoflurane fMRI studies <ref type="bibr" target="#b19">(Kerssens et al., 2005;</ref><ref type="bibr" target="#b22">Marcar et al., 2006)</ref> and is known to be affected by propofol and opioid analgesics <ref type="bibr" target="#b3">(Aranake et al., 2013)</ref>.</p><p>Overall, the change in the task-related BOLD response brought about by general anaesthesia is likely to reflect the complex effect that each of the anaesthetic agents sevoflurane and propofol have on neuronal metabolism, CBF and their combined effect. Individual patient differences in sensitivity to anaesthesia relating to age, gender and genetic factors <ref type="bibr" target="#b18">(Katoh et al., 1993;</ref><ref type="bibr" target="#b36">Searle and Hopkins, 2009;</ref><ref type="bibr" target="#b40">Vuyk et al., 2001</ref>) likely also play contributory factors. The small sample in this study limits further interpretation of the effect of anaesthesia on the BOLD response and any association with the BIS and further larger patient studies using a similar quantification method of the depth of anaesthesia would be required to investigate this further.</p><p>Previous studies evaluating the effect of gliomas on the BOLD response have demonstrated reduced task activation in the hemisphere ipsilateral to the tumour using sensorimotor fMRI paradigms <ref type="bibr" target="#b16">(Jiang et al., 2010)</ref> even when the tumours were not in direct contact with the sensorimotor cortex <ref type="bibr" target="#b11">(Fujiwara et al., 2004;</ref><ref type="bibr" target="#b40">Wang et al., 2012)</ref>. In the current study none of the patients' tumours directly displaced the sensorimotor cortex, although three of the five tumours were in the frontal lobe with the tumours in patients B and D (Fig. <ref type="figure" target="#fig_0">1</ref>) both within 2.0 cm of the hand region of the primary motor cortex. Tumour volumes (except for patient E) were also comparable to those detailed in these previous fMRI studies. Despite these similarities in patient characteristics, we did not find a significant difference in the task-related BOLD response in either the tumour affected or tumour free hemispheres. In otherwords, the reduction in the BOLD response resulting from general anaesthesia was not greater in the tumour affected hemisphere compared with the tumour free hemisphere. This has important implications for the intraoperative acquisition of task-related fMRI using this technique in patients with tumours.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.1.">Study limitations</head><p>Currently, obtaining access to fMRI in anesthetised human subjects remains extremely challenging: our study, in common with previous task-related fMRI studies performed under anaesthesia <ref type="bibr" target="#b9">(Dueck et al., 2005;</ref><ref type="bibr">Gasser et al., 2005a)</ref>, was therefore restricted to a modest sized cohort of five patients. Nevertheless, the reproducibility of sensorimotor activation across a total of ten separate fMRI acquisitions suggest that using this paradigm BOLD activation can be obtained within the neurosurgical environment irrespective of patient demographics, differences in tumour characteristics, neurophysiological changes induced by general anaesthesia and, most importantly, the combined effect of multiple pharmacological dosages. The small sample size limits inferential power regarding the trend to association between anaesthesia and BOLD response changes, although our observations are consistent with prior literature.</p><p>The use of an operator dependent finger flexion paradigm may have resulted in slight differences in the timing and frequency of the movement between each patient's acquisition. To limit this potential variability the same trained clinician performed the finger flexion task in all five patients and our technical set-up ensured the paradigm timings were displayed in the intra-operative MRI operating room. Furthermore, our use of a blocked design paradigm versus an eventrelated design was predicted to limit any potential impact of slight variation across trials.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.">Conclusion</head><p>The acquisition of task-related BOLD fMRI in anaesthetised neurosurgical patients presents unique physiological, technical and clinical challenges. Despite this we demonstrated that without recourse to a study-specific anaesthesia protocol outside of routine practice, during deep unconsciousness elicited by conventional neurosurgical anaesthesia, task-related BOLD responses can be detected reproducibly. Further, this could be achieved using a simple passive sensorimotor paradigm readily implemented in the intra-operative situation. Despite the BOLD response being reduced under anaesthesia, fMRI activations were in the correct somatotopic brain region and judged useful to support clinical management. These results provide foundational evidence supporting the next step in the acquisition of fMRI intra-operatively under the conditions associated with the resection of brain tumours, that is general anaesthesia, craniotomy and exposure of the brain. Quantification of the depth of anaesthesia during fMRI may be of benefit in interpreting the activation data. These methods may also be of additional value outside of the intra-operative environment, for example enabling task-related fMRI in patients not able to perform or tolerate awake active paradigms, such as young children or claustrophobic patients and also in patients with movement disorders.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Fig. 1 .</head><label>1</label><figDesc>Fig. 1. The figure shows selected T1-weighted images of the patients A to E oriented in radiological convention showing the location of the tumour within the right cerebral hemisphere and fMRI activation clusters (image on far right). The clusters of voxels are colour coded to indicate the activation across the awake and anaesthetised states. Yellow voxels = activation seen only in the awake state. Blue voxels = activation seen only in the anaesthetised state. White voxels = activated in both states. In all patients the tumour was in the right cerebral hemisphere and so movement of the fingers of the left hand resulted in activation in the sensorimotor cortex of the right hemisphere. z = MNI co-ordinate for the slice.</figDesc><graphic coords="3,98.48,57.03,398.27,557.24" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Fig. 2 .</head><label>2</label><figDesc>Fig. 2. The figure illustrates the change in BOLD sensitivity under anaesthesia. t-score histograms are shown for the patients A to E for activation in the right sensorimotor cortex (tumour affected hemisphere) resulting from left hand movement. The left histogram for each patient shows the t-score distribution of the voxels within the largest cluster of activation when awake (as listed in Table 2). The right histogram illustrates how the distribution of the t-scores within this cluster is altered under general anaesthesia. Voxels whose t-scores were ≥ 0 are shown. The red dashed line indicates the t-score value 3.1 (p &lt; 0.001 uncorr ) which was selected to define voxel activation under anaesthesia. Activated voxels are those to the right of this cut-off. The total number of activated voxels when awake and under anaesthesia are listed. BOLD sensitivities (( anaesthesia voxels / awake voxels ) ×100%) for the five patients were: patient A 11% (16/147 × 100%), patient B 45% (102/226 × 100%), patient C 7% (13/ 178 × 100%), patient D 26% (65/246 × 100%), patient E 83% (71/ 86 × 100%).</figDesc><graphic coords="6,317.99,57.03,228.19,444.08" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Fig. 3 .</head><label>3</label><figDesc>Fig. 3. Scatter plots show the Bispectral Index (BIS) (A,C) and the sevoflurane concentration (end-tidal %) (B,D) plotted against the BOLD ratio for the left hand (tumour affected hemisphere) and right hand (tumour free hemisphere). The BOLD ratio is defined as: BOLD response anaesthesia / BOLD response awake (using BOLD values to 4 DP). r s denotes the Spearman's correlation coefficient.</figDesc><graphic coords="7,37.59,56.64,341.52,250.41" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 3</head><label>3</label><figDesc>The magnitude of the task-related BOLD response are shown for the individual patients and the group. The upper table lists the magnitude of the BOLD response (%) for the left hand and right hand activation in patients A to E (to 1 DP). All patients had tumours in the right cerebral hemisphere and so left hand movement resulted in activation in the right sensorimotor cortex (tumour affected hemisphere). Movement of the right hand resulted in activation in the left sensorimotor cortex (tumour free hemisphere). The lower table lists the group results for the five patients.</figDesc><table><row><cell>Patients</cell><cell>A</cell><cell>B</cell><cell>C</cell><cell>D</cell><cell>E</cell></row><row><cell>Left hand</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Awake</cell><cell>1.2</cell><cell>0.8</cell><cell>1.1</cell><cell>1.4</cell><cell>1.4</cell></row><row><cell>Anaesthesia</cell><cell>0.1</cell><cell>0.5</cell><cell>0.1</cell><cell>0.3</cell><cell>0.5</cell></row><row><cell>Right hand</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Awake</cell><cell>0.9</cell><cell>0.7</cell><cell>1.2</cell><cell>1.0</cell><cell>0.9</cell></row><row><cell>Anaesthesia</cell><cell>0.1</cell><cell>0.3</cell><cell>0.2</cell><cell>0.3</cell><cell>0.1</cell></row><row><cell>Group</cell><cell>Mean</cell><cell>SD</cell><cell>Median</cell><cell>Range</cell><cell></cell></row><row><cell>Left hand</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Awake</cell><cell>1.2</cell><cell>0.3</cell><cell>1.2</cell><cell>0.8 to 1.4</cell><cell></cell></row><row><cell>Anaesthesia</cell><cell>0.3</cell><cell>0.2</cell><cell>0.3</cell><cell>0.1 to 0.5</cell><cell></cell></row><row><cell>Right hand</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Awake</cell><cell>0.9</cell><cell>0.2</cell><cell>0.9</cell><cell>0.7 to 1.2</cell><cell></cell></row><row><cell>Anaesthesia</cell><cell>0.2</cell><cell>0.1</cell><cell>0.2</cell><cell>0.1 to 0.3</cell><cell></cell></row></table></figure>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgments</head><p>The authors thank <rs type="person">Professor Martin Smith</rs> (<rs type="affiliation">Department of Neuroanaesthesia</rs>) for his specialist advice and all of the staff of the intra-operative MRI suite at the <rs type="institution">National Hospital for Neurology and Neurosurgery, London</rs>.</p><p>This research was funded by a grant provided by the <rs type="funder">National Institute for Health Research (NIHR) UCLH/UCL Comprehensive Biomedical Research Centre</rs> (Project Award reference <rs type="grantNumber">74</rs>).</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_vedQjBE">
+					<idno type="grant-number">74</idno>
+				</org>
+			</listOrg>
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Declaration of Competing Interest</head><p>None.</p></div>
+			</div>
+
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Effects of anesthesia on BOLD signal and neuronal activity in the somatosensory cortex</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">P</forename><surname>Aksenov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Miller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Iordanescu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Wyrwicz</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/jcbfm.2015.130</idno>
+		<ptr target="https://doi.org/10.1038/jcbfm.2015.130" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Cereb. Blood Flow Metab</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="page" from="1819" to="1826" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Cerebral metabolism during propofol anesthesia in humans studied with positron emission tomography</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">T</forename><surname>Alkire</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Haier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Barker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">K</forename><surname>Shah</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">J</forename><surname>Kao</surname></persName>
+		</author>
+		<idno type="DOI">10.1097/00000542-199502000-00010</idno>
+		<ptr target="https://doi.org/10.1097/00000542-199502000-00010" />
+	</analytic>
+	<monogr>
+		<title level="j">Anesthesiology</title>
+		<imprint>
+			<biblScope unit="volume">82</biblScope>
+			<biblScope unit="page" from="393" to="403" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Consciousness and anesthesia</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">T</forename><surname>Alkire</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">G</forename><surname>Hudetz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Tononi</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/science.1149213</idno>
+		<ptr target="https://doi.org/10.1126/science.1149213" />
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">322</biblScope>
+			<biblScope unit="page" from="876" to="880" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Minimum alveolar concentration: ongoing relevance and clinical utility</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Aranake</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">A</forename><surname>Mashour</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Avidan</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/anae.12168</idno>
+		<ptr target="https://doi.org/10.1111/anae.12168" />
+	</analytic>
+	<monogr>
+		<title level="j">Anaesthesia</title>
+		<imprint>
+			<biblScope unit="volume">68</biblScope>
+			<biblScope unit="page" from="512" to="522" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Evidence of resting-state activity in propofol-anesthetized patients with intracranial tumors</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bisdas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Charyasz-Leks</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Roder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Tatagiba</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Ernemann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Klose</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.acra.2015.10.013</idno>
+		<ptr target="https://doi.org/10.1016/j.acra.2015.10.013" />
+	</analytic>
+	<monogr>
+		<title level="j">Acad. Radiol</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="192" to="199" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Clinical functional MRI of sensorimotor cortex using passive motor and sensory stimulation at 3 tesla</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Blatow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Reinhardt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Riffel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Nennig</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Wengenroth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Stippich</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/jmri.22629</idno>
+		<ptr target="https://doi.org/10.1002/jmri.22629" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Magn. Reson. Imaging</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="page" from="429" to="437" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Region of interest analysis using an SPM toolbox</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Brett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Anton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Valabregue</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">B</forename><surname>Poline</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S1053-8119(02)90010-8</idno>
+		<ptr target="https://doi.org/10.1016/S1053-8119(02)90010-8" />
+	</analytic>
+	<monogr>
+		<title level="m">8th International Conference on Functional Mapping of the Human Brain</title>
+		<imprint>
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Effect of basal conditions on the magnitude and dynamics of the blood oxygenation level-dependent fMRI response</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">R</forename><surname>Cohen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Ugurbil</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S.-G</forename><surname>Kim</surname></persName>
+		</author>
+		<idno type="DOI">10.1097/00004647-200209000-00002</idno>
+		<ptr target="https://doi.org/10.1097/00004647-200209000-00002" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Cereb. Blood Flow Metab</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="1042" to="1053" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Anaesthesia for elective neurosurgery</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Dinsmore</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/bja/aem132</idno>
+		<ptr target="https://doi.org/10.1093/bja/aem132" />
+	</analytic>
+	<monogr>
+		<title level="j">Br. J. Anaesth</title>
+		<imprint>
+			<biblScope unit="volume">99</biblScope>
+			<biblScope unit="page" from="68" to="74" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Propofol attenuates responses of the auditory cortex to acoustic stimulation in a dose-dependent manner: a FMRI study</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">H</forename><surname>Dueck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Petzke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">J</forename><surname>Gerbershagen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Paul</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Hesselmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Girnus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Krug</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Sorger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Goebel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Lehrke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Sturm</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Boerner</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1399-6576.2005.00703.x</idno>
+		<ptr target="https://doi.org/10.1111/j.1399-6576.2005.00703.x" />
+	</analytic>
+	<monogr>
+		<title level="j">Acta Anaesthesiol. Scand</title>
+		<imprint>
+			<biblScope unit="volume">49</biblScope>
+			<biblScope unit="page" from="784" to="791" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Characterizing evoked hemodynamics with fMRI</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">D</forename><surname>Frith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Turner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">S</forename><surname>Frackowiak</surname></persName>
+		</author>
+		<idno type="DOI">10.1006/nimg.1995.1018</idno>
+		<ptr target="https://doi.org/10.1006/nimg.1995.1018" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page" from="157" to="165" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Evoked-cerebral blood oxygenation changes in false-negative activations in BOLD contrast functional MRI of patients with brain tumors</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Fujiwara</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Sakatani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Katayama</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Murata</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Hoshino</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Fukaya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Yamamoto</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2003.10.042</idno>
+		<ptr target="https://doi.org/10.1016/j.neuroimage.2003.10.042" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page" from="1464" to="1471" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Bispectral index monitoring allows faster emergence and improved recovery from propofol, alfentanil, and nitrous oxide anesthesia</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Gan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Glass</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Windsor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Payne</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Rosow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Sebel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Paul</surname></persName>
+		</author>
+		<idno type="DOI">10.1097/00000542-199710000-00014</idno>
+		<ptr target="https://doi.org/10.1097/00000542-199710000-00014" />
+	</analytic>
+	<monogr>
+		<title level="j">Anesthesiology</title>
+		<imprint>
+			<biblScope unit="volume">87</biblScope>
+			<biblScope unit="page" from="808" to="815" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Intraoperative functional MRI: implementation and preliminary experience</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Gasser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Ganslandt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Sandalcioglu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Stolke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Fahlbusch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Nimsky</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2005.02.022</idno>
+		<ptr target="https://doi.org/10.1016/j.neuroimage.2005.02.022" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="685" to="693" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Functional magnetic resonance imaging in anesthetized patients: a relevant step toward real-time intraoperative functional neuroimaging</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Gasser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Sandalcioglu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Schoch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Gizewski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Forsting</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Stolke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wiedemayer</surname></persName>
+		</author>
+		<idno type="DOI">10.1227/01.NEU.0000163488.91335.C5</idno>
+		<ptr target="https://doi.org/10.1227/01.NEU.0000163488.91335.C5" />
+	</analytic>
+	<monogr>
+		<title level="j">Neurosurgery</title>
+		<imprint>
+			<biblScope unit="volume">57</biblScope>
+			<biblScope unit="page" from="94" to="99" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Measurement of intraoperative brain surface deformation under a craniotomy</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Hill</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">R</forename><surname>Maurer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Maciunas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Barwise</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Fitzpatrick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">Y</forename><surname>Wang</surname></persName>
+		</author>
+		<idno type="DOI">10.1097/00006123-199809000-00066</idno>
+		<ptr target="https://doi.org/10.1097/00006123-199809000-00066" />
+	</analytic>
+	<monogr>
+		<title level="j">Neurosurgery</title>
+		<imprint>
+			<biblScope unit="volume">43</biblScope>
+			<biblScope unit="page" from="514" to="526" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Impaired fMRI activation in patients with primary brain tumors</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Jiang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Krainik</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>David</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Salon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Troprès</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Hoffmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Pannetier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">L</forename><surname>Barbier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">R</forename><surname>Bombìn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Warnking</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Pasteris</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Chabardes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Berger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Grand</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Segebarth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Gay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J.-F</forename><surname>Le Bas</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2010.04.194</idno>
+		<ptr target="https://doi.org/10.1016/j.neuroimage.2010.04.194" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">52</biblScope>
+			<biblScope unit="page" from="538" to="548" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Effects of surgical levels of propofol and sevoflurane anesthesia on cerebral blood flow in healthy subjects studied with positron emission tomography</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">K</forename><surname>Kaisti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Metsähonkala</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Teräs</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Oikonen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Aalto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Jääskeläinen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Hinkka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Scheinin</surname></persName>
+		</author>
+		<idno type="DOI">10.1097/00000542-200206000-00015</idno>
+		<ptr target="https://doi.org/10.1097/00000542-200206000-00015" />
+	</analytic>
+	<monogr>
+		<title level="j">Anesthesiology</title>
+		<imprint>
+			<biblScope unit="volume">96</biblScope>
+			<biblScope unit="page" from="1358" to="1370" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Influence of age on awakening concentrations of sevoflurane and isoflurane</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Katoh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Suguro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Ikeda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Kazama</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Ikeda</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Anesth. Analg</title>
+		<imprint>
+			<biblScope unit="volume">76</biblScope>
+			<biblScope unit="page" from="348" to="352" />
+			<date type="published" when="1993">1993</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Attenuated brain response to auditory word stimulation with sevoflurane: a functional magnetic resonance imaging study in humans</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Kerssens</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Hamann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Peltier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><forename type="middle">P</forename><surname>Hu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">G</forename><surname>Byas-Smith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">S</forename><surname>Sebel</surname></persName>
+		</author>
+		<idno type="DOI">10.1097/00000542-200507000-00006</idno>
+		<ptr target="https://doi.org/10.1097/00000542-200507000-00006" />
+	</analytic>
+	<monogr>
+		<title level="j">Anesthesiology</title>
+		<imprint>
+			<biblScope unit="volume">103</biblScope>
+			<biblScope unit="page" from="11" to="19" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">A subanesthetic concentration of sevoflurane increases regional cerebral blood flow and regional cerebral blood volume and decreases regional mean transit time and regional cerebrovascular resistance in volunteers</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Kolbitsch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">H</forename><surname>Lorenz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Hörmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Schocke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Kremser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Zschiegner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Löckinger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">P</forename><surname>Pfeiffer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Felber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Benzer</surname></persName>
+		</author>
+		<idno type="DOI">10.1213/00000539-200007000-00029</idno>
+		<ptr target="https://doi.org/10.1213/00000539-200007000-00029" />
+	</analytic>
+	<monogr>
+		<title level="j">Anesth. Analg</title>
+		<imprint>
+			<biblScope unit="volume">91</biblScope>
+			<biblScope unit="page" from="156" to="162" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Objective Bayesian fMRI analysis-a pilot study in different clinical environments</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Magerkurth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Mancini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Penny</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Flandin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ashburner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Micallef</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>De Vita</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Daga</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>White</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Buckley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">K</forename><surname>Yamamoto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ourselin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Yousry</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Thornton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Weiskopf</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/fnins.2015.00168</idno>
+		<ptr target="https://doi.org/10.3389/fnins.2015.00168" />
+	</analytic>
+	<monogr>
+		<title level="j">Front. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page" from="1" to="17" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">How depth of anesthesia influences the blood oxygenation level-dependent signal from the visual cortex of children</title>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">L</forename><surname>Marcar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Schwarz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Martin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Loenneker</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Am. J. Neuroradiol</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="799" to="805" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Direct cerebral vasodilatory effects of sevoflurane and isoflurane</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">F</forename><surname>Matta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Heath</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Tipping</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">C</forename><surname>Summors</surname></persName>
+		</author>
+		<idno type="DOI">10.1097/00000542-199909000-00019</idno>
+		<ptr target="https://doi.org/10.1097/00000542-199909000-00019" />
+	</analytic>
+	<monogr>
+		<title level="j">Anesthesiology</title>
+		<imprint>
+			<biblScope unit="volume">91</biblScope>
+			<biblScope unit="page" from="677" to="680" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Validation of functional motor and language MRI with direct cortical stimulation</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Meier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ilmberger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Fesl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">I</forename><surname>Ruge</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s00701-013-1624-1</idno>
+		<ptr target="https://doi.org/10.1007/s00701-013-1624-1" />
+	</analytic>
+	<monogr>
+		<title level="j">Acta Neurochir</title>
+		<imprint>
+			<biblScope unit="volume">155</biblScope>
+			<biblScope unit="page" from="675" to="683" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Bispectral index monitoring to prevent awareness during anaesthesia: the B-aware randomised controlled trial</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">S</forename><surname>Myles</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Leslie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Mcneil</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Forbes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">T V</forename><surname>Chan</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S0140-6736(04)16300-9</idno>
+		<ptr target="https://doi.org/10.1016/S0140-6736(04" />
+	</analytic>
+	<monogr>
+		<title level="j">Lancet</title>
+		<imprint>
+			<biblScope unit="volume">363</biblScope>
+			<biblScope unit="page" from="16300" to="16309" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Intraoperative acquisition of fMRI and DTI</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Nimsky</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.nec.2010.11.005</idno>
+		<ptr target="https://doi.org/10.1016/j.nec.2010.11.005" />
+	</analytic>
+	<monogr>
+		<title level="j">Neurosurg. Clin. N. Am</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="269" to="277" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Quantification of, visualization of, and compensation for brain shift using intraoperative magnetic resonance imaging</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Nimsky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Ganslandt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Cerny</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Hastreiter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Greiner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Fahlbusch</surname></persName>
+		</author>
+		<idno type="DOI">10.1097/00006123-200011000-00008</idno>
+		<ptr target="https://doi.org/10.1097/00006123-200011000-00008" />
+	</analytic>
+	<monogr>
+		<title level="j">Neurosurgery</title>
+		<imprint>
+			<biblScope unit="volume">47</biblScope>
+			<biblScope unit="page" from="1070" to="1079" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Oxygenation-sensitive contrast in magnetic resonance image of rodent brain at high magnetic fields</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ogawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">S</forename><surname>Nayak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Glynn</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/mrm.1910140108</idno>
+		<ptr target="https://doi.org/10.1002/mrm.1910140108" />
+	</analytic>
+	<monogr>
+		<title level="j">Magn. Reson. Med</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="68" to="78" />
+			<date type="published" when="1990">1990</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Brain magnetic resonance imaging with contrast dependent on blood oxygenation</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ogawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Kay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Tank</surname></persName>
+		</author>
+		<idno type="DOI">10.1073/pnas.87.24.9868</idno>
+		<ptr target="https://doi.org/10.1073/pnas.87.24.9868" />
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl. Acad. Sci. U. S. A</title>
+		<imprint>
+			<biblScope unit="volume">87</biblScope>
+			<biblScope unit="page" from="9868" to="9872" />
+			<date type="published" when="1990">1990</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Effect of graded hypo-and hypercapnia on fMRI contrast in visual cortex: quantification of T2* changes by multiecho EPI</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Posse</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">J</forename><surname>Kemna</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Elghahwagi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Wiese</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">G</forename><surname>Kiselev</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/mrm.1187</idno>
+		<ptr target="https://doi.org/10.1002/mrm.1187" />
+	</analytic>
+	<monogr>
+		<title level="j">Magn. Reson. Med</title>
+		<imprint>
+			<biblScope unit="volume">46</biblScope>
+			<biblScope unit="page" from="264" to="271" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Spatial nonuniformity of the resting CBF and BOLD responses to sevoflurane: in vivo study of normal human subjects with magnetic resonance imaging</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Qiu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Ramani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Swetye</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">T</forename><surname>Constable</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/hbm.20472</idno>
+		<ptr target="https://doi.org/10.1002/hbm.20472" />
+	</analytic>
+	<monogr>
+		<title level="j">Hum. Brain Mapp</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page" from="1390" to="1399" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Real-time motor cortex mapping for the safe resection of glioma: an intraoperative resting-state fMRI study</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Qiu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Gong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Gong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Lin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">B</forename><surname>Biswal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Zhuang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Yao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Lu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Zhu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Mao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Zhou</surname></persName>
+		</author>
+		<idno type="DOI">10.3174/ajnr.A5369</idno>
+		<ptr target="https://doi.org/10.3174/ajnr.A5369" />
+	</analytic>
+	<monogr>
+		<title level="j">Am. J. Neuroradiol</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="page" from="2146" to="2152" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">General anaesthesia for supratentorial neurosurgery</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Ravussin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Wilder-Smith</surname></persName>
+		</author>
+		<idno type="DOI">10.2165/00023210-200115070-00003</idno>
+		<ptr target="https://doi.org/10.2165/00023210-200115070-00003" />
+	</analytic>
+	<monogr>
+		<title level="j">CNS Drugs</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="527" to="535" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Resting-state functional MRI in an intraoperative MRI setting: proof of feasibility and correlation to clinical outcome of patients</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Roder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Charyasz-Leks</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Breitkopf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Decker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Ernemann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Klose</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Tatagiba</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bisdas</surname></persName>
+		</author>
+		<idno type="DOI">10.3171/2015.7.JNS15617</idno>
+		<ptr target="https://doi.org/10.3171/2015.7.JNS15617" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosurg</title>
+		<imprint>
+			<biblScope unit="volume">125</biblScope>
+			<biblScope unit="page" from="401" to="409" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Regional cerebral glucose metabolism during sevoflurane anaesthesia in healthy subjects studied with positron emission tomography</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Schlünzen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Juul</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">V</forename><surname>Hansen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gjedde</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">E</forename><surname>Cold</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1399-6576.2010.02208</idno>
+		<ptr target="https://doi.org/10.1111/j.1399-6576.2010.02208" />
+	</analytic>
+	<monogr>
+		<title level="j">Acta Anaesthesiol. Scand</title>
+		<imprint>
+			<biblScope unit="volume">54</biblScope>
+			<biblScope unit="page" from="603" to="609" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Pharmacogenomic variability and anaesthesia</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Searle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">M</forename><surname>Hopkins</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/bja/aep130</idno>
+		<ptr target="https://doi.org/10.1093/bja/aep130" />
+	</analytic>
+	<monogr>
+		<title level="j">Br. J. Anaesth</title>
+		<imprint>
+			<biblScope unit="volume">103</biblScope>
+			<biblScope unit="page" from="14" to="25" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Regional cerebral blood flow and BOLD responses in conscious and anesthetized rats under basal and hypercapnic conditions: implications for functional MRI studies</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Sicard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Shen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Brevard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Sullivan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">F</forename><surname>Ferris</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>King</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">Q</forename><surname>Duong</surname></persName>
+		</author>
+		<idno type="DOI">10.1097/01.WCB.0000054755.93668.20</idno>
+		<ptr target="https://doi.org/10.1097/01.WCB.0000054755.93668.20" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Cereb. Blood Flow Metab</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="472" to="481" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Prospective motion correction of 3D echo-planar imaging data for functional MRI using optical tracking</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Todd</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Josephs</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">F</forename><surname>Callaghan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Lutti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Weiskopf</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2015.03.013</idno>
+		<ptr target="https://doi.org/10.1016/j.neuroimage.2015.03.013" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">113</biblScope>
+			<biblScope unit="page" from="1" to="12" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Automated anatomical labeling of activations in SPM using a macroscopic anatomical parcellation of the MNI MRI single-subject brain</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Tzourio-Mazoyer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Landeau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Papathanassiou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Crivello</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Etard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Delcroix</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Mazoyer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Joliot</surname></persName>
+		</author>
+		<idno type="DOI">10.1006/nimg.2001.0978</idno>
+		<ptr target="https://doi.org/10.1006/nimg.2001.0978" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="273" to="289" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Re-examine tumor-induced alterations in hemodynamic responses of BOLD fMRI: implications in presurgical brain mapping</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Vuyk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Oostwouder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Vletter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">G</forename><surname>Burm</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">G</forename><surname>Bovill</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Olson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Fan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Mao</surname></persName>
+		</author>
+		<idno type="DOI">10.1258/ar.2012.120118</idno>
+		<ptr target="https://doi.org/10.1258/ar.2012.120118" />
+	</analytic>
+	<monogr>
+		<title level="j">Br. J. Anaesth</title>
+		<imprint>
+			<biblScope unit="volume">86</biblScope>
+			<biblScope unit="page" from="802" to="811" />
+			<date type="published" when="2001">2001. 2012</date>
+		</imprint>
+	</monogr>
+	<note>Gender differences in the pharmacokinetics of propofol in elderly patients during and after continuous infusion Acta Radiol</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Design, operation, and safety of single-room interventional MRI suites: practical experience from two centers</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>White</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Thornton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Hawkes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L G</forename><surname>Hill</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Kitchen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Mancini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">W</forename><surname>Mcevoy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Razavi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Wilson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Yousry</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">F</forename><surname>Keevil</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/jmri.24577</idno>
+		<ptr target="https://doi.org/10.1002/jmri.24577" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Magn. Reson. Imaging</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="page" from="34" to="43" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Localization of the motor hand area to a knob on the precentral gyrus. A new landmark</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">A</forename><surname>Yousry</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><forename type="middle">D</forename><surname>Schmid</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Alkadhi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Schmidt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Peraud</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Buettner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Winkler</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/brain/120.1.141</idno>
+		<ptr target="https://doi.org/10.1093/brain/120.1.141" />
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">120</biblScope>
+			<biblScope unit="page" from="141" to="157" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">User-guided 3D active contour segmentation of anatomical structures: significantly improved efficiency and reliability</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Yushkevich</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Piven</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">C</forename><surname>Hazlett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">G</forename><surname>Smith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ho</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Gee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Gerig</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2006.01.015</idno>
+		<ptr target="https://doi.org/10.1016/j.neuroimage.2006.01.015" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="1116" to="1128" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

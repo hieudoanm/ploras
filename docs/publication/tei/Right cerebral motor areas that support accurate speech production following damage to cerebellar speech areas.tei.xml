@@ -1,0 +1,2315 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Right cerebral motor areas that support accurate speech production following damage to cerebellar speech areas</title>
+				<funder ref="#_bgUah8x">
+					<orgName type="full">Stroke Association</orgName>
+				</funder>
+				<funder ref="#_5zAcqUX">
+					<orgName type="full">Medical Research Council</orgName>
+				</funder>
+				<funder ref="#_AVxdyjW">
+					<orgName type="full">unknown</orgName>
+				</funder>
+				<funder ref="#_KUctv8F #_rSty3RS">
+					<orgName type="full">Wellcome Trust</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher>Elsevier BV</publisher>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2021-09-20">20 September 2021</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="consolidated" source="crossref">
+					<analytic>
+						<author>
+							<persName><forename type="first">Sharon</forename><surname>Geva</surname></persName>
+							<email>sharon.geva@cantab.net</email>
+							<affiliation key="aff0">
+								<orgName type="department">Institute of Neurology</orgName>
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<addrLine>12 Queen Square</addrLine>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Letitia</forename><forename type="middle">M</forename><surname>Schneider</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Institute of Neurology</orgName>
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<addrLine>12 Queen Square</addrLine>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">Department of Cognition, Emotion, and Methods in Psychology</orgName>
+								<orgName type="department" key="dep2">Faculty of Psychology</orgName>
+								<orgName type="institution">University of Vienna</orgName>
+								<address>
+									<addrLine>Universitätsring 1</addrLine>
+									<postCode>1010</postCode>
+									<settlement>Vienna</settlement>
+									<country key="AT">Austria</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Sophie</forename><surname>Roberts</surname></persName>
+							<email>sophie.roberts@ucl.ac.uk</email>
+							<affiliation key="aff0">
+								<orgName type="department">Institute of Neurology</orgName>
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<addrLine>12 Queen Square</addrLine>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Shamima</forename><surname>Khan</surname></persName>
+							<email>shamima.khan@ucl.ac.uk</email>
+							<affiliation key="aff0">
+								<orgName type="department">Institute of Neurology</orgName>
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<addrLine>12 Queen Square</addrLine>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Andrea</forename><surname>Gajardo-Vidal</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Institute of Neurology</orgName>
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<addrLine>12 Queen Square</addrLine>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="department">Faculty of Health Sciences</orgName>
+								<orgName type="institution">Universidad del Desarrollo</orgName>
+								<address>
+									<settlement>Concepcion</settlement>
+									<country key="CL">Chile</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Diego</forename><forename type="middle">L</forename><surname>Lorca-Puls</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Institute of Neurology</orgName>
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<addrLine>12 Queen Square</addrLine>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="department" key="dep1">Department of Speech, Language and Hearing Sciences</orgName>
+								<orgName type="department" key="dep2">Faculty of Medicine</orgName>
+								<orgName type="institution">Universidad de Concepcion</orgName>
+								<address>
+									<settlement>Concepcion</settlement>
+									<country key="CL">Chile</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ploras</forename><surname>Team</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Thomas</forename><forename type="middle">M H</forename><surname>Hope</surname></persName>
+							<email>t.hope@ucl.ac.uk</email>
+							<affiliation key="aff0">
+								<orgName type="department">Institute of Neurology</orgName>
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<addrLine>12 Queen Square</addrLine>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">David</forename><forename type="middle">W</forename><surname>Green</surname></persName>
+							<email>d.w.green@ucl.ac.uk</email>
+							<affiliation key="aff4">
+								<orgName type="department" key="dep1">Department of Experimental Psychology</orgName>
+								<orgName type="department" key="dep2">Faculty of Brain Sciences</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Cathy</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+							<email>c.j.price@ucl.ac.uk</email>
+							<affiliation key="aff0">
+								<orgName type="department">Institute of Neurology</orgName>
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<addrLine>12 Queen Square</addrLine>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Right cerebral motor areas that support accurate speech production following damage to cerebellar speech areas</title>
+					</analytic>
+					<monogr>
+						<title level="j" type="main">NeuroImage: Clinical</title>
+						<title level="j" type="abbrev">NeuroImage: Clinical</title>
+						<idno type="ISSN">2213-1582</idno>
+						<imprint>
+							<publisher>Elsevier BV</publisher>
+							<biblScope unit="volume">32</biblScope>
+							<biblScope unit="page">102820</biblScope>
+							<date type="published" when="2021-09-20">20 September 2021</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">5A73CDAFB3B1992D17A14746FD7C4D74</idno>
+					<idno type="DOI">10.1016/j.nicl.2021.102820</idno>
+					<note type="submission">Received 5 May 2021; Received in revised form 2 September 2021; Accepted 3 September 2021</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-10-16T14:49+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=1, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>Cerebellum fMRI Premotor cortex Supplementary motor area</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Specific regions of the cerebellum are activated when neurologically intact adults speak, and cerebellar damage can impair speech production early after stroke, but how the brain supports accurate speech production years after cerebellar damage remains unknown. We investigated this in patients with cerebellar lesions affecting regions that are normally recruited during speech production. Functional MRI activation in these patients, measured during various single word production tasks, was compared to that of neurologically intact controls, and patient controls with lesions that spared the cerebellar speech production regions. Our analyses revealed that, during a range of speech production tasks, patients with damage to cerebellar speech production regions had greater activation in the right dorsal premotor cortex (r-PMd) and right supplementary motor area (r-SMA) compared to neurologically intact controls.</p><p>The loci of increased activation in cerebral motor speech areas motivate future studies to delineate the functional contributions of different parts of the speech production network, and test whether non-invasive stimulation to r-PMd and r-SMA facilitates speech recovery after cerebellar stroke.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.">Introduction</head><p>Many prior studies of stroke patients have shown cerebellar involvement in various aspects of motor control, including motor control of speech (i.e. dysarthria). For example, an epidemiological study of cerebellar stroke found that around 40% of patients with cerebellar damage showed signs of dysarthria upon examination early after stroke, suggesting the involvement of the cerebellum in articulation <ref type="bibr" target="#b62">(Tohgi et al., 1993)</ref>. There is also evidence that cerebellar damage can cause apraxia of speech <ref type="bibr" target="#b14">(De Witte et al., 2017;</ref><ref type="bibr" target="#b38">Mariën et al., 2015)</ref>, which according to <ref type="bibr" target="#b38">Mariën et al. (2015)</ref> might have similar underlying motor planning difficulties as ataxic dysarthria. A key observation, first noted by <ref type="bibr" target="#b26">Holmes (1917)</ref> more than a hundred years ago and endorsed by others <ref type="bibr" target="#b53">(Schmahmann and Sherman, 1998)</ref>, is that a large proportion of patients with cerebellar stroke have speech production impairments that recover completely within the first few months after insult. The goal of our study was to investigate the neural basis of accurate speech production years after stroke in patients with cerebellar damage to known speech production regions.</p><p>Prior research with cerebellar patients has yielded inconsistent findings with regard to which cerebellar region is responsible for impaired speech articulation. A voxel-based lesion-symptom mapping study found that dysarthria was most commonly associated with lesions to superior cerebellar lobules IV-VI in a group of acute stroke patients, and with the posterior part of the dentate nucleus, in both acute and chronic patients <ref type="bibr" target="#b54">(Schoch et al., 2006)</ref>. Damage to the superior cerebellar artery (SCA) territory has also been associated with dysarthric symptoms in other studies <ref type="bibr" target="#b0">(Ackermann et al., 1992;</ref><ref type="bibr" target="#b32">Lechtenberg and Gilman, 1978)</ref>, with two-thirds of patients with SCA territory lesions diagnosed with dysarthria <ref type="bibr" target="#b16">(Erdemoglu and Duman, 1998)</ref>. However, a subsequent study reported that only half of patients with dysarthria sustained lesions affecting the SCA. The other half had lesions in the posterior and/ or anterior inferior cerebellar artery (PICA/AICA) territory, most commonly to the rostral paravermal region of the anterior lobe <ref type="bibr" target="#b63">(Urban et al., 2003)</ref>, consistent with a later lesion-symptom mapping study <ref type="bibr" target="#b8">(Byoung et al., 2010)</ref>. In contrast, no patients with lesions in the territory of the lateral branch of the PICA were diagnosed as having developed dysarthria <ref type="bibr" target="#b1">(Barth et al., 1994)</ref>.</p><p>The extent to which speech impairment is associated with lesions to either cerebellar hemisphere is also unclear. <ref type="bibr">Ackerman et al. (1992)</ref> found that among patients with cerebellar damage and speech impairments, lesions were as likely to affect the right as the left cerebellar hemisphere. This contrasts with an earlier finding that two thirds of dysarthric patients with cerebellar damage had exclusively, or predominantly, left cerebellar damage <ref type="bibr" target="#b32">(Lechtenberg and Gilman, 1978)</ref> and a later finding that two thirds of dysarthric patients with cerebellar damage had unilateral right hemisphere damage <ref type="bibr" target="#b63">(Urban et al., 2003)</ref>.</p><p>A limitation of some prior lesion studies is that they included patients with large and/or non-isolated lesions. Co-occurrence of damage to multiple regions makes it difficult to dissociate their contributions to the behavioural impairment. For this, we turn to functional imaging studies that have demonstrated cerebellar involvement in motor aspects of speech, in neurologically intact participants and provided a fine-grained anatomical localisation of the speech production regions within the cerebellum.</p><p>The most consistent finding from these fMRI studies is of activation in bilateral cerebellar lobule VI during tasks requiring articulation, such as voiced speech over whispered speech <ref type="bibr" target="#b10">(Correia et al., 2020)</ref>, pseudoword reading over silent viewing of meaningless strings <ref type="bibr" target="#b46">(Peeva et al., 2010)</ref>, mouthing over inner speech <ref type="bibr" target="#b42">(Nota and Honda, 2004)</ref>, articulating single simple vowels <ref type="bibr" target="#b21">(Grabski et al., 2012)</ref>, pseudoword repetition <ref type="bibr" target="#b49">(Rauschecker et al., 2008)</ref>, and when using various tasks that manipulated syllable and sequence complexity <ref type="bibr" target="#b4">(Bohland and Guenther, 2006)</ref>. The association of bilateral cerebellar lobule VI with speech articulation is also supported by evidence showing that the tongue representation in cerebellar lobule VI (mapped using a motor task) is functionally connected to the contralateral somatomotor cerebral cortical regions that control tongue movements <ref type="bibr" target="#b7">(Buckner et al., 2011)</ref>. A further demonstration of the consistency of lobule VI activation comes from <ref type="bibr" target="#b9">Callan et al. (2007)</ref>, who reviewed studies of cerebellar involvement in speech production tasks (e.g. syllable repetition or saying the months of the year) and found that activation peaks in bilateral lobule VI were reported in all studies. In contrast, an earlier study by <ref type="bibr" target="#b58">Shuster and Lemieux (2005)</ref> found activation only in right lobule VI during repetition of multisyllabic over monosyllabic words.</p><p>Activation in lobules VIIIa and VII/Crus I has also been related to speech production. In lobule VIIIa, activation has been reported bilaterally <ref type="bibr" target="#b4">(Bohland and Guenther, 2006;</ref><ref type="bibr" target="#b6">Brown et al., 2009;</ref><ref type="bibr" target="#b42">Nota and Honda, 2004)</ref>, but <ref type="bibr" target="#b9">Callan et al. (2007)</ref> found that only 1/8 of the reviewed studies reported bilateral lobule VIIIa activation, and <ref type="bibr" target="#b42">Nota and Honda (2004)</ref> associated the lateral portions of bilateral lobule VIIIa with articulation, but more medial parts with vocalisation without articulation (i.e. voicing aahhh). In lobule VII/Crus I, activation was reported bilaterally <ref type="bibr" target="#b4">(Bohland and Guenther, 2006;</ref><ref type="bibr" target="#b20">Ghosh et al., 2008;</ref><ref type="bibr" target="#b58">Shuster and Lemieux, 2005)</ref>, or only in the right hemisphere <ref type="bibr" target="#b49">(Rauschecker et al., 2008)</ref>. In other studies, the importance of activation in the most inferior portion of the cerebellum may have been missed due to the limited field of view used during fMRI data acquisition <ref type="bibr" target="#b6">(Brown et al., 2009)</ref>.</p><p>In terms of how these cerebellar regions contribute to speech production, <ref type="bibr">Guell et al. (2018b)</ref> suggested that bilateral lobule VI, which shows the most consistent activation across studies, is responsible for motor execution (termed 'primary motor representation'). This is supported by the findings of <ref type="bibr" target="#b21">Grabski et al. (2012)</ref>, who demonstrated bilateral lobule VI activation when participants moved their jaw, lips or tongue without articulating. Bilateral lobule VIII, on the other hand, has been described as a 'secondary motor representation' which is engaged only in tasks of greater motor complexity or those requiring planning or attention <ref type="bibr">(Guell et al., 2018a;</ref><ref type="bibr" target="#b30">King et al., 2019)</ref>. In line with this functional distinction, a study reporting bilateral activation in 'primary motor representation' and in right 'secondary motor representation' during initial pseudoword repetition, showed that a learning effect (i.e. reduced activation in subsequent trials) could only be observed in the area of 'secondary motor representation' <ref type="bibr" target="#b49">(Rauschecker et al., 2008)</ref>.</p><p>Given that some parts of the cerebellum are associated with speech production in the intact brain, and that a damaged cerebellum can give rise to speech production impairments, a major question remains: How do patients with cerebellar damage recover speech production over time? To the best of our knowledge, only one study to date examined the neural regions that support recovery after adult cerebellar stroke using fMRI but this was in a hand grasping task <ref type="bibr" target="#b31">(Kinomoto et al., 2003)</ref>. Specifically, the authors found that six stroke patients with recovered hand grasping ability showed increased activation in the contralateral cerebellar hemisphere and ipsilateral sensorimotor cerebral cortex (relative to the location of the cerebellar lesion). No studies have so far investigated functional reorganization and the neural regions that support accurate speech production following cerebellar stroke.</p><p>In the current study, we used fMRI to investigate how patients with isolated lesions to cerebellar speech production regions were able to accurately produce speech years after stroke. We classified whether each cerebellar lesion site overlapped with speech production regions derived from an fMRI study of neurologically intact participants, rather than relying on anatomical boundaries that do not necessarily agree with functional boundaries <ref type="bibr" target="#b30">(King et al., 2019)</ref>. We defined 'normal' cerebellar speech production regions as those areas that were significantly activated by a group of neurologically intact participants during a series of speech production tasks. These tasks required overt production of single words, allowing us to identify regions associated with speech production across stimulus modality (auditory vs. visual), response mode (naming, reading or repetition) and lexicality (words vs. pseudowords) and to assess regional sensitivities to these variables. This was motivated by the fact that such linguistic parameters are known to affect speech production <ref type="bibr" target="#b18">(Forster and Chambers, 1973;</ref><ref type="bibr" target="#b51">Saletta et al., 2016;</ref><ref type="bibr" target="#b65">Vitevitch, 2002)</ref>.</p><p>We hypothesised that, when producing speech, patients with damage to cerebellar speech regions would show higher than normal activation in undamaged areas in the ipsilesional cerebral cortex and/or contralesional cerebellum (as documented in <ref type="bibr" target="#b31">Kinomoto et al., 2003)</ref>. We tested this hypothesis in a study that addressed the following questions: (i) Do patients of interest (with damage to cerebellar speech production regions) show higher than normal activation during speech production tasks? (ii) Is abnormally high activation unique to the patients of interest, or is it also seen following lesions that spare the cerebellar speech production regions? (iii) Can activation in our patients of interest be related to demographic, behavioural, and lesion related variables? and, (iv) Is enhanced activation related to stimulus modality, phonology, semantics or lexicality?</p><p>By investigating these questions, we aim to obtain a better understanding of the neural systems that support accurate speech production following damage to cerebellar speech production regions.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.">Materials and methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.">Participants</head><p>Three groups of native English speakers (patients of interest, n = 7; patient controls, n = 20; and neurologically intact controls, n = 14) with normal or corrected-to-normal vision and hearing gave written informed consent according to the Declaration of Helsinki prior to being included in the study. They were compensated financially for their time in All patients that completed our fMRI paradigm were initially recruited to the Predicting Language Outcome and Recovery After Stroke (PLORAS) database, which records behavioural, demographic and imaging data from participants with a history of adult stroke, and with no other neurological condition <ref type="bibr" target="#b56">(Seghier et al., 2016)</ref>. The PLORAS study includes any patient with a stroke that, according to clinical reports, resulted in (i) a lesion &gt;1 cm 3 ; and/or (ii) a sensory, motor or cognitive impairment lasting beyond the first week after stroke. All patients are assessed with a standardised language battery (see below for more details), and if their speech production abilities are sufficiently good, and they are able to tolerate the MRI environment, they are invited to functional imaging at a later date.</p><p>Our 'patients of interest' (POI, n = 7; see Fig. <ref type="figure" target="#fig_1">1</ref> and Table <ref type="table" target="#tab_0">1</ref>) all had focal damage to speech production regions that were identified from fMRI data of neurologically intact controls (NC, n = 14; see Fig. <ref type="figure" target="#fig_1">1</ref>) with no history of any neurological or psychiatric disorders. All other patients, assessed with the same paradigm and scanner, were assigned to a 'patient control' group (PC, n = 20, after excluding 8 patients whose inscanner accuracy was lower than that of the patients of interest; i.e. &lt; 62.5% on any of the tasks). Hence, patient controls were stroke survivors with lesions that spared the speech production regions in the cerebellum (see Supplementary Table <ref type="table" target="#tab_0">1</ref> and Fig. <ref type="figure" target="#fig_2">2</ref> for lesion location and other details related to the patient controls).</p><p>Patients of interest did not differ from the other groups in age at test (independent sample t-test, p &gt; 0.05), gender (Chi Square test, p &gt; 0.05), or handedness (assessed using the Edinburgh Handedness Inventory <ref type="bibr" target="#b45">(Oldfield, 1971)</ref>, Chi Square test, p &gt; 0.05). Nor did they differ from the patient control group in age at stroke or time since stroke (independent sample t-test, p &gt; 0.05 for both). Lesion volume was smaller for patients of interest than patient controls (independent sample t-test, t (25) = 2.89, p = 0.008). The demographic and clinical details for each group of participants are summarised in Table <ref type="table" target="#tab_1">2</ref>, and the potential influence of these and other variables is considered in the Results section.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.">Assessment of speech abilities</head><p>Patients' speech abilities at the acute stage are described based on medical notes and self-rating. For self-rating, patients retrospectively evaluated their speech abilities at 1 month after their stroke, indicating whether they could produce gestures but not speech, single words, phrases or short sentences, were nearly back to normal or speaking normally.</p><p>Patients also completed the Comprehensive Aphasia Test (CAT; <ref type="bibr" target="#b61">Swinburn et al., 2004)</ref> at minimum 3 months post-stroke, and before the fMRI session (time between stroke and CAT: average = 41 ± 73.2 months, range: 4.1 -205.4 months for POI; average = 49 ± 42.8 months, range: 3.7 -148.5 months for PC). The CAT includes a 6-task cognitive screen and 21 speech and language tests that are administered and scored by registered Speech and Language therapists. We report patients' speech abilities measured on single word Naming and Repetition tasks, and a Spoken Picture Description task. For Naming, line drawings of 24 objects (e.g. pyramid) and 5 actions (e.g. threading a needle) are presented one at a time, with instructions to name them aloud. In the three Repetition tasks, participants are presented with 16 spoken words, 3 complex words, and 5 non-words, one at a time, for immediate repetition. For Spoken Picture Description, participants are asked to describe a picture that shows a complex scene, and their verbal description is recorded.</p><p>The Naming, Repetition and Spoken Picture Description scores reflect whether the patient made any articulatory errors, including apraxic and obvious dysarthric errors, which affect the perceptual identity of the target word. Recognising that the CAT does not penalise mild dysarthric distortion, we also checked the individual responses for each of those subtests for any additional articulation errors that may suggest mild dysarthria.</p><p>Individual responses for the fMRI Object Naming and Word Repetition tasks (see details below) were screened for articulation errors in the same manner.</p><p>The Spoken Picture Description recordings were also scored using the 'Inventory of Articulation Characteristics of Apraxia', taken from the Apraxia Battery for Adults, 2nd edition <ref type="bibr" target="#b13">(Dabul, 1979)</ref>. The inventory records 15 behaviours associated with speech production, including Overlaid in green are binarised clusters of activation associated with speech production in neurologically intact controls (n = 14) (activation shown in bilateral cerebellar lobules V/VI, and Crus II/VIIb/VIIIa), derived from the main effect of 8 speech production tasks, with a voxel-level statistical threshold of p &lt; 0.05 FWEcorrected across the whole brain. z coordinates and patients' ID from the PLORAS database are displayed above each image. various types of errors (e.g. phonemic anticipatory, perseverative, transposition, voicing, or vowel errors), visible/audible searching or offtarget attempts at the word, difficulty with speech initiation, abnormal prosodic features, awareness of errors and ability to correct them, among others. A score of 5 and above is indicative of apraxia.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3.">fMRI speech production tasks</head><p>For each patient, the fMRI study was conducted after the CAT assessment (time between CAT and fMRI: average = 53 ± 28.9 months, range: 18.9 -95 months for POI; average = 30 ± 36.8 months, range: 1.5 -115 months for PC).</p><p>All participants performed 8 tasks requiring overt production of Hand = dominant hand: Left (L) or Right (R). Gender = Male (M) or Female (F). Binary lesion images are overlaid on sagittal slices in MNI space, each colour represents a lesion of one patient (n = 19, as the lesion for PS0472 was not identified by the automated lesion identification software). × coordinates are displayed above each image. See Supplementary Table <ref type="table" target="#tab_0">1</ref> for further details of the lesion site in each patient control.</p><p>single words or pseudowords, as previously described by <ref type="bibr" target="#b44">Oberhuber et al. (2016)</ref>. The tasks factorially varied the demands on phonological processing, semantic processing, and input modality (visual or auditory). In the visual modality (v) the tasks were: Reading aloud written object names (vW), Reading aloud written pseudowords (vP), Naming aloud the object in a picture (vO), and Naming aloud the colour of meaningless patterns (vC). In the auditory modality (a) the corresponding tasks were: Repeating aloud heard words (aW) that were always object names, Repeating aloud heard pseudowords (aP), Naming aloud the object or animal that generated heard sounds (aO), and Naming aloud the gender (male or female) of a person humming without articulating any phonologically recognizable speech sounds (aH). For all participants, the order of conditions was: vW, aW, vO, vC, aO, vP, aP, and aH. The order was kept the same to ensure that inter-subject variability cannot be explained by task order or stimulus effects. Participants performed 5 additional tasks within the same scanning session, previously described by <ref type="bibr" target="#b52">Sanjuán et al. (2015)</ref>. These tasks (silent visual and auditory semantic matching, sentence production, verb production and naming two objects) were part of a different experiment, and are not reported here as they were not relevant to our research questions.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3.1.">Stimulus selection</head><p>We selected 120 familiar animals and objects that were easily recognisable from coloured drawings. These were used for the 8 tasks reported here as well as for the 5 tasks not reported here. For the auditory object naming task, 8 objects were added because pilot testing in an independent sample of 8 neurologically intact participants indicated that only a limited number of the objects have easily recognisable sounds. To minimise stimulus repetition across the two paradigms, we alternated the modality in which objects were presented (e.g. naming objects from pictures (vO) presented objects whose names had previously been heard during auditory semantic matching). Any crossmodality priming of repeated object concepts was consistent across all participants.</p><p>All sounds for the auditory object naming condition were taken from the NESSTI sound library <ref type="bibr" target="#b25">(Hocking et al., 2013)</ref>. The non-semantic stimuli were matched to the semantic (object) stimuli as follows: Pseudowords (for reading or repeating) were created using a non-word generator <ref type="bibr" target="#b15">(Duyck et al., 2004)</ref> and matched to the real words for bigram frequency, number of orthographic neighbours and spoken word length (for details of characteristics see <ref type="bibr" target="#b44">Oberhuber et al., 2016)</ref>. The meaningless nonverbal visual stimuli were coloured patterns, created by scrambling both global and local features of the object pictures, and then manually edited to accentuate one of 5 colours (i.e. blue, orange, red, yellow and green). Images judged to have any identifiable features were discarded, and an independent group of 19 neurologically intact participants named the colours of all stimuli to ensure speech production responses were consistent for each colour.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3.2.">Procedure</head><p>Prior to scanning, each participant was trained on all tasks. For 7 of the tasks, we used a set of stimuli different from that presented in the scanner. For naming objects from sounds, we presented the same stimuli during training and scanning because neurologically intact participants required more practice on this condition to achieve highly accurate and consistent object recognition. During fMRI data acquisition, the object sound stimuli were presented in a different order than during the practice session.</p><p>Each task was executed during its own scanning run with 4 blocks of 10 trials alternating with 16 s of resting while fixating on a central cross. Scanning started with the instructions "Get ready" displayed on the screen during which 5 dummy scans were collected. Each of the four blocks was preceded by a displayed instruction to prepare for the next condition (e.g. "Repeat"), lasting for the length of one Repetition Time (TR = 3080 ms), and followed by 16 s of rest. Trials were presented at a rate of 1 trial every 2.5 s. Visual stimuli remained on the screen for 1.5 s followed by 1 s fixation. The mean durations for auditory stimuli were: 0.63, 0.65, 1.45 and 1.05 s for words, pseudowords, object sounds and humming, respectively. Data acquisition per participant lasted an average of 90 min including out-of-scanner training, setting up, getting the participant into the scanner, and structural and functional imaging.</p><p>Stimuli were presented using COGENT (<ref type="url" target="http://www.vislab.ucl.ac.uk/cogent.php">http://www.vislab.ucl.ac.  uk/cogent.php</ref>) and run in MATLAB 2010a (MathWorks, Sherbon, MA, USA). During all conditions participants were asked to keep their body and head as still as possible and their eyes open with fixation on the cross at the centre of the screen. Visual stimuli were presented using an LCD projector on a screen placed at the head-end of the scanner bore and an adjustable mirror placed on the head coil to allow participants' viewing of the screen. Pictures subtended a visual angle of 7.4 degrees, with a screen resolution of 1024 × 768 (after scaling to 350 × 350 pixels). Words and pseudowords were presented in lower case Helvetica. Their visual angle ranged from 1.47 to 4.41 degrees with the majority of words (with 5 letters) extending 1.84 to 2.2 degrees. Auditory stimuli were presented using headphones designed to filter in-scanner noise (MR Confon, Magdeburg, Germany). Volume was adjusted for each participant to maximise audibility during a practice task of single word repetition, in which it was confirmed that participants could hear the stimuli over the scanner noise.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3.3.">Behavioural response acquisition</head><p>Spoken responses were captured using a noise-cancelling MRI compatible microphone (FOMRI III TM Optoacoustics, Or-Yehuda, Israel). They were transcribed at the time of imaging and scored for accuracy off-line by listening to the audio files. Each response was categorised as correct (when the response matched the target) or incorrect (when the response did not match the target and/or was delayed).</p><p>Reaction times (RTs) for spoken responses were obtained from the audio files using an adaptive moving window filter that was tailored to NC = neurologically intact controls, PC = patient controls, POI = patients of interest; M = mean, SD = standard deviation; Handedness: R = right, L = left, Ambi = ambidextrous. *0 = the automated lesion identification software did not segment the lesion (see section 2.5) and therefore the lesion volume is defined as 0 cm 3 .</p><p>each participant. The optimal window length (i.e. the width which maximally smoothed the audio stream) was based on a portion of the audio file collected during the resting baseline between blocks of stimuli. After smoothing the whole time series, we defined the onset of speech as a rise in the absolute amplitude of the smoothed audio stream beyond 3 standard deviations from the mean. We analysed the average RT per condition per participant, for correct trials only. Due to technical issues, RTs were missing for 7% of the data points (23/328) from 41 participants performing 8 different tasks (2 from POI, 11 from PC; and 7 from NC, with 3 participants missing 2 data points).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.4.">Acquisition of MRI data</head><p>MRI data were acquired on a 3T PRISMA Siemens scanner. Anatomical high resolution T1-weighted structural images were acquired using a 3D magnetization-prepared rapid acquisition gradientecho (MPRAGE) sequence with a voxel size of 1 × 1 × 1 mm (TR / echo time (TE) / Inversion Time = 2530 / 3.34 / 1100 ms, flip angle = 7 degrees, matrix size = 256 × 256, 176 slices). Functional images were acquired using a gradient EPI sequence with 3 × 3 mm in-plane resolution (TR / TE = 3080 / 30 ms, flip angle = 90 degrees, field of view = 192 mm, matrix size = 64 × 64, slice thickness = 2.5 mm, inter-slice gap = 0.5 mm, 44 axial slices). 66 image volumes per session were acquired, including 5 dummy scans to allow for magnetisation to reach equilibrium. The TR was chosen to maximize whole brain coverage and to ensure that slice acquisition onset was offset with stimulus onset, which allowed for distributed sampling of slice acquisition across the study <ref type="bibr" target="#b64">(Veltman et al., 2002)</ref>. As inferior cerebellar regions might have been under-represented in previous fMRI studies, we ensured that data were acquired from the whole of the cerebellum.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.5.">Processing of structural MRI data</head><p>The T1-weighted anatomical whole-brain volume of each participant was analysed with an automated lesion identification toolbox <ref type="bibr" target="#b57">(Seghier et al., 2008)</ref>. The toolbox is a modification of the unified segmentation-normalisation routine implemented in SPM8, which has been shown to be more accurate and robust compared to other methods, when dealing with lesioned brains <ref type="bibr" target="#b11">(Crinion et al., 2007)</ref>. The toolbox converts a scanner-sensitive raw image into a quantitative assessment of structural abnormality by first segmenting the whole brain into four tissue classes: grey matter, white matter, and cerebrospinal fluid, as used in the standardised routine, and an additional atypical tissue class. This fourth class represents outlier voxels within grey and white matter that are far from the normal range of the voxel values in controls. The tissue affected by a lesion will therefore be identified as an outlier and classified as atypical. Modelling the existence of the lesion explicitly as an extra class during iterative brain segmentation helps to avoid misclassification of damaged voxels. The output is a binary image that delineates the lesion (s) and here was used to estimate lesion volume, visualise the lesions of the patient controls, and calculate the degree of damage to regions of interest. All automatically generated lesion images were inspected by eye, and compared to the lesion description reported by a neurologist. The cluster size threshold for lesion identification was initially set at the default (100 contiguous voxels) for all lesions. However, this threshold failed to identify some small lesions, so we reduced the cluster extent threshold to 20 contiguous voxels and visually inspected the results. One author (LMS) manually deleted artefacts generated at this lower threshold. Artefacts were defined as regions where the automated software identified a lesion which was not described in the neurologist report.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.6.">Processing of functional MRI data</head><p>Data pre-processing was performed in the Statistical Parametric Mapping software (SPM12; Wellcome Centre for Human Neuroimaging, London, UK; <ref type="url" target="https://www.fil.ion.ucl.ac.uk/spm/">https://www.fil.ion.ucl.ac.uk/spm/</ref>), running in MATLAB environment (2018a Mathworks, Sherbon, MA, USA). Functional volumes were spatially realigned to the first EPI volume and unwarped to compensate for non-linear distortions caused by head movement or magnetic field inhomogeneity. We used the unwarping procedure, in which the interaction between head movement and any inhomogeneity in the T2* signal is modelled. To spatially normalize all realigned EPI scans to the MNI standard space, we co-registered the mean EPI image to the anatomical T1 image, spatially normalized the anatomical image using the new unified segmentation-normalization routine, and applied the deformation field parameters to the EPI images. The original resolution of the images was maintained during normalization. After the normalization procedure, the functional images were spatially smoothed with a 6 mm full-width half-maximum (FWHM) isotropic Gaussian kernel to compensate for residual anatomical variability and to permit application of Gaussian random-field theory for statistical inference <ref type="bibr" target="#b19">(Friston et al., 1995)</ref>. Each pre-processed functional volume was individually inspected for oddities before statistical analyses.</p><p>For the first level analysis of each participant, data from each task were entered into a subject-specific fixed-effect analysis using the general linear model (GLM; <ref type="bibr" target="#b19">Friston et al., 1995)</ref>. Stimulus functions were convolved with a canonical hemodynamic response function. To exclude low-frequency confounds, the data were high-pass filtered using a set of discrete cosine basis functions with a cut-off period of 128 s. We maximised brain coverage by including all voxels whose mean value is at least 20% of the global signal. All stimulus onset times were modelled as single events. Correct, incorrect, and no responses were modelled separately, and only the correct responses were submitted to the second level analysis. Contrasts submitted to the second level analysis therefore characterised the activation difference between correct trials and the resting baseline.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.7.">Normal speech production regions and selection of patients of interest</head><p>To determine whether patients with cerebellar lesions had damage to the normal speech production system (our 'patients of interest' group), we first identified speech production regions in the cerebellum where neurologically intact controls showed activation during all 8 speech production tasks (second level analysis with one group of all neurologically intact controls, 8 contrasts (each Task -Rest), and no covariates). The voxel-level statistical threshold was set at p &lt; 0.05, after Family Wise Error (FWE) correction for multiple comparisons across the whole brain, with no minimum cluster size. Four cerebellar regions were significantly activated across all 8 speech production tasks, in the neurologically intact control group: bilateral cerebellar lobules V/VI (x = -21, y = -58, z = -22; x = 21, y = -58, z = -22) and bilateral inferior portion of the posterior cerebellum (Crus II / VIIb / VIIIa; x = -21, y = -64, z = -43; x = 18, y = -73, z = -43), see Fig. <ref type="figure" target="#fig_1">1</ref> and Supplementary Table <ref type="table" target="#tab_1">2</ref>.</p><p>Patients of interest were therefore identified as those for whom the automatically generated binary lesion image overlapped, to any extent, with the normal cerebellar speech production regions (average overlap: 7 ± 12%, range: 1-34%). Patients who did not have damage overlapping with the normal cerebellar speech production regions were assigned to the patient control group. For PS0472 (whose lesion was not detected by the lesion identification software), we verified by eye that the lesion was in the left ventral cerebellar Crus II, and did not overlap with any of the normal cerebellar speech production regions. For speech production regions outside the cerebellum see Supplementary Material.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.8.">Speech production activation after damage to cerebellar speech production regions</head><p>Using a factorial design with 3 independent groups of participants (POI, PC and NC), 8 tasks, no covariates, and a voxel-level statistical threshold of p &lt; 0.05 FWE-corrected for multiple comparisons across the whole brain, we identified (i) enhanced activation for patients of interest (POI) where activation was significantly higher across all 8 speech production conditions in POI, compared to NC; and, (ii) reduced activation in POI using the reverse contrast. To ensure that group differences were driven by activation in the group of interest rather than deactivation in the comparison group, we only report greater activation in the group of interest, where there was also activation across all 8 speech production conditions compared to rest in the group of interest (at p &lt; 0.001 uncorrected). This was achieved using the inclusive masking option in SPM. For example, the contrast [POI &gt; NC] was inclusively masked with the contrast [All 8 Tasks in POI minus Rest], at a voxellevel statistical threshold of p &lt; 0.001 uncorrected, to ensure that we only report regions where POI had increased activation during the speech production tasks. Similarly, the contrast [NC &gt; POI] was masked with the contrast [All 8 Tasks in NC minus Rest], at a voxel-level statistical threshold of p &lt; 0.001 uncorrected.</p><p>When a significant group difference (POI versus NC) was detected at a whole brain FWE-corrected level, we further report group difference comparing POI and PC. The search volume included the entire cluster where activation was significantly different between POI and NC (FWEcorrected), without applying small volume correction. Differences between POI and PC are reported at a statistical threshold of p &lt; 0.001 uncorrected to investigate, at a less conservative threshold, whether abnormal activation was lesion site dependent.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.9.">Are effects of interest dependent on the behavioural task?</head><p>To investigate whether activation in the normal cerebellar speech production regions is influenced by task parameters, we first tested whether cerebellar activation in neurologically intact controls interacted with the task related factors. We report on main effects of task from a full factorial analysis with one group (all neurologically intact controls), 3 factors (visual versus auditory stimuli; verbal versus nonverbal stimuli; semantic versus non-semantic content), and no covariates. We also tested for the effect of Lexicality (words or pseudowords). Effects are reported at a statistical threshold of p &lt; 0.05 after voxel-level FWE-correction for multiple comparisons across the whole brain.</p><p>We then tested whether regions demonstrating group effects (areas of significantly higher/lower activation in POI compared with NC) show an interaction between Group (NC and POI) and the task-related factors. The search volume included the entire cluster where activation was significantly different between POI and NC (FWE-corrected), without applying small volume correction. We report these results at a voxellevel threshold of p &lt; 0.001 uncorrected, to investigate, at a less conservative threshold, whether abnormal activation was task dependent.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.10.">Inter-patient variability in activation among patients</head><p>The goal here was to examine whether differences in activation between patients of interest and patient controls could be partially explained by patient characteristics, rather than the lesion sites used to define these two patient groups (i.e. POI versus PC). We examined the variability in each of the regions where speech production activation (across all 8 tasks) was significantly higher/lower for patients of interest compared to neurologically intact controls. Using a 3 mm radius region of interest centred on the peak coordinates for these group differences, we extracted the principal eigenvariate across voxels for each of the 8 tasks minus rest. We averaged the activation across all tasks and studied the association between activation and the following variables:</p><p>(i) Lesion location: we assigned the patient controls to sub-groups based on whether their lesions affected the dominant hemisphere (left cerebrum and/or right cerebellum; n = 10); the nondominant hemisphere (right cerebrum and/or left cerebellum; n = 8); or both (the bilateral cerebrum group; n = 2, was not included in further analysis due to insufficient data). See Supplementary Table <ref type="table" target="#tab_0">1</ref> for grouping. Activations were compared using one-way MANOVA (3 groups, 2 sites of abnormal activation) followed by post-hoc independent sample t-tests. (ii) Damage to the normal speech production regions: Patient controls with damage to the normal speech production regions were identified as those for whom the automatically generated binary lesion image overlapped, to any extent, with the whole-brain normal speech production regions (i.e. areas of significant activation associated with all 8 speech production tasks in neurologically intact controls using a voxel-level statistical threshold of p &lt; 0.05 FWE-corrected across the whole brain, as defined above). This resulted in two groups: patient controls with damage to cerebral cortical speech production regions (n = 10), and patient controls with no damage to cerebral cortical speech production regions (n = 10), see Supplementary Table <ref type="table" target="#tab_0">1</ref> for grouping. These two groups were compared to the patients of interest with damage to cerebellar speech production regions (n = 7). Activations were compared using one-way MANOVA (3 groups, 2 sites of abnormal activation) followed by post-hoc independent sample t-tests. (iii) Time between stroke and test, age at test, lesion volume and inscanner performance (accuracy level or RT). Here we used twotailed Pearson's correlation with Benjamini-Hochberg correction for multiple comparisons using the false discovery rate.</p><p>Variability across all patients (n = 27), and in each patient group, was studied separately. All data were analysed in IBM SPSS Statistics for Windows, Version 26.0 (IBM Corp., Armonk, New York, USA).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.">Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.1.">Articulation abilities</head><p>At 1 month post-stroke, six of the seven patients of interest reported having speech impairments affecting articulation (see Table <ref type="table" target="#tab_2">3</ref>). The exception was PS1575, who reported only having word finding difficulties acutely. We report effects including all 7 patients and confirmed that the results did not change when PS1575 was excluded. Information about speech abilities of patient controls at 1 month post-stroke is provided in Supplementary Table <ref type="table" target="#tab_2">3</ref>.</p><p>At the time of CAT testing (≥3 months post-stroke), analysis of the patients' speech during the Spoken Picture Description task using the Apraxia Battery for Adults inventory showed that none of the patients had a score indicative of apraxia of speech (i.e. score ≥5). In fact, dysarthric or apraxic behaviours were rare in our dataset: 1 patient of interest and 4 patient controls had a score of 1, indicating one occurrence of dysarthric/apraxic behaviour, while the others had a score of 0 (see Supplementary Table <ref type="table" target="#tab_3">4</ref>, 'Articulation errors' in Spoken Picture Description).</p><p>On the single word Naming and Repetition tasks, three of the patients of interest exhibited a small number of articulation errors (PS2464 omitted 'n' from a final consonant cluster, repeating <ref type="bibr">'president' as 'presidud', and naming 'elephant' as 'elephut';</ref><ref type="bibr">PS2068 named 'camera' and 'caravan' as 'camwa' and 'cawavan';</ref><ref type="bibr">and PS2504 repeated 'president'</ref> as 'presid', followed by a self-correction), while one patient control exhibited mild dysarthric behaviours (PS1627 named 'pyramid' and 'frog' as 'pywamid' and, 'fwog'), see Supplementary Table <ref type="table" target="#tab_3">4</ref>, 'Articulation errors' in Naming and Repetition.</p><p>Speech production during the fMRI scan (&gt;6 months after stroke) involved errors of all types (articulation, semantic, phonological, etc) across both patient groups, with 3 (out of 7) patients of interest and 10 (out of 20) patient controls exhibiting at least one articulatory error. As with the CAT tasks, errors during the fMRI tasks were rare, with patients of interest producing articulation errors, on average, on 1.8% (±2.9) of trials, and patient controls producing articulation errors on 1.3% (±1.8) of trials (see Supplementary Table <ref type="table" target="#tab_3">4</ref>, 'Articulation errors' in fMRI).</p><p>A summary of all patients' articulation and other errors on the CAT and fMRI tasks is available in Supplementary Table <ref type="table" target="#tab_3">4</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2.">In-scanner performance</head><p>The patients of interest were able to accurately produce speech in the scanner, with &gt;94% accuracy, on average, for all but one of the 8 speech production tasks. The exception was naming sounds because 3 patients of interest had relatively low accuracy (62.5%, 70% and 72.5%). However, some of the patient and neurologically intact controls also had difficulty with the sound naming condition (see Supplementary Table <ref type="table">5A</ref>), and consequently, there were no significant differences in accuracy between patients of interest and either control groups (PC or NC, independent sample t-tests, p &gt; 0.05) for any of the speech production tasks. There were also no significant differences in response times for the patients of interest and the neurologically intact controls for any of the tasks (independent sample t-tests, p &gt; 0.05), but the patient controls were significantly slower than the patients of interest in repeating words and pseudowords (t (24) = 2.95, p = 0.007; t (21) = 3.51, p = 0.002, respectively; see Supplementary Table <ref type="table">5B</ref> for further details on group RTs).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.3.">Speech production activation after damage to cerebellar speech production regions</head><p>Compared to the neurologically intact controls, patients with damage to the cerebellar speech production regions (POI) showed enhanced activation (across all 8 conditions, p &lt; 0.05 FWE-corrected) in two regions: right dorsal premotor cortex (r-PMd) and right supplementary motor area (r-SMA) (see Table <ref type="table" target="#tab_3">4</ref> and Fig. <ref type="figure" target="#fig_3">3</ref>).</p><p>As both regions were not lesioned in any of the patient controls, we did not exclude any patient controls from further analysis. In r-PMd, activation was also higher in patients of interest than patient controls (Z = 4.51, p &lt; 0.001 uncorrected). In r-SMA, the difference between patients of interest and the patient control group was not significant (p &gt; 0.001 uncorrected). The group difference for [POI &gt; PC] was smaller than that for [POI &gt; NC] because some of the control patients also had enhanced activation, relative to NC, in r-PMd and r-SMA (see Fig. <ref type="figure" target="#fig_3">3</ref>). The lesion sites and fMRI results for these patients are described in the Supplementary Material (section 'Enhanced r-PMd and r-SMA activation in patient controls').</p><p>No clusters were significantly less activated for patients of interest compared with neurologically intact controls, even at p &lt; 0.001 uncorrected. This is not surprising given the variation in lesion site across the patients of interest. Below, we investigate behavioural and task effects to further understand the differences in activation between the patients of interest and neurologically intact controls.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.4.">Is enhanced activation in r-PMd and r-SMA dependent on the task?</head><p>In the neurologically intact controls, activation in the cerebellum showed no significant effects of (i) stimulus modality (auditory versus visual), (ii) verbal content (words and pseudowords versus objects and baselines), (iii) semantic content (words and objects versus pseudowords and baselines), or (iv) lexicality (words versus pseudowords); (p &gt; 0.05 FWE-corrected for all). Accordingly, there was also no significant interaction between group (POI and NC) and these task factors in r-PMd or r-SMA (p &gt; 0.001 uncorrected for all). See Fig. <ref type="figure" target="#fig_4">4</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.5.">Inter-patient variability in activation</head><p>The plots in Fig. <ref type="figure" target="#fig_3">3</ref> show inter-patient variability within and across groups. Below we explore variables which might influence this interpatient variability.</p><p>(i) Lesion location: a one-way MANOVA of activation in r-PMd and r-SMA among the three groups of patients (i.e. patients of interest with damage to cerebellar speech production regions, patient controls with damage to left cerebrum and/or right cerebellum, and patient controls with damage to right cerebrum and/or left cerebellum, see Fig. <ref type="figure" target="#fig_3">3</ref> for details), revealed no significant effect of region (F (1,22) = 1.51, p = 0.232), but a significant main effect of group (F (2,22) = 5.63, p = 0.011), and a significant interaction between region and group (F (2,22) = 13.14,  PMd = dorsal premotor cortex; SMA = supplementary motor area. p = 0.045). Post-hoc tests showed that POI had higher activation in the r-PMd compared to patients with: (i) right cerebrum and/or left cerebellar lesions (n = 8, red in Fig. <ref type="figure" target="#fig_3">3</ref>, t (13) = 4.04, p = 0.001), and (ii) left cerebrum and/or right cerebellar lesions (n = 10, blue in Fig. <ref type="figure" target="#fig_3">3</ref>, t (15) = 2.19, p = 0.045). Patient controls with left cerebrum and/or right cerebellum damage had higher r-PMd activation compared to patient controls with right cerebrum and/or left cerebellar damage (t (16) = 2.62, p = 0.019). Higher activation for the POI group compared with the two patient controls sub-groups cannot be explained by lesion size, which was largest in the patient controls with right cerebral lesions. There was no significant difference in activation between any patient groups in the r-SMA (p &gt; 0.05 for all comparisons). We did not compare the patients of interest to the sub-group of patient controls with bilateral cerebral damage, as there were only two such patients (green in Fig. <ref type="figure" target="#fig_3">3</ref>).</p><p>(ii) Damage to normal speech production regions: a one-way MAN-OVA of activation in r-PMd and r-SMA among the three groups of patients (i.e. patients of interest with damage to cerebellar speech production regions, patient controls with damage to cerebral speech production regions and patient controls with no damage to any of the speech production regions) revealed a significant main effect of group (F (2,24) = 5.97, p = 0.008), but no significant effect of region (F (1,24) = 0.72, p = 0.405) or interaction between region and group (F (2,24) = 1.56, p = 0.230). Post-hoc tests showed that patients of interest had significantly higher activation compared to patients with damage to cerebral speech production regions (t (15) = 3.53, p = 0.003), and compared to patients with no damage to speech production regions (t (15) = 2.29, p = 0.037). Patients controls with and without damage to cerebral speech production regions did not differ from each other (t (18) = 1.08, p = 0.295).</p><p>(iii) Time between stroke and testing, age at testing, lesion volume, and in-scanner performance (accuracy level or RT): none of these variables significantly correlated with activation in either r-PMd or r-SMA (Pearson's r, non-significant p for all), when all patients were pooled together, or within each patient group. The lack of significant correlation within each patient group may reflect the small sample size of these groups. Further details of the (non-significant) relationships between activation and the above variables, within the patient of interest group, are illustrated in Supplementary Fig. <ref type="figure" target="#fig_2">2</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.">Discussion</head><p>In this study we investigated brain activation in stroke survivors with unimpaired speech measured by a standardised clinical test battery, years after sustaining damage to cerebellar speech production regions. We expected to observe enhanced activation in one or more undamaged cerebral and/or cerebellar regions during accurate speech production and indeed found abnormally high activation in two cerebral regions: right PMd and right SMA. Six of the seven patients of interest had a lesion affecting the right cerebellum, and as hypothesised, enhanced activation was found in undamaged parts of the ipsilesional cerebral cortex (i.e. r-PMd and r-SMA), as reported by <ref type="bibr" target="#b31">Kinomoto et al. (2003)</ref>. The right PMd and right SMA are typically considered to belong to the canonical speech production system and share structural connections through association fibres <ref type="bibr" target="#b24">(Hartwigsen et al., 2013</ref>). Below we discuss how activation in the cerebellar speech production regions, r-PMd, and r-SMA depend on patient group; and how our findings provide insights into the potential mechanisms that support accurate speech production after damage to cerebellar speech production regions.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.1.">The regions of the cerebellum involved in speech production</head><p>Our cerebellar speech production regions of interest were identified, in neurologically intact controls, in bilateral lobules V/VI, and a region spanning bilateral Crus II, lobule VIIb and lobule VIIIa. These results are in line with numerous previous studies of articulation <ref type="bibr" target="#b4">(Bohland and Guenther, 2006;</ref><ref type="bibr" target="#b10">Correia et al., 2020;</ref><ref type="bibr" target="#b46">Peeva et al., 2010;</ref><ref type="bibr" target="#b58">Shuster and Lemieux, 2005)</ref>, and a recent somatotopic mapping study of the cerebellum <ref type="bibr" target="#b5">(Boillat et al., 2020)</ref> which showed that the activation we documented in the cerebellum is centred on the face representation. Our findings are also in line with <ref type="bibr">Guell et al.'s (2018b)</ref> description of two motor representations in the cerebellum, one in bilateral lobules I-VI and the second in bilateral lobule VIII.</p><p>Each of our patients of interest had a focal lesion to one or more of these cerebellar speech production regions (Table <ref type="table" target="#tab_0">1</ref> and Fig. <ref type="figure" target="#fig_1">1</ref>). Six of the seven patients of interest had speech impairments acutely, according to medical notes and their retrospective speech self-rating, but none were significantly impaired when tested years post stroke, according to standardised tests of articulation ability. The occurrence of impairments following lesions to various sites in the cerebellum, and the subsequent recovery, are both in line with previous accounts of transient speech production impairments following varied cerebellar stroke lesions <ref type="bibr" target="#b0">(Ackermann et al., 1992;</ref><ref type="bibr" target="#b55">Schweizer et al., 2010;</ref><ref type="bibr" target="#b66">Zettin et al., 1997)</ref>. It has also been suggested that recovery from cerebellar lesions may be incomplete, with residual deficits that are too subtle to be detected by standardised assessment batteries <ref type="bibr" target="#b17">(Fabbro et al., 2000;</ref><ref type="bibr" target="#b35">Mariën and Beaton, 2014)</ref>. Irrespective of whether or not this is the case, we have exclusively reported brain activation related to successful speech production because only accurate overt speech responses were considered in our fMRI analyses.</p><p>One of the patients of interest with damage to the normal cerebellar speech production regions (PS1575) reported having no speech impairments either acutely or chronically. This can be a result of individual variability in functional anatomy. If this individual was not using the region of the cerebellum affected by the stroke for speech production premorbidly, then indeed no impairment would be expected following stroke. A related issue is that PS1575 is the only patient of interest who is left-handed. While the normal speech production activation in the cerebellum was found to be bilateral, it was not symmetric, especially in the posterior lobules where it was right-lateralised (see Fig. <ref type="figure" target="#fig_1">1</ref>). Thus, if the patient had premorbid atypical language lateralisation associated with left-handedness, then the lesion might only minimally affect the speech production system, or even not at all. Still, we note that all analyses reported here remained the same when excluding this patient.</p><p>Finally, while none of the patient controls had lesions affecting the normal speech production regions in the cerebellum, three (PS1627, PS0369 and PS1343) had cerebellar damage in close proximity (affecting Crus II, lobule VIIb and/or lobule VIIIa), and in fact, their lesions partly overlapped with that of one of the patients of interest (PS1575). Interestingly, by examining the activation profiles in r-PMd and r-SMA of these three patient controls, it was observed that the level of activation for PS1343 and PS1627 was below the lowest value obtained in the patients of interest group, and that for PS0369 was well below the average of the patients of interest. While this observation is anecdotal, it provides no evidence that the cerebellar regions affected in these three patient controls were associated with higher than normal activation in r-PMd or r-SMA. This gives further support to our suggestion that enhanced activation in the two cerebral cortical motor regions is likely to be the consequence of damage to normal cerebellar speech production regions.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.2.">The role of the dorsal premotor cortex during speech production</head><p>Our finding that accurate speech in patients with cerebellar damage co-occurs with greater activation of right PMd is the first to suggest that this region could compensate for reduced input from the cerebellum during speech production. This hypothesis is consistent with prior evidence, from a TMS study, that higher PMd activation has a beneficial role on (hand) movement control <ref type="bibr" target="#b27">(Johansen-Berg et al., 2002)</ref>. In addition, we have illustrated high inter-patient variability in right PMd activation within and between groups (Fig. <ref type="figure" target="#fig_3">3</ref>) even though none of our patients had damage to the PMd region. Our findings are therefore consistent with the observations of a prior study showing that activation during speech production varies according to lesion site <ref type="bibr" target="#b59">(Skipper-Kallal et al., 2017)</ref>.</p><p>In terms of how r-PMd activation could compensate for cerebellar damage, we note that several prior studies have reported bilateral PMd activation for both speech and hand movements <ref type="bibr" target="#b48">(Price, 2012)</ref>, with activation increasing during attention demanding or complex motor coordination tasks; for example, when speaking and finger tapping occur at the same time compared to either speaking or finger tapping alone <ref type="bibr" target="#b39">(Meister et al., 2009)</ref>. Enhanced r-PMd activation in our cerebellar patients of interest may therefore reflect a response to increased demands on the motor control system.</p><p>Future longitudinal studies are now required, with larger patient cohorts to (i) understand the factors that determine when r-PMd activation changes after stroke; (ii) characterize how exactly r-PMd contributes to accurate speech production after cerebellar damage; and, (iii) identify alternative compensatory systems for those patients who did not show enhanced activation in r-PMd.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.3.">The role of the supplementary motor area during speech production</head><p>Activation in r-SMA was also higher in our patients of interest than the neurologically intact controls. However, enhanced r-SMA activation was not specific to these patients because it did not differ from that in patient controls. Other studies of speech processing after stroke have also reported enhanced SMA activation during overt speech production in patients with left inferior frontal lesions <ref type="bibr" target="#b50">(Rosen et al., 2000)</ref> and during the recovery of speech comprehension in patients with a range of different left hemisphere lesions <ref type="bibr" target="#b60">(Stockert et al., 2020)</ref>. Likewise, <ref type="bibr" target="#b43">Obayashi (2020)</ref> reported that SMA activation was higher in patients with thalamic lesions who had better verbal fluency. Additionally, enhanced SMA activation after stroke is not limited to speech tasks. For example, <ref type="bibr" target="#b28">Kenzie et al. (2019)</ref> found that bilateral SMA (and premotor) activation increased with performance on a proprioceptive-dependent motor task.</p><p>Together these studies suggest that SMA might be able to compensate when there is damage to the motor execution network. Anatomically, this can be supported by the rich connections that SMA has with multiple parts of the motor system, such as the primary motor cortex <ref type="bibr" target="#b29">(Kim et al., 2010)</ref> and basal ganglia <ref type="bibr" target="#b33">(Liu et al., 2020)</ref>. Functionally, the SMA has been shown to receive preparatory signals on the order of information from pre-SMA and to send driving signals to the motor regions that execute motor commands <ref type="bibr" target="#b3">(Bohland et al., 2010)</ref>.</p><p>In terms of how SMA activation could compensate for cerebellar damage, prior studies suggest that the SMA is involved in higher motor function <ref type="bibr" target="#b47">(Picard and Strick, 1996)</ref>, in particular movement preparation <ref type="bibr" target="#b40">(Nachev et al., 2008)</ref>, including the motor programming of articulation <ref type="bibr" target="#b46">(Peeva et al., 2010)</ref>, and non-speech oral movements <ref type="bibr" target="#b2">(Basilakos et al., 2018)</ref>, even when cognitive demand is low <ref type="bibr" target="#b12">(Cummine et al., 2017)</ref>. It is therefore possible that enhanced SMA activation after damage to the motor system (such as in our cerebellar patients of interest), reflects increased demands on motor programming.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.4.">Limitations and future directions</head><p>As in other studies of patients with focal cerebellar strokes <ref type="bibr" target="#b17">(Fabbro et al., 2000;</ref><ref type="bibr" target="#b36">Marien et al., 2000)</ref>, our group sample sizes were relatively small, even though the total number of patients (27) was relatively high. The difficulty recruiting patients with cerebellar lesions for research has been explained by the rarity of cerebellar strokes (~2% of total strokes according to <ref type="bibr" target="#b62">Tohgi et al., 1993)</ref>, as well as the disproportionally high mortality rate associated with such stroke on the one hand, and more subtle manifestation of clinical symptoms among stroke survivors on the other hand <ref type="bibr" target="#b34">(Macdonell et al., 1987;</ref><ref type="bibr" target="#b41">Nickel et al., 2018;</ref><ref type="bibr" target="#b62">Tohgi et al., 1993)</ref>. We faced an additional challenge insofar as our patients of interest are only those who had focal damage affecting parts of the cerebellum that are involved in speech production.</p><p>A second point to note is that, although we focused on patients with damage to speech production regions, there was variability in the precise location of the lesions in our patients of interest. This variability might explain why we did not observe compensatory activation within the cerebellum as observed for a single bilingual patient with left cerebellar damage, when naming in the non-native language <ref type="bibr" target="#b37">(Mariën et al., 2017)</ref>, and in patients who recovered their hand motor function following cerebellar stroke <ref type="bibr" target="#b31">(Kinomoto et al., 2003)</ref>. Future studies are therefore required to compare the effect of damage to different cerebellar regions on both speech production performance and brain activation.</p><p>Thirdly, the initial speech impairments, in the acute stage after stroke, could only be described based on medical notes and retrospective rating by the patients themselves. Future studies could determine the relationship between speech impairment level at the acute stage, and compensatory systems seen at the chronic stage, by acquiring more precise behavioural data at the acute stage and following the patients longitudinally.</p><p>Lastly, more advanced methodological approaches could be used in future studies to acquire more fine grained data with higher spatial and temporal resolution.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.5.">Conclusions</head><p>To our knowledge, this is the first study to demonstrate enhanced activation in cerebral motor regions (right PMd and right SMA) during accurate speech production in patients with cerebellar damage to the speech production network. Both right PMd and right SMA are known to be part of the speech system and their increased activation may plausibly play a role in functionally compensating for damage to cerebellar and non-cerebellar speech production regions. Our findings therefore motivate future studies to test whether non-invasive neurostimulation to our r-PMd and r-SMA regions of interest impairs speech production in chronic stroke patients with damage to cerebellar speech production regions more than in neurologically intact controls.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><figDesc>accordance with the London Queen Square Research Ethics Committee (study code: 13/LO/1515 and 19/LO/1755).</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Fig. 1 .</head><label>1</label><figDesc>Fig. 1. Lesions in patients of interest affecting the cerebellar speech production regions. Axial slices in MNI space of individual T1-weighted images, showing the lesions in the 7 patients of interest. Lesions are highlighted in yellow for better visualisation.Overlaid in green are binarised clusters of activation associated with speech production in neurologically intact controls (n = 14) (activation shown in bilateral cerebellar lobules V/VI, and Crus II/VIIb/VIIIa), derived from the main effect of 8 speech production tasks, with a voxel-level statistical threshold of p &lt; 0.05 FWEcorrected across the whole brain. z coordinates and patients' ID from the PLORAS database are displayed above each image.</figDesc><graphic coords="3,70.87,467.66,453.60,217.58" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Fig. 2 .</head><label>2</label><figDesc>Fig. 2. Lesion locations of the patient controls.Binary lesion images are overlaid on sagittal slices in MNI space, each colour represents a lesion of one patient (n = 19, as the lesion for PS0472 was not identified by the automated lesion identification software). × coordinates are displayed above each image. See Supplementary Table1for further details of the lesion site in each patient control.</figDesc><graphic coords="4,70.87,185.92,453.60,410.83" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Fig. 3 .</head><label>3</label><figDesc>Fig. 3. Inter-subject variability in regions showing enhanced activation in the patients of interest. Top: Anatomical location in MNI space and activation in r-PMd (cyan, left) and r-SMA (purple, right), where activation was significantly higher in patients of interest (POI; black) compared to neurologically intact controls (NC; white), at voxel-level threshold of p &lt; 0.05 FWE-corrected across the whole brain. Clusters are displayed at voxel-level threshold of p &lt; 0.001 uncorrected. At this lower threshold the r-SMA activation extends into the left SMA. Bottom: In the patient controls group (PC) individuals are coded according to lesion location (see Supplementary Table 1): Blue = left cerebrum and/or right cerebellum (n = 10), Red = right cerebrum and/or left cerebellum (n = 8), Green = bilateral cerebrum (n = 2). Horizontal reference lines represent average activation for each group. Y axis represents the principal eigenvariate in the corresponding region.</figDesc><graphic coords="9,99.21,55.45,396.86,273.60" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>Fig. 4 .</head><label>4</label><figDesc>Fig. 4. Task dependent responses in r-PMd and r-SMA. Activation during tasks differing in Modality (Visual = v / Auditory = a), verbal content (Verbal = light colour / Non-verbal = dark colour), and Semantic content (Semantic = stripes / Non-semantic = no stripes), in the right dorsal premotor cortex (r-PMd, Top) and right supplementary motor area (r-SMA, bottom). Y axis represents the principal eigenvariate extracted from 3 mm radius spheres centred on the peak coordinates reported in Table4, for neurologically intact controls (NC, Blue) and patients of interest (POI, Green). Error bars represent ± 1 standard error. From left to right: word reading (vW); pseudoword reading (vP); object naming (vO); colour naming (vC); word repetition (aW); pseudoword repetition (aP); object naming (aO); naming gender of humming voice (aH).</figDesc><graphic coords="10,98.76,55.44,397.73,472.03" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1</head><label>1</label><figDesc>Demographics and testing details for each patient of interest.</figDesc><table><row><cell>Patient ID</cell><cell>Lesion location</cell><cell>Age at stroke</cell><cell>Gender</cell><cell>Lesion volume (cm 3 )</cell><cell>Hand</cell><cell>Stroke to CAT (months)</cell><cell>Stroke to fMRI (months)</cell></row><row><cell>PS2068</cell><cell>R lobule V, VI</cell><cell>43.6</cell><cell>M</cell><cell>1.4</cell><cell>R</cell><cell>5</cell><cell>42</cell></row><row><cell>PS2464</cell><cell>R lobule V, VI</cell><cell>44.0</cell><cell>M</cell><cell>2.0</cell><cell>R</cell><cell>10</cell><cell>35</cell></row><row><cell>PS1327</cell><cell>R lobule V, VI</cell><cell>60.8</cell><cell>M</cell><cell>0.5</cell><cell>R</cell><cell>4</cell><cell>61</cell></row><row><cell>PS2504</cell><cell>R lobule VI</cell><cell>54.5</cell><cell>M</cell><cell>0.9</cell><cell>R</cell><cell>14</cell><cell>33</cell></row><row><cell>PS0573</cell><cell>R lobule VI, Bilateral Crus I</cell><cell>21.8</cell><cell>F</cell><cell>16.2</cell><cell>R</cell><cell>205</cell><cell>289</cell></row><row><cell>PS1575</cell><cell>R Crus I, Crus II / lobule VIII</cell><cell>72.0</cell><cell>M</cell><cell>12.3</cell><cell>L</cell><cell>13</cell><cell>71</cell></row><row><cell>PS0452</cell><cell>L lobule VIIb, VIII, Crus II</cell><cell>54.2</cell><cell>M</cell><cell>30.1</cell><cell>R</cell><cell>37</cell><cell>133</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_1"><head>Table 2</head><label>2</label><figDesc>Demographic and clinical details of the participant groups.</figDesc><table><row><cell>Variable</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_2"><head>Table 3</head><label>3</label><figDesc>Speech abilities and therapy post-stroke for patients of interest.Speech and Language Therapy. Self-rating: patients retrospectively evaluated their speech abilities, indicating on a scale whether they were unable to attempt speech, speak or use gestures; or able to use gestures but not speak; use only 1 or 2 single words; use a few single words; speak in short sentences; or speak normally.</figDesc><table><row><cell>Patient</cell><cell>Acute</cell><cell></cell><cell>Chronic</cell><cell></cell><cell>SLT</cell></row><row><cell>ID</cell><cell>Self-</cell><cell>Notes</cell><cell>Self-</cell><cell>Notes</cell><cell></cell></row><row><cell></cell><cell>rating</cell><cell></cell><cell>rating</cell><cell></cell><cell></cell></row><row><cell>PS2068</cell><cell>Short</cell><cell>Problems</cell><cell>Short to</cell><cell>Slurred</cell><cell>-</cell></row><row><cell></cell><cell>sentences</cell><cell>sequencing</cell><cell>normal</cell><cell>speech</cell><cell></cell></row><row><cell></cell><cell></cell><cell>words,</cell><cell>sentences</cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>sounds like</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>tongue is</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>lolling when</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>speaking</cell><cell></cell><cell></cell><cell></cell></row><row><cell>PS2464</cell><cell>Short</cell><cell>Initially</cell><cell>Short to</cell><cell>Advanced</cell><cell>Once a</cell></row><row><cell></cell><cell>sentences</cell><cell>slurred</cell><cell>normal</cell><cell>speech but</cell><cell>week for 2</cell></row><row><cell></cell><cell></cell><cell>speech,</cell><cell>sentences</cell><cell>not back to</cell><cell>months,</cell></row><row><cell></cell><cell></cell><cell>better after</cell><cell></cell><cell>normal</cell><cell>tongue</cell></row><row><cell></cell><cell></cell><cell>SLT, but slurs</cell><cell></cell><cell></cell><cell>exercises,</cell></row><row><cell></cell><cell></cell><cell>when tired/</cell><cell></cell><cell></cell><cell>repetition</cell></row><row><cell></cell><cell></cell><cell>fatigued</cell><cell></cell><cell></cell><cell></cell></row><row><cell>PS1327</cell><cell>Normal</cell><cell>Difficulties</cell><cell>Normal</cell><cell>-</cell><cell>&lt; 20 h</cell></row><row><cell></cell><cell>sentences</cell><cell>with speech,</cell><cell>sentences</cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>slurred</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>speech</cell><cell></cell><cell></cell><cell></cell></row><row><cell>PS2504</cell><cell>Short</cell><cell>Swallowing</cell><cell>Short to</cell><cell>-</cell><cell>&lt;20 h,</cell></row><row><cell></cell><cell>sentences</cell><cell>difficulties,</cell><cell>normal</cell><cell></cell><cell>word</cell></row><row><cell></cell><cell></cell><cell>hoarse voice,</cell><cell>sentences</cell><cell></cell><cell>finding,</cell></row><row><cell></cell><cell></cell><cell>struggling to</cell><cell></cell><cell></cell><cell>tapping to</cell></row><row><cell></cell><cell></cell><cell>vocalise. "My</cell><cell></cell><cell></cell><cell>the rhythm</cell></row><row><cell></cell><cell></cell><cell>voice sounds</cell><cell></cell><cell></cell><cell>of words</cell></row><row><cell></cell><cell></cell><cell>different to</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>me, I have a</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>feeling of</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>something</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>stuck in my</cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>throat."</cell><cell></cell><cell></cell><cell></cell></row><row><cell>PS0573</cell><cell>Using</cell><cell>Dysarthria,</cell><cell>Short</cell><cell>-</cell><cell>50 -100 h</cell></row><row><cell></cell><cell>gestures</cell><cell>dysphagia</cell><cell>sentences</cell><cell></cell><cell></cell></row><row><cell></cell><cell>but not</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>speaking</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>at all</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>PS1575</cell><cell>Short to</cell><cell>-</cell><cell>Short to</cell><cell>Sometimes</cell><cell>-</cell></row><row><cell></cell><cell>normal</cell><cell></cell><cell>normal</cell><cell>says the</cell><cell></cell></row><row><cell></cell><cell>sentences</cell><cell></cell><cell>sentences</cell><cell>wrong word</cell><cell></cell></row><row><cell>PS0452</cell><cell>Short</cell><cell>Muddled</cell><cell>Short to</cell><cell>Not back to</cell><cell></cell></row><row><cell></cell><cell>sentences</cell><cell>speech and</cell><cell>normal</cell><cell>normal, can</cell><cell></cell></row><row><cell></cell><cell></cell><cell>reduced</cell><cell>sentences</cell><cell>only</cell><cell></cell></row><row><cell></cell><cell></cell><cell>intonation</cell><cell></cell><cell>produce</cell><cell></cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell>short</cell><cell></cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell>sentences</cell><cell></cell></row></table><note><p>-"-" = no notes describing speech abilities / SLT; Acute = 1 month post-stroke; Chronic = at time of testing; SLT =</p></note></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_3"><head>Table 4</head><label>4</label><figDesc>Enhanced activation in the patient of interest group compared with neurologically intact controls.</figDesc><table><row><cell>Region</cell><cell>Hemisphere</cell><cell cols="2">MNI Coordinate</cell><cell></cell><cell>Z-score</cell><cell>Cluster size</cell></row><row><cell></cell><cell></cell><cell>x</cell><cell>y</cell><cell>z</cell><cell></cell><cell>p &lt; 0.001 unc.</cell></row><row><cell>r-PMd</cell><cell>Right</cell><cell>48</cell><cell>5</cell><cell>50</cell><cell>5.50</cell><cell>72</cell></row><row><cell>r-SMA</cell><cell>Right</cell><cell>6</cell><cell>-4</cell><cell>74</cell><cell>4.71</cell><cell>166</cell></row></table></figure>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgements</head><p>PLORAS team members contributed to the acquisition and analysis of behavioural data. They include: <rs type="person">Louise Lim</rs>, <rs type="person">Rachel Bruce</rs>, <rs type="person">Hayley Woodgate</rs>, <rs type="person">Kate Ledingham</rs>, <rs type="person">Megan Docksey</rs> and <rs type="person">Storm Anderson</rs>. We are indebted to the patients and their carers for their generous assistance with our research. We thank the anonymous reviewers for their helpful comments on earlier drafts of the manuscript.</p></div>
+			</div>
+			<div type="funding">
+<div><head>Funding</head><p>This work was supported by the <rs type="funder">Wellcome Trust</rs> (<rs type="grantNumber">203147/Z/16/Z</rs> and <rs type="grantNumber">205103/Z/16/Z</rs> to C.J.P.); the <rs type="funder">Medical Research Council</rs> (<rs type="grantNumber">MR/ M023672/1</rs> to C.J.P); and the <rs type="funder">Stroke Association</rs> (<rs type="grantNumber">TSA 2014/02</rs> to C.J.P. and D.W.G., <rs type="grantNumber">TSA PDF 2017/02</rs> to T.M.H.H.).</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_KUctv8F">
+					<idno type="grant-number">203147/Z/16/Z</idno>
+				</org>
+				<org type="funding" xml:id="_rSty3RS">
+					<idno type="grant-number">205103/Z/16/Z</idno>
+				</org>
+				<org type="funding" xml:id="_5zAcqUX">
+					<idno type="grant-number">MR/ M023672/1</idno>
+				</org>
+				<org type="funding" xml:id="_bgUah8x">
+					<idno type="grant-number">TSA 2014/02</idno>
+				</org>
+				<org type="funding" xml:id="_AVxdyjW">
+					<idno type="grant-number">TSA PDF 2017/02</idno>
+				</org>
+			</listOrg>
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Declaration of Competing Interest</head><p>The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>CRediT authorship contribution statement Sharon Geva: Conceptualization, Methodology, Formal analysis, Writingoriginal draft, Writingreview &amp; editing, Visualization, Supervision. Letitia M. Schneider: Methodology, Formal analysis, Investigation, Data curation, Writingoriginal draft, Writingreview &amp; editing, Visualization. Sophie Roberts: Formal analysis, Writingreview &amp; editing. Shamima Khan: Investigation, Resources, Data curation, Project administration. Andrea Gajardo-Vidal: Investigation, Formal analysis, Data curation, Writingreview &amp; editing. Diego L. Lorca-Puls: Investigation, Formal analysis, Data curation, Writingreview &amp; editing. PLORAS team: Investigation, Resources, Project administration. Thomas M.H. Hope: Software, Writingreview &amp; editing. David W. Green: Methodology, Writingreview &amp; editing, Supervision, Funding acquisition. Cathy J. Price: Conceptualization, Methodology, Writingoriginal draft, Writingreview &amp; editing, Supervision, Project administration, Funding acquisition.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Appendix A. Supplementary data</head><p>Supplementary data to this article can be found online at <ref type="url" target="https://doi.org/10.1016/j.nicl.2021.102820">https://doi.  org/10.1016/j.nicl.2021.102820</ref>.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Speech deficits in ischaemic cerebellar lesions</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Ackermann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Vogel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Petersen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Poremba</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/BF00839144</idno>
+		<ptr target="https://doi.org/10.1007/BF00839144" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurol</title>
+		<imprint>
+			<biblScope unit="volume">239</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="223" to="227" />
+			<date type="published" when="1992">1992</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Infarcts in the territory of the lateral branch of the posterior inferior cerebellar artery</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Barth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Bogousslavsky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Regli</surname></persName>
+		</author>
+		<idno type="DOI">10.1136/jnnp.57.9.1073</idno>
+		<ptr target="https://doi.org/10.1136/jnnp.57.9.1073" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurol. Neurosurg. Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">57</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page" from="1073" to="1076" />
+			<date type="published" when="1994">1994</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Functional Characterization of the Human Speech Articulation Network</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Basilakos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">G</forename><surname>Smith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Fillmore</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Fridriksson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Fedorenko</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/cercor/bhx100</idno>
+		<ptr target="https://doi.org/10.1093/cercor/bhx100" />
+	</analytic>
+	<monogr>
+		<title level="j">Cereb. Cortex</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="page" from="1816" to="1830" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Neural representations and mechanisms for the performance of simple speech sequences</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Bohland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Bullock</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">H</forename><surname>Guenther</surname></persName>
+		</author>
+		<idno type="DOI">10.1162/jocn.2009.21306</idno>
+		<ptr target="https://doi.org/10.1162/jocn.2009.21306" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Cogn. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="1504" to="1529" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">An fMRI investigation of syllable sequence production</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Bohland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">H</forename><surname>Guenther</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2006.04.173</idno>
+		<ptr target="https://doi.org/10.1016/j.neuroimage.2006.04.173" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="821" to="841" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Whole-body somatotopic maps in the cerebellum revealed with 7T fMRI</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Boillat</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P.-L</forename><surname>Bazin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Van Der Zwaag</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2020.116624</idno>
+		<ptr target="https://doi.org/10.1016/j.neuroimage.2020.116624" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">211</biblScope>
+			<biblScope unit="page">116624</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">The somatotopy of speech: Phonation and articulation in the human motor cortex</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Brown</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Laird</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">Q</forename><surname>Pfordresher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Thelen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Turkeltaub</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Liotti</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.bandc.2008.12.006</idno>
+		<ptr target="https://doi.org/10.1016/j.bandc.2008.12.006" />
+	</analytic>
+	<monogr>
+		<title level="j">Brain Cogn</title>
+		<imprint>
+			<biblScope unit="volume">70</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="31" to="41" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">The organization of the human cerebellum estimated by intrinsic functional connectivity</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Buckner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">M</forename><surname>Krienen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Castellanos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Diaz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">T T</forename><surname>Yeo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurophysiol</title>
+		<imprint>
+			<biblScope unit="volume">106</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="2322" to="2345" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Clinical manifestations of cerebellar infarction according to specific lobular involvement</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">Y</forename><surname>Byoung</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">K</forename><surname>Young</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">N</forename><surname>Hyo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">L</forename><surname>Hye</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">N</forename><surname>Chung</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">H</forename><surname>Ji</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s12311-010-0200-y</idno>
+		<ptr target="https://doi.org/10.1007/s12311-010-0200-y" />
+	</analytic>
+	<monogr>
+		<title level="j">Cerebellum</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="571" to="579" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Speech and song: The role of the cerebellum</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Callan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kawato</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Parsons</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Turner</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/14734220601187733</idno>
+		<ptr target="https://doi.org/10.1080/14734220601187733" />
+	</analytic>
+	<monogr>
+		<title level="j">Cerebellum</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="321" to="327" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Phonatory and articulatory representations of speech production in cortical and subcortical fMRI responses</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Correia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Caballero-Gaudes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Guediche</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Carreiras</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41598-020-61435-y</idno>
+		<ptr target="https://doi.org/10.1038/s41598-020-61435-y" />
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Rep</title>
+		<imprint>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Spatial normalization of lesioned brains: Performance evaluation and impact on fMRI analyses</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Crinion</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ashburner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Brett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Price</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Friston</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">37</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="866" to="875" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">The Role of the Supplementary Motor Region in Overt Reading: Evidence for Differential Processing in SMA-Proper and Pre-SMA as a Function of Task Demands</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Cummine</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Hanif</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Dymouriak-Tymashov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Anchuri</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Chiu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Boliek</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10548-017-0553-3</idno>
+		<ptr target="https://doi.org/10.1007/s10548-017-0553-3" />
+	</analytic>
+	<monogr>
+		<title level="j">Brain Topogr</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="579" to="591" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<monogr>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">L</forename><surname>Dabul</surname></persName>
+		</author>
+		<title level="m">Apraxia Battery For Adults (ABA)</title>
+		<imprint>
+			<date type="published" when="1979">1979</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Apraxia of speech and cerebellar mutism syndrome: a case report</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>De Witte</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Wilssens</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>De Surgeloose</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Dua</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Moens</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Verhoeven</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Manto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Mariën</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/s40673-016-0059-x</idno>
+		<ptr target="https://doi.org/10.1186/s40673-016-0059-x" />
+	</analytic>
+	<monogr>
+		<title level="j">Cerebellum &amp; Ataxias</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">WordGen: A tool for word selection and nonword generation in Dutch</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Duyck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Desmet</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">P C</forename><surname>Verbeke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Brysbaert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">German</forename><surname>English</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">French</forename></persName>
+		</author>
+		<idno type="DOI">10.3758/BF03195595</idno>
+		<ptr target="https://doi.org/10.3758/BF03195595" />
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Res. Methods, Instruments, Comput</title>
+		<imprint>
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Superior cerebellar artery territory stroke</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">K</forename><surname>Erdemoglu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Duman</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1600-0404.1998.tb07310.x</idno>
+		<ptr target="https://doi.org/10.1111/j.1600-0404.1998.tb07310.x" />
+	</analytic>
+	<monogr>
+		<title level="j">Acta Neurol. Scand</title>
+		<imprint>
+			<biblScope unit="volume">98</biblScope>
+			<biblScope unit="page" from="283" to="287" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Language impairments in patients with cerebellar lesions</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Fabbro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Moretti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Bava</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S0911-6044(00)00010-5</idno>
+		<ptr target="https://doi.org/10.1016/S0911-6044" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurolinguistics</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="issue">2-3</biblScope>
+			<biblScope unit="page" from="10" to="15" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Lexical access and naming time</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">I</forename><surname>Forster</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Chambers</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S0022-5371(73)80042-8</idno>
+		<ptr target="https://doi.org/10.1016/S0022-5371(73)80042-8" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Verbal Learning Verbal Behav</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="627" to="635" />
+			<date type="published" when="1973">1973</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Spatial registration and normalization of images</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ashburner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">D</forename><surname>Frith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J.-B</forename><surname>Poline</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Heather</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">S J</forename><surname>Frackowiak</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/hbm.v3:310.1002/hbm.460030303</idno>
+		<ptr target="https://doi.org/10.1002/hbm.v3:310.1002/hbm.460030303" />
+	</analytic>
+	<monogr>
+		<title level="j">Hum. Brain Mapp</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="165" to="189" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">A Neuroimaging Study of Premotor Lateralization and Syllables</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">S</forename><surname>Ghosh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Tourville</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">H</forename><surname>Guenther</surname></persName>
+		</author>
+		<idno type="DOI">10.1044/1092-4388(2008/07-0119).A</idno>
+		<ptr target="https://doi.org/10.1044/1092-4388" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Speech Lang. Hear. Res</title>
+		<imprint>
+			<biblScope unit="page" from="7" to="0119" />
+			<date type="published" when="2008">2008. 2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Functional MRI assessment of orofacial articulators: Neural correlates of lip, jaw, larynx, and tongue movements</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Grabski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Lamalle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Vilain</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J.-L</forename><surname>Schwartz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Vallée</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Tropres</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Baciu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J.-F</forename><surname>Le Bas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Sato</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/hbm.v33.1010.1002/hbm.21363</idno>
+		<ptr target="https://doi.org/10.1002/hbm.v33.1010.1002/hbm.21363" />
+	</analytic>
+	<monogr>
+		<title level="j">Hum. Brain Mapp</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="2306" to="2321" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Triple representation of language, working memory, social and emotion processing in the cerebellum: convergent evidence from task and seed-based resting-state fMRI analyses in a single large cohort</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Guell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D E</forename><surname>Gabrieli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Schmahmann</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2018.01.082</idno>
+		<ptr target="https://doi.org/10.1016/j.neuroimage.2018.01.082" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">172</biblScope>
+			<biblScope unit="page" from="437" to="449" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Functional gradients of the cerebellum</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Guell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Schmahmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D E</forename><surname>Gabrieli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">S</forename><surname>Ghosh</surname></persName>
+		</author>
+		<idno type="DOI">10.7554/eLife.36652</idno>
+		<ptr target="https://doi.org/10.7554/eLife.36652" />
+	</analytic>
+	<monogr>
+		<title level="j">Elife</title>
+		<imprint>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Increased Facilitatory Connectivity from the Pre-SMA to the Left Dorsal Premotor Cortex during Pseudoword Repetition</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Hartwigsen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Saur</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Baumgaertner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ulmer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">R</forename><surname>Siebner</surname></persName>
+		</author>
+		<idno type="DOI">10.1162/jocn_a_00342</idno>
+		<ptr target="https://doi.org/10.1162/jocn_a_00342" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Cogn. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="page" from="580" to="594" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">NESSTI: Norms for Environmental Sound Stimuli</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Hocking</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Dzafic</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kazovsky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Copland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Paul</surname></persName>
+		</author>
+		<idno type="DOI">10.1371/journal.pone.0073382</idno>
+		<ptr target="https://doi.org/10.1371/journal.pone.0073382" />
+	</analytic>
+	<monogr>
+		<title level="j">PLoS One</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page">73382</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">The symptoms of acute cerebellar injuries due to gunshot injuries</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Holmes</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/brain/40.4.461</idno>
+		<ptr target="https://doi.org/10.1093/brain/40.4.461" />
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="461" to="535" />
+			<date type="published" when="1917">1917</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">The role of ipsilateral premotor cortex in hand movement after stroke</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Johansen-Berg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">F S</forename><surname>Rushworth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">D</forename><surname>Bogdanovic</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Kischka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Wimalaratna</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">M</forename><surname>Matthews</surname></persName>
+		</author>
+		<idno type="DOI">10.1073/pnas.222536799</idno>
+		<ptr target="https://doi.org/10.1073/pnas.222536799" />
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl. Acad. Sci. U. S. A</title>
+		<imprint>
+			<biblScope unit="volume">99</biblScope>
+			<biblScope unit="issue">22</biblScope>
+			<biblScope unit="page" from="14518" to="14523" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Errors in proprioceptive matching post-stroke are associated with impaired recruitment of parietal, supplementary motor, and temporal cortices</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Kenzie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Findlater</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Pittman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">G</forename><surname>Goodyear</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">P</forename><surname>Dukelow</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s11682-019-00149-w</idno>
+		<ptr target="https://doi.org/10.1007/s11682-019-00149-w" />
+	</analytic>
+	<monogr>
+		<title level="j">Brain Imaging Behav</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="1635" to="1649" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Defining functional SMA and pre-SMA subregions in human MFC using resting state fMRI: Functional connectivity-based parcellation method</title>
+		<author>
+			<persName><forename type="first">J.-H</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J.-M</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">J</forename><surname>Jo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">T</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">W</forename><surname>Seo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">W</forename><surname>Cox</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Na</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">I</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">S</forename><surname>Saad</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2009.10.016</idno>
+		<ptr target="https://doi.org/10.1016/j.neuroimage.2009.10.016" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">49</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="2375" to="2386" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Functional boundaries in the human cerebellum revealed by a multi-domain task battery</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>King</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">R</forename><surname>Hernandez-Castillo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Poldrack</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">B</forename><surname>Ivry</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Diedrichsen</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41593-019-0436-x</idno>
+		<ptr target="https://doi.org/10.1038/s41593-019-0436-x" />
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page" from="1371" to="1378" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">The mechanisms of recovery from cerebellar infarction: an fMRI study</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Kinomoto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Takayama</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Watanabe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Kawasaki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Onishi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Yagi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Akiguchi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kuriyama</surname></persName>
+		</author>
+		<idno type="DOI">10.1097/00001756-200309150-00003</idno>
+		<ptr target="https://doi.org/10.1097/00001756-200309150-00003" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuroreport</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="issue">13</biblScope>
+			<biblScope unit="page" from="1671" to="1675" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Speech disorders in cerebellar disease</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Lechtenberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Gilman</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/ana.410030402</idno>
+		<ptr target="https://doi.org/10.1002/ana.410030402" />
+	</analytic>
+	<monogr>
+		<title level="j">Ann. Neurol</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="285" to="290" />
+			<date type="published" when="1978">1978</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Differential Reorganization of SMA Subregions After Stroke: A Subregional Level Resting-State Functional Connectivity Study</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Cai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Xu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Qin</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/fnhum.2019.00468</idno>
+		<ptr target="https://doi.org/10.3389/fnhum.2019.00468" />
+	</analytic>
+	<monogr>
+		<title level="j">Front. Hum. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page">468</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Cerebellar infarction: Natural history, prognosis, and pathology</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Macdonell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Kalnins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">A</forename><surname>Donnan</surname></persName>
+		</author>
+		<idno type="DOI">10.1161/01.STR.18.5.849</idno>
+		<ptr target="https://doi.org/10.1161/01.STR.18.5.849" />
+	</analytic>
+	<monogr>
+		<title level="j">Stroke</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="849" to="855" />
+			<date type="published" when="1987">1987</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">The enigmatic linguistic cerebellum: Clinical relevance and unanswered questions on nonmotor speech and language deficits in cerebellar disorders</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Mariën</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Beaton</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/2053-8871-1-12</idno>
+		<ptr target="https://doi.org/10.1186/2053-8871-1-12" />
+	</analytic>
+	<monogr>
+		<title level="j">Cerebellum and Ataxias</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Aphasia following cerebellar damage: Fact or fallacy?</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Marien</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Engelborghs</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">A</forename><surname>Pickut</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">P</forename><surname>De Deyn</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurolinguistics</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="issue">2-3</biblScope>
+			<biblScope unit="page" from="145" to="171" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Cerebellar induced differential polyglot aphasia: A neurolinguistic and fMRI study</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Mariën</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Van Dun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Van Dormael</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Vandenborre</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Keulen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Manto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Verhoeven</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Abutalebi</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.bandl.2017.09.001</idno>
+		<ptr target="https://doi.org/10.1016/j.bandl.2017.09.001" />
+	</analytic>
+	<monogr>
+		<title level="j">Brain Lang</title>
+		<imprint>
+			<biblScope unit="volume">175</biblScope>
+			<biblScope unit="page" from="18" to="28" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">P</forename><surname>Mariën</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Van Dun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Verhoeven</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s12311-014-0620-1</idno>
+		<ptr target="https://doi.org/10.1007/s12311-014-0620-1" />
+	</analytic>
+	<monogr>
+		<title level="j">Cerebellum and Apraxia. The Cerebellum</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="39" to="42" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">The dorsal premotor cortex orchestrates concurrent speech and fingertapping movements</title>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">G</forename><surname>Meister</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Buelte</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Staedtgen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Boroojerdi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Sparing</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1460-9568.2009.06729.x</idno>
+		<ptr target="https://doi.org/10.1111/j.1460-9568.2009.06729.x" />
+	</analytic>
+	<monogr>
+		<title level="j">Eur. J. Neurosci</title>
+		<imprint>
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Functional role of the supplementary and presupplementary motor areas</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Nachev</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Kennard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Husain</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nrn2478</idno>
+		<ptr target="https://doi.org/10.1038/nrn2478" />
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Rev. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page" from="856" to="869" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Clinical Outcome of Isolated Cerebellar Stroke-A Prospective Observational Study</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Nickel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Cheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Pinnschmidt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Arpa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Ganos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Gerloff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Thomalla</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/fneur.2018.00580</idno>
+		<ptr target="https://doi.org/10.3389/fneur.2018.00580" />
+	</analytic>
+	<monogr>
+		<title level="j">Front. Neurol</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Brain regions involved in motor control of speech</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Nota</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Honda</surname></persName>
+		</author>
+		<idno type="DOI">10.1250/ast.25.286</idno>
+		<ptr target="https://doi.org/10.1250/ast.25.286" />
+	</analytic>
+	<monogr>
+		<title level="j">Acoust. Sci. Technol</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="286" to="289" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">The Supplementary Motor Area Responsible for Word Retrieval Decline After Acute Thalamic Stroke Revealed by Coupled SPECT and Near-Infrared Spectroscopy</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Obayashi</surname></persName>
+		</author>
+		<idno type="DOI">10.3390/brainsci10040247</idno>
+		<ptr target="https://doi.org/10.3390/brainsci10040247" />
+	</analytic>
+	<monogr>
+		<title level="j">Brain Sci</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page">247</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">Four Functionally Distinct Regions in the Left Supramarginal Gyrus Support Word Processing</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Oberhuber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M H</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Parker Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Prejawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Green</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/cercor/bhw251</idno>
+		<ptr target="https://doi.org/10.1093/cercor/bhw251" />
+	</analytic>
+	<monogr>
+		<title level="j">Cereb. Cortex</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page" from="4212" to="4226" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">The assessment and analysis of handedness: the edinburgh inventory</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename><surname>Oldfield</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/0028-3932(71)90067-4</idno>
+		<ptr target="https://doi.org/10.1016/0028-3932" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychologia</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="90067" to="90071" />
+			<date type="published" when="1971">1971</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Distinct representations of phonemes, syllables, and supra-syllabic sequences in the speech production network</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">G</forename><surname>Peeva</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">H</forename><surname>Guenther</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Tourville</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Nieto-Castanon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J.-L</forename><surname>Anton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Nazarian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F.-X</forename><surname>Alario</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2009.12.065</idno>
+		<ptr target="https://doi.org/10.1016/j.neuroimage.2009.12.065" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">50</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="626" to="638" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<analytic>
+		<title level="a" type="main">Motor areas of the medial wall: A review of their location and functional activation</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Picard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">L</forename><surname>Strick</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/cercor/6.3.342</idno>
+		<ptr target="https://doi.org/10.1093/cercor/6.3.342" />
+	</analytic>
+	<monogr>
+		<title level="j">Cereb. Cortex</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="342" to="353" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<analytic>
+		<title level="a" type="main">A review and synthesis of the first 20 years of PET and fMRI studies of heard speech, spoken language and reading</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2012.04.062</idno>
+		<ptr target="https://doi.org/10.1016/j.neuroimage.2012.04.062" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">62</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="816" to="847" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<analytic>
+		<title level="a" type="main">Changes in neural activity associated with learning to articulate novel auditory pseudowords by covert repetition. Hum</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Rauschecker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Pringle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">E</forename><surname>Watkins</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/hbm.20460</idno>
+		<ptr target="https://doi.org/10.1002/hbm.20460" />
+	</analytic>
+	<monogr>
+		<title level="j">Brain Mapp</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page" from="1231" to="1242" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b50">
+	<analytic>
+		<title level="a" type="main">Neural correlates of recovery from aphasia after damage to left inferior frontal cortex</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">J</forename><surname>Rosen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Petersen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">R</forename><surname>Linenweber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">Z</forename><surname>Snyder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>White</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Chapman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">W</forename><surname>Dromerick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Fiez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">.</forename><forename type="middle">M</forename><surname>Corbetta</surname></persName>
+		</author>
+		<idno type="DOI">10.1212/WNL.55.12.1883</idno>
+		<ptr target="https://doi.org/10.1212/WNL.55.12.1883" />
+	</analytic>
+	<monogr>
+		<title level="j">Neurology</title>
+		<imprint>
+			<biblScope unit="volume">55</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page" from="1883" to="1894" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b51">
+	<analytic>
+		<title level="a" type="main">Orthography and Modality Influence Speech Production in Adults and Children</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Saletta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Goffman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">P</forename><surname>Hogan</surname></persName>
+		</author>
+		<idno type="DOI">10.1044/2016_JSLHR-L-15-0242</idno>
+		<ptr target="https://doi.org/10.1044/2016_JSLHR-L-15-0242" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Speech. Lang. Hear. Res</title>
+		<imprint>
+			<biblScope unit="volume">59</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="1421" to="1435" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b52">
+	<analytic>
+		<title level="a" type="main">Dissociating the semantic function of two neighbouring subregions in the left lateral anterior temporal lobe</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Sanjuán</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M H</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Parker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Prejawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Oberhuber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Guerin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Green</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuropsychologia.2014.12.004</idno>
+		<ptr target="https://doi.org/10.1016/j.neuropsychologia.2014.12.004" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychologia</title>
+		<imprint>
+			<biblScope unit="volume">76</biblScope>
+			<biblScope unit="page" from="153" to="162" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b53">
+	<analytic>
+		<title level="a" type="main">The cerebellar cognitive affective syndrome</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Schmahmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Sherman</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/brain/121.4.561</idno>
+		<ptr target="https://doi.org/10.1093/brain/121.4.561" />
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">121</biblScope>
+			<biblScope unit="page" from="561" to="579" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b54">
+	<analytic>
+		<title level="a" type="main">Functional localization in the human cerebellum based on voxelwise statistical analysis: A study of 90 patients</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Schoch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Dimitrova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">R</forename><surname>Gizewski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Timmann</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="36" to="51" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b55">
+	<analytic>
+		<title level="a" type="main">Lateralized cerebellar contributions to word generation: A phonemic and semantic fluency study</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">A</forename><surname>Schweizer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Alexander</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">A</forename><surname>Susan Gillingham</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Cusimano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">T</forename><surname>Stuss</surname></persName>
+		</author>
+		<idno type="DOI">10.3233/BEN-2010-0269</idno>
+		<ptr target="https://doi.org/10.3233/BEN-2010-0269" />
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Neurol</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="31" to="37" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b56">
+	<analytic>
+		<title level="a" type="main">The PLORAS Database: A data repository for Predicting Language Outcome and Recovery After Stroke</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Patel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Prejawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ramsden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Selmer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Lim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Browne</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Rae</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Haigh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Ezekiel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M H</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2015.03.083</idno>
+		<ptr target="https://doi.org/10.1016/j.neuroimage.2015.03.083" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">124</biblScope>
+			<biblScope unit="page" from="1208" to="1212" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b57">
+	<analytic>
+		<title level="a" type="main">Lesion identification using unified segmentation-normalisation models and fuzzy clustering</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ramlackhansingh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Crinion</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="1253" to="1266" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b58">
+	<analytic>
+		<title level="a" type="main">An fMRI investigation of covertly and overtly produced mono-and multisyllabic words</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Shuster</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Lemieux</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Lang</title>
+		<imprint>
+			<biblScope unit="volume">93</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="20" to="31" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b59">
+	<analytic>
+		<title level="a" type="main">Right Hemisphere Remapping of Naming Functions Depends on Lesion Size and Location in Poststroke Aphasia</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Skipper-Kallal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">H</forename><surname>Lacey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Xing</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">E</forename><surname>Turkeltaub</surname></persName>
+		</author>
+		<idno type="DOI">10.1155/2017/8740353</idno>
+		<ptr target="https://doi.org/10.1155/2017/8740353" />
+	</analytic>
+	<monogr>
+		<title level="j">Neural Plast</title>
+		<imprint>
+			<biblScope unit="page" from="1" to="17" />
+			<date type="published" when="2017">2017. 2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b60">
+	<analytic>
+		<title level="a" type="main">Dynamics of language reorganization after left temporo-parietal and frontal stroke</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Stockert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Wawrzyniak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Klingbeil</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Wrede</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Kümmerer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Hartwigsen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">P</forename><surname>Kaller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Weiller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Saur</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/brain/awaa023</idno>
+		<ptr target="https://doi.org/10.1093/brain/awaa023" />
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b61">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">K</forename><surname>Swinburn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Porter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Howard</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="s">Comprehensive Aphasia Test</title>
+		<imprint>
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b62">
+	<analytic>
+		<title level="a" type="main">Cerebellar infarction. Clinical and neuroimaging analysis in 293 patients. The Tohoku Cerebellar Infarction Study Group</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Tohgi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Takahashi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Chiba</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Hirata</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Stroke</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page" from="1697" to="1701" />
+			<date type="published" when="1993">1993</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b63">
+	<analytic>
+		<title level="a" type="main">Cerebellar speech representation: lesion topography in dysarthria as derived from cerebellar ischemia and functional magnetic resonance imaging</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">P</forename><surname>Urban</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Marx</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Hunsche</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Gawehn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Vucurevic</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Wicht</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Massinger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Stoeter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">C</forename><surname>Hopf</surname></persName>
+		</author>
+		<idno type="DOI">10.1001/archneur.60.7.965</idno>
+		<ptr target="https://doi.org/10.1001/archneur.60.7.965" />
+	</analytic>
+	<monogr>
+		<title level="j">Arch. Neurol</title>
+		<imprint>
+			<biblScope unit="volume">60</biblScope>
+			<biblScope unit="page" from="965" to="972" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b64">
+	<monogr>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Veltman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mechelli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Friston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<idno type="DOI">10.1006/nimg.2002.1242</idno>
+		<ptr target="https://doi.org/10.1006/nimg.2002.1242" />
+		<title level="m">The Importance of Distributed Sampling in Blocked Functional Magnetic Resonance Imaging Designs</title>
+		<imprint>
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b65">
+	<analytic>
+		<title level="a" type="main">The influence of phonological similarity neighborhoods on speech production</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Vitevitch</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/0278-7393.28.4.735</idno>
+		<ptr target="https://doi.org/10.1037/0278-7393.28.4.735" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Exp. Psychol. Learn. Mem. Cogn</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="page" from="735" to="747" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b66">
+	<analytic>
+		<title level="a" type="main">Agrammatic speech production after a right cerebellar haemorrhage</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Zettin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">F</forename><surname>Cappa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Rago</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Perino</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Perani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Fazio</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename></persName>
+		</author>
+		<idno type="DOI">10.1080/13554799708411976</idno>
+		<ptr target="https://doi.org/10.1080/13554799708411976" />
+	</analytic>
+	<monogr>
+		<title level="j">Neurocase</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="375" to="380" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>
