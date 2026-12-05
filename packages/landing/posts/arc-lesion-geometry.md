@@ -108,3 +108,13 @@ Everything is in the repo: the dataset fetcher (`packages/pipelines/data/downloa
 The natural next steps are atlas-based parcellation once T1w scans are fetched, disconnectome features from the DWI data ARC already ships, and — the real prize — testing whether ARC-trained models transfer to PLORAS.
 
 *Dataset: Aphasia Recovery Cohort, ds004884 v1.0.2 (Gibson et al., 2024, CC0). Code: github.com/hieudoanm/ploras.*
+
+## References
+
+Gibson, M., Newman-Norlund, R., Bonilha, L., Fridriksson, J., Hickok, G., Hillis, A. E., den Ouden, D.-B., & Rorden, C. (2024). The Aphasia Recovery Cohort, an open-source chronic stroke repository. *Scientific Data*, 11, 981. https://doi.org/10.1038/s41597-024-03819-7
+
+Kertesz, A. (2006). *Western Aphasia Battery–Revised (WAB-R)*. Pearson.
+
+Saranti, M., Neville, D., White, A., Rotshtein, P., Hope, T. M., Price, C. J., & Bowman, H. (2025). Predicting language outcome after stroke using machine learning: in search of the big data benefit. *NeuroImage: Clinical*, 103858. https://doi.org/10.1016/j.nicl.2025.103858
+
+White, A., Saranti, M., Garcez, A. D. A., Hope, T. M., Price, C. J., & Bowman, H. (2024). Predicting recovery following stroke: deep learning, multimodal data and feature selection using explainable AI. *NeuroImage: Clinical*, 103638. https://doi.org/10.1016/j.nicl.2024.103638

@@ -98,3 +98,15 @@ Everything is committed: `packages/pipelines/data/download.py --dataset soop` fe
 Next steps: MNI atlas parcellation (both pipelines), DWI/ADC features to test whether the plateau is geometry-specific, SOOP→ARC transfer learning, and ordinal mRS modelling.
 
 *Dataset: SOOP, ds004889 v1.1.2 (Absher et al., 2024, CC0). Code: github.com/hieudoanm/ploras.*
+
+## References
+
+Absher, J., Goncher, S., Newman-Norlund, R., Perkins, N., Yourganov, G., Vargas, J., Sivakumar, S., Parti, N., Sternberg, S., Teghipco, A., Gibson, M., Wilson, S., Bonilha, L., & Rorden, C. (2024). The stroke outcome optimization project: Acute ischemic strokes from a comprehensive stroke center. *Scientific Data*, 11, 839. https://doi.org/10.1038/s41597-024-03667-5
+
+Brott, T., Adams, H. P., Olinger, C. P., Marler, J. R., Barsan, W. G., Biller, J., Eberlein, S. M., Hertzberg, V., Johnston, S. C., Love, M. B., Monday, B., & Spilker, J. (1989). Measurements of acute cerebral infarction: A clinical examination scale. *Stroke*, 20(7), 864–870. https://doi.org/10.1161/01.STR.20.7.864
+
+Gibson, M., Newman-Norlund, R., Bonilha, L., Fridriksson, J., Hickok, G., Hillis, A. E., den Ouden, D.-B., & Rorden, C. (2024). The Aphasia Recovery Cohort, an open-source chronic stroke repository. *Scientific Data*, 11, 981. https://doi.org/10.1038/s41597-024-03819-7
+
+Saranti, M., Neville, D., White, A., Rotshtein, P., Hope, T. M., Price, C. J., & Bowman, H. (2025). Predicting language outcome after stroke using machine learning: in search of the big data benefit. *NeuroImage: Clinical*, 103858. https://doi.org/10.1016/j.nicl.2025.103858
+
+van Swieten, J. C., Koudstaal, P. J., Visser, M. C., Schouten, H. J., & van Gijn, J. (1988). Interobserver agreement for the assessment of handicap in stroke patients. *Stroke*, 19(5), 604–607. https://doi.org/10.1161/01.STR.19.5.604

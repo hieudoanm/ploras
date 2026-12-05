@@ -17,6 +17,31 @@ permissions:
   contents: read
 
 jobs:
+  pipelines-python:
+    name: Pipelines - Python (${{ matrix.project }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        project: [arc, soop]
+    defaults:
+      run:
+        working-directory: packages/pipelines/python/${{ matrix.project }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v10.4.2
+        with:
+          enable-cache: true
+
+      - name: Install dependencies
+        run: uv sync
+
+      - name: Test (pytest)
+        run: uv run pytest -q
+
   landing-build:
     name: Landing - Build
     runs-on: ubuntu-latest
