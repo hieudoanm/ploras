@@ -3,16 +3,21 @@
 # requires-python = ">=3.10"
 # dependencies = ["requests"]
 # ///
-"""Download the ds004884 (ARC) snapshot into ./dataset/arc/.
+"""Download OpenNeuro dataset snapshots into ./dataset/<name>/.
 
-Reads manifest.json (generated from the OpenNeuro GraphQL API — see
-AGENTS.md) and fetches every file from its versioned S3 URL, preserving
-the BIDS layout under dataset/arc/. Files that already exist with a matching
-size are skipped, so re-running resumes an interrupted download.
+Each dataset has a manifest/<name>.json generated from the OpenNeuro
+GraphQL API (see AGENTS.md) listing every file with its versioned S3
+URL. Files that already exist with a matching size are skipped, so
+re-running resumes an interrupted download.
+
+Datasets:
+    arc   ds004884 v1.0.2 — Aphasia Recovery Cohort (~293 GB)
+    soop  ds004889 v1.1.2 — Stroke Outcome Optimization Project (~72 GB)
 
 Usage:
-    ./download.py                 # everything (~293 GB)
-    ./download.py --match sub-M2001   # subset by path substring
+    ./download.py --dataset arc            # everything (~293 GB)
+    ./download.py --dataset soop           # everything (~72 GB)
+    ./download.py --match sub-M2001        # subset by path substring
     ./download.py --workers 16
 """
 
@@ -27,12 +32,16 @@ from pathlib import Path
 import requests
 
 HERE = Path(__file__).resolve().parent
-MANIFEST = HERE / "manifest.json"
-DEFAULT_DIR = HERE / "dataset" / "arc"
+DATASETS = {
+    "arc": ("manifest/arc.json", HERE / "dataset" / "arc"),
+    "soop": ("manifest/soop.json", HERE / "dataset" / "soop"),
+}
 
 
-def load_manifest() -> list[dict]:
-    return json.loads(MANIFEST.read_text())["files"]
+def load_manifest(name: str) -> tuple[list[dict], Path]:
+    manifest_name, out_dir = DATASETS[name]
+    manifest = json.loads((HERE / manifest_name).read_text())
+    return manifest["files"], out_dir
 
 
 def fetch_one(entry: dict, out_dir: Path) -> tuple[str, str, int]:
@@ -64,17 +73,24 @@ def fetch_one(entry: dict, out_dir: Path) -> tuple[str, str, int]:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("--dir", type=Path, default=DEFAULT_DIR, help="output dir")
+    ap.add_argument(
+        "--dataset",
+        choices=sorted(DATASETS),
+        default="arc",
+        help="which snapshot to fetch (default: arc)",
+    )
+    ap.add_argument("--dir", type=Path, help="output dir (overrides dataset default)")
     ap.add_argument("--match", help="only fetch paths containing this substring")
     ap.add_argument("--workers", type=int, default=8)
     args = ap.parse_args()
 
-    files = load_manifest()
+    files, default_dir = load_manifest(args.dataset)
+    out_dir = args.dir or default_dir
     if args.match:
         files = [f for f in files if args.match.lower() in f["path"].lower()]
     total = sum(f["size"] for f in files)
     print(
-        f"{len(files)} files, {total / 1e9:.1f} GB -> {args.dir}",
+        f"{len(files)} files, {total / 1e9:.1f} GB -> {out_dir}",
         file=sys.stderr,
     )
 
@@ -82,7 +98,7 @@ def main() -> int:
     fetched = 0
     t0 = time.time()
     with ThreadPoolExecutor(max_workers=args.workers) as ex:
-        futures = [ex.submit(fetch_one, f, args.dir) for f in files]
+        futures = [ex.submit(fetch_one, f, out_dir) for f in files]
         for fut in as_completed(futures):
             rel, status, size = fut.result()
             done += 1

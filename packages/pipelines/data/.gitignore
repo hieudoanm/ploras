@@ -1,4 +1,6 @@
-# The full ds004884 snapshot (~293 GB) downloaded by download.py lands in
-# dataset/ — never commit it. Only BIDS metadata, derivatives/lesion_masks,
-# and manifest.json are tracked here.
-dataset/arc/
+# Downloaded OpenNeuro snapshots (~293 GB arc + ~72 GB soop) land in
+# dataset/ via download.py — never commit them. Only manifest*.json,
+# download.py, and docs are tracked here.
+dataset/arc
+dataset/soop
+.datalad/

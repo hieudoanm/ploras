@@ -1,0 +1,56 @@
+# soop — SOOP (ds004889) acute-stroke outcome pipeline
+
+SOOP-pipeline uv project: lesion-mask → clinical-outcome prediction on the
+Stroke Outcome Optimization Project (OpenNeuro **ds004889** v1.1.2), the
+acute-stage companion to ARC (ds004884). `README.md` (project root) holds
+the brief; `../.references/` holds the seed-paper corpus.
+
+## Structure
+
+- `src/soop_pipeline/dataset.py` — participants.tsv + lesion-mask index;
+  dataset root resolves via arg > `$PLORAS_DATASET` >
+  `../../data/dataset/soop`
+- `src/soop_pipeline/features.py` — native-space mask → geometry features
+  (volume, laterality, normalized centroid, bbox) for the union mask plus
+  per-stage (`acute`/`chronic`) volumes, fractions, and lateralities
+- `src/soop_pipeline/model.py` — 5-fold CV: Ridge/RF regression on `nihss`,
+  LogReg/RF classification on `gs_rankin_6isdeath` (mRS 0–6, classes ≥5)
+- `src/soop_pipeline/cli.py` — `soop features|train` entry point
+- `tests/` — synthetic-mask unit tests (no dataset needed)
+
+## Data contract
+
+- Input: `../../data/dataset/soop/` — `participants.tsv`
+  (`nihss`/`gs_rankin_6isdeath` outcomes + demographics) and
+  `derivatives/lesion_masks/**/sub-*_desc-lesion*_mask.nii.gz`
+  (~1,455 subjects, **native TRACE/DWI space** — no cross-subject voxel
+  comparison without registration)
+- Mask variants per subject: `desc-lesion_mask` (union),
+  `desc-lesionAcute_mask`, `desc-lesionChronic_mask`
+- Raw imaging is NOT local (72 GB); fetch subsets with
+  `../../data/download.py --dataset soop --match sub-XXX`
+- Output: `features.csv` (gitignored), CV metrics on stdout
+
+## Commands
+
+```bash
+uv sync
+uv run pytest -q
+uv run soop features --out features.csv   # build subject feature table
+uv run soop train                         # CV benchmarks both targets
+```
+
+## Conventions
+
+- Masks are native-space → features must stay registration-free
+  (volume/geometry/laterality); atlas-region fractions are the planned
+  extension once T1w normalization is wired up
+- Larger N than ARC (~950 with mask + NIHSS) but acute-stage, cross-sectional
+  outcomes — keep `dummy_baselines` alongside any new model
+- `gs_rankin_6isdeath` encodes death as 6 — decide explicitly whether to
+  keep it as a class or exclude before clinical interpretation
+
+## Validation
+
+`uv run pytest -q` (5 tests) + `uv run soop train` must run against
+`../../data/dataset/soop`.

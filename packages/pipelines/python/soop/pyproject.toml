@@ -1,0 +1,27 @@
+[project]
+name = "soop-pipeline"
+version = "0.1.0"
+description = "PLORAS pipelines — acute stroke outcome prediction from lesion masks + clinical scores (ds004889)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "nibabel>=5.3",
+    "numpy>=2.1",
+    "pandas>=2.2",
+    "scikit-learn>=1.6",
+    "matplotlib>=3.9",
+    "ipykernel>=6.29",
+]
+
+[project.scripts]
+soop = "soop_pipeline.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/soop_pipeline"]
+
+[dependency-groups]
+dev = ["pytest>=8.3"]
