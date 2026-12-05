@@ -6,11 +6,14 @@ Exploratory — the product direction is still open.
 
 ## Structure
 
-- `docs/publication/` — academic PDF → TEI → Markdown corpus pipeline
-  (Python/uv project; see its README/Makefile)
-- `packages/data/publication/` — `ploras-publication-data`, uv project that
-  builds a Crossref citation graph of the corpus into `publication.db`
-  (SQLite; see its README/Makefile)
+- `packages/data/publication/` — `ploras-publication-data`, uv project
+  (stdlib only) holding the publication corpus (`.metadata/` seeds;
+  `pdf/`, `tei/`, `md/` outputs organised by `<year>/`; `download.py`
+  fetches PDFs) plus the Crossref citation graph (`build_graph.py` →
+  `publication.db`, SQLite)
+- `packages/pipelines/` — model-development pipelines: `python/` (uv),
+  `rust/` (cargo), and `data/` (OpenNeuro ds004884 manifest + download
+  script; raw imaging stays in gitignored `data/dataset/`)
 - `packages/landing/` — `@ploras/landing`, Next.js 16 static-export site →
   GitHub Pages (`/ploras` basePath in production)
 - `assets/` — canonical branding SVG sources + sync scripts
@@ -27,7 +30,7 @@ make install build lint test
 Publication pipeline (separate uv project):
 
 ```bash
-cd docs/publication && uv sync && make
+cd packages/data/publication && uv sync && make
 ```
 
 ## Conventions

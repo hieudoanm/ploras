@@ -5,7 +5,7 @@ node_modules/
 *.tsbuildinfo
 .env*
 
-# python (docs/publication pipeline)
+# python (packages/data/publication + packages/pipelines)
 .venv/
 __pycache__/
 *.pyc

@@ -1,11 +1,15 @@
 # 04 — Architecture
 
-- **`docs/publication/`** — self-contained `uv` project: Python scripts +
-  Makefile turning PDFs into TEI then Markdown. Own README documents the
-  stage order.
-- **`packages/data/publication/`** — `ploras-publication-data` `uv`
-  project: `build_graph.py` queries Crossref and writes `publication.db`
-  (SQLite). Separate from the JS workspace.
+- **`packages/data/publication/`** — `ploras-publication-data`, a
+  self-contained `uv` project (stdlib only): the publication corpus
+  (`.metadata/publications.csv` seeds; `pdf/`, `tei/`, `md/` outputs
+  organised by `<year>/`; `download.py` fetches PDFs) plus `build_graph.py`,
+  which queries Crossref and writes `publication.db` (SQLite). Separate
+  from the JS workspace.
+- **`packages/pipelines/`** — model-development pipelines: `python/` (uv)
+  and `rust/` (cargo) twins over a shared dataset contract, plus `data/`
+  holding the OpenNeuro ds004884 manifest and `download.py` (raw imaging
+  lives in gitignored `data/dataset/`).
 - **`packages/landing/`** — `@ploras/landing`, Next.js 16 static export
   (`output: "export"`), `basePath: /ploras` in production.
 - **`assets/`** — canonical branding SVGs + `svg-to-png.sh` /

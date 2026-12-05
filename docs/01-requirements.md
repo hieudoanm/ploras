@@ -4,9 +4,10 @@
 
 - **FR-1** Ingest the PLORAS publication bibliography (seeded from the UCL
   selected-publications page) as structured metadata.
-- **FR-2** Convert publication PDFs to TEI XML, then to Markdown, via the
-  `docs/publication` pipeline (`00_download_pdf.py` → `01_pdf_tei` →
-  `02_tei_md`).
+- **FR-2** Maintain the PLORAS publication corpus under
+  `packages/data/publication` — PDFs, GROBID TEI XML, and Markdown
+  organised by year (`pdf/`, `tei/`, `md/` → `<year>/`), seeded from the
+  UCL selected-publications bibliography; `download.py` fetches PDFs.
 - **FR-3** Build a Crossref citation graph over the corpus into
   `publication.db` (SQLite) via `packages/data/publication`.
 - **FR-4** Serve a static landing page describing the project honestly as

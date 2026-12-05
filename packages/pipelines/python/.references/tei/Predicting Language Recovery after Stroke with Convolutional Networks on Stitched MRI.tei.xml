@@ -1,0 +1,807 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Predicting Language Recovery after Stroke with Convolutional Networks on Stitched MRI</title>
+				<funder ref="#_qTtv8K2 #_NqF6PDZ">
+					<orgName type="full">Wellcome</orgName>
+				</funder>
+				<funder ref="#_wrk566u #_TpEUCU5">
+					<orgName type="full">unknown</orgName>
+				</funder>
+				<funder ref="#_GnsydhV">
+					<orgName type="full">Stroke Association</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">Yusuf</forename><forename type="middle">H</forename><surname>Roohani</surname></persName>
+							<email>yusuf.x.roohani@gsk.com</email>
+							<affiliation key="aff0">
+								<orgName type="institution">GlaxoSmithKline</orgName>
+								<address>
+									<settlement>Cambridge</settlement>
+									<region>MA</region>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Noor</forename><surname>Sajid</surname></persName>
+							<email>noor.sajid.18@ucl.ac.uk</email>
+							<affiliation key="aff1">
+								<orgName type="institution">University College London</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Pranava</forename><surname>Madhyastha</surname></persName>
+							<email>pranava@imperial.ac.uk</email>
+							<affiliation key="aff2">
+								<orgName type="institution">Imperial College London</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Cathy</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+							<email>c.j.price@ucl.ac.uk</email>
+							<affiliation key="aff3">
+								<orgName type="institution">University College London</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Thomas</forename><forename type="middle">M H</forename><surname>Hope</surname></persName>
+							<email>t.hope@ucl.ac.uk</email>
+							<affiliation key="aff4">
+								<orgName type="institution">University College London</orgName>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Predicting Language Recovery after Stroke with Convolutional Networks on Stitched MRI</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date/>
+						</imprint>
+					</monogr>
+					<idno type="MD5">AA43238DB1B2FD4AE03F764F49A7B021</idno>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-12-05T22:17+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision"></label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>One third of stroke survivors have language difficulties. Emerging evidence suggests that their likelihood of recovery depends mainly on the damage to language centers. Thus previous research for predicting language recovery post-stroke has focused on identifying damaged regions of the brain. In this paper, we introduce a novel method where we only make use of stitched 2-dimensional cross-sections of raw MRI scans in a deep convolutional neural network setup to predict language recovery post-stroke. Our results show: a) the proposed model that only uses MRI scans has comparable performance to models that are dependent on lesion specific information; b) the features learned by our model are complementary to the lesion specific information and the combination of both appear to outperform previously reported results in similar settings. We further analyse the CNN model for understanding regions in brain that are responsible for arriving at these predictions using gradient based saliency maps. Our findings are in line with previous lesion studies.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1">Introduction</head><p>Stroke is one of the most common causes of disability. One third of stroke survivors leave the hospital with difficulties relating to cognitive and language understanding <ref type="bibr" target="#b0">[1]</ref>. This is known as aphasia or dysphasia in less severe cases. The likelihood of a patient to recover their language capabilities after stroke is thought to depend mainly on the proportion of damage to the brain and intensity of the initial symptoms <ref type="bibr" target="#b1">[2,</ref><ref type="bibr" target="#b2">3]</ref>.</p><p>Previous research has focused on the explicit use of brain structures derived from anatomically defined regions of the brain <ref type="bibr" target="#b3">[4,</ref><ref type="bibr" target="#b4">5,</ref><ref type="bibr" target="#b5">6,</ref><ref type="bibr" target="#b1">2,</ref><ref type="bibr" target="#b6">7]</ref>. This, more often than not, will require specialists' knowledge of the brain. The usual features for prediction tend to make use of the proportion of damaged regions of the brain <ref type="bibr" target="#b5">[6,</ref><ref type="bibr" target="#b3">4]</ref>, commonly referred to as lesions, alongside demographic and behavioural features. However, outside the realm of predicting recovery post-stroke, Wilson el al. 2009 <ref type="bibr" target="#b7">[8]</ref> have proposed the use of principle component analysis for a more direct feature extraction process from MRI scans to predict primary progressive aphasia variants.</p><p>The paper introduces a novel method that makes use of stitched 2-dimensional cross-sections of raw MRI scans in a deep convolutional neural network setup. The results indicate that our proposal is able to predict language outcome post stroke with comparable performance to models that are dependent on expert derived lesion specific information. We measure language ability using Comprehensive Aphasia Test's (CAT) spoken picture description score <ref type="bibr" target="#b8">[9]</ref>. This score is highly correlated with the prediction of language recovery <ref type="bibr" target="#b3">[4]</ref> and assesses the patient's ability to verbally describe a picture in three words or more.</p><p>Features Hope et al. 2013 Ours Baseline 0.0* 0.0 Img. Rep. -0.53 Demographic -0.13 +Lesion* 0.50* 0.56 +Img. Rep. -0.60 Table 1: R-squared Features Hope et al. 2018 Ours Baseline -0.25 Img. Rep. -0.74 Demographic -0.42 + Lesion* 0.73 0.75 + Img. Rep. -0.78 Table 2: Pearson R's scores Table 3: Comparison to previous work [4, 5]. *Note: previous approaches use different splits</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2">Related Work</head><p>Recent work in the domain of predicting language recovery has focused on the relevance of imagingbased methods for better understanding language recovery post-stroke patients. Price et al. 2010 <ref type="bibr" target="#b5">[6]</ref> introduce a data centric system that relies on structural MRI data in combination with behavioral data from standardised assessments, and demographic information to better predict individual outcomes and recovery post-stroke. Saur et al. 2010 <ref type="bibr" target="#b9">[10]</ref> demonstrate the usefulness of language functional MRI activations to predict individual language outcomes obtained six months post stroke as a binary classification problem using support vector machines. Their work highlighted the importance of using imaging based methods since limiting the feature space only to age and current language deficit reduced the accuracy from 0.86 to 0.62.</p><p>Hope et al. 2013 <ref type="bibr" target="#b3">[4]</ref> used PLORAS data to predict severity of language impairment, at the individual level, months or years after stroke onset. Their work was reliant on lesion identification techniques <ref type="bibr" target="#b10">[11]</ref> for converting the MRIs to anatomically defined regions of interest that are destroyed <ref type="bibr" target="#b11">[12]</ref>. Their work also emphasized the importance of using more representative information about lesion location derived from MRIs. Their R-squared results increased from 0 to 0.50 with inclusion of finer-grained lesion-location data. Hope et al. 2018 <ref type="bibr" target="#b4">[5]</ref> again showcased the necessity of using MRI derived lesion information to predict language outcomes post stroke. However, in all these studies, they tend to rely on more statistical and expert driven methodologies on lesion extraction and language outcome prediction. In contrast, our proposed method relies directly on MRI scans. Zikic et al. 2014 <ref type="bibr" target="#b12">[13]</ref> have shown the success of using convolutional neural networks for brain tumor classification using a combination of 2d and 3d MRI scans as inputs.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3">PLORAS with CNN using Image Stitching</head><p>We faced a few challenges with training a network directly on the 3D fMRI scans. Given the scarcity of data, we felt it would be difficult to effectively train 3D convolutional operations due to the higher number of free parameters required as compared to 2D <ref type="bibr" target="#b13">[14]</ref>. We instead choose to use axial cross sections to capture the maximum variation while minimizing the number of trainable parameters.</p><p>However, analyzing 2-dimensional slices individually was also not an option as the model would not be able to access vital contextual information across different scans. To overcome this, we proposed to stitch the 2D slices together for each scan to create a single large 2D image for each scan. (Figure <ref type="figure" target="#fig_0">1</ref> ). In this setup, the MRI scans followed a standard numbering system such that each voxel corresponded to the same location of the brain across different scans. Thus, we ensured that the individual image layers within each scan are in the same order and each pixel in the 2D stitched image physiologically matched every other image in the training set. We found that this setup was very helpful as it prevented the neural network from training on meaningless variation in the dataset.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4">Experiments</head><p>Data Our dataset comprises of stroke patients from the Predicting Language Outcome Recovery After Stroke (PLORAS) database <ref type="bibr" target="#b0">[1]</ref>. For each patient, we have demographic information, high resolution T1-weighted post-stroke MRI brain scans and associated CAT behavioral test results <ref type="bibr" target="#b8">[9]</ref>. PLORAS dataset contains a total of 1, 858 records from 835 patients. There are 1, 211 unique assessments for spoken picture description scores and their associated MRI scan, of which 825 entries were initial assessments, and the remaining 386 were follow-ups.</p><p>The training set contained 1, 088 patients, 348 females and 740 males, with an average age at stroke of 55.5 (Q1-Q3: 46 -64). The spoken picture description outcomes were skewed distributed, ranging from 39 to 75. These scores were assessed from any time post-stroke, ranging from one day to 42 years. The test set had 123 patients with a balanced split between the classes.</p><p>The following demographic features are included in our model a) years between stroke and scan, b) whether vision is affected, c) whether hearing is affected, d) gender, e) number of lesions, f) localisation of lesion; left and right, g) years of education, h) age at stroke i) age since stroke and j) handedness. Alongside, we make use of expert derived lesion information. The baseline model (see Table <ref type="table">1</ref>) includes only a), d), h) and j) as defined in Hope et al. 2013 <ref type="bibr" target="#b3">[4]</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Setup</head><p>We use 2D stitched images to train a convolutional neural network that classifies images as above or below the threshold (in our experiments this was 60 based on Hope et al. 2018 <ref type="bibr" target="#b4">[5]</ref>). Our model was composed of 869 trainable parameters. The input to the model was a resized image of size 256×256. We trained the model using 5-fold cross validation and the model achieved an average accuracy of 82%. We extracted the 64-dimensional output from the final convolutional layer as image feature representation. In order to visualize our learned image feature representation, we project the data into the first two principle components. Figure <ref type="figure" target="#fig_0">1</ref>(right) illustrates the ability of these features to distinguish between the classes within the validation set. In comparison with the demographic features, we see that our model has learned highly discriminative features.</p><p>The extracted 64-dimensional feature vector for each image was used to regress against the spoken picture description score along with the rest of the demographic features. For this purpose, we use a feed-forward neural network with 1-hidden layer, adaptive moment estimation for optimisation and mean squared error as the loss. We also trained the MRI scans directly on a convolutional neural network regressor and found that the architecture has to be much more extensive to achieve comparable results and it does not allow for the inclusion of demographic features.</p><p>Results and Observations Our CNN classifier obtained an accuracy of 79% on the held-out test set. We then use the features to train the feed-forward neural network and summarize our results in Table <ref type="table">1</ref> and Table <ref type="table">2</ref>. We compare our results to previous state-of-the-art results reported in <ref type="bibr" target="#b3">[4]</ref> and <ref type="bibr" target="#b4">[5]</ref>. We note that, in both previous work, specialized and sophisticated lesion based features were used to obtain the best results. In contrast, our models only make use of either a) raw image features or b) demographic features and raw image features. We observe that compared to previous approaches that use lesion information, our model obtains competitive performance using only image information. However, we note that Hope et al. 2013 and Hope et al. 2018 use different subsets of the dataset.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Analysis</head><p>We inspected the flow of gradients within the CNN to identify regions of patient MRI scans that were most salient towards the output. We visualized the regions in the form of a gradient based saliency map averaged across patients belonging to either class (Fig. <ref type="figure" target="#fig_1">2</ref> (left)). We further stacked the slices back to compose the original image and visualized the sources of network activation within the original image (Fig. <ref type="figure" target="#fig_1">2 (right)</ref>). We observe that the right prefrontal region lights up as particularly significant in predicting speech outcome. These results match with a similar study performed to predict reading <ref type="bibr" target="#b14">[15]</ref> and language <ref type="bibr" target="#b15">[16]</ref> outcomes. We also observe that since the network is trained on 2D horizontal slices, the regions of activation tend to follow a similar format and are dispersed more widely in the axial plane than in the other two. This was an expected constraint given the training methodology. We also performed correlation distance analysis <ref type="bibr" target="#b16">[17]</ref> between the learned representations and the manually extracted white and gray matter and found a high distance correlation of 0.7970. This indicates that the features learned from our proposed CNN based method correlates strongly with the manually extracted gray and white matter features information.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5">Discussion</head><p>We have proposed a novel method that makes use of stitched 2-dimensional plots fed into a convolutional neural network for the prediction of language recovery post stroke. This work provides a preliminary investigation into the utility of breaking 3-dimensional MRI scans into 2-dimensional images for the extraction of raw image features that achieve comparable performance to models using more sophisticated information. Our models are able to predict the possibility of recovery competitively, even with very simple CNN based models. Our empirical results indicate that our model learns important representations that are useful for predicting language recovery. Recent work addresses potential challenges in predicting the functional outcome after stroke which may not be entirely captured by an MRI scan <ref type="bibr" target="#b17">[18]</ref>. Our future work focuses on visualizing the layers and the abstract representations using relevant techniques from computer vision <ref type="bibr" target="#b18">[19,</ref><ref type="bibr" target="#b19">20]</ref>. We would also like to obtain explanations of our predictions using black-box model interpretation techniques <ref type="bibr" target="#b20">[21,</ref><ref type="bibr" target="#b21">22,</ref><ref type="bibr" target="#b22">23]</ref>. We are excited by the possibility that the technique might provide a new pathway towards better understanding of language centers and stroke.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Figure 1 :</head><label>1</label><figDesc>Figure 1: Left: The 2-dimensional stitched MRI scans. Right: Visualization of the penultimate representation using PCA</figDesc><graphic coords="3,306.00,72.00,198.00,198.00" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Figure 2 :</head><label>2</label><figDesc>Figure 2: Left: Average gradient based saliency maps for the 2D stitched fMRI scans of all patients who scored below the threshold of 60 on the spoken picture description test. Right: Visualization of the same saliency maps in 3-dimensional cross sections (from top: axial, saggital, coronal). Color map is shared and normalized to peak activation.</figDesc><graphic coords="4,402.60,72.00,84.00,199.85" type="bitmap" /></figure>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgments</head><p>This PLORAS dataset collection was funded by <rs type="funder">Wellcome</rs> (<rs type="grantNumber">203147/Z/16/Z</rs> and <rs type="grantNumber">205103/Z/16/Z</rs>) and the <rs type="funder">Stroke Association</rs> (<rs type="grantNumber">TSA PDF 2017/02</rs>). We also thank the <rs type="institution">Alan Turing Institute</rs> (<rs type="grantName">EPSRC grant</rs> <rs type="grantNumber">EP/N510129</rs>), in particular for hosting the data study group (<rs type="grantNumber">/TU/B/000012</rs>).</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_qTtv8K2">
+					<idno type="grant-number">203147/Z/16/Z</idno>
+				</org>
+				<org type="funding" xml:id="_NqF6PDZ">
+					<idno type="grant-number">205103/Z/16/Z</idno>
+				</org>
+				<org type="funding" xml:id="_GnsydhV">
+					<idno type="grant-number">TSA PDF 2017/02</idno>
+					<orgName type="grant-name">EPSRC grant</orgName>
+				</org>
+				<org type="funding" xml:id="_wrk566u">
+					<idno type="grant-number">EP/N510129</idno>
+				</org>
+				<org type="funding" xml:id="_TpEUCU5">
+					<idno type="grant-number">/TU/B/000012</idno>
+				</org>
+			</listOrg>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">The ploras database: a data repository for predicting language outcome and recovery after stroke</title>
+		<author>
+			<persName><forename type="first">Mohamed</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Elnas</forename><surname>Patel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Susan</forename><surname>Prejawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Sue</forename><surname>Ramsden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Andre</forename><surname>Selmer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Louise</forename><surname>Lim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Rachel</forename><surname>Browne</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Johanna</forename><surname>Rae</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Zula</forename><surname>Haigh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Deborah</forename><surname>Ezekiel</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">124</biblScope>
+			<biblScope unit="page" from="1208" to="1212" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Post-stroke aphasia prognosis: a review of patient-related and stroke-related factors. journal of evaluation in clinical practice</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Plowman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Hentz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Ellis</surname><genName>Jr</genName></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Evaluation in Clinical Practice</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page" from="689" to="694" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Shared syntax in language production and language comprehension-an fmri study</title>
+		<author>
+			<persName><forename type="first">Katrien</forename><surname>Segaert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Laura</forename><surname>Menenti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Kirsten</forename><surname>Weber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Magnus</forename><surname>Karl Petersson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Peter</forename><surname>Hagoort</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cerebral Cortex</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="1662" to="1670" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Predicting outcome and recovery after stroke with lesions extracted from mri images</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">H</forename><surname>Thomas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Mohamed</forename><forename type="middle">L</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Alex</forename><forename type="middle">P</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Cathy</forename><forename type="middle">J</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage: Clinical</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page" from="424" to="433" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Predicting language outcomes after stroke: Is structural disconnection a useful predictor?</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">H</forename><surname>Thomas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Alex</forename><forename type="middle">P</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Cathy</forename><forename type="middle">J</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage: Clinical</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="22" to="29" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Predicting language outcome and recovery after stroke: the ploras system</title>
+		<author>
+			<persName><forename type="first">Cathy</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Alex</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Mohamed</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">nature reviews. Neurology</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page" from="202" to="210" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Functional mri of language in aphasia: a review of the literature and the methodological challenges</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Crosson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Mcgregor</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Gopinath</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Conway</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">L</forename><surname>Benjamin</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Chang</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Moore</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Raymer</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Briggs</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Sherod</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Ce Wierenga</surname></persName>
+		</author>
+		<author>
+			<persName><surname>White</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychol Review</title>
+		<imprint>
+			<biblScope unit="issue">17</biblScope>
+			<biblScope unit="page" from="157" to="177" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Automated mri-based classification of primary progressive aphasia variants</title>
+		<author>
+			<persName><forename type="first">Stephen</forename><forename type="middle">M</forename><surname>Wilson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Jennifer</forename><forename type="middle">M</forename><surname>Ogar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Victor</forename><surname>Laluz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Matthew</forename><surname>Growdon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Jung</forename><surname>Jang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Shenly</forename><surname>Glenn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Bruce</forename><forename type="middle">L</forename><surname>Miller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Michael</forename><forename type="middle">W</forename><surname>Weiner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Maria Luisa Gorno-Tempini</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">47</biblScope>
+			<biblScope unit="page" from="1558" to="1567" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">K</forename><surname>Swinburn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Porter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Howard</forename><forename type="middle">D</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Comprehensive Aphasia Test</title>
+		<imprint>
+			<date type="published" when="2004">2004</date>
+			<publisher>Psychology Press</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Early functional magnetic resonance imaging activations predict language outcome after stroke</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Saur</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Ronneberger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Kummerer</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Weiller</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Klöppel</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">133</biblScope>
+			<biblScope unit="page" from="1252" to="1264" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Lesion identification using unified segmentation-normalisation models and fuzzy clustering</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mohamed L Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">T</forename><surname>Ramlackhansingh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Crinion</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Crinion</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="page" from="1253" to="1266" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">A new spm toolbox for combining probabilistic cytoarchitectonic maps and func-tional imaging data</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Eickhoff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Stephan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Mohlberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Grefkes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">R</forename><surname>Fink</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Amunts</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="page" from="1325" to="1335" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Segmentation of brain tumor tissues with convolutional neural networks</title>
+	</analytic>
+	<monogr>
+		<title level="j">MICCAI Multimodal Brain Tumor Segmentation Challenge (BraTS)</title>
+		<imprint>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<monogr>
+		<title level="m" type="main">Classification of brain MRI with big data and deep 3D convolutional neural networks</title>
+		<imprint>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Neural systems predicting long-term outcome in dyslexia</title>
+		<author>
+			<persName><forename type="first">Fumiko</forename><surname>Hoeft</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Bruce</forename><forename type="middle">D</forename><surname>Mccandliss</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Jessica</forename><forename type="middle">M</forename><surname>Black</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Alexander</forename><surname>Gantman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Nahal</forename><surname>Zakerani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Charles</forename><surname>Hulme</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Heikki</forename><surname>Lyytinen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Susan</forename><surname>Whitfield-Gabrieli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Gary</forename><forename type="middle">H</forename><surname>Glover</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Allan</forename><forename type="middle">L</forename><surname>Reiss</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">John</forename><forename type="middle">D E</forename><surname>Gabrieli</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proceedings of the National Academy of Sciences</title>
+		<imprint>
+			<biblScope unit="volume">108</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="361" to="366" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Right hemisphere structural adaptation and changing language skills years after left hemisphere stroke</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">H</forename><surname>Thomas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Alex</forename><forename type="middle">P</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Susan</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Rachel</forename><surname>Prejawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Zula</forename><surname>Bruce</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Louise</forename><surname>Haigh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Sue</forename><surname>Lim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Marion</forename><surname>Ramsden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Philipp</forename><surname>Oberhuber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Jenny</forename><surname>Ludersdorfer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Mohamed</forename><forename type="middle">L</forename><surname>Crinion</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Cathy</forename><forename type="middle">J</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Price</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">140</biblScope>
+			<biblScope unit="page" from="1718" to="1728" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<monogr>
+		<title level="m" type="main">Measuring and testing dependence by correlation of distances. The annals of statistics</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Gábor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Maria</forename><forename type="middle">L</forename><surname>Székely</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Rizzo</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Nail K Bakirov</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2007">2007</date>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="page" from="2769" to="2794" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Ten problems and solutions when predicting individual outcome from lesion site after stroke</title>
+		<author>
+			<persName><forename type="first">Cathy J</forename><surname>Price</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Thomas</forename><forename type="middle">M</forename><surname>Hope</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Mohamed</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">145</biblScope>
+			<biblScope unit="page" from="200" to="208" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Interpreting visual representations of neural networks via network dissection</title>
+		<author>
+			<persName><forename type="first">Bolei</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">David</forename><surname>Bau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Aude</forename><surname>Oliva</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Antonio</forename><surname>Torralba</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Vision</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="1244" to="1244" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Svcca: Singular vector canonical correlation analysis for deep learning dynamics and interpretability</title>
+		<author>
+			<persName><forename type="first">Maithra</forename><surname>Raghu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Justin</forename><surname>Gilmer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Jason</forename><surname>Yosinski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Jascha</forename><surname>Sohl-Dickstein</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Advances in Neural Information Processing Systems</title>
+		<imprint>
+			<date type="published" when="2017">2017</date>
+			<biblScope unit="page" from="6076" to="6085" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<monogr>
+		<title level="m" type="main">Understanding black-box predictions via influence functions</title>
+		<author>
+			<persName><forename type="first">Pang</forename><surname>Wei</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Koh</forename></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Percy</forename><surname>Liang</surname></persName>
+		</author>
+		<idno type="arXiv">arXiv:1703.04730</idno>
+		<imprint>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">arXiv preprint</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Grad-cam: Visual explanations from deep networks via gradientbased localization</title>
+		<author>
+			<persName><forename type="first">Michael</forename><surname>Ramprasaath R Selvaraju</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Abhishek</forename><surname>Cogswell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Ramakrishna</forename><surname>Das</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Devi</forename><surname>Vedantam</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Dhruv</forename><surname>Parikh</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Batra</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">ICCV</title>
+		<imprint>
+			<date type="published" when="2017">2017</date>
+			<biblScope unit="page" from="618" to="626" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Why should i trust you?: Explaining the predictions of any classifier</title>
+		<author>
+			<persName><forename type="first">Marco</forename><surname>Tulio Ribeiro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Sameer</forename><surname>Singh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Carlos</forename><surname>Guestrin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Proceedings of the 22nd ACM SIGKDD international conference on knowledge discovery and data mining</title>
+		<meeting>the 22nd ACM SIGKDD international conference on knowledge discovery and data mining</meeting>
+		<imprint>
+			<publisher>ACM</publisher>
+			<date type="published" when="2016">2016</date>
+			<biblScope unit="page" from="1135" to="1144" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

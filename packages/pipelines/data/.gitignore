@@ -1,0 +1,4 @@
+# The full ds004884 snapshot (~293 GB) downloaded by download.py lands in
+# dataset/ — never commit it. Only BIDS metadata, derivatives/lesion_masks,
+# and manifest.json are tracked here.
+dataset/arc/

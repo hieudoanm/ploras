@@ -1,6 +1,6 @@
 """Build a citation graph of the PLORAS publication corpus via Crossref.
 
-Seeds come from ``docs/publication/metadata/publications.csv`` — the
+Seeds come from ``.metadata/publications.csv`` — the
 structured transcription of the UCL PLORAS *Selected publications* page
 (https://www.ucl.ac.uk/brain-sciences/ploras/selected-publications).
 
@@ -34,7 +34,7 @@ from pathlib import Path
 
 PACKAGE_DIR = Path(__file__).resolve().parent
 REPO_ROOT = PACKAGE_DIR.parents[2]
-DEFAULT_CSV = REPO_ROOT / "docs" / "publication" / "metadata" / "publications.csv"
+DEFAULT_CSV = PACKAGE_DIR / ".metadata" / "publications.csv"
 DEFAULT_DB = PACKAGE_DIR / "publication.db"
 
 CROSSREF_WORK = "https://api.crossref.org/works/{doi}"

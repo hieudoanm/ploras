@@ -5,9 +5,9 @@
 - **Node 26 + pnpm 12 + Turborepo** — `packages/*` (`@ploras/*`).
 - **Next.js 16 static export** (`output: "export"`), React 19.
 - **Tailwind CSS + DaisyUI** — shared landing conventions.
-- **Python + `uv`** — the two data pipelines (`docs/publication`,
-  `packages/data/publication`), standalone projects outside the pnpm
-  workspace.
+- **Python + `uv`** — the data projects (`packages/data/publication`,
+  `packages/pipelines/{python,data}`), standalone projects outside the
+  pnpm workspace; **Rust + cargo** for `packages/pipelines/rust`.
 - **SQLite** — `publication.db` via the data package.
 - **Crossref API** — citation-graph lookups (the only network dependency,
   confined to the data pipeline).

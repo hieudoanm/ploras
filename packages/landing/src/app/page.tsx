@@ -80,7 +80,7 @@ const Home: FC = () => (
 
       <CTA
         title="Follow the research."
-        description="The publication corpus pipeline lives under docs/publication — papers converted to structured Markdown for analysis."
+        description="The publication corpus pipeline lives under packages/data/publication — papers converted to structured Markdown for analysis."
         primary={{ label: 'GitHub', href: GITHUB, external: true }}
         secondary={{ label: 'UCL PLORAS', href: UCL_PLORAS, external: true }}
       />

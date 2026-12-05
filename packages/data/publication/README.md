@@ -1,14 +1,25 @@
 # ploras-publication-data
 
-Builds a citation graph of the PLORAS publication corpus using the Crossref
-API, stored in a local SQLite database (`publication.db`, gitignored).
+The PLORAS publication corpus plus a Crossref citation graph over it,
+stored in a local SQLite database (`publication.db`, gitignored).
 
-## Seeds
+## Corpus
 
-`docs/publication/metadata/publications.csv` — the structured transcription
+`.metadata/publications.csv` — the structured transcription
 of the UCL [Selected publications](https://www.ucl.ac.uk/brain-sciences/ploras/selected-publications)
 page (the page itself blocks direct fetching; the CSV is the canonical local
-copy). Seeds without a DOI are resolved through Crossref bibliographic
+copy, including each work's year).
+
+Corpus files are organised by publication year:
+
+- `pdf/<year>/` — source PDFs (gitignored, regenerable via `make download`)
+- `tei/<year>/` — GROBID TEI XML conversions (committed)
+- `md/<year>/` — Markdown renderings of the TEI (committed)
+
+`download.py` fetches open-access PDFs for every DOI-bearing row in the CSV
+(Unpaywall → OpenAlex → OpenAIRE fallback) into `pdf/<year>/`.
+
+## Citation graph Seeds without a DOI are resolved through Crossref bibliographic
 search (title similarity ≥ 0.72); unresolved seeds are logged and kept as
 `ploras` stub nodes.
 

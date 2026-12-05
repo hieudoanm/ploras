@@ -2,13 +2,14 @@
 
 There is no HTTP/service API. The contracts are the pipeline commands:
 
-## Publication pipeline (`docs/publication`, run via `make`)
+## Publication corpus (`packages/data/publication`, run via `make`)
 
-| Stage | Script | Input → Output |
-| ----- | ------ | -------------- |
-| Download | `00_download_pdf.py` | bibliography → `pdf/` |
-| PDF→TEI  | `01_pdf_tei.py` / `.sh` | `pdf/` → TEI XML |
-| TEI→MD   | `02_tei_md.py` | TEI XML → `md/` |
+| Command | Script | Input → Output |
+| ------- | ------ | -------------- |
+| Download | `download.py` | `.metadata/publications.csv` → `pdf/<year>/` |
+
+The PDF → TEI → Markdown conversion has already been run; outputs are
+committed under `tei/<year>/` and `md/<year>/`.
 
 ## Citation graph (`packages/data/publication`, `make`)
 

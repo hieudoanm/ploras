@@ -1,0 +1,932 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Recovery after stroke: not so proportional after all?</title>
+				<funder ref="#_9Q47v4w">
+					<orgName type="full">Wellcome</orgName>
+				</funder>
+				<funder ref="#_usTHtHX">
+					<orgName type="full">Medical Research Council</orgName>
+				</funder>
+				<funder ref="#_AUgwXy4 #_NfbfqaC">
+					<orgName type="full">unknown</orgName>
+				</funder>
+				<funder ref="#_hA9FBMH">
+					<orgName type="full">Stroke Association</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2018-12-07">December 7, 2018</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author role="corresp">
+							<persName><roleName>Dr</roleName><forename type="first">Thomas</forename><forename type="middle">M H</forename><surname>Hope</surname></persName>
+							<email>t.hope@ucl.ac.uk</email>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Karl</forename><surname>Friston</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff5">
+								<orgName type="department">Institute of Neurology</orgName>
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<addrLine>12 Queen Square</addrLine>
+									<postCode>WC1N 3AR</postCode>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Cathy</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Wellcome Centre for Human Neuroimaging</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Alex</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Institute of Cognitive Neuroscience</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="department" key="dep1">Department of Brain Repair and Rehabilitation</orgName>
+								<orgName type="department" key="dep2">Institute of Neurology</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Pia</forename><surname>Rotshtein</surname></persName>
+							<affiliation key="aff3">
+								<orgName type="department">School of Psychology</orgName>
+								<orgName type="institution">University of Birmingham</orgName>
+								<address>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Howard</forename><surname>Bowman</surname></persName>
+							<affiliation key="aff3">
+								<orgName type="department">School of Psychology</orgName>
+								<orgName type="institution">University of Birmingham</orgName>
+								<address>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff4">
+								<orgName type="department">School of Computing</orgName>
+								<orgName type="institution">University of Kent</orgName>
+								<address>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Recovery after stroke: not so proportional after all?</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date type="published" when="2018-12-07">December 7, 2018</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">584B65232C39B6CB4A828514016025F4</idno>
+					<idno type="DOI">10.1093/brain/awy302</idno>
+					<note type="submission">Received August 6, 2018. Revised October 2, 2018. Accepted October 17, 2018.</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-12-05T22:17+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision"></label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>proportional recovery</term>
+					<term>stroke</term>
+					<term>methods</term>
+					<term>statistics</term>
+					<term>outcomes</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>The proportional recovery rule asserts that most stroke survivors recover a fixed proportion of lost function. To the extent that this is true, recovery from stroke can be predicted accurately from baseline measures of acute post-stroke impairment alone. Reports that baseline scores explain more than 80%, and sometimes more than 90%, of the variance in the patients' recoveries, are rapidly accumulating. Here, we show that these headline effect sizes are likely inflated. The key effects in this literature are typically expressed as, or reducible to, correlation coefficients between baseline scores and recovery (outcome scores minus baseline scores). Using formal analyses and simulations, we show that these correlations will be extreme when outcomes are significantly less variable than baselines, which they often will be in practice regardless of the real relationship between outcomes and baselines. We show that these effect sizes are likely to be over-optimistic in every empirical study that we found that reported enough information for us to make the judgement, and argue that the same is likely to be true in other studies as well. The implication is that recovery after stroke may not be as proportional as recent studies suggest.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Introduction</head><p>Clinicians and researchers have long known stroke patients' initial symptom severity is related to their longer term outcomes <ref type="bibr" target="#b8">(Jongbloed, 1986)</ref>. Recent studies have suggested that this relationship is stronger than previously thought: that most patients recover a fixed proportion of lost function. Studies supporting this 'proportional recovery rule' are rapidly accumulating <ref type="bibr" target="#b19">(Stinear, 2017)</ref>: in five studies since 2015 <ref type="bibr" target="#b1">(Byblow et al., 2015;</ref><ref type="bibr" target="#b4">Feng et al., 2015;</ref><ref type="bibr" target="#b26">Winters et al., 2015;</ref><ref type="bibr" target="#b0">Buch et al., 2016;</ref><ref type="bibr">Stinear et al., 2017)</ref>, researchers used the Fugl-Meyer scale to assess patients' upper limb motor impairment within 2 weeks of stroke onset ('baselines'), and then again either 3 or 6 months post-stroke ('outcomes'). The results were consistent with earlier observations <ref type="bibr" target="#b16">(Prabhakaran et al., 2008;</ref><ref type="bibr" target="#b28">Zarahn et al., 2011)</ref> that most patients recovered $70% of lost function. Taken together, these studies report highly consistent recovery in over 500 patients, across different countries with different approaches to rehabilitation, regardless of the patients' ages at stroke onset, stroke type, sex, or therapy dose <ref type="bibr" target="#b19">(Stinear, 2017)</ref>. And there is increasing evidence that the rule also captures recovery from post-stroke impairments of lower limb function <ref type="bibr" target="#b18">(Smith et al., 2017)</ref>, attention <ref type="bibr" target="#b13">(Marchi et al., 2017;</ref><ref type="bibr" target="#b27">Winters et al., 2017)</ref>, and language <ref type="bibr" target="#b10">(Lazar et al., 2010;</ref><ref type="bibr" target="#b13">Marchi et al., 2017)</ref>, and may even apply generally across cognitive domains <ref type="bibr" target="#b17">(Ramsey et al., 2017)</ref>. Even rats appear to recover proportionally after stroke <ref type="bibr" target="#b7">(Jeffers et al., 2018)</ref>.</p><p>Strikingly, many of these studies report that the baseline scores predict 80-90%, or more, of the variance in empirical recovery. When predicting behavioural responses in humans, these effect sizes are unprecedented. Recently, <ref type="bibr">Winters and colleagues (2015)</ref> reported that recovery predicted from baseline scores explained 94% of the variance in the empirical recovery of 146 stroke patients. Like many related reports <ref type="bibr" target="#b19">(Stinear, 2017)</ref>, this study also reported a group of (n = 65) 'non-fitters', who did not make the predicted recovery. But if non-fitters can be distinguished at the acute stage, as this and other studies suggest <ref type="bibr" target="#b19">(Stinear, 2017)</ref>, the implication is that we can predict most patients' recovery near-perfectly, given baseline scores alone. Stroke researchers are used to thinking of recovery as a complex, multi-factorial process <ref type="bibr" target="#b14">(Nelson et al., 2016)</ref>. If the proportional recovery rule is as powerful as it seems, post-stroke recovery is simpler and more consistent than previously thought.</p><p>In what follows, we argue that the empirical support for proportional recovery is weaker than it seems. These results are typically expressed as, or reducible to, correlations between baselines and recovery (outcomes minus baselines). These analyses pose well known challenges that have been discussed by statisticians for decades <ref type="bibr" target="#b12">(Lord, 1956;</ref><ref type="bibr" target="#b15">Oldham, 1962;</ref><ref type="bibr" target="#b3">Cronbach and Furby, 1970;</ref><ref type="bibr" target="#b6">Hayes, 1988;</ref><ref type="bibr" target="#b23">Tu et al., 2005)</ref>. Much of this discussion is focused on problems induced by measurement noise, and measurement noise was also the focus of the only prior application of that discussion to the proportional recovery rule <ref type="bibr" target="#b9">(Krakauer and Marshall, 2015)</ref>. Here, we argue that empirical studies of proportional recovery after stroke are likely confounded entirely regardless of measurement noise.</p><p>Our argument is that: (i) correlations between baselines and recovery are spurious when they are stronger than correlations between baselines and outcomes; (ii) this is likely when outcomes are less variable than baselines; which (iii) will often happen in practice, whether or not recovery is proportional. This argument follows from a formal analysis of correlations between baselines and recovery, which we introduce below and illustrate with examples. Armed with that analysis, we then re-examine the empirical support for the proportional recovery rule.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>The relationships between baselines, outcomes, and recovery</head><p>For the sake of brevity, we define 'baselines' = X, 'outcomes' = Y, and 'change' (recovery) = Á: i.e. Y À X. The 'correlation between baselines and outcomes' is r(X,Y), and the 'correlation between baselines and change' is r(X,Á). Finally, we define the 'variability ratio' as the ratio of the standard deviation () of Y to the standard deviation of X: Y / X .</p><p>X and Y are construed as lists of scores, with each entry being the performance of a single patient at the specified time point. We assume that higher scores imply better performance, so r(X,Á) will be negative if recovery is proportional (to lost function). One can equally substitute 'lost function' (e.g. maximum score minus actual score), for 'baseline score', but while this makes r(X,Á) positive if recovery is proportional, it is otherwise equivalent.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Strong correlations imply the potential for accurate predictions</head><p>Strong correlations between any two variables typically imply that we can use either variable to predict the other. Out-ofsample predictions should tend toward the least-squares line defined by the original (in-sample) correlation. Some empirical studies use this logic to derive 'predicted recovery' (pÁ) from the least-squares line for r(X,Á), reporting r(pÁ,Á) instead of r(X,Á) <ref type="bibr" target="#b26">(Winters et al., 2015;</ref><ref type="bibr" target="#b13">Marchi et al., 2017)</ref>. Since the magnitudes of r(X,Á) and r(pÁ,Á) are the same by definition (see Fig. <ref type="figure" target="#fig_0">1</ref> and <ref type="url" target="https://academic.oup.com/brainj/article-lookup/doi/10.1093/brainj/awy302#supplementary-data">Supplementary material, proposition  8 in Appendix A</ref>), the preference for either expression over the other is arguably cosmetic.</p><p>Nevertheless, the correlation between predicted and empirical data is a common measure of predictive accuracy: the stronger the correlation, the better the predictions. Very strong correlations are unusual when predicting behavioural performance in humans-both because behaviour itself is complex, and because of measurement noise in behavioural assessment. Once r(pÁ,Á) 4 $0.95, for example <ref type="bibr" target="#b26">(Winters et al., 2015)</ref>, this prognostic problem has seemingly been 'solved' more accurately than many might have thought possible.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>r(X,Á) is spurious when (non-trivially) stronger than r(X,Y)</head><p>Recovery is precisely the difference between baselines and outcomes. When r(X,Á) is strong, implying that we can predict recovery accurately given baselines, it is tempting to assume that we can also predict outcomes equally accurately, by simply adding predicted recovery to baselines. More formally, the assumption is that r(X + pÁ,Y) % r(pÁ,Á). This assumption is wrong.</p><p>In fact, r(X + pÁ,Y) % r(X,Y) (see Fig. <ref type="figure" target="#fig_0">1</ref> and <ref type="url" target="https://academic.oup.com/brainj/article-lookup/doi/10.1093/brainj/awy302#supplementary-data">Supplementary material, proposition 8 in Appendix A</ref>). When recovery is predicted from baselines, the correlation between 'baselines plus predicted recovery' and outcomes, is never stronger than the correlation between baselines and outcomes. When r(X,Á) is (substantially) stronger than r(X,Y), r(X,Á) is 'spurious', because it encourages an over-optimistic impression of how predictable outcomes are, given baselines.</p><p>The canonical example of spurious r(X,Á)</p><p>The canonical example of spurious r(X,Á) is when X and Y are independent random variables with the same variance:</p><p>Y / X % 1 and r(X,Y) % 0, but r(X,Á) % À0.71 <ref type="bibr" target="#b15">(Oldham, 1962)</ref>. This r(X,Á) suggests that we can predict recovery relatively well, but we cannot use 'predicted recovery' to predict outcomes equally well (Fig. <ref type="figure" target="#fig_0">1</ref>). <ref type="bibr" target="#b9">Krakauer and Marshall (2015)</ref> recently argued that this scenario has little relevance to (most) empirical studies of recovery after stroke. This is because: (i) spurious r(X,Á) only emerge here when r(X,Y) is weak; and (ii) empirical r(X,Y) are usually strong, because X and Y are dependent, repeated measurements from the same patients. If spurious r(X,Á) only or mainly emerged when Y / X % 1 and r(X,Y)% 0, they might indeed be irrelevant in practice. Unfortunately, spurious r(X,Á) also emerge in another scenario, which is very common in studies of recovery after stroke.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Spurious r(X,Á) are likely when p Y /p X is small</head><p>For any X and Y, it can be shown that:</p><formula xml:id="formula_0">rðX; ÁÞ ¼ Y :rðX; YÞ À X ffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffi ffi 2 Y þ 2 X À 2: X : Y :rðX; YÞ q<label>ð1Þ</label></formula><p>A formal proof of Equation 1 is provided in the <ref type="url" target="https://academic.oup.com/brainj/article-lookup/doi/10.1093/brainj/awy302#supplementary-data">Supplementary material, Appendix A</ref> [proposition 4 and theorem 1; also see <ref type="bibr" target="#b15">(Oldham, 1962)</ref>]; its consequence is that r(X,Á) is a function of r(X,Y) and Y / X . To illustrate that function, we performed a series of simulations (<ref type="url" target="https://academic.oup.com/brainj/article-lookup/doi/10.1093/brainj/awy302#supplementary-data">Supplementary   material, Appendix B</ref>) in which r(X,Y) and Y / X were varied independently. Figure <ref type="figure">2</ref> illustrates the results: a surface relating r(X,Á) to r(X,Y) and Y / X . Figure <ref type="figure" target="#fig_1">3</ref> shows example recovery data at six points of interest on that surface.</p><p>Point A corresponds to the canonical example of spurious r(X,Á), introduced in the last section: i.e. Y / X % 1 and r(X,Y) % 0, but r(X,Á) % À0.71 (Fig. <ref type="figure" target="#fig_1">3A</ref>). At Point B, Y / X % 1 and r(X,Y) is strong, so recovery is approximately constant (Fig. <ref type="figure" target="#fig_1">3B</ref>) and r(X,Á) % 0, consistent with the view that strong r(X,Y) curtail spurious r(X,Á) <ref type="bibr" target="#b9">(Krakauer and Marshall, 2015)</ref>. However, the situation is more complex when Y / X is more skewed.</p><p>When Y / X is large, Y contributes more variance to Y À X (Á), and r(X,Á) % r(X,Y); this is Regime 1. Points C and D illustrate the convergence (Fig. <ref type="figure" target="#fig_1">3C</ref> and <ref type="figure">D</ref>). By contrast, when Y / X is small, X contributes more variance to Y À X, and r(X,Á) % r(X, ÀX): i.e. À1 (<ref type="url" target="https://academic.oup.com/brainj/article-lookup/doi/10.1093/brainj/awy302#supplementary-data">Supplementary  material, Appendix A,</ref> theorem 2); this is Regime 2, where the confound emerges. Point E, near Regime 2, corresponds to data in which all patients recover proportionally (Á = 70% of lost function; Fig. <ref type="figure">2E</ref>). Here, Y / X is already small enough (0.3) to be dangerous: after randomly shuffling Y, r(X,Y) % 0, but r(X,Á) is almost unaffected (Point F, and Fig. <ref type="figure" target="#fig_1">3F</ref>). In other words, if even the proportional recovery rule is approximately right, empirical data may enter territory, on the surface in Fig. <ref type="figure">2</ref>, where over-optimistic r(X,Á) are likely.</p><p>p Y /p X may be small, whether or not recovery is proportional Proportional recovery implies small Y / X , but small Y / X does not imply proportional recovery; for example, Recovery after stroke BRAIN 2019: 142; 15-22 | 17</p><p>constant recovery with ceiling effects will produce the same result. To illustrate this, we ran 1000 simulations in which: (i) 1000 baseline scores are drawn randomly with uniform probability from the range 0-65 (i.e. impaired on the 66point Fugl-Meyer upper-extremity scale); (ii) outcome scores were calculated as the baseline scores plus half the scale's range (33); and (iii) outcome scores greater than 66 were set to 66 (i.e. a hard ceiling). Mean r(X,Y) and r(X,Á) were calculated both before and after shuffling the outcomes data for each simulation. After shuffling, r(X,Y) % 0 and r(X,Á) = À0.88: ceiling effects make Y / X small enough to encourage spurious r(X,Á). And just as importantly, before shuffling, r(X,Y) = 0.89 and r(X,Á) = À0.90: even when r(X,Á) is not spurious [because r(X,Y) is similarly strong], we cannot conclude that recovery is really proportional.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Re-examining the empirical literature on proportional recovery</head><p>The relationships between r(X,Y), r(X,Á) and Y / X merit a re-examination of the empirical support for the proportional recovery rule. In the only study we found, which reports individuals' behavioural data, <ref type="bibr">Zarahn and colleagues (2011)</ref> consider 30 patients' recoveries from hemiparesis after stroke. Across the whole sample, r(X,Y) = 0.80 and r(X,Á) = À0.49; after removing seven non-fitters: r(X,Y) = 0.75 and r(X,Á) = À0.95. Removing the non-fitters increases the apparent predictability of recovery but reduces the predictability of outcomes (and reduces Y / X from 0.88 to 0.36). Notably, the residuals for both correlations are identical (Fig. <ref type="figure" target="#fig_2">4</ref>), and in fact this is always true (<ref type="url" target="https://academic.oup.com/brainj/article-lookup/doi/10.1093/brainj/awy302#supplementary-data">Supplementary material, proposition 9 in  Appendix A,</ref>). r(X,Á) has the same errors as r(X,Y), but a larger effect size: r(X,Á) is over-optimistic.</p><p>We can also use Equation <ref type="formula" target="#formula_0">1</ref>to reinterpret studies that do not report individual patient data. One example is the first study to report proportional recovery from aphasia after stroke <ref type="bibr" target="#b10">(Lazar et al., 2010)</ref>. Here, r(X,Á) % À0.9 and Y / X % 0.48; Equation 1 implies that r(X,Y) was either $0.78 or zero. Similarly, in the recent study of proportional recovery in rats <ref type="bibr" target="#b7">(Jeffers et al., 2018)</ref>, Y / X % 0.8, and r(X,Á) % À0.71; by Equation 1 r(X,Y) was either much stronger (40.95) or considerably weaker ($0.29) than r(X,Á). In both cases, r(X,Á) tells us less than expected about how predictable outcomes really were, given baselines.</p><p>Several recent studies report interquartile ranges, rather than standard deviations, for their fitter patients' baselines and outcomes. Accepting some room for error, we can also estimate Y / X from those interquartile ranges. In one case <ref type="bibr" target="#b26">(Winters et al., 2015)</ref>, r(X,Á) = À0.97 and Y / X = 0.158, while in another <ref type="bibr" target="#b25">(Veerbeek et al., 2018)</ref>, Y / X = 0.438 and r(X,Á) % À0.88. In both cases, Equation 1 implies that r(X,Á) would be at least as strong as that reported, regardless of r(X,Y): these reported r(X,Á) do not tell us how predictable outcomes actually were, given baseline scores.</p><p>Many studies in this literature only relate baselines to recovery through multivariable models <ref type="bibr" target="#b0">(Buch et al., 2016;</ref><ref type="bibr" target="#b13">Marchi et al., 2017;</ref><ref type="bibr" target="#b27">Winters et al., 2017)</ref>; in these studies, we cannot demonstrate confounds directly with Equation 1. Nevertheless, these studies are also probably confounded, because any inflation in one variable's effect size will inflate the multivariable model's effect size as well. As discussed in the previous section, empirical studies of recovery after stroke should tend to encourage small Y / X , whether or not recovery is proportional. Consequently, the null hypothesis will rarely be that r(X,Á) % 0. For example, in the only multivariable modelling study, which reports IQRs for its fitter-patients' baselines and outcomes <ref type="bibr">(Stinear et al., 2017)</ref>, Y / X % 0.48, which implies that the weakest r(X,Á) was À0.88, for any positive value of r(X,Y).</p><p>Finally, while r(X,Á) can be misleading if it is extreme relative to r(X,Y), the reverse is also true. One study in this literature, which uses outcomes as the dependent variable rather than recovery <ref type="bibr" target="#b4">(Feng et al., 2015)</ref>, reports that r(X,Y) % 0.8 and Y / X = 1.2 in their 'combined' group of 76 patients. By Equation 1, r(X,Á) = À0.05: i.e. recovery</p><p>Figure <ref type="figure">2</ref> The relationship between r(X,Y), r(X,Á) and p Y /p X . Note that the x-axis is log-transformed to ensure symmetry around 1; when X and Y are equally variable, log( Y / X ) = 0. <ref type="url" target="https://academic.oup.com/brainj/article-lookup/doi/10.1093/brainj/awy302#supplementary-data">Supplementary material, proposition 7 in Appendix A,</ref> provides a justification for unambiguously using a ratio of standard deviations in this figure, rather than Y and X as separate axes. The two major regimes of Equation 1 are also marked in red. In Regime 1, Y is more variable than X, so contributes more variance to Á, and r(X,Á) % r(X,Y). In Regime 2, X is more variable than Y, so X contributes more variance to Á, and r(X,Á) % r(X,ÀX) (i.e. À1). The transition between the two regimes, when the variability ratio is not dramatically skewed either way, also allows for spurious r(X,Á). For the purposes of illustration, the figure also highlights six points of interest on the surface, marked A-F; examples of simulated recovery data corresponding to these points are provided in Fig. <ref type="figure" target="#fig_1">3</ref>.</p><p>was uncorrelated with baseline scores. These authors only reported proportional recovery in a subsample of their patients (but not the information we need to re-examine that claim), but their full sample seems better described by constant recovery (as in Fig. <ref type="figure" target="#fig_1">3B</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>The proportional recovery rule is striking because it implies that recovery is simple and consistent across patients (nonfitters notwithstanding), and because that implication appears to be justified by strong empirical results <ref type="bibr" target="#b19">(Stinear, 2017)</ref>. We contend that the empirical support for the rule is weaker than it seems.</p><p>In summary, our argument is that r(X,Á) is spurious when stronger than r(X,Y), and that the conditions that encourage spurious r(X,Á) will be common in empirical studies of recovery after stroke, whether or not recovery is really proportional. Many empirical r(X,Á) in this literature appear to be spurious in this sense. And in any case, strong r(X,Á) are insufficient evidence for proportional recovery even if they are not spurious [because r(X,Y) is similarly strong].</p><p>The only previous discussion of the risk of spurious r(X,Á), in analyses of recovery after stroke (Krakauer and ], yet r(X,Á) is relatively strong; this is the canonical example of mathematical coupling, first introduced by <ref type="bibr" target="#b15">Oldham (1962)</ref>. (B) Recovery is constant with minimal noise, so baselines and outcomes are equally variable ( Y / X % 1) and recovery is unrelated to baseline scores (r(X, Á) % 0). (C and D) Outcomes are more variable than baselines ( Y / X % 5), and r(X,Á) converges to r(X,Y). (E) Recovery is 70% of lost function, so outcomes are less variable than baselines ( Y / X % 0.3); even with shuffled outcomes data (F) baselines and recovery still appear to be strongly correlated.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Recovery after stroke</head><p>Marshall, 2015), concluded that this risk is small provided the tools used to measure post-stroke impairment are reliable: i.e. so long as measurement noise is minimal. Crucially, our analysis applies entirely regardless of measurement noise. We contend that the risk of spurious r(X,Á) is significant, if there are ceiling effects on the scale used to measure post-stroke impairment, and if most patients improve between baseline and subsequent assessments. These criteria will usually be met in practice, because every practical measurement of post-stroke impairment employs a finite scale, and because non-fitters, who do not make the predicted recovery, are removed prior to calculating r(X,Á).</p><p>We are not suggesting that there is anything wrong with the practice of distinguishing fitters from non-fitters. Indeed, our results prove that this work may be valid regardless of our other concerns. Non-fitters do not recover as predicted; by definition, they contribute the largest, negative residuals to r(X,Á). Since the residuals for r(X,Y) and r(X,Á) are identical (Fig. <ref type="figure" target="#fig_2">4</ref> and <ref type="url" target="https://academic.oup.com/brainj/article-lookup/doi/10.1093/brainj/awy302#supplementary-data">Supplementary material, proposition 9  in Appendix A</ref>), the same patients will be placed in the same subgroups regardless of which correlation is used, and biomarkers that distinguish those subgroups at the acute stage [i.e. avoid the circularity of relying on observed recovery <ref type="bibr" target="#b19">(Stinear, 2017)</ref>], will be equally accurate regardless of our other concerns. However, extreme r(X,Á) for patients classified as fitters, will naturally encourage the assumption that those fitters' outcomes are largely determined by initial symptom severity. If this assumption is true, therapeutic interventions must be largely ineffective (or at least redundant) for these patients. Our analysis suggests that this assumption is wrong.</p><p>Nevertheless, we are not claiming that the proportional recovery rule is wrong. Our analysis suggests that empirical studies to date do not demonstrate that the rule holds, or how well, but we could only confirm that r(X,Á) was overoptimistic in one study, which reported individual patient data. And while we have also shown that extreme r(X,Á) and r(X,Y) can result from non-proportional (constant) recovery, this is simply one plausible alternative hypothesis about how patients recover.</p><p>Quite how to interpret empirical recovery with confidence in this domain remains an open question: we have articulated a problem here, hoping that recognition of the problem will motivate work to solve it. But we can make some recommendations for future studies in the field.</p><p>First, these studies should report r(X,Á), r(X,Y), and Y / X , for those patients deemed to recover proportionally. Despite our concerns about r(X,Á), we do learn something when r(X,Y) is strong, but r(X,Á) is weak, as in Feng and colleagues' (2015) results discussed above, which appeared to be better explained by constant recovery than by proportional recovery.</p><p>Second, future studies should consider explicitly testing the hypothesis that recovery depends on baseline scores <ref type="bibr" target="#b15">(Oldham, 1962;</ref><ref type="bibr" target="#b6">Hayes, 1988;</ref><ref type="bibr" target="#b23">Tu et al., 2005;</ref><ref type="bibr" target="#b24">Tu and Gilthorpe, 2007;</ref><ref type="bibr" target="#b2">Chiolero et al., 2013)</ref>. These tests sensibly acknowledge that the null hypothesis is rarely r(X,Á) % 0 in these analyses. However, they do not address the proper measurement and interpretation of effect sizes, which is our primary concern here; somewhat paradoxically, this means that they may be less useful in larger samples than in smaller samples <ref type="bibr" target="#b5">(Friston, 2012;</ref><ref type="bibr" target="#b11">Lorca-Puls et al., 2018)</ref>.</p><p>Those hypothesis tests will also all be confounded by ceiling effects. We recommend that future studies should measure the impact of such effects, perhaps by reporting the shapes of the distributions of X and Y (greater asymmetry implying more prominent ceiling effects). Future studies should also attempt to minimize ceiling effects. One approach might be to remove patients whose outcomes are at ceiling: though certainly inefficient, this does at least remove the spurious r(X,Á) in our simulations of constant recovery (see above). However, it may be difficult to determine which patients to remove in practice; the Fugl-Meyer scale, for example, imposes item-level ceiling effects, which could distort Y / X well below the maximum score. A better, though also more complex alternative, may be to use assessment tools expressly designed to minimize ceiling effects, or to add such tools to those currently in use.</p><p>More generally, we may need to replace correlations with alternative methods, which can provide less ambiguous evidence for the proportional recovery rule. One principled alternative might use Bayesian model comparison to adjudicate between different forward or generative models of the data at hand: i.e. using the empirical data to quantify evidence for or against competing hypotheses about the nature of recovery, which may or may not be conserved across patients. We hope that this paper will encourage work to develop such methods, delivering better evidence for (or against) the proportional recovery rule.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Figure 1 A</head><label>1</label><figDesc>Figure 1 A canonical example of spurious r(X, Á). Baselines scores are uncorrelated with outcomes (A), but baseline scores appear to be strongly correlated with recovery (B). That correlation can be used to derive predicted recovery, which is strongly correlated with empirical recovery (C), but predicted outcomes, derived from that predicted recovery, are still uncorrelated with empirical outcomes (D).</figDesc><graphic coords="3,111.06,59.81,399.30,215.49" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Figure 3</head><label>3</label><figDesc>Figure3Exemplar points on the surface in Fig.2. Simulated recovery data, corresponding to the points A-F marked on the surface in Fig.1. (A) Baselines and outcomes are entirely independent [r(X,Y) = 0], yet r(X,Á) is relatively strong; this is the canonical example of mathematical coupling, first introduced by<ref type="bibr" target="#b15">Oldham (1962)</ref>. (B) Recovery is constant with minimal noise, so baselines and outcomes are equally variable ( Y / X % 1) and recovery is unrelated to baseline scores (r(X, Á) % 0). (C and D) Outcomes are more variable than baselines ( Y / X % 5), and r(X,Á) converges to r(X,Y). (E) Recovery is 70% of lost function, so outcomes are less variable than baselines ( Y / X % 0.3); even with shuffled outcomes data (F) baselines and recovery still appear to be strongly correlated.</figDesc><graphic coords="5,129.09,59.81,363.30,414.26" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Figure 4</head><label>4</label><figDesc>Figure 4 r(X,Y) and r(X,Á) have the same residuals. Left: Least squares linear fits for analyses relating baselines to (top) outcomes and (bottom) recovery, using the fitters' data reported by Zarahn et al. (2011). Middle: Plots of residuals relative to each least squares line, against the fitted values in each case. Right: A scatter plot of the residuals from the model relating baselines to change, against the residuals from the model relating baselines to outcomes: the two sets of residuals are the same.</figDesc><graphic coords="6,61.74,414.31,480.92,264.02" type="bitmap" /></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" n="16" xml:id="foot_0"><p>| BRAIN 2019: 142; 15-22 T. M. H. Hope et al.</p></note>
+		</body>
+		<back>
+
+			<div type="funding">
+<div><head>Funding</head><p>This study was supported by the <rs type="funder">Medical Research Council</rs> (<rs type="grantNumber">MR/M023672/1</rs>), <rs type="funder">Wellcome</rs> (<rs type="grantNumber">091593/Z/10/Z</rs> and <rs type="grantNumber">205103/ Z/16/Z</rs>), and the <rs type="funder">Stroke Association</rs> (<rs type="grantNumber">TSA PDF 2017/02</rs>; <rs type="grantNumber">TSA 2014/02</rs>).</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_usTHtHX">
+					<idno type="grant-number">MR/M023672/1</idno>
+				</org>
+				<org type="funding" xml:id="_9Q47v4w">
+					<idno type="grant-number">091593/Z/10/Z</idno>
+				</org>
+				<org type="funding" xml:id="_hA9FBMH">
+					<idno type="grant-number">205103/ Z/16/Z</idno>
+				</org>
+				<org type="funding" xml:id="_AUgwXy4">
+					<idno type="grant-number">TSA PDF 2017/02</idno>
+				</org>
+				<org type="funding" xml:id="_NfbfqaC">
+					<idno type="grant-number">TSA 2014/02</idno>
+				</org>
+			</listOrg>
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Competing interests</head><p>The authors report no competing interests.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Supplementary material</head><p><ref type="url" target="https://academic.oup.com/brainj/article-lookup/doi/10.1093/brainj/awy302#supplementary-data">Supplementary material</ref> is available at Brain online.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Predicting motor improvement after stroke with clinical assessment and diffusion tensor imaging</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">R</forename><surname>Buch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Rizk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Nicolo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">G</forename><surname>Cohen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Schnider</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">G</forename><surname>Guggisberg</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurology</title>
+		<imprint>
+			<biblScope unit="volume">86</biblScope>
+			<biblScope unit="page" from="1924" to="1925" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Proportional recovery after stroke depends on corticomotor integrity</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">D</forename><surname>Byblow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Stinear</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Barber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Petoe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Ackerley</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Ann Neurol</title>
+		<imprint>
+			<biblScope unit="volume">78</biblScope>
+			<biblScope unit="page" from="848" to="859" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Assessing the relationship between the baseline value of a continuous variable and subsequent change over time</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Chiolero</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Paradis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Rich</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Hanley</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front Public Health</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page">29</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">How we should measure&quot; change&quot;: or should we?</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">J</forename><surname>Cronbach</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Furby</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychol Bull</title>
+		<imprint>
+			<biblScope unit="volume">74</biblScope>
+			<biblScope unit="page">68</biblScope>
+			<date type="published" when="1970">1970</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Corticospinal tract lesion load: an imaging biomarker for stroke motor outcomes</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Feng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">Y</forename><surname>Chhatbar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Doughty</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Landsittel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V-A</forename><surname>Lioutas</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Ann Neurol</title>
+		<imprint>
+			<biblScope unit="volume">78</biblScope>
+			<biblScope unit="page" from="860" to="870" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Ten ironic rules for non-statistical reviewers</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Friston</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">61</biblScope>
+			<biblScope unit="page" from="1300" to="1310" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Methods for assessing whether change depends on initial value</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Hayes</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Stat Med</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="915" to="927" />
+			<date type="published" when="1988">1988</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Does stroke rehabilitation really matter? part a: Proportional stroke recovery in the rat</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Jeffers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Karthikeyan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Corbett</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurorehabil Neural Repair</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="3" to="6" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Prediction of function after stroke: a critical review</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Jongbloed</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Stroke</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="765" to="776" />
+			<date type="published" when="1986">1986</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">The proportional recovery rule for stroke revisited</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Krakauer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">S</forename><surname>Marshall</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Ann Neurol</title>
+		<imprint>
+			<biblScope unit="volume">78</biblScope>
+			<biblScope unit="page" from="845" to="847" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Improvement in aphasia scores after stroke is well predicted by initial severity</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Lazar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Minzer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Antoniello</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Festa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Krakauer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">S</forename><surname>Marshall</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Stroke</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="page" from="1485" to="1488" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">The impact of sample size on the reproducibility of voxel-based lesion-deficit mappings</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Lorca-Puls</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gajardo-Vidal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>White</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Seghier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Leff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Green</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychologia</title>
+		<imprint>
+			<biblScope unit="volume">115</biblScope>
+			<biblScope unit="page" from="101" to="111" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">The measurement of growth</title>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">M</forename><surname>Lord</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">ETS Res Bull Ser</title>
+		<imprint>
+			<biblScope unit="volume">1956</biblScope>
+			<biblScope unit="page">22</biblScope>
+			<date type="published" when="1956">1956</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Principles of proportional recovery after stroke generalize to neglect and aphasia</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">A</forename><surname>Marchi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Ptak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Di</forename><surname>Pietro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Schnider</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Guggisberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">G</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Eur J Neurol</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="1084" to="1087" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">What makes stroke rehabilitation patients complex? Clinician perspectives and the role of discharge pressure</title>
+		<author>
+			<persName><forename type="first">Mla</forename><surname>Nelson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Hanna</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Hall</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Calvert</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Comorb</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page" from="35" to="41" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">A note on the analysis of repeated measurements of the same subjects</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">D</forename><surname>Oldham</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Chronic Dis</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="969" to="977" />
+			<date type="published" when="1962">1962</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Inter-individual variability in the capacity for motor recovery after ischemic stroke</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Prabhakaran</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Zarahn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Riley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Speizer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">Y</forename><surname>Chong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Lazar</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurorehabil Neural Repair</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="67" to="71" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Behavioural clusters and predictors of performance during recovery from stroke</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">E</forename><surname>Ramsey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Siegel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">E</forename><surname>Lang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Strube</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">L</forename><surname>Shulman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Corbetta</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat Hum Behav</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page">38</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Proportional recovery from lower limb motor impairment after stroke</title>
+		<author>
+			<persName><forename type="first">M-C</forename><surname>Smith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">D</forename><surname>Byblow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Barber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Stinear</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Stroke</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="page" from="1400" to="1403" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Prediction of motor recovery after stroke: advances in biomarkers</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Stinear</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Lancet Neurol</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page" from="826" to="836" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Proportional motor recovery after stroke. implications for trial design</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Stinear</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">D</forename><surname>Byblow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Ackerley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M-C</forename><surname>Smith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">M</forename><surname>Borges</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Barber</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Stroke</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="page" from="795" to="798" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">proportional motor recovery after stroke: implications for trial design</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Stinear</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">D</forename><surname>Byblow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Ackerley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Smith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">M</forename><surname>Borges</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Barber</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Stroke</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="page" from="795" to="798" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<monogr>
+		<title level="m" type="main">Recovery after stroke BRAIN</title>
+		<idno>142; 15-22 | 21</idno>
+		<imprint>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">The relationship between baseline value and its change: problems in categorization and the proposal of a new method</title>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">K</forename><surname>Tu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Baelum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Gilthorpe</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Eur J Oral Sci</title>
+		<imprint>
+			<biblScope unit="volume">113</biblScope>
+			<biblScope unit="page" from="279" to="288" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Revisiting the relation between change and initial value: a review and evaluation</title>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">K</forename><surname>Tu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Gilthorpe</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Stat Med</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="443" to="457" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Is the proportional recovery rule applicable to the lower limb after a first-ever ischemic stroke?</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Veerbeek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Winters</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Eeh</forename><surname>Van Wegen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Kwakkel</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS One</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page">189279</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Generalizability of the proportional recovery model for the upper extremity after an ischemic stroke</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Winters</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Eeh</forename><surname>Wegen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Daffertshofer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Kwakkel</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurorehabil Neural Repair</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page" from="614" to="622" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Generalizability of the maximum proportional recovery rule to visuospatial neglect early poststroke</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Winters</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Wegen</forename><surname>Eehv</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Daffertshofer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Kwakkel</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurorehabil Neural Repair</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="334" to="342" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Prediction of motor recovery using initial impairment and fMRI 48 h poststroke</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Zarahn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Alon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">L</forename><surname>Ryan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Lazar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M-S</forename><surname>Vry</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Weiller</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cereb Cortex</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page" from="2712" to="2721" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

@@ -11,8 +11,9 @@ Stroke).
 
 | Path                  | What it is                                                        |
 | --------------------- | ----------------------------------------------------------------- |
-| `docs/publication/`   | PDF → TEI → Markdown pipeline for the PLORAS publication corpus   |
-| `packages/landing/`   | Next.js static-export site → GitHub Pages (`/ploras`)             |
+| `packages/data/publication/` | Publication corpus (PDF/TEI/Markdown by year) + Crossref citation graph |
+| `packages/pipelines/`        | Model pipelines (python/rust) + OpenNeuro ds004884 data manifest  |
+| `packages/landing/`          | Next.js static-export site → GitHub Pages (`/ploras`)             |
 | `assets/`             | Canonical branding SVG sources + sync scripts                    |
 
 ## Commands

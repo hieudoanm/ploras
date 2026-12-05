@@ -30,4 +30,4 @@ roadmap
 
 | Document                                     | Covers                                                       |
 | -------------------------------------------- | ------------------------------------------------------------ |
-| [`publication/`](publication/)               | PDF → TEI → Markdown corpus pipeline (own README + Makefile) |
+| [`publication/`](publication/)               | publication corpus (PDF/TEI/Markdown by year) + citation graph |

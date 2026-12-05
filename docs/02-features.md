@@ -1,12 +1,12 @@
 # 02 — Features
 
-## Publication corpus pipeline (`docs/publication`)
+## Publication corpus (`packages/data/publication`)
 
-- `00_download_pdf.py` — fetch publication PDFs.
-- `01_pdf_tei.py` / `.sh` — PDF → TEI XML conversion.
-- `02_tei_md.py` — TEI → Markdown.
-- `md/`, `metadata/`, `pdf/` — pipeline working directories; `Makefile`
-  orchestrates the stages.
+- `download.py` — fetch open-access PDFs (Unpaywall → OpenAlex → OpenAIRE)
+  into `pdf/<year>/`.
+- `pdf/<year>/`, `tei/<year>/`, `md/<year>/` — committed corpus outputs,
+  organised by publication year from `.metadata/publications.csv`.
+- `.metadata/` — seed bibliography (`publications.csv`) + inventory docs.
 
 ## Citation graph (`packages/data/publication`)
 

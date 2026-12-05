@@ -1,7 +1,7 @@
 [project]
 name = "ploras-publication-data"
 version = "0.1.0"
-description = "Build a citation graph of the PLORAS publication corpus via the Crossref API, stored in SQLite"
+description = "PLORAS publication corpus (PDF/TEI/Markdown by year) + Crossref citation graph → SQLite"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = []

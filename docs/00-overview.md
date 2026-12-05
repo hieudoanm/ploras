@@ -13,11 +13,11 @@ Product vision and scope for `ploras`.
 - **Surfaces (current):**
   - `packages/landing` — Next.js static-export placeholder site →
     GitHub Pages (`/ploras`).
-  - `docs/publication` — academic PDF → TEI → Markdown corpus pipeline
-    (Python/`uv` project with its own Makefile).
   - `packages/data/publication` — `ploras-publication-data`, a `uv`
-    project building a Crossref citation graph of the corpus into
-    `publication.db` (SQLite).
+    project holding the PLORAS publication corpus (PDF/TEI/Markdown by
+    year) and a Crossref citation graph (`publication.db`, SQLite).
+  - `packages/pipelines` — model-development pipelines (`python`, `rust`)
+    plus the OpenNeuro ds004884 data manifest + download script.
 - **Scope boundary:** **early scaffold — product direction is under
   exploration.** No modelling, no user accounts, no backend; keep all
   copy honest about the stage.

@@ -2,12 +2,12 @@
 
 For every publication with a DOI, resolves a PDF link via Unpaywall
 (https://unpaywall.org), falling back to OpenAlex (https://openalex.org) and
-OpenAIRE (https://graph.openaire.eu), then saves it in ``01-pdf/`` using the
+OpenAIRE (https://graph.openaire.eu), then saves it in ``pdf/`` using the
 publication title as the filename (``": "`` becomes ``" - "``). Publications
 that could not be downloaded are listed at the end.
 
 Usage:
-    uv run 00_download_pdf.py
+    uv run download.py
 """
 
 import csv
@@ -19,8 +19,8 @@ import urllib.request
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).parent
-CSV_PATH = SCRIPT_DIR / "00-publications" / "publications.csv"
-PDF_DIR = SCRIPT_DIR / "01-pdf"
+CSV_PATH = SCRIPT_DIR / ".metadata" / "publications.csv"
+PDF_DIR = SCRIPT_DIR / "pdf"
 UNPAYWALL_URL = "https://api.unpaywall.org/v2/{doi}?email={email}"
 OPENALEX_URL = "https://api.openalex.org/works/{doi}"
 OPENAIRE_URL = "https://api.openaire.eu/graph/v4/research-products?filter=ids.doi:{doi}"
@@ -141,8 +141,9 @@ def publications():
             doi = (row.get("doi") or "").strip()
             title = (row.get("title") or "").strip()
             link = (row.get("doi_link") or "").strip()
+            year = (row.get("year") or "").strip() or "unknown"
             if doi and title:
-                yield doi, title, link
+                yield doi, title, link, year
 
 
 def main():
@@ -153,7 +154,11 @@ def main():
     entries = list(publications())
     log(f"Found {len(entries)} publication(s) with a DOI")
 
-    todo = [(doi, title, link) for doi, title, link in entries if not (PDF_DIR / pdf_name(title)).exists()]
+    todo = [
+        (doi, title, link, year)
+        for doi, title, link, year in entries
+        if not (PDF_DIR / year / pdf_name(title)).exists()
+    ]
     skipped = len(entries) - len(todo)
     log(f"{skipped} already downloaded, {len(todo)} to process")
     if not todo:
@@ -164,7 +169,7 @@ def main():
     saved = 0
     failed = 0
     failures = []
-    for index, (doi, title, link) in enumerate(todo, start=1):
+    for index, (doi, title, link, year) in enumerate(todo, start=1):
         doi_link = link or f"https://doi.org/{doi}"
         log(f"[{index}/{total}] resolving DOI {doi}")
 
@@ -175,7 +180,8 @@ def main():
         except (urllib.error.URLError, ValueError, OSError) as exc:
             log(f"[{index}/{total}] Unpaywall query failed: {exc}")
 
-        destination = PDF_DIR / pdf_name(title)
+        destination = PDF_DIR / year / pdf_name(title)
+        destination.parent.mkdir(parents=True, exist_ok=True)
         data, last_error = try_download(candidates)
 
         if data is None:
