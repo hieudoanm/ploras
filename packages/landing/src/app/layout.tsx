@@ -13,10 +13,10 @@ const GITHUB = 'https://github.com/hieudoanm/ploras';
 const BASE = process.env.NODE_ENV === 'production' ? '/ploras' : '';
 const LOGO =
   process.env.NODE_ENV === 'production' ? '/ploras/logo.svg' : '/logo.svg';
+
 const NAV_LINKS = [
   { label: 'Blog', href: '/blog/' },
   { label: 'Graph', href: '/graph/' },
-  { label: 'GitHub', href: GITHUB },
 ];
 
 const SITE_URL = 'https://hieudoanm.github.io/ploras';
