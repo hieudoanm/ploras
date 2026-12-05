@@ -50,6 +50,11 @@ const PostPage: FC<PostPageProps> = async ({ params }) => {
               <time>{formatPostDate(post.date)}</time>
             </>
           )}
+          <span aria-hidden="true">·</span>
+          <span>
+            {post.wordCount.toLocaleString('en-US')} words ·{' '}
+            {Math.max(1, Math.round(post.wordCount / 200))} min read
+          </span>
         </div>
         <header className="mx-auto w-full max-w-3xl px-5 pb-6">
           <h1 className="text-2xl font-bold">{post.title}</h1>
@@ -71,10 +76,11 @@ const PostPage: FC<PostPageProps> = async ({ params }) => {
           )}
         </header>
       </div>
-      <article className="prose mx-auto w-full max-w-3xl px-5 py-12 sm:px-8">
-        <div dangerouslySetInnerHTML={{ __html: post.html }} />
+      <div className="mx-auto grid w-full max-w-5xl gap-10 px-5 py-12 sm:px-8 lg:grid-cols-[minmax(0,1fr)_16rem]">
         {post.toc.length > 0 && (
-          <nav aria-label="On this page" className="not-prose mt-12">
+          <nav
+            aria-label="On this page"
+            className="not-prose order-first lg:col-start-2 lg:row-start-1 lg:self-start lg:sticky lg:top-24">
             <h2 className="text-base-content/80 mb-3 text-sm font-semibold tracking-wider uppercase">
               On this page
             </h2>
@@ -91,7 +97,10 @@ const PostPage: FC<PostPageProps> = async ({ params }) => {
             </ul>
           </nav>
         )}
-      </article>
+        <article className="prose order-last w-full max-w-3xl lg:col-start-1 lg:row-start-1">
+          <div dangerouslySetInnerHTML={{ __html: post.html }} />
+        </article>
+      </div>
     </>
   );
 };

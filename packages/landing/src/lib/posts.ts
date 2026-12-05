@@ -29,6 +29,8 @@ export interface Post {
   html: string;
   /** h2+ headings for the "On this page" TOC */
   toc: PostHeading[];
+  /** Word count of the rendered body text */
+  wordCount: number;
 }
 
 interface Frontmatter {
@@ -134,6 +136,14 @@ const extractToc = (html: string): PostHeading[] => {
   return toc;
 };
 
+const countWords = (html: string): number => {
+  const text = html
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&[a-z]+;/g, ' ')
+    .trim();
+  return text ? text.split(/\s+/).length : 0;
+};
+
 interface PostEntry extends Post {
   order: number;
 }
@@ -158,6 +168,7 @@ export const getPosts = (): Post[] => {
         order: fm.order,
         html,
         toc: extractToc(html),
+        wordCount: countWords(html),
       };
     });
   entries.sort((a, b) => a.order - b.order || a.slug.localeCompare(b.slug));
