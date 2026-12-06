@@ -118,9 +118,7 @@ def subject_features(masks: dict[str, Path]) -> dict[str, float]:
         return {}
 
     per_variant = {
-        key: feats
-        for key, path in masks.items()
-        if (feats := mask_features(path))
+        key: feats for key, path in masks.items() if (feats := mask_features(path))
     }
     if not per_variant:
         return {}

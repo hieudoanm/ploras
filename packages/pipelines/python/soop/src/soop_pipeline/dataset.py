@@ -47,7 +47,9 @@ def mask_variant(path: Path) -> str:
     return "all"
 
 
-def find_lesion_masks(root: str | os.PathLike | None = None) -> dict[str, dict[str, Path]]:
+def find_lesion_masks(
+    root: str | os.PathLike | None = None,
+) -> dict[str, dict[str, Path]]:
     """Map ``sub-XXXX`` -> {variant: mask path}.
 
     Variants: ``all`` (union ``desc-lesion_mask``), ``acute``

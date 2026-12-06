@@ -17,23 +17,63 @@ def cmd_features(args: argparse.Namespace) -> None:
     print(f"columns: {', '.join(table.columns)}")
 
 
-
 def cmd_train(args: argparse.Namespace) -> None:
     table = features.build_feature_table(args.dataset)
     print(f"usable subjects: {len(table)}")
     print(model.dummy_baselines(table))
 
-    reg = model.regression_cv(table)
+    result = model.fit_final_models(table)
+    reg = result["regression_cv"]
+    clf = result["classification_cv"]
     for name, res in reg.items():
         print(f"nihss ~ {name}: MAE={res['mae']:.2f} R2={res['r2']:.3f}")
 
-    clf = model.classification_cv(table)
     for name, res in clf.items():
         print(
             f"gs_rankin ~ {name}: acc={res['accuracy']:.3f} "
             f"bal_acc={res['balanced_accuracy']:.3f} f1={res['f1_macro']:.3f} "
             f"classes={res['classes']}"
         )
+
+    if args.save:
+        _save_models(result, args.save, args.onnx)
+
+
+def _export_onnx(payload: dict, out: Path) -> None:
+    import numpy as np
+    from skl2onnx import to_onnx
+
+    X_sample = np.zeros((1, len(payload["features"])), dtype=np.float32)
+    options = (
+        {id(payload["model"]): {"zipmap": False}}
+        if payload["task"] == "classification"
+        else None
+    )
+    onnx_model = to_onnx(
+        payload["model"],
+        X_sample,
+        target_opset=12,
+        options=options,
+    )
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_bytes(onnx_model.SerializeToString())
+    print(f"saved {out}")
+
+
+def _save_models(result: dict, prefix: str, export_onnx: bool) -> None:
+    import joblib
+
+    prefix = Path(prefix)
+    prefix.parent.mkdir(parents=True, exist_ok=True)
+    for key in ("regressor", "classifier"):
+        payload = result[key]
+        joblib_path = prefix.with_name(f"{prefix.name}_{key}.joblib")
+        joblib.dump(payload, joblib_path)
+        print(
+            f"saved {joblib_path} ({key}={payload['name']}, target={payload['target']})"
+        )
+        if export_onnx:
+            _export_onnx(payload, joblib_path.with_suffix(".onnx"))
 
 
 def main() -> None:
@@ -51,6 +91,17 @@ def main() -> None:
     p_feat.set_defaults(func=cmd_features)
 
     p_train = sub.add_parser("train", help="cross-validated outcome models")
+    p_train.add_argument(
+        "--save",
+        default=None,
+        metavar="PREFIX",
+        help="persist CV-winning models as PREFIX_regressor/_classifier.joblib",
+    )
+    p_train.add_argument(
+        "--onnx",
+        action="store_true",
+        help="also export ONNX graphs next to the .joblib files",
+    )
     p_train.set_defaults(func=cmd_train)
 
     args = parser.parse_args()

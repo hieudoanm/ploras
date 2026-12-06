@@ -40,17 +40,28 @@ def design_matrix(df: pd.DataFrame, extra: list[str] | None = None) -> pd.DataFr
     return X.dropna()
 
 
+def regression_frame(df: pd.DataFrame, target: str = "wab_aq"):
+    """Feature matrix + regression target, rows with missing values dropped."""
+    data = design_matrix(df).join(df[target].astype(float)).dropna(subset=[target])
+    return data[FEATURE_COLUMNS], data[target]
+
+
+def regression_models() -> dict:
+    return {
+        "ridge": make_pipeline(StandardScaler(), Ridge(alpha=1.0)),
+        "random_forest": RandomForestRegressor(
+            n_estimators=300, random_state=0, n_jobs=-1
+        ),
+    }
+
+
 def regression_cv(df: pd.DataFrame, target: str = "wab_aq", n_splits: int = 5):
     """Ridge + RandomForest CV predictions for ``target`` (default WAB-AQ)."""
-    data = design_matrix(df).join(df["wab_aq"].astype(float))
-    X, y = data[FEATURE_COLUMNS], data["wab_aq"]
+    X, y = regression_frame(df, target)
     kf = KFold(n_splits=n_splits, shuffle=True, random_state=0)
 
     results = {}
-    for name, model in {
-        "ridge": make_pipeline(StandardScaler(), Ridge(alpha=1.0)),
-        "random_forest": RandomForestRegressor(n_estimators=300, random_state=0, n_jobs=-1),
-    }.items():
+    for name, model in regression_models().items():
         pred = cross_val_predict(model, X, y, cv=kf)
         results[name] = {
             "mae": float(mean_absolute_error(y, pred)),
@@ -60,30 +71,81 @@ def regression_cv(df: pd.DataFrame, target: str = "wab_aq", n_splits: int = 5):
     return results
 
 
-def classification_cv(df: pd.DataFrame, target: str = "wab_type", n_splits: int = 5):
-    """LogisticRegression + RandomForest CV on aphasia subtypes."""
+def classification_frame(df: pd.DataFrame, target: str = "wab_type"):
+    """Feature matrix + string labels restricted to classes with enough subjects."""
     data = design_matrix(df).join(df[target].astype(str))
     counts = data[target].value_counts()
     keep = counts[counts >= MIN_CLASS_COUNT].index
     data = data[data[target].isin(keep)]
+    return data[FEATURE_COLUMNS], data[target], sorted(keep.tolist())
 
-    X, y = data[FEATURE_COLUMNS], data[target]
+
+def classification_models() -> dict:
+    return {
+        "logistic": make_pipeline(StandardScaler(), LogisticRegression(max_iter=2000)),
+        "random_forest": RandomForestClassifier(
+            n_estimators=300, random_state=0, n_jobs=-1
+        ),
+    }
+
+
+def classification_cv(df: pd.DataFrame, target: str = "wab_type", n_splits: int = 5):
+    """LogisticRegression + RandomForest CV on aphasia subtypes."""
+    X, y, keep = classification_frame(df, target)
     kf = KFold(n_splits=n_splits, shuffle=True, random_state=0)
 
     results = {}
-    for name, model in {
-        "logistic": make_pipeline(StandardScaler(), LogisticRegression(max_iter=2000)),
-        "random_forest": RandomForestClassifier(n_estimators=300, random_state=0, n_jobs=-1),
-    }.items():
+    for name, model in classification_models().items():
         pred = cross_val_predict(model, X, y, cv=kf)
         results[name] = {
             "accuracy": float(accuracy_score(y, pred)),
             "balanced_accuracy": float(balanced_accuracy_score(y, pred)),
             "f1_macro": float(f1_score(y, pred, average="macro")),
-            "classes": sorted(keep.tolist()),
+            "classes": keep,
             "predictions": pred,
         }
     return results
+
+
+def fit_final_models(df: pd.DataFrame) -> dict:
+    """Run the CV benchmarks, then refit the winners on all usable data.
+
+    Returns the CV result dicts plus ``regressor``/``classifier`` payloads
+    (``{"name", "model", "features", "target", "task", "classes"?}``) ready
+    to persist. The classifier is fit on integer-encoded labels so the
+    exported ONNX graph emits class indices; ``classes`` maps index → label.
+    """
+    reg_cv = regression_cv(df)
+    clf_cv = classification_cv(df)
+
+    Xr, yr = regression_frame(df)
+    reg_name = max(reg_cv, key=lambda n: reg_cv[n]["r2"])
+    regressor = regression_models()[reg_name].fit(Xr, yr)
+
+    Xc, yc, classes = classification_frame(df)
+    codes = {c: i for i, c in enumerate(classes)}
+    clf_name = max(clf_cv, key=lambda n: clf_cv[n]["balanced_accuracy"])
+    classifier = classification_models()[clf_name].fit(Xc, yc.map(codes))
+
+    return {
+        "regression_cv": reg_cv,
+        "classification_cv": clf_cv,
+        "regressor": {
+            "name": reg_name,
+            "model": regressor,
+            "features": FEATURE_COLUMNS,
+            "target": "wab_aq",
+            "task": "regression",
+        },
+        "classifier": {
+            "name": clf_name,
+            "model": classifier,
+            "features": FEATURE_COLUMNS,
+            "target": "wab_type",
+            "task": "classification",
+            "classes": classes,
+        },
+    }
 
 
 def dummy_baselines(df: pd.DataFrame) -> dict[str, float]:
@@ -104,5 +166,5 @@ def dummy_baselines(df: pd.DataFrame) -> dict[str, float]:
         "aq_mae": float(np.mean(mae)),
         "aq_r2": float(np.mean(r2s)),
         "type_majority_accuracy": float((types == majority).mean()),
-        "n_usable": int(len(df)),
+        "n_usable": len(df),
     }

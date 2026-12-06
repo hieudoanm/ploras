@@ -1,0 +1,83 @@
+name: Train Models
+
+# Manual-trigger + push-trigger training for the ploras pipelines.
+# Each matrix leg downloads only the files the pipeline needs
+# (participants.tsv + derivatives/lesion_masks/** — a few MB, not the
+# full ~293/72 GB snapshots), builds the subject feature table, runs the
+# 5-fold CV benchmarks, and uploads features.csv + the metrics log.
+# The pipeline list lives in strategy.matrix.pipeline below.
+
+on:
+  push:
+    branches:
+      - master
+    paths:
+      - packages/pipelines/python/**
+      - packages/pipelines/data/**
+      - .github/workflows/train-models.yaml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  train:
+    name: Train ${{ matrix.pipeline }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        pipeline: [arc, soop]
+    defaults:
+      run:
+        working-directory: packages/pipelines/python/${{ matrix.pipeline }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v10.4.2
+        with:
+          enable-cache: true
+
+      - name: Download dataset subset (participants + lesion masks)
+        working-directory: packages/pipelines/data
+        run: |
+          uv run --script download.py --dataset "${{ matrix.pipeline }}" --match participants.tsv
+          uv run --script download.py --dataset "${{ matrix.pipeline }}" --match lesion_masks
+
+      - name: Sync dependencies
+        run: uv sync
+
+      - name: Build feature table
+        run: uv run "${{ matrix.pipeline }}" features --out features.csv
+
+      - name: Train (5-fold CV + export models)
+        run: >
+          uv run "${{ matrix.pipeline }}" train
+          --save "${{ matrix.pipeline }}" --onnx 2>&1 | tee train.log
+
+      - name: Stage artifacts
+        run: |
+          P="${{ matrix.pipeline }}"
+          cp "$P"_regressor.joblib "$P"_regressor.pt
+          cp "$P"_classifier.joblib "$P"_classifier.pt
+          ls -lh "$P"_*
+
+      - name: Upload models
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: ${{ matrix.pipeline }}-models
+          path: |
+            packages/pipelines/python/${{ matrix.pipeline }}/${{ matrix.pipeline }}_regressor.pt
+            packages/pipelines/python/${{ matrix.pipeline }}/${{ matrix.pipeline }}_regressor.onnx
+            packages/pipelines/python/${{ matrix.pipeline }}/${{ matrix.pipeline }}_classifier.pt
+            packages/pipelines/python/${{ matrix.pipeline }}/${{ matrix.pipeline }}_classifier.onnx
+            packages/pipelines/python/${{ matrix.pipeline }}/features.csv
+            packages/pipelines/python/${{ matrix.pipeline }}/train.log
+          retention-days: 30

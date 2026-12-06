@@ -8,4 +8,8 @@ build/
 
 # Pipeline outputs
 features.csv
+*.joblib
+*.onnx
+*_regressor.pt
+*_classifier.pt
 .pytest_cache/
