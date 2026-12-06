@@ -1,6 +1,6 @@
 name: Train Models
 
-# Manual-trigger + push-trigger training for the ploras pipelines.
+# Manual-trigger training for the ploras pipelines.
 # Each matrix leg downloads only the files the pipeline needs
 # (participants.tsv + derivatives/lesion_masks/** — a few MB, not the
 # full ~293/72 GB snapshots), builds the subject feature table, runs the
@@ -8,13 +8,6 @@ name: Train Models
 # The pipeline list lives in strategy.matrix.pipeline below.
 
 on:
-  push:
-    branches:
-      - master
-    paths:
-      - packages/pipelines/python/**
-      - packages/pipelines/data/**
-      - .github/workflows/train-models.yaml
   workflow_dispatch:
 
 permissions:
@@ -78,6 +71,7 @@ jobs:
             packages/pipelines/python/${{ matrix.pipeline }}/${{ matrix.pipeline }}_regressor.onnx
             packages/pipelines/python/${{ matrix.pipeline }}/${{ matrix.pipeline }}_classifier.pt
             packages/pipelines/python/${{ matrix.pipeline }}/${{ matrix.pipeline }}_classifier.onnx
+            packages/pipelines/python/${{ matrix.pipeline }}/${{ matrix.pipeline }}_metrics.json
             packages/pipelines/python/${{ matrix.pipeline }}/features.csv
             packages/pipelines/python/${{ matrix.pipeline }}/train.log
-          retention-days: 30
+          retention-days: 7

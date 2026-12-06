@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 from pathlib import Path
 
 from . import features, model
@@ -20,7 +21,8 @@ def cmd_features(args: argparse.Namespace) -> None:
 def cmd_train(args: argparse.Namespace) -> None:
     table = features.build_feature_table(args.dataset)
     print(f"usable subjects: {len(table)}")
-    print(model.dummy_baselines(table))
+    baselines = model.dummy_baselines(table)
+    print(baselines)
 
     result = model.fit_final_models(table)
     reg = result["regression_cv"]
@@ -36,7 +38,7 @@ def cmd_train(args: argparse.Namespace) -> None:
         )
 
     if args.save:
-        _save_models(result, args.save, args.onnx)
+        _save_models(result, args.save, args.onnx, baselines)
 
 
 def _export_onnx(payload: dict, out: Path) -> None:
@@ -60,11 +62,41 @@ def _export_onnx(payload: dict, out: Path) -> None:
     print(f"saved {out}")
 
 
-def _save_models(result: dict, prefix: str, export_onnx: bool) -> None:
+def _metrics_payload(result: dict, baselines: dict) -> dict:
+    def clean(cv: dict) -> dict:
+        return {
+            name: {k: v for k, v in res.items() if k != "predictions"}
+            for name, res in cv.items()
+        }
+
+    return {
+        "baselines": baselines,
+        "regression": {
+            "target": result["regressor"]["target"],
+            "selected": result["regressor"]["name"],
+            "models": clean(result["regression_cv"]),
+        },
+        "classification": {
+            "target": result["classifier"]["target"],
+            "classes": result["classifier"]["classes"],
+            "selected": result["classifier"]["name"],
+            "models": clean(result["classification_cv"]),
+        },
+    }
+
+
+def _save_models(result: dict, prefix: str, export_onnx: bool, baselines: dict) -> None:
     import joblib
 
     prefix = Path(prefix)
     prefix.parent.mkdir(parents=True, exist_ok=True)
+
+    metrics_path = prefix.with_name(f"{prefix.name}_metrics.json")
+    metrics_path.write_text(
+        json.dumps(_metrics_payload(result, baselines), indent=2) + "\n"
+    )
+    print(f"saved {metrics_path}")
+
     for key in ("regressor", "classifier"):
         payload = result[key]
         joblib_path = prefix.with_name(f"{prefix.name}_{key}.joblib")

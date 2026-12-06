@@ -12,4 +12,5 @@ features.csv
 *.onnx
 *_regressor.pt
 *_classifier.pt
+*_metrics.json
 .pytest_cache/
