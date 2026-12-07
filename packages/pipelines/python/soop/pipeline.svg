@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="860" viewBox="0 0 960 860" font-family="ui-monospace, Menlo, Consolas, monospace">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4a5568"/>
+    </marker>
+    <style>
+      .box { fill: #ffffff; stroke: #4a5568; stroke-width: 1.5; rx: 8; }
+      .stage { fill: #ebf4ff; stroke: #2b6cb0; }
+      .io { fill: #f0fff4; stroke: #2f855a; }
+      .out { fill: #fffaf0; stroke: #b7791f; }
+      .sub { font-size: 12px; fill: #2d3748; }
+      .small { font-size: 11px; fill: #4a5568; }
+      .head { font-size: 13px; font-weight: 700; fill: #1a202c; }
+      .arrow { stroke: #4a5568; stroke-width: 1.5; fill: none; marker-end: url(#arrow); }
+      .dash { stroke: #718096; stroke-width: 1.2; fill: none; stroke-dasharray: 5 4; marker-end: url(#arrow); }
+      .label { font-size: 11px; fill: #718096; font-style: italic; }
+    </style>
+  </defs>
+
+  <text x="480" y="30" text-anchor="middle" font-size="17" font-weight="700" fill="#1a202c">soop-pipeline — SOOP lesion→outcome</text>
+  <text x="480" y="50" text-anchor="middle" font-size="12" fill="#4a5568">OpenNeuro ds004889 v1.1.2 · acute stroke · ~1,455 masks (~949 w/ NIHSS)</text>
+  <text x="480" y="66" text-anchor="middle" font-size="12" fill="#4a5568">targets: nihss (regression) · gs_rankin_6isdeath / mRS 0–6 (classification) · native TRACE space</text>
+
+  <!-- Input -->
+  <rect class="box io" x="240" y="80" width="480" height="84" rx="8"/>
+  <text x="480" y="102" text-anchor="middle" class="head">Input — BIDS dataset root</text>
+  <text x="480" y="120" text-anchor="middle" class="sub">participants.tsv — nihss + mRS + covariates</text>
+  <text x="480" y="136" text-anchor="middle" class="sub">derivatives/lesion_masks/** — union + acute + chronic</text>
+  <text x="480" y="154" text-anchor="middle" class="small">root: --dataset &gt; $PLORAS_DATASET &gt; ../../data/dataset/soop</text>
+
+  <path class="arrow" d="M480,164 L480,182"/>
+
+  <!-- dataset.py -->
+  <rect class="box stage" x="240" y="184" width="480" height="58" rx="8"/>
+  <text x="480" y="206" text-anchor="middle" class="head">dataset.py — index</text>
+  <text x="480" y="224" text-anchor="middle" class="sub">participants.tsv ⋈ lesion-mask paths → subject → {all, acute, chronic}</text>
+  <text x="480" y="240" text-anchor="middle" class="small">degenerate-slab masks rejected (min FOV extent &lt; 30 mm)</text>
+
+  <path class="arrow" d="M480,242 L480,260"/>
+
+  <!-- features.py -->
+  <rect class="box stage" x="240" y="262" width="480" height="98" rx="8"/>
+  <text x="480" y="284" text-anchor="middle" class="head">features.py — registration-free geometry</text>
+  <text x="480" y="302" text-anchor="middle" class="sub">union mask: volume_mm3 · laterality · centroid · bbox</text>
+  <text x="480" y="318" text-anchor="middle" class="sub">stage: volume_{acute,chronic}_mm3 · frac_* · laterality_*</text>
+  <text x="480" y="334" text-anchor="middle" class="sub">+ n_masks (1–3 variants) — native space, no registration</text>
+  <text x="480" y="352" text-anchor="middle" class="small">centroid_{x,y,z} normalized to FOV · bbox_{x,y,z}_mm extents</text>
+
+  <path class="arrow" d="M480,360 L480,378"/>
+
+  <!-- mni.py (optional atlas) -->
+  <rect class="box stage" x="240" y="380" width="480" height="96" rx="8"/>
+  <text x="480" y="402" text-anchor="middle" class="head">mni.py — atlas features (atlas=True, default)</text>
+  <text x="480" y="420" text-anchor="middle" class="sub">ANTsPy affine: TRACE DWI source → MNI152 2 mm (Mattes MI)</text>
+  <text x="480" y="436" text-anchor="middle" class="sub">warp lesion mask → fractionate over AAL3 atlas</text>
+  <text x="480" y="452" text-anchor="middle" class="small">166 aal_&lt;Region&gt; columns · cache: derivatives/mni_atlas/*.npz</text>
+  <text x="480" y="468" text-anchor="middle" class="small">no TRACE scan → NaN aal_* → drops out of design matrix</text>
+
+  <text x="742" y="428" class="label">--no-atlas</text>
+
+  <path class="arrow" d="M480,476 L480,494"/>
+
+  <!-- feature table -->
+  <rect class="box io" x="240" y="496" width="480" height="56" rx="8"/>
+  <text x="480" y="518" text-anchor="middle" class="head">features.csv — subject × feature table</text>
+  <text x="480" y="536" text-anchor="middle" class="sub">participants ⋈ geometry ⋈ stage ⋈ aal_* — inner join</text>
+
+  <path class="arrow" d="M480,552 L480,570"/>
+
+  <!-- model.py -->
+  <rect class="box stage" x="160" y="572" width="640" height="122" rx="8"/>
+  <text x="480" y="596" text-anchor="middle" class="head">model.py — 5-fold CV (KFold shuffle, random_state=0)</text>
+
+  <rect class="box" x="176" y="608" width="288" height="74" rx="6"/>
+  <text x="320" y="628" text-anchor="middle" class="sub" font-weight="700">regression → nihss (0–42)</text>
+  <text x="320" y="646" text-anchor="middle" class="small">Ridge (scaled) · RandomForestRegressor</text>
+  <text x="320" y="662" text-anchor="middle" class="small">metrics: MAE · R²</text>
+
+  <rect class="box" x="496" y="608" width="288" height="74" rx="6"/>
+  <text x="640" y="628" text-anchor="middle" class="sub" font-weight="700">classification → mRS 0–6</text>
+  <text x="640" y="646" text-anchor="middle" class="small">LogisticRegression · RF (balanced)</text>
+  <text x="640" y="662" text-anchor="middle" class="small">metrics: acc · bal_acc · f1_macro</text>
+  <text x="640" y="676" text-anchor="middle" class="small">classes ≥5 subjects only</text>
+
+  <text x="480" y="702" text-anchor="middle" class="small">design = lesion + stage + aal_* + covariates (age, bmi, stroke hx; --lesion-only drops)</text>
+
+  <path class="arrow" d="M480,694 L480,712"/>
+
+  <!-- outputs -->
+  <rect class="box out" x="110" y="714" width="230" height="90" rx="8"/>
+  <text x="225" y="736" text-anchor="middle" class="head">report.py (--report)</text>
+  <text x="225" y="754" text-anchor="middle" class="small">4 PNGs: pred-vs-actual,</text>
+  <text x="225" y="770" text-anchor="middle" class="small">confusion, importance,</text>
+  <text x="225" y="786" text-anchor="middle" class="small">target distribution</text>
+
+  <rect class="box out" x="365" y="714" width="230" height="90" rx="8"/>
+  <text x="480" y="736" text-anchor="middle" class="head">train --save PREFIX</text>
+  <text x="480" y="754" text-anchor="middle" class="small">PREFIX_{regressor,classifier}</text>
+  <text x="480" y="770" text-anchor="middle" class="small">.joblib + _metrics.json</text>
+  <text x="480" y="786" text-anchor="middle" class="small">--onnx also exports graphs</text>
+
+  <rect class="box out" x="620" y="714" width="230" height="90" rx="8"/>
+  <text x="735" y="736" text-anchor="middle" class="head">sweep (--json PATH)</text>
+  <text x="735" y="754" text-anchor="middle" class="small">presets on one table:</text>
+  <text x="735" y="770" text-anchor="middle" class="small">default · lesion-only</text>
+  <text x="735" y="786" text-anchor="middle" class="small">no-death · lesion-no-death</text>
+
+  <!-- CLI entry -->
+  <text x="60" y="424" class="small" transform="rotate(-90 60 424)">soop features|train|sweep</text>
+  <path class="dash" d="M225,424 L240,424"/>
+
+  <text x="480" y="836" text-anchor="middle" class="small">dummy_baselines with CV scores · --exclude-class 6 drops mRS death · acute companion to ../arc</text>
+</svg>
