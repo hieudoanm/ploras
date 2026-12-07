@@ -47,8 +47,8 @@ jobs:
       - name: Download dataset subset (participants + lesion masks)
         working-directory: packages/pipelines/data
         run: |
-          uv run --script download.py --dataset "${{ matrix.pipeline }}" --match participants.tsv
-          uv run --script download.py --dataset "${{ matrix.pipeline }}" --match lesion_masks
+          uv run --script download.py --dataset "${{ matrix.pipeline }}" --match participants.tsv --workers 16
+          uv run --script download.py --dataset "${{ matrix.pipeline }}" --match lesion_masks --workers 16
 
       - name: Sync dependencies
         run: uv sync
@@ -62,6 +62,8 @@ jobs:
       - name: Train (5-fold CV + export models)
         run: >
           uv run "${{ matrix.pipeline }}" train
+          --features features.csv
+          --report report
           --save "${{ matrix.pipeline }}" --onnx 2>&1 | tee train.log
 
       - name: Upload models
@@ -76,4 +78,5 @@ jobs:
             packages/pipelines/python/${{ matrix.pipeline }}/${{ matrix.pipeline }}_metrics.json
             packages/pipelines/python/${{ matrix.pipeline }}/features.csv
             packages/pipelines/python/${{ matrix.pipeline }}/train.log
+            packages/pipelines/python/${{ matrix.pipeline }}/report/
           retention-days: 7

@@ -45,3 +45,18 @@ def test_fit_final_models_payload():
     for key in ("regressor", "classifier"):
         payload = result[key]
         assert payload["features"] == model.FEATURE_COLUMNS + model.COVARIATE_COLUMNS
+
+
+def test_write_report(tmp_path):
+    from arc_pipeline import report
+
+    df = _frame()
+    result = model.fit_final_models(df)
+    written = report.write_report(df, result, tmp_path)
+    assert sorted(p.name for p in written) == [
+        "confusion_matrix.png",
+        "feature_importance.png",
+        "pred_vs_actual.png",
+        "target_distribution.png",
+    ]
+    assert all(p.stat().st_size > 0 for p in written)

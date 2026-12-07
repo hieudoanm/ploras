@@ -17,8 +17,11 @@ the brief; `../.references/` holds the seed-paper corpus.
   LogReg/RF classification on `gs_rankin_6isdeath` (mRS 0–6, classes ≥5);
   covariates (`COVARIATE_COLUMNS`: age/bmi/stroke history) are in the design
   matrix by default, class_weight="balanced", labels fit as integer codes
+- `src/soop_pipeline/report.py` — `write_report`: 4 PNGs (pred-vs-actual,
+  confusion matrix, feature importance, target distribution) from the CV run
 - `src/soop_pipeline/cli.py` — `soop features|train` entry point;
-  `train --lesion-only` drops covariates, `--exclude-class <label>` drops a
+  `train --features features.csv` reuses a built table, `--report DIR` writes
+  figures, `--lesion-only` drops covariates, `--exclude-class <label>` drops a
   class (e.g. `6` = mRS death) before modelling
 - `tests/` — synthetic-mask unit tests (no dataset needed)
 
@@ -57,5 +60,5 @@ uv run soop train                         # CV benchmarks both targets
 
 ## Validation
 
-`uv run pytest -q` (9 tests) + `uv run soop train` must run against
+`uv run pytest -q` (10 tests) + `uv run soop train` must run against
 `../../data/dataset/soop`.

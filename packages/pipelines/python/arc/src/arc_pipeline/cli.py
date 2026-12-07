@@ -20,7 +20,12 @@ def cmd_features(args: argparse.Namespace) -> None:
 
 
 def cmd_train(args: argparse.Namespace) -> None:
-    table = features.build_feature_table(args.dataset)
+    if args.features:
+        import pandas as pd
+
+        table = pd.read_csv(args.features, index_col=0)
+    else:
+        table = features.build_feature_table(args.dataset)
     print(f"usable subjects: {len(table)}")
     baselines = model.dummy_baselines(table)
     print(baselines)
@@ -42,6 +47,14 @@ def cmd_train(args: argparse.Namespace) -> None:
 
     if args.save:
         _save_models(result, args.save, args.onnx, baselines, _run_meta(args))
+
+    if args.report:
+        from . import report
+
+        for path in report.write_report(
+            table, result, args.report, covariates=covariates, exclude=exclude
+        ):
+            print(f"wrote {path}")
 
 
 def _run_meta(args: argparse.Namespace) -> dict:
@@ -151,6 +164,20 @@ def main() -> None:
         "--onnx",
         action="store_true",
         help="also export ONNX graphs next to the .joblib files",
+    )
+    p_train.add_argument(
+        "--features",
+        type=Path,
+        default=None,
+        metavar="CSV",
+        help="reuse a features.csv instead of rebuilding the table",
+    )
+    p_train.add_argument(
+        "--report",
+        type=Path,
+        default=None,
+        metavar="DIR",
+        help="write result figures (PNG) into DIR",
     )
     p_train.add_argument(
         "--lesion-only",

@@ -54,3 +54,18 @@ def test_fit_final_models_payload():
         payload = result[key]
         assert payload["features"] == model.FEATURE_COLUMNS + model.COVARIATE_COLUMNS
     assert "6" not in result["classifier"]["classes"]
+
+
+def test_write_report(tmp_path):
+    from soop_pipeline import report
+
+    df = _frame()
+    result = model.fit_final_models(df, exclude=["6"])
+    written = report.write_report(df, result, tmp_path, exclude=["6"])
+    assert sorted(p.name for p in written) == [
+        "confusion_matrix.png",
+        "feature_importance.png",
+        "pred_vs_actual.png",
+        "target_distribution.png",
+    ]
+    assert all(p.stat().st_size > 0 for p in written)

@@ -16,9 +16,12 @@ brief; `../references/` holds the seed-paper corpus.
   LogReg/RF classification on `wab_type` (classes ≥5 subjects);
   `COVARIATE_COLUMNS` (`age_at_stroke`) is in the design matrix by default,
   class_weight="balanced", labels fit as integer codes
+- `src/arc_pipeline/report.py` — `write_report`: 4 PNGs (pred-vs-actual,
+  confusion matrix, feature importance, target distribution) from the CV run
 - `src/arc_pipeline/cli.py` — `arc features|train` entry point;
-  `train --lesion-only` drops covariates, `--exclude-class <label>` drops a
-  class before modelling
+  `train --features features.csv` reuses a built table, `--report DIR` writes
+  figures, `--lesion-only` drops covariates, `--exclude-class <label>` drops
+  a class before modelling
 - `tests/` — synthetic-mask unit tests (no dataset needed)
 - `notebooks/` — `analysis.ipynb` (pipeline walkthrough),
   `paper.ipynb` (paper-structured manuscript, executed)
@@ -56,6 +59,6 @@ uv run --with nbconvert jupyter nbconvert --to notebook --execute --inplace note
 
 ## Validation
 
-`uv run pytest -q` (8 tests) + `uv run arc train` must run against
+`uv run pytest -q` (9 tests) + `uv run arc train` must run against
 `../../data/dataset/arc`; notebooks must execute via nbconvert without
 errors.
