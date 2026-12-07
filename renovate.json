@@ -1,5 +1,12 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["config:recommended"],
-  "rangeStrategy": "pin"
+  "rangeStrategy": "pin",
+  "packageRules": [
+    {
+      "description": "antspyx 0.6.3 requires numpy<2.4.0; lift when a compatible antspyx releases",
+      "matchPackageNames": ["numpy"],
+      "allowedVersions": "<2.4.0"
+    }
+  ]
 }
