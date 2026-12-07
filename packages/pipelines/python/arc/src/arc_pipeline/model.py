@@ -33,8 +33,9 @@ COVARIATE_COLUMNS = ["age_at_stroke"]  # sex/race are categorical — encoded in
 MIN_CLASS_COUNT = 5
 
 
-def _cols(covariates: list[str] | None) -> list[str]:
-    return FEATURE_COLUMNS + list(covariates or [])
+def _cols(df: pd.DataFrame, covariates: list[str] | None) -> list[str]:
+    atlas = sorted(c for c in df.columns if c.startswith("aal_"))
+    return FEATURE_COLUMNS + atlas + list(covariates or [])
 
 
 def _present_covariates(df: pd.DataFrame, covariates: list[str] | None) -> list[str]:
@@ -44,7 +45,7 @@ def _present_covariates(df: pd.DataFrame, covariates: list[str] | None) -> list[
 
 def design_matrix(df: pd.DataFrame, extra: list[str] | None = None) -> pd.DataFrame:
     """Numeric feature matrix; drops rows with missing values."""
-    cols = _cols(extra)
+    cols = _cols(df, extra)
     X = df[cols].apply(pd.to_numeric, errors="coerce")
     return X.dropna()
 
@@ -56,7 +57,7 @@ def regression_frame(
 ):
     """Feature matrix + regression target, rows with missing values dropped."""
     covs = _present_covariates(df, covariates)
-    cols = _cols(covs)
+    cols = _cols(df, covs)
     data = (
         design_matrix(df, covs)
         .join(df[target].astype(float))
@@ -107,7 +108,7 @@ def classification_frame(
     convention as the SOOP pipeline and safe for ``class_weight``).
     """
     covs = _present_covariates(df, covariates)
-    cols = _cols(covs)
+    cols = _cols(df, covs)
     data = design_matrix(df, covs).join(df[target].astype(str))
     if exclude:
         data = data[~data[target].isin(exclude)]
@@ -171,7 +172,7 @@ def fit_final_models(
     ``exclude`` drops classification labels before the min-count filter.
     """
     covs = _present_covariates(df, covariates)
-    feature_cols = _cols(covs)
+    feature_cols = _cols(df, covs)
     reg_cv = regression_cv(df, n_splits=n_splits, covariates=covs)
     clf_cv = classification_cv(df, n_splits=n_splits, covariates=covs, exclude=exclude)
 

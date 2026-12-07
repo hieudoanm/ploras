@@ -12,7 +12,13 @@ the brief; `../.references/` holds the seed-paper corpus.
   `../../data/dataset/soop`
 - `src/soop_pipeline/features.py` — native-space mask → geometry features
   (volume, laterality, normalized centroid, bbox) for the union mask plus
-  per-stage (`acute`/`chronic`) volumes, fractions, and lateralities
+  per-stage (`acute`/`chronic`) volumes, fractions, and lateralities;
+  `build_feature_table(atlas=True)` adds `aal_*` columns via `mni.py`
+- `src/soop_pipeline/mni.py` — affine-registers each union mask's TRACE
+  source to MNI152 2 mm (ANTsPy, Mattes MI), warps the mask, fractionates
+  lesion voxels over the AAL3 atlas (166 `aal_<Region>` columns = fraction
+  of lesion per region); warped masks cached as packed npz under
+  `derivatives/mni_atlas/` (covered by the CI dataset cache)
 - `src/soop_pipeline/model.py` — 5-fold CV: Ridge/RF regression on `nihss`,
   LogReg/RF classification on `gs_rankin_6isdeath` (mRS 0–6, classes ≥5);
   covariates (`COVARIATE_COLUMNS`: age/bmi/stroke history) are in the design
@@ -22,6 +28,7 @@ the brief; `../.references/` holds the seed-paper corpus.
 - `src/soop_pipeline/cli.py` — `soop features|train|sweep` entry point;
   `train --features features.csv` reuses a built table, `--report DIR` writes
   figures, `--n-splits` sets CV folds, `--lesion-only` drops covariates,
+  `--no-atlas` skips MNI/AAL features when rebuilding the table,
   `--exclude-class <label>` drops a class (e.g. `6` = mRS death);
   `sweep` runs `SWEEP_PRESETS` (default/lesion-only/no-death/lesion-no-death)
   over one table and prints a comparison table (`--configs`, `--json`)
@@ -36,6 +43,11 @@ the brief; `../.references/` holds the seed-paper corpus.
   comparison without registration)
 - Mask variants per subject: `desc-lesion_mask` (union),
   `desc-lesionAcute_mask`, `desc-lesionChronic_mask`
+- Atlas features need the source scan `sub-XXX/dwi/sub-XXX_rec-TRACE_dwi.nii.gz`
+  per masked subject — fetch with
+  `../../data/download.py --dataset soop --match _rec-TRACE_dwi.nii.gz`
+  (~1 GB for all 1,715 subjects); subjects without it get NaN `aal_*`
+  columns and drop out of the design matrix
 - Raw imaging is NOT local (72 GB); fetch subsets with
   `../../data/download.py --dataset soop --match sub-XXX`
 - Output: `features.csv` (gitignored), CV metrics on stdout
@@ -51,9 +63,13 @@ uv run soop train                         # CV benchmarks both targets
 
 ## Conventions
 
-- Masks are native-space → features must stay registration-free
-  (volume/geometry/laterality); atlas-region fractions are the planned
-  extension once T1w normalization is wired up
+- Python is pinned `>=3.13,<3.14` — `antspyx` has no cp315 wheels and caps
+  `numpy<2.4`/`scipy<1.16` (hence `numpy==2.3.5`)
+- Masks are native-space → geometry features stay registration-free;
+  `aal_*` region fractions come from affine MNI registration of the TRACE
+  source. AAL3 is cerebrum-only — infratentorial lesions land in "outside
+  atlas" (fractions sum to <1); upgrade path is a whole-brain atlas
+  (e.g. AICHA) or nonlinear registration
 - Larger N than ARC (~950 with mask + NIHSS) but acute-stage, cross-sectional
   outcomes — keep `dummy_baselines` alongside any new model
 - `gs_rankin_6isdeath` encodes death as 6 — `train --exclude-class 6` treats
@@ -62,5 +78,6 @@ uv run soop train                         # CV benchmarks both targets
 
 ## Validation
 
-`uv run pytest -q` (12 tests) + `uv run soop train` must run against
-`../../data/dataset/soop`.
+`uv run pytest -q` (14 tests) + `uv run soop train` must run against
+`../../data/dataset/soop`. Atlas registration is exercised in CI
+(`train-models.yaml`), not locally.

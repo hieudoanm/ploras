@@ -24,11 +24,11 @@ def _load_table(args: argparse.Namespace):
         import pandas as pd
 
         return pd.read_csv(args.features, index_col=0)
-    return features.build_feature_table(args.dataset)
+    return features.build_feature_table(args.dataset, atlas=not args.no_atlas)
 
 
 def cmd_features(args: argparse.Namespace) -> None:
-    table = features.build_feature_table(args.dataset)
+    table = features.build_feature_table(args.dataset, atlas=not args.no_atlas)
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     table.to_csv(out)
@@ -63,7 +63,9 @@ def cmd_train(args: argparse.Namespace) -> None:
         )
 
     if args.save:
-        _save_models(result, args.save, args.onnx, baselines, _run_meta(args))
+        meta = _run_meta(args)
+        meta["atlas_features"] = any(c.startswith("aal_") for c in table.columns)
+        _save_models(result, args.save, args.onnx, baselines, meta)
 
     if args.report:
         from . import report
@@ -116,6 +118,7 @@ def cmd_sweep(args: argparse.Namespace) -> None:
             "covariates": list(covariates) if covariates else [],
             "excluded_classes": exclude or [],
             "n_splits": n_splits,
+            "atlas_features": any(c.startswith("aal_") for c in table.columns),
         }
         payload = _metrics_payload(result, baselines, meta)
         payloads[name] = payload
@@ -254,6 +257,11 @@ def main() -> None:
 
     p_feat = sub.add_parser("features", help="build the subject feature table")
     p_feat.add_argument("--out", default="features.csv")
+    p_feat.add_argument(
+        "--no-atlas",
+        action="store_true",
+        help="skip MNI/AAL region features (geometry features only)",
+    )
     p_feat.set_defaults(func=cmd_features)
 
     p_train = sub.add_parser("train", help="cross-validated outcome models")
@@ -281,6 +289,11 @@ def main() -> None:
         default=None,
         metavar="DIR",
         help="write result figures (PNG) into DIR",
+    )
+    p_train.add_argument(
+        "--no-atlas",
+        action="store_true",
+        help="skip MNI/AAL region features when rebuilding the table",
     )
     p_train.add_argument(
         "--lesion-only",
@@ -312,6 +325,11 @@ def main() -> None:
         default=None,
         metavar="CSV",
         help="reuse a features.csv instead of rebuilding the table",
+    )
+    p_sweep.add_argument(
+        "--no-atlas",
+        action="store_true",
+        help="skip MNI/AAL region features when rebuilding the table",
     )
     p_sweep.add_argument(
         "--configs",

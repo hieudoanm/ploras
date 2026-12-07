@@ -2,9 +2,10 @@ name: Train Models
 
 # Manual-trigger training for the ploras pipelines.
 # Each matrix leg downloads only the files the pipeline needs
-# (participants.tsv + derivatives/lesion_masks/** — a few MB, not the
-# full ~293/72 GB snapshots), builds the subject feature table, runs the
-# 5-fold CV benchmarks, and uploads features.csv + the metrics log.
+# (participants.tsv + lesion masks + the source scans masks were drawn
+# on — T2w for arc, TRACE for soop), builds the subject feature table
+# (geometry + AAL atlas region fractions via MNI affine registration),
+# runs the 5-fold CV benchmarks, and uploads features.csv + metrics.
 # The pipeline list lives in strategy.matrix.pipeline below.
 
 on:
@@ -21,11 +22,15 @@ jobs:
   train:
     name: Train ${{ matrix.pipeline }}
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     strategy:
       fail-fast: false
       matrix:
-        pipeline: [arc, soop]
+        include:
+          - pipeline: arc
+            src_match: _T2w.nii.gz
+          - pipeline: soop
+            src_match: _rec-TRACE_dwi.nii.gz
     defaults:
       run:
         working-directory: packages/pipelines/python/${{ matrix.pipeline }}
@@ -49,6 +54,7 @@ jobs:
         run: |
           uv run --script download.py --dataset "${{ matrix.pipeline }}" --match participants.tsv --workers 16
           uv run --script download.py --dataset "${{ matrix.pipeline }}" --match lesion_masks --workers 16
+          uv run --script download.py --dataset "${{ matrix.pipeline }}" --match "${{ matrix.src_match }}" --workers 16
 
       - name: Sync dependencies
         run: uv sync

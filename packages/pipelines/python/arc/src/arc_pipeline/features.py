@@ -82,8 +82,25 @@ def subject_features(paths: list[Path]) -> dict[str, float]:
     return best
 
 
-def build_feature_table(root: str | Path | None = None) -> pd.DataFrame:
-    """Participant covariates/outcomes joined with lesion features."""
+def _primary_masks(
+    masks: dict[str, list[Path]], index: pd.Index
+) -> dict[str, Path]:
+    """Subject -> the largest-volume mask (same pick as ``subject_features``)."""
+    out = {}
+    for subject, paths in masks.items():
+        if subject in index:
+            out[subject] = max(paths, key=lambda p: mask_features(p)["volume_mm3"])
+    return out
+
+
+def build_feature_table(
+    root: str | Path | None = None, atlas: bool = True
+) -> pd.DataFrame:
+    """Participant covariates/outcomes joined with lesion features.
+
+    ``atlas=True`` adds ``aal_*`` region fractions via MNI registration;
+    subjects without a fetched source scan keep NaN atlas columns.
+    """
     participants = load_participants(root)
     masks = find_lesion_masks(root)
 
@@ -94,4 +111,11 @@ def build_feature_table(root: str | Path | None = None) -> pd.DataFrame:
 
     features = pd.DataFrame.from_dict(rows, orient="index")
     table = participants.join(features, how="inner")
-    return table.dropna(subset=["wab_aq"])
+    table = table.dropna(subset=["wab_aq"])
+    if atlas:
+        from . import mni
+
+        table = mni.add_atlas_features(
+            table, _primary_masks(masks, table.index), root
+        )
+    return table

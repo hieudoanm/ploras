@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import pandas as pd
+
 from soop_pipeline import model
 
 
@@ -84,3 +85,11 @@ def test_write_report(tmp_path):
         "target_distribution.png",
     ]
     assert all(p.stat().st_size > 0 for p in written)
+
+
+def test_design_matrix_includes_atlas_columns():
+    df = _frame()
+    df["aal_Insula_L"] = 0.1
+    df["aal_Temporal_Sup_L"] = 0.2
+    X = model.design_matrix(df)
+    assert "aal_Insula_L" in X.columns and "aal_Temporal_Sup_L" in X.columns

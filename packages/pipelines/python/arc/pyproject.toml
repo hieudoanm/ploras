@@ -3,10 +3,12 @@ name = "arc-pipeline"
 version = "0.1.0"
 description = "PLORAS pipelines — stroke recovery prediction from lesion masks + WAB outcomes (ds004884)"
 readme = "README.md"
-requires-python = "==3.15.2"
+requires-python = ">=3.13,<3.14"
 dependencies = [
     "nibabel==5.5.0",
-    "numpy==2.5.5",
+    "numpy==2.3.5",
+    "antspyx==0.6.3",
+    "nilearn==0.14.1",
     "pandas==3.1.2",
     "scikit-learn==1.9.1",
     "matplotlib==3.11.2",

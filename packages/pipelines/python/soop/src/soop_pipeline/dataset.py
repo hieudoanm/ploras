@@ -52,6 +52,17 @@ def load_participants(root: str | os.PathLike | None = None) -> pd.DataFrame:
     return df.set_index("participant_id")
 
 
+def source_for_mask(mask_path: str | Path, root: str | os.PathLike | None = None) -> Path | None:
+    """TRACE reconstruction a lesion mask was drawn on (``space-TRACE`` == ``rec-TRACE``).
+
+    Returns ``None`` when the scan has not been fetched.
+    """
+    root = dataset_dir(root)
+    subject = Path(mask_path).name.split("_")[0]
+    src = root / subject / "dwi" / f"{subject}_rec-TRACE_dwi.nii.gz"
+    return src if src.exists() else None
+
+
 def mask_variant(path: Path) -> str:
     """``lesionAcute`` -> ``acute``, ``lesionChronic`` -> ``chronic``, else ``all``."""
     name = path.name

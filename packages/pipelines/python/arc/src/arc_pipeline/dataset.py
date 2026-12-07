@@ -52,6 +52,22 @@ def load_participants(root: str | os.PathLike | None = None) -> pd.DataFrame:
     return df.set_index("participant_id")
 
 
+def source_for_mask(mask_path: str | Path, root: str | os.PathLike | None = None) -> Path | None:
+    """T2w scan a lesion mask was drawn on (same BIDS entities, no ``_desc-lesion_mask``).
+
+    Returns ``None`` when the scan has not been fetched.
+    """
+    root = dataset_dir(root)
+    try:
+        rel = Path(mask_path).resolve().relative_to(
+            (root / "derivatives" / "lesion_masks").resolve()
+        )
+    except ValueError:
+        return None
+    src = root / rel.parent / rel.name.replace("_desc-lesion_mask.nii.gz", ".nii.gz")
+    return src if src.exists() else None
+
+
 def find_lesion_masks(root: str | os.PathLike | None = None) -> dict[str, list[Path]]:
     """Map ``sub-XXXX`` -> all session lesion masks for that subject."""
     masks: dict[str, list[Path]] = {}

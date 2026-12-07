@@ -148,8 +148,35 @@ def subject_features(masks: dict[str, Path]) -> dict[str, float]:
     return feats
 
 
-def build_feature_table(root: str | Path | None = None) -> pd.DataFrame:
-    """Participant covariates/outcomes joined with lesion features."""
+def _primary_masks(
+    masks: dict[str, dict[str, Path]], index: pd.Index
+) -> dict[str, Path]:
+    """Subject -> union mask, else the largest-volume variant."""
+    out = {}
+    for subject, variants in masks.items():
+        if subject not in index:
+            continue
+        if "all" in variants:
+            out[subject] = variants["all"]
+            continue
+        scored = {
+            k: f for k, p in variants.items() if (f := mask_features(p))
+        }
+        if scored:
+            out[subject] = variants[
+                max(scored, key=lambda k: scored[k]["volume_mm3"])
+            ]
+    return out
+
+
+def build_feature_table(
+    root: str | Path | None = None, atlas: bool = True
+) -> pd.DataFrame:
+    """Participant covariates/outcomes joined with lesion features.
+
+    ``atlas=True`` adds ``aal_*`` region fractions via MNI registration;
+    subjects without a fetched source scan keep NaN atlas columns.
+    """
     participants = load_participants(root)
     masks = find_lesion_masks(root)
 
@@ -161,4 +188,11 @@ def build_feature_table(root: str | Path | None = None) -> pd.DataFrame:
                 rows[subject] = feats
 
     features = pd.DataFrame.from_dict(rows, orient="index")
-    return participants.join(features, how="inner")
+    table = participants.join(features, how="inner")
+    if atlas:
+        from . import mni
+
+        table = mni.add_atlas_features(
+            table, _primary_masks(masks, table.index), root
+        )
+    return table

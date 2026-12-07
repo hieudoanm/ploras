@@ -38,8 +38,9 @@ COVARIATE_COLUMNS = ["age", "bmi", "acuteischaemicstroke", "priorstroke"]
 MIN_CLASS_COUNT = 5
 
 
-def _cols(covariates: list[str] | None) -> list[str]:
-    return FEATURE_COLUMNS + list(covariates or [])
+def _cols(df: pd.DataFrame, covariates: list[str] | None) -> list[str]:
+    atlas = sorted(c for c in df.columns if c.startswith("aal_"))
+    return FEATURE_COLUMNS + atlas + list(covariates or [])
 
 
 def _present_covariates(df: pd.DataFrame, covariates: list[str] | None) -> list[str]:
@@ -49,7 +50,7 @@ def _present_covariates(df: pd.DataFrame, covariates: list[str] | None) -> list[
 
 def design_matrix(df: pd.DataFrame, extra: list[str] | None = None) -> pd.DataFrame:
     """Numeric feature matrix; drops rows with missing values."""
-    cols = _cols(extra)
+    cols = _cols(df, extra)
     X = df[cols].apply(pd.to_numeric, errors="coerce")
     return X.dropna()
 
@@ -61,7 +62,7 @@ def regression_frame(
 ):
     """Feature matrix + regression target, rows with missing values dropped."""
     covs = _present_covariates(df, covariates)
-    cols = _cols(covs)
+    cols = _cols(df, covs)
     data = (
         design_matrix(df, covs)
         .join(df[target].astype(float))
@@ -112,7 +113,7 @@ def classification_frame(
     strings like mRS grades break sklearn's ``class_weight="balanced"``.
     """
     covs = _present_covariates(df, covariates)
-    cols = _cols(covs)
+    cols = _cols(df, covs)
     data = design_matrix(df, covs).join(df[target])
     data[target] = pd.to_numeric(data[target], errors="coerce")
     data = data.dropna(subset=[target])
@@ -180,7 +181,7 @@ def fit_final_models(
     (e.g. ``["6"]`` to treat mRS death as missing rather than a class).
     """
     covs = _present_covariates(df, covariates)
-    feature_cols = _cols(covs)
+    feature_cols = _cols(df, covs)
     reg_cv = regression_cv(df, n_splits=n_splits, covariates=covs)
     clf_cv = classification_cv(df, n_splits=n_splits, covariates=covs, exclude=exclude)
 

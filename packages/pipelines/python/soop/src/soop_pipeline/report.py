@@ -102,7 +102,7 @@ def write_report(
     for ax, key in zip(axes, ("regressor", "classifier")):
         payload = result[key]
         imp = _importance(payload)
-        order = np.argsort(imp)
+        order = np.argsort(imp)[-25:]  # top-25 keeps aal_* features readable
         ax.barh(
             [payload["features"][i] for i in order],
             imp[order],
