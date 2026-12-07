@@ -47,6 +47,21 @@ def test_fit_final_models_payload():
         assert payload["features"] == model.FEATURE_COLUMNS + model.COVARIATE_COLUMNS
 
 
+def test_fit_final_models_n_splits():
+    result = model.fit_final_models(_frame(), n_splits=3)
+    assert "regressor" in result and "classifier" in result
+
+
+def test_sweep_presets_resolve():
+    from arc_pipeline import cli
+
+    for name, cfg in cli.SWEEP_PRESETS:
+        covariates, exclude, n_splits = cli._resolve_config(cfg)
+        assert n_splits >= 2, name
+        assert covariates is None or isinstance(covariates, list), name
+        assert exclude is None or isinstance(exclude, list), name
+
+
 def test_write_report(tmp_path):
     from arc_pipeline import report
 

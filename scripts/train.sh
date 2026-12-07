@@ -4,8 +4,9 @@ set -euo pipefail
 # Trigger the "Train Models" workflow (.github/workflows/train-models.yaml)
 # on GitHub's runners — downloads each pipeline's dataset subset
 # (participants.tsv + lesion masks), builds the feature table, runs the
-# 5-fold CV benchmarks, exports joblib + ONNX models, and uploads them
-# as workflow artifacts.
+# 5-fold CV benchmarks, exports joblib + ONNX models, sweeps the config
+# presets (covariates on/off, excluded classes), writes report figures,
+# and uploads everything as workflow artifacts.
 # Both pipelines (arc, soop) always run as a matrix — there is no
 # per-dispatch selection.
 

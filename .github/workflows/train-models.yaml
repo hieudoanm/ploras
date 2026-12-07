@@ -66,6 +66,12 @@ jobs:
           --report report
           --save "${{ matrix.pipeline }}" --onnx 2>&1 | tee train.log
 
+      - name: Sweep configs
+        run: >
+          uv run "${{ matrix.pipeline }}" sweep
+          --features features.csv
+          --json sweep_metrics.json 2>&1 | tee sweep.log
+
       - name: Upload models
         uses: actions/upload-artifact@v7.0.2
         with:
@@ -78,5 +84,7 @@ jobs:
             packages/pipelines/python/${{ matrix.pipeline }}/${{ matrix.pipeline }}_metrics.json
             packages/pipelines/python/${{ matrix.pipeline }}/features.csv
             packages/pipelines/python/${{ matrix.pipeline }}/train.log
+            packages/pipelines/python/${{ matrix.pipeline }}/sweep.log
+            packages/pipelines/python/${{ matrix.pipeline }}/sweep_metrics.json
             packages/pipelines/python/${{ matrix.pipeline }}/report/
           retention-days: 7

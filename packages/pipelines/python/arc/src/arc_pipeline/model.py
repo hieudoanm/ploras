@@ -159,6 +159,7 @@ def fit_final_models(
     df: pd.DataFrame,
     covariates: list[str] | None = COVARIATE_COLUMNS,
     exclude: list[str] | None = None,
+    n_splits: int = 5,
 ) -> dict:
     """Run the CV benchmarks, then refit the winners on all usable data.
 
@@ -171,8 +172,8 @@ def fit_final_models(
     """
     covs = _present_covariates(df, covariates)
     feature_cols = _cols(covs)
-    reg_cv = regression_cv(df, covariates=covs)
-    clf_cv = classification_cv(df, covariates=covs, exclude=exclude)
+    reg_cv = regression_cv(df, n_splits=n_splits, covariates=covs)
+    clf_cv = classification_cv(df, n_splits=n_splits, covariates=covs, exclude=exclude)
 
     Xr, yr = regression_frame(df, covariates=covs)
     reg_name = max(reg_cv, key=lambda n: reg_cv[n]["r2"])

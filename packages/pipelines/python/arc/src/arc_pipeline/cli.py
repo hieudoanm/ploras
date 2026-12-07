@@ -9,6 +9,23 @@ from pathlib import Path
 
 from . import dataset, features, model
 
+# Named sweep presets: covariates "default" = COVARIATE_COLUMNS, None =
+# lesion features only, list = explicit subset; exclude = dropped classes.
+SWEEP_PRESETS: list[tuple[str, dict]] = [
+    ("default", {}),
+    ("lesion-only", {"covariates": None}),
+    ("no-global", {"exclude": ["Global"]}),
+    ("lesion-no-global", {"covariates": None, "exclude": ["Global"]}),
+]
+
+
+def _load_table(args: argparse.Namespace):
+    if getattr(args, "features", None):
+        import pandas as pd
+
+        return pd.read_csv(args.features, index_col=0)
+    return features.build_feature_table(args.dataset)
+
 
 def cmd_features(args: argparse.Namespace) -> None:
     table = features.build_feature_table(args.dataset)
@@ -20,19 +37,19 @@ def cmd_features(args: argparse.Namespace) -> None:
 
 
 def cmd_train(args: argparse.Namespace) -> None:
-    if args.features:
-        import pandas as pd
-
-        table = pd.read_csv(args.features, index_col=0)
-    else:
-        table = features.build_feature_table(args.dataset)
+    table = _load_table(args)
     print(f"usable subjects: {len(table)}")
     baselines = model.dummy_baselines(table)
     print(baselines)
 
     covariates = None if args.lesion_only else model.COVARIATE_COLUMNS
     exclude = args.exclude_class or None
-    result = model.fit_final_models(table, covariates=covariates, exclude=exclude)
+    result = model.fit_final_models(
+        table,
+        covariates=covariates,
+        exclude=exclude,
+        n_splits=args.n_splits,
+    )
     reg = result["regression_cv"]
     clf = result["classification_cv"]
     for name, res in reg.items():
@@ -55,6 +72,92 @@ def cmd_train(args: argparse.Namespace) -> None:
             table, result, args.report, covariates=covariates, exclude=exclude
         ):
             print(f"wrote {path}")
+
+
+def _resolve_config(cfg: dict):
+    """Preset dict -> (covariates, exclude, n_splits) for fit_final_models."""
+    return (
+        cfg.get("covariates", model.COVARIATE_COLUMNS),
+        cfg.get("exclude"),
+        cfg.get("n_splits", 5),
+    )
+
+
+def cmd_sweep(args: argparse.Namespace) -> None:
+    """Run every selected preset over one shared table and compare CV scores."""
+    table = _load_table(args)
+    print(f"usable subjects: {len(table)}")
+    baselines = model.dummy_baselines(table)
+
+    if args.configs:
+        wanted = set(args.configs.split(","))
+        unknown = wanted - {n for n, _ in SWEEP_PRESETS}
+        if unknown:
+            raise SystemExit(
+                f"unknown configs: {sorted(unknown)} "
+                f"(available: {', '.join(n for n, _ in SWEEP_PRESETS)})"
+            )
+        presets = [(n, c) for n, c in SWEEP_PRESETS if n in wanted]
+    else:
+        presets = SWEEP_PRESETS
+
+    rows = []
+    payloads = {}
+    for name, cfg in presets:
+        covariates, exclude, n_splits = _resolve_config(cfg)
+        result = model.fit_final_models(
+            table, covariates=covariates, exclude=exclude, n_splits=n_splits
+        )
+        meta = {
+            "dataset": dataset.DEFAULT_DATASET.name,
+            "dataset_version": dataset.dataset_version(),
+            "git_sha": os.environ.get("GITHUB_SHA"),
+            "config": name,
+            "covariates": list(covariates) if covariates else [],
+            "excluded_classes": exclude or [],
+            "n_splits": n_splits,
+        }
+        payload = _metrics_payload(result, baselines, meta)
+        payloads[name] = payload
+
+        reg = payload["regression"]
+        clf = payload["classification"]
+        rm = reg["models"][reg["selected"]]
+        cm = clf["models"][clf["selected"]]
+        rows.append(
+            (
+                name,
+                reg["selected"],
+                rm["mae"],
+                rm["r2"],
+                clf["selected"],
+                cm["balanced_accuracy"],
+                cm["f1_macro"],
+                len(clf["classes"]),
+            )
+        )
+        print(f"[{name}] done", flush=True)
+
+    header = (
+        f"{'config':<18} {'regressor':<14} {'MAE':>7} {'R2':>7} "
+        f"{'classifier':<14} {'bal_acc':>8} {'f1':>7} {'k':>3}"
+    )
+    print(header)
+    print("-" * len(header))
+    for r in rows:
+        print(
+            f"{r[0]:<18} {r[1]:<14} {r[2]:>7.2f} {r[3]:>7.3f} "
+            f"{r[4]:<14} {r[5]:>8.3f} {r[6]:>7.3f} {r[7]:>3}"
+        )
+
+    if args.json:
+        out = Path(args.json)
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(
+            json.dumps({"baselines": baselines, "configs": payloads}, indent=2)
+            + "\n"
+        )
+        print(f"saved {out}")
 
 
 def _run_meta(args: argparse.Namespace) -> dict:
@@ -185,6 +288,12 @@ def main() -> None:
         help="drop covariates (age_at_stroke) from the design matrix",
     )
     p_train.add_argument(
+        "--n-splits",
+        type=int,
+        default=5,
+        help="CV folds (default: 5)",
+    )
+    p_train.add_argument(
         "--exclude-class",
         action="append",
         default=[],
@@ -192,6 +301,31 @@ def main() -> None:
         help="drop a classification label before modelling (repeatable)",
     )
     p_train.set_defaults(func=cmd_train)
+
+    p_sweep = sub.add_parser(
+        "sweep", help="run config presets over one table and compare CV scores"
+    )
+    p_sweep.add_argument(
+        "--features",
+        type=Path,
+        default=None,
+        metavar="CSV",
+        help="reuse a features.csv instead of rebuilding the table",
+    )
+    p_sweep.add_argument(
+        "--configs",
+        default=None,
+        metavar="NAMES",
+        help="comma-separated preset names (default: all): "
+        + ", ".join(n for n, _ in SWEEP_PRESETS),
+    )
+    p_sweep.add_argument(
+        "--json",
+        default=None,
+        metavar="PATH",
+        help="write full per-config metrics JSON to PATH",
+    )
+    p_sweep.set_defaults(func=cmd_sweep)
 
     args = parser.parse_args()
     args.func(args)

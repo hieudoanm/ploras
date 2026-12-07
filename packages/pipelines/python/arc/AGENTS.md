@@ -18,10 +18,12 @@ brief; `../references/` holds the seed-paper corpus.
   class_weight="balanced", labels fit as integer codes
 - `src/arc_pipeline/report.py` — `write_report`: 4 PNGs (pred-vs-actual,
   confusion matrix, feature importance, target distribution) from the CV run
-- `src/arc_pipeline/cli.py` — `arc features|train` entry point;
+- `src/arc_pipeline/cli.py` — `arc features|train|sweep` entry point;
   `train --features features.csv` reuses a built table, `--report DIR` writes
-  figures, `--lesion-only` drops covariates, `--exclude-class <label>` drops
-  a class before modelling
+  figures, `--n-splits` sets CV folds, `--lesion-only` drops covariates,
+  `--exclude-class <label>` drops a class; `sweep` runs `SWEEP_PRESETS`
+  (default/lesion-only/no-global/lesion-no-global) over one table and prints
+  a comparison table (`--configs`, `--json`)
 - `tests/` — synthetic-mask unit tests (no dataset needed)
 - `notebooks/` — `analysis.ipynb` (pipeline walkthrough),
   `paper.ipynb` (paper-structured manuscript, executed)
@@ -59,6 +61,6 @@ uv run --with nbconvert jupyter nbconvert --to notebook --execute --inplace note
 
 ## Validation
 
-`uv run pytest -q` (9 tests) + `uv run arc train` must run against
+`uv run pytest -q` (11 tests) + `uv run arc train` must run against
 `../../data/dataset/arc`; notebooks must execute via nbconvert without
 errors.

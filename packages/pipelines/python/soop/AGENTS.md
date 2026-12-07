@@ -19,10 +19,12 @@ the brief; `../.references/` holds the seed-paper corpus.
   matrix by default, class_weight="balanced", labels fit as integer codes
 - `src/soop_pipeline/report.py` — `write_report`: 4 PNGs (pred-vs-actual,
   confusion matrix, feature importance, target distribution) from the CV run
-- `src/soop_pipeline/cli.py` — `soop features|train` entry point;
+- `src/soop_pipeline/cli.py` — `soop features|train|sweep` entry point;
   `train --features features.csv` reuses a built table, `--report DIR` writes
-  figures, `--lesion-only` drops covariates, `--exclude-class <label>` drops a
-  class (e.g. `6` = mRS death) before modelling
+  figures, `--n-splits` sets CV folds, `--lesion-only` drops covariates,
+  `--exclude-class <label>` drops a class (e.g. `6` = mRS death);
+  `sweep` runs `SWEEP_PRESETS` (default/lesion-only/no-death/lesion-no-death)
+  over one table and prints a comparison table (`--configs`, `--json`)
 - `tests/` — synthetic-mask unit tests (no dataset needed)
 
 ## Data contract
@@ -60,5 +62,5 @@ uv run soop train                         # CV benchmarks both targets
 
 ## Validation
 
-`uv run pytest -q` (10 tests) + `uv run soop train` must run against
+`uv run pytest -q` (12 tests) + `uv run soop train` must run against
 `../../data/dataset/soop`.
