@@ -39,7 +39,7 @@ jobs:
           enable-cache: true
 
       - name: Cache dataset subset
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: packages/pipelines/data/dataset/${{ matrix.pipeline }}
           key: dataset-${{ matrix.pipeline }}-${{ hashFiles('packages/pipelines/data/manifest/**') }}
