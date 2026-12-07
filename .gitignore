@@ -16,3 +16,6 @@ dist/
 build/
 out/
 .next/
+
+# tracers
+.tracers/cache/
