@@ -14,8 +14,12 @@ the brief; `../.references/` holds the seed-paper corpus.
   (volume, laterality, normalized centroid, bbox) for the union mask plus
   per-stage (`acute`/`chronic`) volumes, fractions, and lateralities
 - `src/soop_pipeline/model.py` — 5-fold CV: Ridge/RF regression on `nihss`,
-  LogReg/RF classification on `gs_rankin_6isdeath` (mRS 0–6, classes ≥5)
-- `src/soop_pipeline/cli.py` — `soop features|train` entry point
+  LogReg/RF classification on `gs_rankin_6isdeath` (mRS 0–6, classes ≥5);
+  covariates (`COVARIATE_COLUMNS`: age/bmi/stroke history) are in the design
+  matrix by default, class_weight="balanced", labels fit as integer codes
+- `src/soop_pipeline/cli.py` — `soop features|train` entry point;
+  `train --lesion-only` drops covariates, `--exclude-class <label>` drops a
+  class (e.g. `6` = mRS death) before modelling
 - `tests/` — synthetic-mask unit tests (no dataset needed)
 
 ## Data contract
@@ -47,10 +51,11 @@ uv run soop train                         # CV benchmarks both targets
   extension once T1w normalization is wired up
 - Larger N than ARC (~950 with mask + NIHSS) but acute-stage, cross-sectional
   outcomes — keep `dummy_baselines` alongside any new model
-- `gs_rankin_6isdeath` encodes death as 6 — decide explicitly whether to
-  keep it as a class or exclude before clinical interpretation
+- `gs_rankin_6isdeath` encodes death as 6 — `train --exclude-class 6` treats
+  it as missing rather than a class (CV bal_acc improves ~0.23→~0.27); decide
+  per analysis which convention to report
 
 ## Validation
 
-`uv run pytest -q` (5 tests) + `uv run soop train` must run against
+`uv run pytest -q` (9 tests) + `uv run soop train` must run against
 `../../data/dataset/soop`.

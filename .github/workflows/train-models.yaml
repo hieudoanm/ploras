@@ -38,6 +38,12 @@ jobs:
         with:
           enable-cache: true
 
+      - name: Cache dataset subset
+        uses: actions/cache@v4
+        with:
+          path: packages/pipelines/data/dataset/${{ matrix.pipeline }}
+          key: dataset-${{ matrix.pipeline }}-${{ hashFiles('packages/pipelines/data/manifest/**') }}
+
       - name: Download dataset subset (participants + lesion masks)
         working-directory: packages/pipelines/data
         run: |
@@ -47,6 +53,9 @@ jobs:
       - name: Sync dependencies
         run: uv sync
 
+      - name: Test (pytest)
+        run: uv run pytest -q
+
       - name: Build feature table
         run: uv run "${{ matrix.pipeline }}" features --out features.csv
 
@@ -55,21 +64,14 @@ jobs:
           uv run "${{ matrix.pipeline }}" train
           --save "${{ matrix.pipeline }}" --onnx 2>&1 | tee train.log
 
-      - name: Stage artifacts
-        run: |
-          P="${{ matrix.pipeline }}"
-          cp "$P"_regressor.joblib "$P"_regressor.pt
-          cp "$P"_classifier.joblib "$P"_classifier.pt
-          ls -lh "$P"_*
-
       - name: Upload models
         uses: actions/upload-artifact@v7.0.2
         with:
           name: ${{ matrix.pipeline }}-models
           path: |
-            packages/pipelines/python/${{ matrix.pipeline }}/${{ matrix.pipeline }}_regressor.pt
+            packages/pipelines/python/${{ matrix.pipeline }}/${{ matrix.pipeline }}_regressor.joblib
             packages/pipelines/python/${{ matrix.pipeline }}/${{ matrix.pipeline }}_regressor.onnx
-            packages/pipelines/python/${{ matrix.pipeline }}/${{ matrix.pipeline }}_classifier.pt
+            packages/pipelines/python/${{ matrix.pipeline }}/${{ matrix.pipeline }}_classifier.joblib
             packages/pipelines/python/${{ matrix.pipeline }}/${{ matrix.pipeline }}_classifier.onnx
             packages/pipelines/python/${{ matrix.pipeline }}/${{ matrix.pipeline }}_metrics.json
             packages/pipelines/python/${{ matrix.pipeline }}/features.csv

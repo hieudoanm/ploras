@@ -4,9 +4,10 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 from pathlib import Path
 
-from . import features, model
+from . import dataset, features, model
 
 
 def cmd_features(args: argparse.Namespace) -> None:
@@ -24,7 +25,9 @@ def cmd_train(args: argparse.Namespace) -> None:
     baselines = model.dummy_baselines(table)
     print(baselines)
 
-    result = model.fit_final_models(table)
+    covariates = None if args.lesion_only else model.COVARIATE_COLUMNS
+    exclude = args.exclude_class or None
+    result = model.fit_final_models(table, covariates=covariates, exclude=exclude)
     reg = result["regression_cv"]
     clf = result["classification_cv"]
     for name, res in reg.items():
@@ -38,7 +41,17 @@ def cmd_train(args: argparse.Namespace) -> None:
         )
 
     if args.save:
-        _save_models(result, args.save, args.onnx, baselines)
+        _save_models(result, args.save, args.onnx, baselines, _run_meta(args))
+
+
+def _run_meta(args: argparse.Namespace) -> dict:
+    return {
+        "dataset": dataset.DEFAULT_DATASET.name,
+        "dataset_version": dataset.dataset_version(),
+        "git_sha": os.environ.get("GITHUB_SHA"),
+        "covariates": [] if args.lesion_only else model.COVARIATE_COLUMNS,
+        "excluded_classes": args.exclude_class or [],
+    }
 
 
 def _export_onnx(payload: dict, out: Path) -> None:
@@ -62,7 +75,7 @@ def _export_onnx(payload: dict, out: Path) -> None:
     print(f"saved {out}")
 
 
-def _metrics_payload(result: dict, baselines: dict) -> dict:
+def _metrics_payload(result: dict, baselines: dict, meta: dict) -> dict:
     def clean(cv: dict) -> dict:
         return {
             name: {k: v for k, v in res.items() if k != "predictions"}
@@ -70,6 +83,9 @@ def _metrics_payload(result: dict, baselines: dict) -> dict:
         }
 
     return {
+        "meta": meta,
+        "note": "model selection uses the same CV folds as reporting "
+        "(winner's-curse bias possible)",
         "baselines": baselines,
         "regression": {
             "target": result["regressor"]["target"],
@@ -85,7 +101,9 @@ def _metrics_payload(result: dict, baselines: dict) -> dict:
     }
 
 
-def _save_models(result: dict, prefix: str, export_onnx: bool, baselines: dict) -> None:
+def _save_models(
+    result: dict, prefix: str, export_onnx: bool, baselines: dict, meta: dict
+) -> None:
     import joblib
 
     prefix = Path(prefix)
@@ -93,7 +111,7 @@ def _save_models(result: dict, prefix: str, export_onnx: bool, baselines: dict) 
 
     metrics_path = prefix.with_name(f"{prefix.name}_metrics.json")
     metrics_path.write_text(
-        json.dumps(_metrics_payload(result, baselines), indent=2) + "\n"
+        json.dumps(_metrics_payload(result, baselines, meta), indent=2) + "\n"
     )
     print(f"saved {metrics_path}")
 
@@ -133,6 +151,18 @@ def main() -> None:
         "--onnx",
         action="store_true",
         help="also export ONNX graphs next to the .joblib files",
+    )
+    p_train.add_argument(
+        "--lesion-only",
+        action="store_true",
+        help="drop covariates (age_at_stroke) from the design matrix",
+    )
+    p_train.add_argument(
+        "--exclude-class",
+        action="append",
+        default=[],
+        metavar="LABEL",
+        help="drop a classification label before modelling (repeatable)",
     )
     p_train.set_defaults(func=cmd_train)
 

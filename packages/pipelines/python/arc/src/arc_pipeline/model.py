@@ -33,17 +33,36 @@ COVARIATE_COLUMNS = ["age_at_stroke"]  # sex/race are categorical — encoded in
 MIN_CLASS_COUNT = 5
 
 
+def _cols(covariates: list[str] | None) -> list[str]:
+    return FEATURE_COLUMNS + list(covariates or [])
+
+
+def _present_covariates(df: pd.DataFrame, covariates: list[str] | None) -> list[str]:
+    """Covariates that actually exist as columns (missing ones are skipped)."""
+    return [c for c in (covariates or []) if c in df.columns]
+
+
 def design_matrix(df: pd.DataFrame, extra: list[str] | None = None) -> pd.DataFrame:
     """Numeric feature matrix; drops rows with missing values."""
-    cols = FEATURE_COLUMNS + (extra or [])
+    cols = _cols(extra)
     X = df[cols].apply(pd.to_numeric, errors="coerce")
     return X.dropna()
 
 
-def regression_frame(df: pd.DataFrame, target: str = "wab_aq"):
+def regression_frame(
+    df: pd.DataFrame,
+    target: str = "wab_aq",
+    covariates: list[str] | None = COVARIATE_COLUMNS,
+):
     """Feature matrix + regression target, rows with missing values dropped."""
-    data = design_matrix(df).join(df[target].astype(float)).dropna(subset=[target])
-    return data[FEATURE_COLUMNS], data[target]
+    covs = _present_covariates(df, covariates)
+    cols = _cols(covs)
+    data = (
+        design_matrix(df, covs)
+        .join(df[target].astype(float))
+        .dropna(subset=[target])
+    )
+    return data[cols], data[target]
 
 
 def regression_models() -> dict:
@@ -55,9 +74,14 @@ def regression_models() -> dict:
     }
 
 
-def regression_cv(df: pd.DataFrame, target: str = "wab_aq", n_splits: int = 5):
+def regression_cv(
+    df: pd.DataFrame,
+    target: str = "wab_aq",
+    n_splits: int = 5,
+    covariates: list[str] | None = COVARIATE_COLUMNS,
+):
     """Ridge + RandomForest CV predictions for ``target`` (default WAB-AQ)."""
-    X, y = regression_frame(df, target)
+    X, y = regression_frame(df, target, covariates)
     kf = KFold(n_splits=n_splits, shuffle=True, random_state=0)
 
     results = {}
@@ -71,27 +95,51 @@ def regression_cv(df: pd.DataFrame, target: str = "wab_aq", n_splits: int = 5):
     return results
 
 
-def classification_frame(df: pd.DataFrame, target: str = "wab_type"):
-    """Feature matrix + string labels restricted to classes with enough subjects."""
-    data = design_matrix(df).join(df[target].astype(str))
+def classification_frame(
+    df: pd.DataFrame,
+    target: str = "wab_type",
+    covariates: list[str] | None = COVARIATE_COLUMNS,
+    exclude: list[str] | None = None,
+):
+    """Feature matrix + string labels restricted to classes with enough subjects.
+
+    Labels are returned as integer codes indexing into ``keep`` (same
+    convention as the SOOP pipeline and safe for ``class_weight``).
+    """
+    covs = _present_covariates(df, covariates)
+    cols = _cols(covs)
+    data = design_matrix(df, covs).join(df[target].astype(str))
+    if exclude:
+        data = data[~data[target].isin(exclude)]
     counts = data[target].value_counts()
-    keep = counts[counts >= MIN_CLASS_COUNT].index
+    keep = sorted(counts[counts >= MIN_CLASS_COUNT].index.tolist())
     data = data[data[target].isin(keep)]
-    return data[FEATURE_COLUMNS], data[target], sorted(keep.tolist())
+    codes = {c: i for i, c in enumerate(keep)}
+    data[target] = data[target].map(codes)
+    return data[cols], data[target], keep
 
 
 def classification_models() -> dict:
     return {
-        "logistic": make_pipeline(StandardScaler(), LogisticRegression(max_iter=2000)),
+        "logistic": make_pipeline(
+            StandardScaler(),
+            LogisticRegression(max_iter=2000, class_weight="balanced"),
+        ),
         "random_forest": RandomForestClassifier(
-            n_estimators=300, random_state=0, n_jobs=-1
+            n_estimators=300, random_state=0, n_jobs=-1, class_weight="balanced"
         ),
     }
 
 
-def classification_cv(df: pd.DataFrame, target: str = "wab_type", n_splits: int = 5):
+def classification_cv(
+    df: pd.DataFrame,
+    target: str = "wab_type",
+    n_splits: int = 5,
+    covariates: list[str] | None = COVARIATE_COLUMNS,
+    exclude: list[str] | None = None,
+):
     """LogisticRegression + RandomForest CV on aphasia subtypes."""
-    X, y, keep = classification_frame(df, target)
+    X, y, keep = classification_frame(df, target, covariates, exclude)
     kf = KFold(n_splits=n_splits, shuffle=True, random_state=0)
 
     results = {}
@@ -107,25 +155,32 @@ def classification_cv(df: pd.DataFrame, target: str = "wab_type", n_splits: int 
     return results
 
 
-def fit_final_models(df: pd.DataFrame) -> dict:
+def fit_final_models(
+    df: pd.DataFrame,
+    covariates: list[str] | None = COVARIATE_COLUMNS,
+    exclude: list[str] | None = None,
+) -> dict:
     """Run the CV benchmarks, then refit the winners on all usable data.
 
     Returns the CV result dicts plus ``regressor``/``classifier`` payloads
     (``{"name", "model", "features", "target", "task", "classes"?}``) ready
     to persist. The classifier is fit on integer-encoded labels so the
     exported ONNX graph emits class indices; ``classes`` maps index → label.
+    ``covariates=None`` restricts the design matrix to lesion features;
+    ``exclude`` drops classification labels before the min-count filter.
     """
-    reg_cv = regression_cv(df)
-    clf_cv = classification_cv(df)
+    covs = _present_covariates(df, covariates)
+    feature_cols = _cols(covs)
+    reg_cv = regression_cv(df, covariates=covs)
+    clf_cv = classification_cv(df, covariates=covs, exclude=exclude)
 
-    Xr, yr = regression_frame(df)
+    Xr, yr = regression_frame(df, covariates=covs)
     reg_name = max(reg_cv, key=lambda n: reg_cv[n]["r2"])
     regressor = regression_models()[reg_name].fit(Xr, yr)
 
-    Xc, yc, classes = classification_frame(df)
-    codes = {c: i for i, c in enumerate(classes)}
+    Xc, yc, classes = classification_frame(df, covariates=covs, exclude=exclude)
     clf_name = max(clf_cv, key=lambda n: clf_cv[n]["balanced_accuracy"])
-    classifier = classification_models()[clf_name].fit(Xc, yc.map(codes))
+    classifier = classification_models()[clf_name].fit(Xc, yc)
 
     return {
         "regression_cv": reg_cv,
@@ -133,14 +188,14 @@ def fit_final_models(df: pd.DataFrame) -> dict:
         "regressor": {
             "name": reg_name,
             "model": regressor,
-            "features": FEATURE_COLUMNS,
+            "features": feature_cols,
             "target": "wab_aq",
             "task": "regression",
         },
         "classifier": {
             "name": clf_name,
             "model": classifier,
-            "features": FEATURE_COLUMNS,
+            "features": feature_cols,
             "target": "wab_type",
             "task": "classification",
             "classes": classes,

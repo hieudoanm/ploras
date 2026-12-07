@@ -55,19 +55,30 @@ def fetch_one(entry: dict, out_dir: Path) -> tuple[str, str, int]:
 
     dest.parent.mkdir(parents=True, exist_ok=True)
     part = dest.with_name(dest.name + ".part")
+    have = part.stat().st_size if part.exists() else 0
+    if have == want:
+        os.replace(part, dest)
+        return rel, "ok", want
+    if have > want:
+        part.unlink()
+        have = 0
     try:
-        with requests.get(entry["url"], stream=True, timeout=120) as r:
+        headers = {"Range": f"bytes={have}-"} if have else {}
+        with requests.get(
+            entry["url"], stream=True, timeout=120, headers=headers
+        ) as r:
+            if have and r.status_code == 200:
+                have = 0  # server ignored Range — restart from scratch
             r.raise_for_status()
-            with open(part, "wb") as fh:
+            mode = "ab" if have and r.status_code == 206 else "wb"
+            with open(part, mode) as fh:
                 for chunk in r.iter_content(chunk_size=1 << 20):
                     fh.write(chunk)
         if part.stat().st_size != want:
-            part.unlink(missing_ok=True)
             return rel, f"size-mismatch ({part.stat().st_size}!={want})", want
         os.replace(part, dest)
         return rel, "ok", want
     except requests.RequestException as e:
-        part.unlink(missing_ok=True)
         return rel, f"error: {e}", want
 
 

@@ -1,0 +1,47 @@
+"""Unit tests for the modelling layer — synthetic frames, no dataset needed."""
+
+from __future__ import annotations
+
+import pandas as pd
+from arc_pipeline import model
+
+
+def _frame(n_per_class: int = 8) -> pd.DataFrame:
+    """Synthetic feature table: 3 aphasia types plus a rare and n/a row."""
+    rows = []
+    types = ["Anomic", "Broca", "Wernicke"]
+    for i in range(n_per_class * len(types)):
+        rows.append(
+            {
+                **{c: float(i + 1) for c in model.FEATURE_COLUMNS},
+                "age_at_stroke": 50.0 + i,
+                "wab_aq": float(50 + i % 40),
+                "wab_type": types[i % len(types)],
+            }
+        )
+    rows.append({**rows[0], "wab_type": "Global"})
+    rows.append({**rows[0], "wab_type": "n/a"})
+    return pd.DataFrame(rows)
+
+
+def test_regression_frame_includes_covariates():
+    X, y = model.regression_frame(_frame())
+    assert list(X.columns) == model.FEATURE_COLUMNS + model.COVARIATE_COLUMNS
+    assert len(y) > 0
+
+
+def test_regression_frame_lesion_only():
+    X, _ = model.regression_frame(_frame(), covariates=None)
+    assert list(X.columns) == model.FEATURE_COLUMNS
+
+
+def test_classification_frame_exclude():
+    _, _, keep = model.classification_frame(_frame(), exclude=["Global"])
+    assert "Global" not in keep
+
+
+def test_fit_final_models_payload():
+    result = model.fit_final_models(_frame())
+    for key in ("regressor", "classifier"):
+        payload = result[key]
+        assert payload["features"] == model.FEATURE_COLUMNS + model.COVARIATE_COLUMNS

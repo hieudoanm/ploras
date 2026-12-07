@@ -13,7 +13,8 @@ instructions.
 - `download.py` is a uv script (`uv run --script`, `requests` dep) —
   `--dataset arc|soop` selects the snapshot (default `arc`), fetches each
   file's versioned S3 URL into `dataset/<name>/`, skips files whose size
-  already matches (safe to re-run), writes via `.part` + rename.
+  already matches, resumes partial `.part` downloads via HTTP Range
+  requests (safe to re-run), writes via `.part` + rename.
   `--match <substr>` filters paths, `--workers`/`--dir` tune the run.
 - `manifest/*.json` files are generated, not hand-edited — regenerate via
   the OpenNeuro GraphQL API if a snapshot version changes:

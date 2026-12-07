@@ -1,0 +1,56 @@
+"""Unit tests for the modelling layer — synthetic frames, no dataset needed."""
+
+from __future__ import annotations
+
+import pandas as pd
+from soop_pipeline import model
+
+
+def _frame(n_per_class: int = 8) -> pd.DataFrame:
+    """Synthetic feature table: 3 mRS classes plus a death (6) and n/a row."""
+    rows = []
+    grades = ["0", "1", "2"]
+    for i in range(n_per_class * len(grades)):
+        grade = grades[i % len(grades)]
+        rows.append(
+            {
+                **{c: float(i + 1) for c in model.FEATURE_COLUMNS},
+                "age": 50.0 + i,
+                "bmi": 25.0,
+                "acuteischaemicstroke": 1.0,
+                "priorstroke": float(i % 2),
+                "nihss": float(5 + i % 20),
+                "gs_rankin_6isdeath": grade,
+            }
+        )
+    rows.append({**rows[0], "gs_rankin_6isdeath": "6"})
+    rows.append({**rows[0], "gs_rankin_6isdeath": "n/a"})
+    return pd.DataFrame(rows)
+
+
+def test_regression_frame_includes_covariates():
+    X, y = model.regression_frame(_frame())
+    assert list(X.columns) == model.FEATURE_COLUMNS + model.COVARIATE_COLUMNS
+    assert len(y) > 0
+
+
+def test_regression_frame_lesion_only():
+    X, _ = model.regression_frame(_frame(), covariates=None)
+    assert list(X.columns) == model.FEATURE_COLUMNS
+
+
+def test_classification_frame_exclude_and_bad_labels():
+    _, y, keep = model.classification_frame(_frame(), exclude=["6"])
+    assert "6" not in keep
+    # labels come back as integer codes indexing into keep
+    assert set(y.unique()) <= set(range(len(keep)))
+    # 'n/a' coerces to NaN and is dropped, not a crash or a class
+    assert len(keep) == 3
+
+
+def test_fit_final_models_payload():
+    result = model.fit_final_models(_frame(), exclude=["6"])
+    for key in ("regressor", "classifier"):
+        payload = result[key]
+        assert payload["features"] == model.FEATURE_COLUMNS + model.COVARIATE_COLUMNS
+    assert "6" not in result["classifier"]["classes"]

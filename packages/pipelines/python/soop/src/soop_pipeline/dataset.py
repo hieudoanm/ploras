@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import os
 from pathlib import Path
 
@@ -29,6 +30,20 @@ COVARIATES = [
 def dataset_dir(path: str | os.PathLike | None = None) -> Path:
     """Resolve the dataset root: explicit arg > $PLORAS_DATASET > default."""
     return Path(path or os.environ.get("PLORAS_DATASET") or DEFAULT_DATASET)
+
+
+def dataset_version() -> str | None:
+    """Snapshot version from ``data/manifest/<name>.json``, if present."""
+    manifest = (
+        Path(__file__).resolve().parents[4]
+        / "data"
+        / "manifest"
+        / f"{DEFAULT_DATASET.name}.json"
+    )
+    try:
+        return json.loads(manifest.read_text()).get("version")
+    except (OSError, json.JSONDecodeError):
+        return None
 
 
 def load_participants(root: str | os.PathLike | None = None) -> pd.DataFrame:
