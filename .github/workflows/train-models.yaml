@@ -1,12 +1,19 @@
 name: Train Models
 
 # Manual-trigger training for the ploras pipelines.
-# Each matrix leg downloads only the files the pipeline needs
+# The matrix legs (arc, soop) download only the files the pipeline needs
 # (participants.tsv + lesion masks + the source scans masks were drawn
-# on — T2w for arc, TRACE for soop), builds the subject feature table
+# on — T2w for arc, TRACE for soop), build the subject feature table
 # (geometry + AAL atlas region fractions via MNI affine registration),
-# runs the 5-fold CV benchmarks, and uploads features.csv + metrics.
+# run the 5-fold CV benchmarks, and upload features.csv + metrics.
 # The pipeline list lives in strategy.matrix.pipeline below.
+#
+# The `train-arc-ub` job runs arc_universal_brain_model end to end:
+# additionally needs the public UBX engine checkout (sibling-repo
+# convention via $UBX_ENGINE_PROJECT), ~11.5 GB of task-naming40 BOLD,
+# and converts every run to CIFTI dtseries before UB inference. Cohort
+# scale (~894 runs) is handled by subject lanes + per-batch conversion
+# so peak disk stays ~2 GB/lane; see the job for tuning knobs.
 
 on:
   workflow_dispatch:
@@ -93,4 +100,148 @@ jobs:
             packages/pipelines/python/${{ matrix.pipeline }}/sweep.log
             packages/pipelines/python/${{ matrix.pipeline }}/sweep_metrics.json
             packages/pipelines/python/${{ matrix.pipeline }}/report/
+          retention-days: 7
+
+  train-arc-ub:
+    name: Train arc_universal_brain_model
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    env:
+      PLORAS_DATASET: ${{ github.workspace }}/packages/pipelines/data/dataset/arc
+      UBX_ENGINE_PROJECT: ${{ github.workspace }}/ubx/packages/engine
+      # torch/ANTs thread caps — 3 embed lanes + cifti workers share 4 vCPUs
+      OMP_NUM_THREADS: "2"
+      MKL_NUM_THREADS: "2"
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+
+      - name: Checkout UBX engine (public repo)
+        uses: actions/checkout@v7.0.1
+        with:
+          repository: hieudoanm/universal.brain.extensions
+          path: ubx
+
+      - name: Free disk space
+        run: sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/lib/android /usr/share/swift
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v10.4.2
+        with:
+          enable-cache: true
+
+      - name: Cache dataset subset
+        # same key/path as the arc leg — shares participants/masks/T2w;
+        # the >10 GB BOLD payload simply will not be cached (non-fatal)
+        uses: actions/cache@v6.1.0
+        with:
+          path: packages/pipelines/data/dataset/arc
+          key: dataset-arc-${{ hashFiles('packages/pipelines/data/manifest/**') }}
+
+      - name: Download dataset subset (participants + masks + T2w + naming40 BOLD)
+        working-directory: packages/pipelines/data
+        run: |
+          uv run --script download.py --dataset arc --match participants.tsv --workers 16
+          uv run --script download.py --dataset arc --match lesion_masks --workers 16
+          uv run --script download.py --dataset arc --match _T2w.nii.gz --workers 16
+          uv run --script download.py --dataset arc --match naming40 --workers 16
+
+      - name: Sync dependencies
+        working-directory: packages/pipelines/python/arc_universal_brain_model
+        run: uv sync
+
+      - name: Sync UBX engine env (once — embed lanes share it)
+        run: uv sync --project "$UBX_ENGINE_PROJECT"
+
+      - name: Test (pytest)
+        working-directory: packages/pipelines/python/arc_universal_brain_model
+        run: uv run pytest -q
+
+      - name: Build feature table (arc lesion features + AAL atlas)
+        working-directory: packages/pipelines/python/arc_universal_brain_model
+        run: uv run arc features --out features.csv
+
+      # --- UB embedding stage -------------------------------------------
+      # ~894 runs is too much for one sequential pass inside 6 h, so
+      # subjects are split into LANES lanes; each lane converts its
+      # subjects in BATCHES of 16 (dtseries ≈ 22 MB/run — deleting each
+      # batch after embedding keeps peak disk ~2 GB/lane), embeds the
+      # batch in a single engine worker (model load amortised), and
+      # writes one npz per batch. Tune LANES/BATCH below if OOM/timeout.
+      - name: Embed all subjects (lanes × batches)
+        working-directory: packages/pipelines/python/arc_universal_brain_model
+        run: |
+          set -euo pipefail
+          LANES=3 BATCH=16
+          WORK="$PWD/work/ub"; mkdir -p "$WORK"
+
+          uv run python - <<'EOF' > "$WORK/subjects.txt"
+          from arc_universal_brain_model import bold
+          print("\n".join(sorted(bold.find_bold_runs(task="naming40"))))
+          EOF
+          wc -l "$WORK/subjects.txt"
+
+          split -n "r/$LANES" -d "$WORK/subjects.txt" "$WORK/lane_"
+          for lane in "$WORK"/lane_*; do
+            i="${lane##*_}"
+            (
+              split -l "$BATCH" "$lane" "$WORK/b_${i}_"
+              for b in "$WORK"/b_${i}_*; do
+                bn="$(basename "$b")"
+                cifti_dir="$WORK/cifti_${i}_${bn}"
+                # convert this batch's runs (2 subjects at a time)
+                xargs -a "$b" -P 2 -I{} \
+                  uv run arc-ub cifti --task naming40 --subjects {} \
+                  --out-dir "$cifti_dir"
+                # embed the whole batch in one worker, then free the dtseries
+                uv run arc-ub embed --dataset "$cifti_dir" --task naming40 \
+                  --size xtiny --max-windows 8 --max-runs 4 \
+                  --out "$WORK/ub_emb_${i}_${bn}.npz"
+                rm -rf "$cifti_dir"
+              done
+            ) || touch "$WORK/lane_${i}.failed" &
+          done
+          wait
+          ls -la "$WORK"/ub_emb_*.npz | wc -l
+          if ls "$WORK"/lane_*.failed >/dev/null 2>&1; then
+            echo "::warning::one or more embed lanes failed — merged npz may be partial"
+          fi
+
+      - name: Merge batch embeddings
+        working-directory: packages/pipelines/python/arc_universal_brain_model
+        run: |
+          uv run python - <<'EOF'
+          import glob, json
+          import numpy as np
+
+          subs, Xs, metas = [], [], []
+          for f in sorted(glob.glob("work/ub/ub_emb_*.npz")):
+              d = np.load(f, allow_pickle=False)
+              subs += [str(s) for s in d["subjects"]]
+              Xs.append(d["X"].astype(np.float32))
+              metas.append(str(d["meta_json"].item()))
+          X = np.concatenate(Xs) if Xs else np.zeros((0, 0), np.float32)
+          np.savez_compressed(
+              "ub_embeddings.npz",
+              subjects=np.array(subs), X=X, meta_json=np.array(json.dumps(metas)),
+          )
+          print(f"merged {len(subs)} subject embeddings, dim={X.shape[1] if X.ndim == 2 else 0}")
+          EOF
+
+      - name: "Train (matched-subject CV: lesion / ub / lesion+ub)"
+        working-directory: packages/pipelines/python/arc_universal_brain_model
+        run: |
+          uv run arc-ub train --features features.csv \
+            --embeddings ub_embeddings.npz | tee train.log
+
+      - name: Upload artifacts
+        if: always()
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: arc_universal_brain_model
+          path: |
+            packages/pipelines/python/arc_universal_brain_model/ub_embeddings.npz
+            packages/pipelines/python/arc_universal_brain_model/features.csv
+            packages/pipelines/python/arc_universal_brain_model/train.log
+            packages/pipelines/python/arc_universal_brain_model/work/ub/ub_emb_*.npz
           retention-days: 7

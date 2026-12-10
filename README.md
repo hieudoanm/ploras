@@ -57,6 +57,28 @@ Both accept `features|train|sweep`; dataset roots resolve via `--dataset`,
 `$PLORAS_DATASET`, or `packages/pipelines/data/dataset/<name>` (fetch with
 `packages/pipelines/data/download.py`).
 
+### arc-universal-brain-model — lesion geometry + UB fMRI embeddings (ds004884)
+
+A third pipeline on the ARC cohort: `task-naming40` BOLD runs are embedded
+through Meta's Universal Brain Model via the UBX engine worker (subprocess
+JSONL — the engine's py3.15.2 stack never mixes with the pipeline's 3.13),
+reduced by per-fold PCA, and CV-compared against lesion-only features on
+matched subjects (`lesion` / `ub` / `lesion+ub`). ARC's BOLD is volumetric
+while UB's fMRI path accepts CIFTI dtseries only — `arc-ub cifti` bridges
+that with a template-space projection onto the 91,282 HCP grayordinates
+(verified end-to-end: real embeddings through `models.inference`). See the
+package README for caveats.
+
+```bash
+cd packages/pipelines/python/arc_universal_brain_model
+uv sync
+uv run arc-ub scan --task naming40
+uv run arc-ub cifti --task naming40    # volumetric -> CIFTI dtseries
+uv run arc-ub embed --dataset ../../data/dataset/arc/derivatives/ub_cifti \
+    --task naming40 --out ub_embeddings.npz
+uv run arc-ub train --embeddings ub_embeddings.npz
+```
+
 ## Commands
 
 ```bash

@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[oc]
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Pipeline outputs
+features.csv
+*.npz
+*.joblib
+*.onnx
+*_metrics.json
+.pytest_cache/
+report/
+notebooks/work/
+work/

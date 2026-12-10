@@ -23,7 +23,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        project: [arc, soop]
+        project: [arc, soop, arc_universal_brain_model]
     defaults:
       run:
         working-directory: packages/pipelines/python/${{ matrix.project }}
