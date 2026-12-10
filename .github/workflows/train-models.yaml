@@ -150,6 +150,10 @@ jobs:
         working-directory: packages/pipelines/python/arc_universal_brain_model
         run: uv sync
 
+      # h5py has no cp315 manylinux wheel → source build needs system HDF5
+      - name: Install HDF5 headers
+        run: sudo apt-get update && sudo apt-get install -y libhdf5-dev
+
       - name: Sync UBX engine env (once — embed lanes share it)
         run: uv sync --project "$UBX_ENGINE_PROJECT"
 
