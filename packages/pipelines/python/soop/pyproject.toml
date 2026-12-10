@@ -10,7 +10,7 @@ dependencies = [
     "antspyx==0.6.3",
     "nilearn==0.14.1",
     "pandas==3.1.2",
-    "scikit-learn==1.9.1",
+    "scikit-learn==1.10.0",
     "matplotlib==3.11.2",
     "skl2onnx==1.20.0",
     "onnx==1.23.2",
