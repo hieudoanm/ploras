@@ -31,6 +31,7 @@ reconstruction if embedding quality proves insufficient.
 from __future__ import annotations
 
 import hashlib
+import os
 import urllib.request
 from pathlib import Path
 
@@ -76,12 +77,14 @@ def ensure_templates(cache_dir: str | Path = DEFAULT_CACHE) -> dict[str, Path]:
     for name, (url, sha) in TEMPLATE_URLS.items():
         path = cache / name
         if not path.exists() or _sha256(path) != sha:
-            tmp = path.with_suffix(path.suffix + ".part")
+            # Unique .part per process — parallel lanes share this cache and
+            # must not clobber each other's in-flight downloads.
+            tmp = path.with_name(f".{path.name}.{os.getpid()}.part")
             urllib.request.urlretrieve(url, tmp)
             if _sha256(tmp) != sha:
                 tmp.unlink(missing_ok=True)
                 raise RuntimeError(f"SHA-256 mismatch fetching {name}")
-            tmp.rename(path)
+            os.replace(tmp, path)
         out[name] = path
     return out
 

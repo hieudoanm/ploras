@@ -213,6 +213,11 @@ def main() -> None:
     p_cifti.set_defaults(func=cmd_cifti)
 
     p_embed = sub.add_parser("embed", help="run UB inference → subject embeddings")
+    p_embed.add_argument(
+        "--dataset",
+        default=argparse.SUPPRESS,
+        help="ARC dataset root (also accepted before the subcommand)",
+    )
     p_embed.add_argument("--task", default="naming40")
     p_embed.add_argument(
         "--size", default="xtiny", choices=["xtiny", "tiny", "small", "base"]
