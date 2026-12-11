@@ -12,7 +12,7 @@ dependencies = [
     "pandas==3.1.2",
     "scikit-learn==1.10.0",
     "matplotlib==3.11.2",
-    "skl2onnx==1.20.0",
+    "skl2onnx==1.21.0",
     "onnx==1.23.2",
     "ipykernel==7.4.0",
 ]
