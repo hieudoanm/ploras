@@ -172,11 +172,14 @@ jobs:
       # batch after embedding keeps peak disk ~2 GB/lane), embeds the
       # batch in a single engine worker (model load amortised), and
       # writes one npz per batch. Tune LANES/BATCH below if OOM/timeout.
+      # shortcut: 2 lanes × 1 cifti worker — 3 lanes starved the 4-vCPU/
+      # 16 GB runner (agent lost comms, exit 143); raise LANES only on
+      # bigger runners.
       - name: Embed all subjects (lanes × batches)
         working-directory: packages/pipelines/python/arc_universal_brain_model
         run: |
           set -euo pipefail
-          LANES=3 BATCH=16
+          LANES=2 BATCH=16
           WORK="$PWD/work/ub"; mkdir -p "$WORK"
 
           uv run python - <<'EOF' > "$WORK/subjects.txt"
@@ -193,8 +196,8 @@ jobs:
               for b in "$WORK"/b_${i}_*; do
                 bn="$(basename "$b")"
                 cifti_dir="$WORK/cifti_${i}_${bn}"
-                # convert this batch's runs (2 subjects at a time)
-                xargs -a "$b" -P 2 -I{} \
+                # convert this batch's runs one at a time (memory cap)
+                xargs -a "$b" -P 1 -I{} \
                   uv run arc-ub cifti --task naming40 --subjects {} \
                   --out-dir "$cifti_dir"
                 # embed the whole batch in one worker, then free the dtseries
