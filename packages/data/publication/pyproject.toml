@@ -3,5 +3,5 @@ name = "ploras-publication-data"
 version = "0.1.0"
 description = "PLORAS publication corpus (PDF/TEI/Markdown by year) + Crossref citation graph → SQLite"
 readme = "README.md"
-requires-python = "==3.15.2"
+requires-python = "==3.15.3"
 dependencies = []

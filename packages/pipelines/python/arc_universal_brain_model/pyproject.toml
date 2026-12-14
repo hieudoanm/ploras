@@ -3,7 +3,7 @@ name = "arc-universal-brain-model"
 version = "0.1.0"
 description = "PLORAS pipelines — ARC lesion geometry + Universal Brain fMRI embeddings → WAB outcomes (ds004884)"
 readme = "README.md"
-requires-python = "==3.13.18"
+requires-python = "==3.15.3"
 dependencies = [
     "arc-pipeline",
     "antspyx==0.6.3",

@@ -3,7 +3,7 @@ name = "soop-pipeline"
 version = "0.1.0"
 description = "PLORAS pipelines — acute stroke outcome prediction from lesion masks + clinical scores (ds004889)"
 readme = "README.md"
-requires-python = "==3.13.18"
+requires-python = "==3.15.3"
 dependencies = [
     "nibabel==5.5.0",
     "numpy==2.3.5",
