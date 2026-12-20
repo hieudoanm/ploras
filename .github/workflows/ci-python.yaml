@@ -1,4 +1,7 @@
-name: CI
+name: CI / Python
+
+permissions:
+  contents: read
 
 on:
   push:
@@ -10,11 +13,8 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
+  group: ci-python-${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: true
-
-permissions:
-  contents: read
 
 jobs:
   pipelines-python:
