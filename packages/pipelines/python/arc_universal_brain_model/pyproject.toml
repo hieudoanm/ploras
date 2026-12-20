@@ -1,6 +1,6 @@
 [project]
 name = "arc-universal-brain-model"
-version = "0.1.0"
+version = "0.0.1"
 description = "PLORAS pipelines — ARC lesion geometry + Universal Brain fMRI embeddings → WAB outcomes (ds004884)"
 readme = "README.md"
 requires-python = "==3.13.18"
