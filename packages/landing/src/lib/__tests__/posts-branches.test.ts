@@ -13,7 +13,7 @@ vi.mock('node:fs', async (importOriginal) => {
             isFile: () => true,
             isDirectory: () => false,
           }))
-        : Object.keys(files),
+        : Object.keys(files)
     ),
     readFileSync: vi.fn((p: unknown) => {
       const name = String(p).split('/').pop() ?? '';
@@ -62,7 +62,8 @@ describe('posts edge branches', () => {
   });
 
   it('strips quotes from title/description and sorts by order', async () => {
-    files['b-post.md'] = '---\ntitle: "Quoted"\ndescription: \'dq\'\norder: 2\n---\n# b';
+    files['b-post.md'] =
+      '---\ntitle: "Quoted"\ndescription: \'dq\'\norder: 2\n---\n# b';
     files['a-post.md'] = '---\ntitle: First\norder: 1\n---\n# a';
     const lib = await load();
     const posts = lib.getPosts();

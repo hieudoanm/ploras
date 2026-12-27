@@ -21,8 +21,7 @@ describe('root layout', () => {
 describe('not-found', () => {
   it('renders', async () => {
     const mod = await import('../not-found');
-    const el = await mod.default();
-    const html = renderToStaticMarkup(el as ReactElement);
+    const html = renderToStaticMarkup(createElement(mod.default as never));
     expect(html).toBeTruthy();
   });
 });
@@ -30,8 +29,7 @@ describe('not-found', () => {
 describe('loading', () => {
   it('renders', async () => {
     const mod = await import('../loading');
-    const el = await mod.default();
-    const html = renderToStaticMarkup(el as ReactElement);
+    const html = renderToStaticMarkup(createElement(mod.default as never));
     expect(html).toBeTruthy();
   });
 });
@@ -40,7 +38,10 @@ describe('error', () => {
   it('renders', async () => {
     const mod = await import('../error');
     const html = renderToStaticMarkup(
-      createElement(mod.default as never, { error: new Error('x'), reset: () => undefined })
+      createElement(mod.default as never, {
+        error: new Error('x'),
+        reset: () => undefined,
+      })
     );
     expect(html).toBeTruthy();
   });
@@ -50,9 +51,11 @@ describe('global-error', () => {
   it('renders', async () => {
     const mod = await import('../global-error');
     const html = renderToStaticMarkup(
-      createElement(mod.default as never, { error: new Error('x'), reset: () => undefined })
+      createElement(mod.default as never, {
+        error: new Error('x'),
+        reset: () => undefined,
+      })
     );
     expect(html).toBeTruthy();
   });
 });
-

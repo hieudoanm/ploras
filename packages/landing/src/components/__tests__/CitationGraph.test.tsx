@@ -25,7 +25,6 @@ vi.stubGlobal(
   }))
 );
 
-
 // jsdom lacks SVG animated length internals that d3-zoom reads
 for (const prop of ['width', 'height']) {
   Object.defineProperty(SVGSVGElement.prototype, prop, {
@@ -84,13 +83,15 @@ describe('CitationGraph', () => {
     expect(container.innerHTML.length).toBeGreaterThan(0);
   }, 60000);
 
-
   it('shows hover tooltips over nodes', async () => {
     const { container } = render(<CitationGraph />);
     await act(async () => {
       await flush(500);
     });
-    for (const circle of Array.from(container.querySelectorAll('circle')).slice(0, 4)) {
+    for (const circle of Array.from(container.querySelectorAll('circle')).slice(
+      0,
+      4
+    )) {
       fireEvent.mouseOver(circle);
       await act(async () => {
         await flush(60);
@@ -98,7 +99,9 @@ describe('CitationGraph', () => {
       fireEvent.mouseOut(circle);
     }
     // click node rows / list items if present
-    for (const el of Array.from(container.querySelectorAll('[role="button"], li, a')).slice(0, 6)) {
+    for (const el of Array.from(
+      container.querySelectorAll('[role="button"], li, a')
+    ).slice(0, 6)) {
       try {
         fireEvent.click(el);
       } catch {
@@ -116,16 +119,19 @@ describe('CitationGraph', () => {
     await act(async () => {
       await flush(500);
     });
-    expect(container.querySelectorAll('circle, line, g').length).toBeGreaterThan(0);
+    expect(
+      container.querySelectorAll('circle, line, g').length
+    ).toBeGreaterThan(0);
   }, 60000);
-
 
   it('searches papers and focuses matches', async () => {
     const { container } = render(<CitationGraph />);
     await act(async () => {
       await flush(500);
     });
-    const search = container.querySelector('input[type="search"]') as HTMLInputElement;
+    const search = container.querySelector(
+      'input[type="search"]'
+    ) as HTMLInputElement;
     expect(search).toBeTruthy();
     fireEvent.change(search, { target: { value: 'Paper' } });
     await act(async () => {
@@ -163,7 +169,6 @@ describe('CitationGraph', () => {
     fireEvent.change(search, { target: { value: '' } });
     expect(container.innerHTML.length).toBeGreaterThan(0);
   }, 90000);
-
 
   it('supports pointer drag on nodes and wheel zoom', async () => {
     const { container } = render(<CitationGraph />);

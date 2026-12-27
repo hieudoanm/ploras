@@ -10,7 +10,7 @@ vi.mock('next/navigation', () => ({
 }));
 
 async function renderPage(
-  page: (props: never) => unknown,
+  page: unknown,
   props: Record<string, unknown>
 ): Promise<string> {
   const result = await (page as (p: unknown) => unknown)(props);
@@ -20,18 +20,24 @@ async function renderPage(
 describe('blog/[slug] page', () => {
   it('renders without crashing', async () => {
     const mod = await import('../blog/[slug]/page');
-    const params = typeof mod.generateStaticParams === 'function'
-      ? await mod.generateStaticParams()
-      : [{}];
+    const params =
+      typeof mod.generateStaticParams === 'function'
+        ? await mod.generateStaticParams()
+        : [{}];
     const first = params[0] ?? {};
-    const props = { params: Promise.resolve(first), searchParams: Promise.resolve({}) };
+    const props = {
+      params: Promise.resolve(first),
+      searchParams: Promise.resolve({}),
+    };
     const html = await renderPage(mod.default, props as never);
     expect(html.length).toBeGreaterThan(0);
   });
   it('generates metadata', async () => {
     const mod = await import('../blog/[slug]/page');
     const params = await mod.generateStaticParams();
-    const meta = await mod.generateMetadata({ params: Promise.resolve(params[0] ?? {}) });
+    const meta = await mod.generateMetadata({
+      params: Promise.resolve(params[0] ?? {}),
+    });
     expect(meta).toBeTruthy();
   });
 });
@@ -39,7 +45,10 @@ describe('blog/[slug] page', () => {
 describe('blog page', () => {
   it('renders without crashing', async () => {
     const mod = await import('../blog/page');
-    const props = { params: Promise.resolve({}), searchParams: Promise.resolve({}) };
+    const props = {
+      params: Promise.resolve({}),
+      searchParams: Promise.resolve({}),
+    };
     const html = await renderPage(mod.default, props as never);
     expect(html.length).toBeGreaterThan(0);
   });
@@ -48,7 +57,10 @@ describe('blog page', () => {
 describe('graph page', () => {
   it('renders without crashing', async () => {
     const mod = await import('../graph/page');
-    const props = { params: Promise.resolve({}), searchParams: Promise.resolve({}) };
+    const props = {
+      params: Promise.resolve({}),
+      searchParams: Promise.resolve({}),
+    };
     const html = await renderPage(mod.default, props as never);
     expect(html.length).toBeGreaterThan(0);
   });
@@ -57,9 +69,11 @@ describe('graph page', () => {
 describe('page.tsx page', () => {
   it('renders without crashing', async () => {
     const mod = await import('../page');
-    const props = { params: Promise.resolve({}), searchParams: Promise.resolve({}) };
+    const props = {
+      params: Promise.resolve({}),
+      searchParams: Promise.resolve({}),
+    };
     const html = await renderPage(mod.default, props as never);
     expect(html.length).toBeGreaterThan(0);
   });
 });
-

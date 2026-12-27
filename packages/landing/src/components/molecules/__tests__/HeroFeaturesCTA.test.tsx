@@ -23,7 +23,9 @@ describe('Hero', () => {
     expect(screen.getByText('World')).toBeTruthy();
     expect(screen.getByText('one')).toBeTruthy();
     expect(screen.getByText('Internal').closest('a')).toBeTruthy();
-    expect(screen.getByText('External').closest('a')?.getAttribute('target')).toBe('_blank');
+    expect(
+      screen.getByText('External').closest('a')?.getAttribute('target')
+    ).toBe('_blank');
   });
 
   it('renders hash links and works without secondary or stats children', () => {
@@ -32,12 +34,13 @@ describe('Hero', () => {
         title="T"
         description="D"
         primary={{ label: 'Anchor', href: '#features' }}
-        stats={[]}
-      >
+        stats={[]}>
         <div>extra</div>
       </Hero>
     );
-    expect(screen.getByText('Anchor').closest('a')?.getAttribute('href')).toBe('#features');
+    expect(screen.getByText('Anchor').closest('a')?.getAttribute('href')).toBe(
+      '#features'
+    );
     expect(screen.getByText('extra')).toBeTruthy();
   });
 });
@@ -70,14 +73,22 @@ describe('CTA', () => {
         secondary={{ label: 'Hash', href: '#top' }}
       />
     );
-    expect(screen.getByText('Ext').closest('a')?.getAttribute('target')).toBe('_blank');
+    expect(screen.getByText('Ext').closest('a')?.getAttribute('target')).toBe(
+      '_blank'
+    );
     expect(screen.getByText('Hash')).toBeTruthy();
   });
 
   it('renders internal link and no secondary', () => {
     render(
-      <CTA title="Go" description="d" primary={{ label: 'In', href: '/docs/' }} />
+      <CTA
+        title="Go"
+        description="d"
+        primary={{ label: 'In', href: '/docs/' }}
+      />
     );
-    expect(screen.getByText('In').closest('a')?.getAttribute('href')).toContain('/docs');
+    expect(screen.getByText('In').closest('a')?.getAttribute('href')).toContain(
+      '/docs'
+    );
   });
 });
