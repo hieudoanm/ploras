@@ -40,6 +40,18 @@ if (!(SVGSVGElement.prototype as never as Record<string, unknown>).getBBox) {
 }
 
 import { act, fireEvent, render } from '@testing-library/react';
+
+// jsdom leaves UIEvent.view null and d3-drag/zoom dereference it; patch the
+// instance after construction so gesture smoke-tests don't crash.
+const fireWithView = (
+  target: Element | Window,
+  type: string,
+  init: MouseEventInit & { deltaY?: number } = {},
+) => {
+  const event = new window.MouseEvent(type, { bubbles: true, cancelable: true, ...init });
+  Object.defineProperty(event, 'view', { value: window });
+  fireEvent(target, event);
+};
 import CitationGraph from '../CitationGraph';
 
 const flush = async (ms = 120) => {
@@ -75,10 +87,10 @@ describe('CitationGraph', () => {
     // zoom/pan gestures on the svg
     const svg = container.querySelector('svg');
     if (svg) {
-      fireEvent.wheel(svg, { deltaY: -100 });
-      fireEvent.pointerDown(svg, { clientX: 50, clientY: 50 });
-      fireEvent.pointerMove(svg, { clientX: 120, clientY: 120 });
-      fireEvent.pointerUp(svg, { clientX: 120, clientY: 120 });
+      fireWithView(svg, 'wheel', { deltaY: -100 } as MouseEventInit);
+      fireWithView(svg, 'mousedown', { clientX: 50, clientY: 50 });
+      fireWithView(svg, 'mousemove', { clientX: 120, clientY: 120 });
+      fireWithView(svg, 'mouseup', { clientX: 120, clientY: 120 });
     }
     expect(container.innerHTML.length).toBeGreaterThan(0);
   }, 60000);
@@ -178,26 +190,22 @@ describe('CitationGraph', () => {
     const circle = container.querySelector('circle');
     expect(circle).toBeTruthy();
     const svg = container.querySelector('svg');
-    // d3-drag: pointerdown on node, move on window, up
-    fireEvent.pointerDown(circle!, { clientX: 50, clientY: 50, button: 0 });
-    fireEvent.pointerMove(window, { clientX: 90, clientY: 90 });
-    fireEvent.pointerMove(window, { clientX: 120, clientY: 70 });
-    fireEvent.pointerUp(window, { clientX: 120, clientY: 70 });
-    // mouse fallback sequence too
-    fireEvent.mouseDown(circle!, { clientX: 50, clientY: 50, button: 0 });
-    fireEvent.mouseMove(window, { clientX: 100, clientY: 100 });
-    fireEvent.mouseUp(window, { clientX: 100, clientY: 100 });
+    // d3-drag: mousedown on node, move on window, up
+    fireWithView(circle!, 'mousedown', { clientX: 50, clientY: 50, button: 0 });
+    fireWithView(window, 'mousemove', { clientX: 90, clientY: 90 });
+    fireWithView(window, 'mousemove', { clientX: 120, clientY: 70 });
+    fireWithView(window, 'mouseup', { clientX: 120, clientY: 70 });
     // wheel zoom on svg
     if (svg) {
-      fireEvent.wheel(svg, { deltaY: -120 });
-      fireEvent.wheel(svg, { deltaY: 240 });
+      fireWithView(svg, 'wheel', { deltaY: -120 });
+      fireWithView(svg, 'wheel', { deltaY: 240 });
     }
     // mousemove over node positions tooltip
-    fireEvent.mouseOver(circle!, { clientX: 60, clientY: 60 });
-    fireEvent.mouseMove(circle!, { clientX: 70, clientY: 70 });
-    fireEvent.mouseOut(circle!);
+    fireWithView(circle!, 'mouseover', { clientX: 60, clientY: 60 });
+    fireWithView(circle!, 'mousemove', { clientX: 70, clientY: 70 });
+    fireWithView(circle!, 'mouseout');
     // double click often resets zoom in d3-zoom
-    if (svg) fireEvent.dblClick(svg);
+    if (svg) fireWithView(svg, 'dblclick');
     await act(async () => {
       await flush(400);
     });
