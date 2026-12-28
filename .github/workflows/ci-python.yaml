@@ -30,11 +30,10 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v7.0.1
-
-      - name: Set up uv
-        uses: astral-sh/setup-uv@v10.4.2
+      - name: Set up runtimes via ovm
+        uses: hieudoanm/open.version.manager@master
         with:
-          enable-cache: true
+          install: 'uv'
 
       - name: Install dependencies
         run: uv sync

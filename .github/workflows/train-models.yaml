@@ -44,11 +44,10 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v7.0.1
-
-      - name: Install uv
-        uses: astral-sh/setup-uv@v10.4.2
+      - name: Set up runtimes via ovm
+        uses: hieudoanm/open.version.manager@master
         with:
-          enable-cache: true
+          install: 'uv'
 
       - name: Cache dataset subset
         uses: actions/cache@v6.1.0
@@ -124,11 +123,6 @@ jobs:
 
       - name: Free disk space
         run: sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/lib/android /usr/share/swift
-
-      - name: Install uv
-        uses: astral-sh/setup-uv@v10.4.2
-        with:
-          enable-cache: true
 
       - name: Cache dataset subset
         # same key/path as the arc leg — shares participants/masks/T2w;
