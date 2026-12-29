@@ -1,11 +1,18 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["config:recommended"],
+  "extends": [
+    "config:best-practices",
+    "group:allNonMajor",
+    "schedule:weekly",
+    ":automergePatch"
+  ],
   "rangeStrategy": "pin",
   "packageRules": [
     {
       "description": "antspyx 0.6.3 requires numpy<2.4.0; lift when a compatible antspyx releases",
-      "matchPackageNames": ["numpy"],
+      "matchPackageNames": [
+        "numpy"
+      ],
       "allowedVersions": "<2.4.0"
     }
   ]
