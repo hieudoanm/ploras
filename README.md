@@ -7,15 +7,6 @@ Stroke).
 
 > **Status:** early scaffold — product direction under exploration.
 
-## Layout
-
-| Path                         | What it is                                                              |
-| ---------------------------- | ----------------------------------------------------------------------- |
-| `packages/data/publication/` | Publication corpus (PDF/TEI/Markdown by year) + Crossref citation graph |
-| `packages/pipelines/`        | Model pipelines (python) + OpenNeuro data manifests/downloaders         |
-| `packages/landing/`          | Next.js static-export site → GitHub Pages (`/ploras`)                   |
-| `assets/`                    | Canonical branding SVG sources + sync scripts                           |
-
 ## Pipelines
 
 Two lesion-mask → outcome pipelines over open stroke cohorts, sharing the
@@ -78,12 +69,3 @@ uv run arc-ub embed --dataset ../../data/dataset/arc/derivatives/ub_cifti \
     --task naming40 --out ub_embeddings.npz
 uv run arc-ub train --embeddings ub_embeddings.npz
 ```
-
-## Commands
-
-```bash
-pnpm install
-pnpm typecheck && pnpm lint && pnpm test && pnpm build
-```
-
-See [AGENTS.md](AGENTS.md) for conventions.
