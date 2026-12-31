@@ -52,6 +52,7 @@ export const metadata: Metadata = {
       'Individualised recovery prediction, inspired by UCL PLORAS. Early scaffold — direction under exploration.',
     images: ['/og.png'],
   },
+  twitter: { card: 'summary_large_image', images: ['/og.png'] },
 };
 
 const JSON_LD = {
